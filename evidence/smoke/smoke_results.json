@@ -1,0 +1,47 @@
+[
+ {
+  "model": "gemma3n:e4b",
+  "digest": "0a377808afeaafcbf5dcc2b1844594a1b60a50cd18e7e3e469cfd64e7bb7faa5",
+  "capabilities": [
+   "completion",
+   "vision"
+  ],
+  "reply": "Quartz",
+  "seconds": 14.7,
+  "image_sha256": "f6c07d7f7df4ea50417219e64d892ab8ff2e73507b89619ca1f34e54d6537973",
+  "settings": {
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 256
+   }
+  },
+  "image_received": true,
+  "no_image_control_reply": "BLANK\n"
+ },
+ {
+  "model": "qwen3.5:9b",
+  "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+  "capabilities": [
+   "completion",
+   "vision",
+   "tools",
+   "thinking"
+  ],
+  "reply": "Quartz",
+  "seconds": 17.1,
+  "image_sha256": "f6c07d7f7df4ea50417219e64d892ab8ff2e73507b89619ca1f34e54d6537973",
+  "settings": {
+   "think": false,
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 256
+   }
+  },
+  "image_received": true,
+  "no_image_control_reply": "love"
+ }
+]

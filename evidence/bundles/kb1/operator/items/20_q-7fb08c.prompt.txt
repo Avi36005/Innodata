@@ -1,0 +1,9 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Iris owns 62.5% of Kestrel
+- Maple owns 25% of Iris
+- Maple owns 80% of Ulmo
+- Ulmo owns 10% of Garnet
+- Ulmo owns 60% of Juno
+Question: Through which company does Maple own part of Garnet? Give the supporting path.
+Return one JSON object with two fields. Put the percentage including its % sign or the company name in "answer". Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

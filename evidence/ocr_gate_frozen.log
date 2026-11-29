@@ -1,0 +1,52 @@
+{
+ "dataset": "dataset",
+ "engine": "PaddleOCR 3.3.2 (PP-OCR, PaddlePaddle 3.2.1)",
+ "images": 110,
+ "passed": 85,
+ "failed": 25,
+ "tokens_expected": 1207,
+ "tokens_matched": 1205,
+ "mean_seconds_per_image": 10.3,
+ "wall_seconds": 1135.1
+}
+worked-A base ["unexpected_text:'X' at [1024, 281, 1045, 298]"]
+worked-A-name base ["unexpected_text:'X' at [1024, 281, 1045, 298]"]
+worked-B redraw ["unexpected_text:'X' at [522, 156, 541, 173]"]
+worked-B rewire ["label_not_read:20% at Nova->Kite got ['-20%']", "unexpected_text:'-20%' at [332, 368, 400, 403]"]
+single_path:102 redraw ["unexpected_text:'4' at [196, 180, 211, 198]"]
+intermediary:10001 base ["unexpected_text:'A' at [1029, 193, 1055, 221]"]
+intermediary:10001 rewire ["unexpected_text:'A' at [1029, 193, 1055, 221]"]
+intermediary:10000 base ["unexpected_text:'X' at [530, 187, 552, 204]"]
+intermediary:10000 rewire ["unexpected_text:'X' at [530, 187, 552, 204]"]
+intermediary:10000 redraw ["unexpected_text:'R' at [645, 184, 669, 207]"]
+intermediary:10002 redraw ["unexpected_text:'X' at [1025, 249, 1045, 265]"]
+single_path:20008 base ["unexpected_text:'X' at [1028, 214, 1057, 241]"]
+single_path:20008 rewire ["unexpected_text:'X' at [1028, 214, 1057, 241]"]
+single_path:20008 redraw ["unexpected_text:'X' at [147, 220, 167, 237]"]
+single_path:20007 base ["unexpected_text:'- 17.5%' at [797, 361, 888, 390]"]
+{
+ "dataset": "dataset-v2",
+ "engine": "PaddleOCR 3.3.2 (PP-OCR, PaddlePaddle 3.2.1)",
+ "images": 108,
+ "passed": 29,
+ "failed": 79,
+ "tokens_expected": 3060,
+ "tokens_matched": 3058,
+ "mean_seconds_per_image": 19.56,
+ "wall_seconds": 2116.5
+}
+L1:intermediary:5000005 base ["unexpected_text:'X' at [585, 233, 612, 260]", "unexpected_text:'X' at [1296, 732, 1323, 760]"]
+L1:intermediary:5000005 rewire ["unexpected_text:'X' at [584, 232, 612, 260]", "unexpected_text:'X' at [1295, 731, 1323, 760]"]
+L1:intermediary:5000005 redraw ["unexpected_text:'X' at [270, 732, 297, 758]", "unexpected_text:'X' at [1281, 733, 1307, 759]"]
+L1:intermediary:5000000 base ["unexpected_text:'X' at [1087, 241, 1108, 262]"]
+L1:intermediary:5000000 rewire ["unexpected_text:'Y' at [1005, 953, 1020, 969]"]
+L1:intermediary:5000000 redraw ["unexpected_text:'X' at [948, 493, 969, 514]", "unexpected_text:'V' at [457, 954, 474, 969]"]
+L1:intermediary:5000004 base ["unexpected_text:'2' at [705, 472, 718, 486]", "unexpected_text:'X' at [1106, 937, 1132, 963]"]
+L1:intermediary:5000004 rewire ["unexpected_text:'2' at [705, 472, 718, 486]", "unexpected_text:'X' at [1106, 937, 1132, 963]"]
+L1:intermediary:5000004 redraw ["unexpected_text:'1' at [792, 467, 816, 491]", "unexpected_text:'Y' at [527, 666, 542, 681]", "unexpected_text:'X' at [243, 934, 274, 966]"]
+L1:intermediary:5000001 base ["unexpected_text:'Y' at [844, 650, 859, 665]", "unexpected_text:'V' at [1264, 651, 1281, 665]", "unexpected_text:'X' at [1060, 905, 1089, 934]"]
+L1:intermediary:5000001 rewire ["unexpected_text:'X' at [838, 644, 864, 670]"]
+L1:intermediary:5000001 redraw ["unexpected_text:'X' at [803, 645, 827, 669]"]
+L1:intermediary:5000003 base ["unexpected_text:'2' at [1093, 262, 1106, 275]", "unexpected_text:'Y' at [729, 946, 746, 960]"]
+L1:intermediary:5000003 rewire ["unexpected_text:'2' at [1093, 262, 1106, 275]", "unexpected_text:'X' at [557, 688, 584, 716]", "unexpected_text:'Y' at [729, 946, 746, 960]"]
+L1:intermediary:5000003 redraw ["unexpected_text:'y' at [444, 494, 465, 518]"]

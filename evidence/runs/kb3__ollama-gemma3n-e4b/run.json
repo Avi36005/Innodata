@@ -1,0 +1,28 @@
+{
+ "model_label": "ollama/gemma3n:e4b",
+ "model_version": "0a377808afeaafcbf5dcc2b1844594a1b60a50cd18e7e3e469cfd64e7bb7faa5",
+ "model_details": {
+  "digest": "0a377808afeaafcbf5dcc2b1844594a1b60a50cd18e7e3e469cfd64e7bb7faa5",
+  "quantization": "Q4_K_M",
+  "parameter_size": "6.9B",
+  "family": "gemma3n",
+  "capabilities": [
+   "completion",
+   "vision"
+  ]
+ },
+ "interface": "ollama-local-api",
+ "kind": "local",
+ "bundle_id": "kb3",
+ "settings": {
+  "options": {
+   "temperature": 0,
+   "seed": 0,
+   "num_ctx": 8192,
+   "num_predict": 4096
+  }
+ },
+ "operator": "automated (Claude Code session)",
+ "cost_usd": 0.0,
+ "created_utc": "2026-11-28T20:29:41Z"
+}

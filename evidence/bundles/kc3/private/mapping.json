@@ -1,0 +1,134 @@
+{
+ "bundle_id": "kc3",
+ "created_utc": "2026-11-28T19:03:43Z",
+ "manifest_hash": "cbc91389a162ab418370505cbbf1cc8424435d19d8409e72dbf7be8cad2afd26",
+ "versions": {
+  "benchmark": "ps2-ownership-pack-3.0",
+  "schema": "1.0",
+  "generator": "3.0",
+  "renderer": "2.2",
+  "prompt": "2.0",
+  "parser": "1.2"
+ },
+ "n_items": 6,
+ "slots": [
+  "MODEL_A",
+  "MODEL_B"
+ ],
+ "items": [
+  {
+   "condition": "edge_list_text",
+   "case_id": "P:threshold_screen:7000005",
+   "variant": "base_text",
+   "item_id": "it-b80282590d22-text",
+   "family": "threshold_screen",
+   "keys": [
+    "it-b80282590d22"
+   ],
+   "level": 2,
+   "number": 1,
+   "blind_id": "q-b3abab",
+   "stem": "01_q-b3abab",
+   "input_type": "text",
+   "image_hash": null,
+   "pixel_hash": null,
+   "expected_image_hash": null,
+   "prompt_hash": "dc3301bb4659eee406aef5b87158025ac92b1e26ee6d81633abe5af7beb59a2e"
+  },
+  {
+   "condition": "edge_list_text",
+   "case_id": "P:largest_owner:7100002",
+   "variant": "base_text",
+   "item_id": "it-a8b19588eb27-text",
+   "family": "largest_owner",
+   "keys": [
+    "it-a8b19588eb27"
+   ],
+   "level": 2,
+   "number": 2,
+   "blind_id": "q-d16676",
+   "stem": "02_q-d16676",
+   "input_type": "text",
+   "image_hash": null,
+   "pixel_hash": null,
+   "expected_image_hash": null,
+   "prompt_hash": "c3a848afe60513ab0c03e69ee77f9442c7b60c768f759f9e4d05c88a05d1e277"
+  },
+  {
+   "condition": "edge_list_text",
+   "case_id": "P:no_path:7200005",
+   "variant": "base_text",
+   "item_id": "it-f64ea4d008f3-text",
+   "family": "no_path",
+   "keys": [
+    "it-f64ea4d008f3"
+   ],
+   "level": 2,
+   "number": 3,
+   "blind_id": "q-406c00",
+   "stem": "03_q-406c00",
+   "input_type": "text",
+   "image_hash": null,
+   "pixel_hash": null,
+   "expected_image_hash": null,
+   "prompt_hash": "b035110ab10c3f6eb14e2d8bf788315266f48ceaec697d67e6002dbd70bbf914"
+  },
+  {
+   "condition": "redraw_image",
+   "case_id": "P:no_path:7200005",
+   "variant": "redraw",
+   "item_id": "it-88075971bb0e",
+   "family": "no_path",
+   "keys": [
+    "it-88075971bb0e"
+   ],
+   "level": 2,
+   "number": 4,
+   "blind_id": "q-3e85c8",
+   "stem": "04_q-3e85c8",
+   "input_type": "image",
+   "image_hash": "0345d5d8bc68f2d2f755b5e0fb644d13acda487144ddf8785ee964ad4fbd98fc",
+   "pixel_hash": "c795050fafe2f3d4eae84c4868edfa1dd2cafb7769ef29763065c1e2f6c1c61b",
+   "expected_image_hash": "0345d5d8bc68f2d2f755b5e0fb644d13acda487144ddf8785ee964ad4fbd98fc",
+   "prompt_hash": "780c5890031436fefb275cbc2e35707fa882f96e901194ceeb9db0a87d3716c7"
+  },
+  {
+   "condition": "redraw_image",
+   "case_id": "P:largest_owner:7100002",
+   "variant": "redraw",
+   "item_id": "it-afe48ba43340",
+   "family": "largest_owner",
+   "keys": [
+    "it-afe48ba43340"
+   ],
+   "level": 2,
+   "number": 5,
+   "blind_id": "q-1d84dc",
+   "stem": "05_q-1d84dc",
+   "input_type": "image",
+   "image_hash": "078affe8913c6bc77dd0b12915ea45b1ab02400d8e327b533bf8225535599970",
+   "pixel_hash": "d1c7663a35389c09cff1e7324ec8bce4fc553b21926bc95e3b538c4af267d5a4",
+   "expected_image_hash": "078affe8913c6bc77dd0b12915ea45b1ab02400d8e327b533bf8225535599970",
+   "prompt_hash": "42ab32d139475ef024b062634abdabfb466654a0f96ceeeabfc5363cf3a01d93"
+  },
+  {
+   "condition": "redraw_image",
+   "case_id": "P:threshold_screen:7000005",
+   "variant": "redraw",
+   "item_id": "it-72f0cd95a68b",
+   "family": "threshold_screen",
+   "keys": [
+    "it-72f0cd95a68b"
+   ],
+   "level": 2,
+   "number": 6,
+   "blind_id": "q-bf1717",
+   "stem": "06_q-bf1717",
+   "input_type": "image",
+   "image_hash": "a94a5f13a84ca8d121fa9744c83875025fcbbb7dde6c4439dd2d8f3b86e7a1e8",
+   "pixel_hash": "ec522b867135155354d75e54c9323fc73162590e4e38374ccfa292a781bf4fe3",
+   "expected_image_hash": "a94a5f13a84ca8d121fa9744c83875025fcbbb7dde6c4439dd2d8f3b86e7a1e8",
+   "prompt_hash": "c2b63bc6c2936297598939a62aa1d10be24705cf5651a310526c3d2db4e20e5d"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "runs/kb1__ollama-gemma3n-e4b": {
+  "attempts_sha256": "30584019a6d11facbdb43022dc321766dc6d90aa2cfc8d90ce0c2df882a0ff24",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__ollama-qwen3.5-9b-think": {
+  "attempts_sha256": "32cacd25d698b71f00d38b3c9afd6b1bf5f24baad4c568382dda56cee069c732",
+  "attempt_lines": 21,
+  "returned": 19
+ }
+}

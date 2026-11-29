@@ -1,0 +1,10 @@
+{
+ "dataset": "dataset",
+ "source": "cached raw OCR (PaddleOCR PP-OCRv5 mobile)",
+ "images": 110,
+ "passed": 110,
+ "failed": 0,
+ "tokens_expected": 1207,
+ "tokens_matched": 1207,
+ "failures": []
+}

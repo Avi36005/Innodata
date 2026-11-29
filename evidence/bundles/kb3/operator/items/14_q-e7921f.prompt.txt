@@ -1,0 +1,15 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Birch Industries Limited owns 80% of Alder Enterprises Pvt Ltd
+- Corvo Holdings Pvt Ltd owns 90% of Lumen Finance Limited
+- Dune Capital LLP owns 85% of Birch Industries Limited
+- Dune Capital LLP owns 40% of Grove Securities Limited
+- Dune Capital LLP owns 9% of Lumen Finance Limited
+- Dune Capital LLP owns 55% of Nimbus Trading LLP
+- Grove Securities Limited owns 25% of Corvo Holdings Pvt Ltd
+- Nettle Enterprises Pvt Ltd owns 30% of Grove Securities Limited
+- Nimbus Trading LLP owns 15% of Orchid Trading LLP
+- Orchid Trading LLP owns 50% of Corvo Holdings Pvt Ltd
+- Ridge Holdings Pvt Ltd owns 5% of Orchid Trading LLP
+Question: Among Dune Capital LLP and Nettle Enterprises Pvt Ltd, which holds the largest total interest in Corvo Holdings Pvt Ltd, adding every path shown? Give that entity's supporting paths.
+Return one JSON object with two fields. Put the answer the question asks for in "answer": a percentage including its % sign, a company name, or Yes or No. Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested; use an empty list if there is no ownership path. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

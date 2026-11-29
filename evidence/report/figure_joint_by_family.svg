@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1450" viewBox="0 0 760 1450" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="20" y="30" font-size="18" fill="#14243A">Joint correctness on held-out full images (correct / scheduled)</text>
+<text x="300" y="62" fill="#475569">Name the intermediary</text>
+<text x="450" y="62" fill="#475569">One-chain percentage</text>
+<text x="600" y="62" fill="#475569">Two-path total</text>
+<text x="20" y="118" fill="#14243A">ollama/gemma3n:e4b</text>
+<rect x="300" y="100" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="100" width="0.0" height="26" fill="#1946A3"/>
+<text x="300" y="144" fill="#14243A">0/4</text>
+<rect x="450" y="100" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="100" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="144" fill="#14243A">0/4</text>
+<rect x="600" y="100" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="100" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="144" fill="#14243A">0/4</text>
+<text x="20" y="188" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
+<rect x="300" y="170" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="170" width="0.0" height="26" fill="#1946A3"/>
+<text x="300" y="214" fill="#14243A">0/4</text>
+<rect x="450" y="170" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="170" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="214" fill="#14243A">0/4</text>
+<rect x="600" y="170" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="170" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="214" fill="#14243A">0/4</text>
+<text x="20" y="258" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
+<rect x="300" y="240" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="240" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="284" fill="#14243A">4/4</text>
+<rect x="450" y="240" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="240" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="284" fill="#14243A">0/4</text>
+<rect x="600" y="240" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="240" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="284" fill="#14243A">0/4</text>
+<text x="20" y="328" fill="#14243A">ollama/qwen3.5:9b</text>
+<rect x="300" y="310" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="310" width="30.0" height="26" fill="#1946A3"/>
+<text x="300" y="354" fill="#14243A">1/4</text>
+<rect x="450" y="310" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="310" width="90.0" height="26" fill="#1946A3"/>
+<text x="450" y="354" fill="#14243A">3/4</text>
+<rect x="600" y="310" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="310" width="60.0" height="26" fill="#1946A3"/>
+<text x="600" y="354" fill="#14243A">2/4</text>
+<text x="20" y="398" fill="#14243A">ollama/gemma3n:e4b</text>
+<rect x="300" y="380" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="380" width="0.0" height="26" fill="#1946A3"/>
+<text x="300" y="424" fill="#14243A">0/8</text>
+<rect x="450" y="380" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="380" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="424" fill="#14243A">0/8</text>
+<rect x="600" y="380" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="380" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="424" fill="#14243A">0/8</text>
+<text x="20" y="468" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
+<rect x="300" y="450" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="450" width="0.0" height="26" fill="#1946A3"/>
+<text x="300" y="494" fill="#14243A">0/8</text>
+<rect x="450" y="450" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="450" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="494" fill="#14243A">0/8</text>
+<rect x="600" y="450" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="450" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="494" fill="#14243A">0/8</text>
+<text x="20" y="538" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
+<rect x="300" y="520" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="520" width="45.0" height="26" fill="#1946A3"/>
+<text x="300" y="564" fill="#14243A">3/8</text>
+<rect x="450" y="520" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="520" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="564" fill="#14243A">0/8</text>
+<rect x="600" y="520" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="520" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="564" fill="#14243A">0/8</text>
+<text x="20" y="608" fill="#14243A">ollama/gemma3n:e4b</text>
+<text x="20" y="678" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
+<text x="20" y="748" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
+<text x="20" y="818" fill="#14243A">ollama/gemma3n:e4b</text>
+<text x="20" y="888" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
+<text x="20" y="958" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
+<text x="20" y="1028" fill="#14243A">ollama/gemma3n:e4b</text>
+<text x="20" y="1098" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
+<text x="20" y="1168" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
+<text x="20" y="1238" fill="#14243A">ollama/gemma3n:e4b</text>
+<text x="20" y="1308" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
+<text x="20" y="1378" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
+</svg>

@@ -1,0 +1,17 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Cedar Ventures Pvt Ltd owns 70% of Orchid Capital LLP
+- Corvo Securities Limited owns 81% of Nettle Ventures Pvt Ltd
+- Flint Finance Limited owns 12% of Nettle Ventures Pvt Ltd
+- Garnet Realty Pvt Ltd owns 77% of Corvo Securities Limited
+- Orchid Capital LLP owns 35% of Garnet Realty Pvt Ltd
+- Orchid Capital LLP owns 27% of Pebble Industries Limited
+- Orchid Capital LLP owns 25% of Willow Holdings Pvt Ltd
+- Pebble Industries Limited owns 45% of Flint Finance Limited
+- Sorrel Infra Pvt Ltd owns 20% of Orchid Capital LLP
+- Vesper Securities Limited owns 4% of Nettle Ventures Pvt Ltd
+- Willow Holdings Pvt Ltd owns 17.5% of Dune Holdings Pvt Ltd
+- Wren Trading LLP owns 9% of Flint Finance Limited
+- Zephyr Realty Pvt Ltd owns 37.5% of Vesper Securities Limited
+Question: Among Orchid Capital LLP and Zephyr Realty Pvt Ltd, which holds the largest total interest in Nettle Ventures Pvt Ltd, adding every path shown? Give that entity's supporting paths.
+Return one JSON object with two fields. Put the answer the question asks for in "answer": a percentage including its % sign, a company name, or Yes or No. Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested; use an empty list if there is no ownership path. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

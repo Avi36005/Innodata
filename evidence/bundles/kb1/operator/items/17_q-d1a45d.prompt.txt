@@ -1,0 +1,10 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Delta owns 30% of Jasper
+- Delta owns 56% of Maple
+- Delta owns 80% of Sable
+- Juno owns 17% of Maple
+- Maple owns 60% of Moss
+- Sable owns 35% of Moss
+Question: What is Delta's total percentage interest in Moss, adding every path shown? Give the supporting paths.
+Return one JSON object with two fields. Put the percentage including its % sign or the company name in "answer". Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

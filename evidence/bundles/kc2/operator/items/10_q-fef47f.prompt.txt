@@ -1,0 +1,15 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Corvo owns 90% of Wren
+- Moss owns 83% of Opal
+- Opal owns 85% of Corvo
+- Opal owns 77% of Garnet
+- Opal owns 45% of Heron
+- Opal owns 25% of Quill
+- Orchid owns 20% of Ulmo
+- Quill owns 55% of Orchid
+- Ulmo owns 65% of Ember
+- Ulmo owns 62.5% of Lumen
+- Wren owns 60% of Ulmo
+Question: What is Opal's total percentage interest in Ulmo, adding every path shown? Give the supporting paths.
+Return one JSON object with two fields. Put the percentage including its % sign or the company name in "answer". Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

@@ -1,0 +1,16 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Alder Capital LLP owns 37.5% of Flint Securities Limited
+- Alder Capital LLP owns 78% of Opal Capital LLP
+- Flint Securities Limited owns 71% of Dune Industries Limited
+- Garnet Infra Pvt Ltd owns 40% of Moss Industries Limited
+- Kestrel Finance Limited owns 22.5% of Flint Securities Limited
+- Kestrel Finance Limited owns 31% of Quartz Trading LLP
+- Moss Industries Limited owns 16% of Opal Capital LLP
+- Moss Industries Limited owns 55% of Vale Ventures Pvt Ltd
+- Quartz Trading LLP owns 87.5% of Garnet Infra Pvt Ltd
+- Ridge Holdings Pvt Ltd owns 10% of Kestrel Finance Limited
+- Vesper Trading LLP owns 3% of Flint Securities Limited
+- Vesper Trading LLP owns 3% of Garnet Infra Pvt Ltd
+Question: What percentage of Moss Industries Limited does Alder Capital LLP own through the chains shown? If Alder Capital LLP has no ownership path to Moss Industries Limited, answer 0% with no paths.
+Return one JSON object with two fields. Put the answer the question asks for in "answer": a percentage including its % sign, a company name, or Yes or No. Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested; use an empty list if there is no ownership path. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

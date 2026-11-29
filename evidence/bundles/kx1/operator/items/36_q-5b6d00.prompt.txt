@@ -1,0 +1,2 @@
+Read the attached diagram. An arrow points from the owner to the company it owns. Each edge label gives that owner's direct percentage in the company at the arrowhead. List every ownership arrow shown in the diagram.
+Return one JSON object with one field, "edges": a list in which each item is a list of three strings: the owner name, the owned company name, and the percentage including its % sign, for example ["A", "B", "25%"]. Include every arrow exactly once and nothing else. If the diagram cannot be read, return {"edges": "unreadable"}.

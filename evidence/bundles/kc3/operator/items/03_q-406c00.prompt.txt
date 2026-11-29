@@ -1,0 +1,16 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Delta Finance Limited owns 17.5% of Alder Trading LLP
+- Delta Finance Limited owns 20% of Dune Enterprises Pvt Ltd
+- Dune Enterprises Pvt Ltd owns 90% of Birch Finance Limited
+- Dune Enterprises Pvt Ltd owns 29% of Brook Trading LLP
+- Dune Enterprises Pvt Ltd owns 60% of Opal Capital LLP
+- Dune Enterprises Pvt Ltd owns 37.5% of Pike Securities Limited
+- Flint Enterprises Pvt Ltd owns 25% of Alder Trading LLP
+- Flint Enterprises Pvt Ltd owns 9% of Jasper Holdings Pvt Ltd
+- Nimbus Infra Pvt Ltd owns 30% of Delta Finance Limited
+- Opal Capital LLP owns 70% of Jasper Holdings Pvt Ltd
+- Opal Capital LLP owns 45% of Kestrel Industries Limited
+- Tansy Industries Limited owns 65% of Delta Finance Limited
+Question: What percentage of Opal Capital LLP does Flint Enterprises Pvt Ltd own through the chains shown? If Flint Enterprises Pvt Ltd has no ownership path to Opal Capital LLP, answer 0% with no paths.
+Return one JSON object with two fields. Put the answer the question asks for in "answer": a percentage including its % sign, a company name, or Yes or No. Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested; use an empty list if there is no ownership path. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

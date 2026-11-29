@@ -1,0 +1,114 @@
+{
+ "parser_version": "1.3",
+ "keys": 105,
+ "checks": 2011,
+ "surprises": 0,
+ "faults_checked": 1577,
+ "equivalences_checked": 434,
+ "by_operator": {
+  "equivalence:dropped_trailing_zero": {
+   "passed": 9
+  },
+  "equivalence:exact": {
+   "passed": 105
+  },
+  "equivalence:fenced_json": {
+   "passed": 105
+  },
+  "equivalence:lowercase_yes_no": {
+   "passed": 15
+  },
+  "equivalence:paths_reordered": {
+   "passed": 5
+  },
+  "equivalence:pretty_printed_reordered": {
+   "passed": 105
+  },
+  "equivalence:space_before_percent": {
+   "passed": 9
+  },
+  "equivalence:uppercase_name": {
+   "passed": 81
+  },
+  "fault:dropped_intermediate": {
+   "passed": 105
+  },
+  "fault:duplicate_answer_field": {
+   "passed": 105
+  },
+  "fault:duplicated_path": {
+   "passed": 105
+  },
+  "fault:empty_reply": {
+   "passed": 105
+  },
+  "fault:extra_invented_path": {
+   "passed": 87
+  },
+  "fault:flipped_decision": {
+   "passed": 15
+  },
+  "fault:fraction_not_percent": {
+   "passed": 9
+  },
+  "fault:max_instead_of_sum": {
+   "passed": 5
+  },
+  "fault:missing_paths_field": {
+   "passed": 105
+  },
+  "fault:missing_second_path": {
+   "passed": 5
+  },
+  "fault:no_paths": {
+   "passed": 105
+  },
+  "fault:number_for_name": {
+   "passed": 81
+  },
+  "fault:only_first_path_value": {
+   "passed": 5
+  },
+  "fault:percent_for_yes_no": {
+   "passed": 15
+  },
+  "fault:prose_before_json": {
+   "passed": 105
+  },
+  "fault:reversed_path": {
+   "passed": 105
+  },
+  "fault:substituted_intermediate": {
+   "passed": 101
+  },
+  "fault:truncated_json": {
+   "passed": 105
+  },
+  "fault:two_json_objects": {
+   "passed": 105
+  },
+  "fault:unknown_company_in_path": {
+   "passed": 105
+  },
+  "fault:value_plus_0.01": {
+   "passed": 9
+  },
+  "fault:value_times_10": {
+   "passed": 9
+  },
+  "fault:wrong_company": {
+   "passed": 81
+  }
+ },
+ "checks_by_source": {
+  "dataset": 312,
+  "dataset-v2": 281,
+  "dataset-v3": 285,
+  "scale/scale-v1": 281,
+  "scale/scale-v2-L1": 285,
+  "scale/scale-v2-L2": 284,
+  "scale/scale-v3-L3": 283
+ },
+ "seconds": 0.8,
+ "recompute_command": "python -m ownership_factory.grader_sweep"
+}

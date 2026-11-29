@@ -1,0 +1,15 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Alder Logistics Ltd owns 18% of Sable Partners LP
+- Brook Trading Pte Ltd owns 75% of Moss Partners LP
+- Brook Trading Pte Ltd owns 10% of Vesper Finance BV
+- Brook Trading Pte Ltd owns 30% of Willow Investments SA
+- Dune Investments SA owns 12% of Brook Trading Pte Ltd
+- Juno Group plc owns 83% of Pike Ventures Inc
+- Juno Group plc owns 60% of Sable Partners LP
+- Juno Group plc owns 11% of Willow Investments SA
+- Pike Ventures Inc owns 59% of Ulmo Energy SE
+- Sable Partners LP owns 62.5% of Brook Trading Pte Ltd
+- Sable Partners LP owns 37.5% of Iris Holdings Ltd
+Question: Through which company does Juno Group plc own part of Brook Trading Pte Ltd? Give the supporting path.
+Return one JSON object with two fields. Put the percentage including its % sign or the company name in "answer". Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

@@ -1,0 +1,912 @@
+{
+ "recompute_command": "python -m ownership_factory.scale_analysis",
+ "runs": {
+  "gemma-scale-v1": {
+   "strict_format_check": {
+    "missing_percent_sign": 60,
+    "of_which_numerically_right": 1,
+    "name_question_answered_with_a_number": {
+     "k": 258,
+     "n": 334,
+     "pct": 77.2,
+     "lo": 72.5,
+     "hi": 81.4
+    }
+   },
+   "run_id": "gemma-scale-v1",
+   "model_label": "ollama/gemma3n:e4b",
+   "model_version": "0a377808afeaafcbf5dcc2b1844594a1b60a50cd18e7e3e469cfd64e7bb7faa5",
+   "scale_run": "scale-v1",
+   "settings": {
+    "options": {
+     "temperature": 0,
+     "seed": 0,
+     "num_ctx": 8192,
+     "num_predict": 4096
+    }
+   },
+   "cases_scored": 500,
+   "pairs": 500,
+   "headline_pairs_both_right": {
+    "k": 1,
+    "n": 500,
+    "pct": 0.2,
+    "lo": 0.0,
+    "hi": 1.1,
+    "bootstrap95": {
+     "lo": 0.0,
+     "hi": 0.6
+    }
+   },
+   "original_right_changed_wrong": 9,
+   "changed_right_original_wrong": 12,
+   "mcnemar_p": 0.663624,
+   "answer_moved_with_arrow": {
+    "k": 349,
+    "n": 498,
+    "pct": 70.1,
+    "lo": 65.9,
+    "hi": 73.9
+   },
+   "redraw_kept_answer": {
+    "k": 71,
+    "n": 494,
+    "pct": 14.4,
+    "lo": 11.6,
+    "hi": 17.7
+   },
+   "item_joint": {
+    "k": 23,
+    "n": 1000,
+    "pct": 2.3,
+    "lo": 1.5,
+    "hi": 3.4
+   },
+   "item_answer": {
+    "k": 31,
+    "n": 1000,
+    "pct": 3.1,
+    "lo": 2.2,
+    "hi": 4.4
+   },
+   "item_path": {
+    "k": 296,
+    "n": 1000,
+    "pct": 29.6,
+    "lo": 26.9,
+    "hi": 32.5
+   },
+   "by_factor": {
+    "family": {
+     "intermediary": {
+      "item_joint": {
+       "k": 13,
+       "n": 334,
+       "pct": 3.9,
+       "lo": 2.3,
+       "hi": 6.5
+      },
+      "pair_both": {
+       "k": 1,
+       "n": 167,
+       "pct": 0.6,
+       "lo": 0.1,
+       "hi": 3.3
+      }
+     },
+     "single_path": {
+      "item_joint": {
+       "k": 10,
+       "n": 334,
+       "pct": 3.0,
+       "lo": 1.6,
+       "hi": 5.4
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 167,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 2.2
+      }
+     },
+     "two_path_total": {
+      "item_joint": {
+       "k": 0,
+       "n": 332,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 1.1
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 166,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 2.3
+      }
+     }
+    },
+    "hops (longest reference path)": {
+     "2": {
+      "item_joint": {
+       "k": 23,
+       "n": 1000,
+       "pct": 2.3,
+       "lo": 1.5,
+       "hi": 3.4
+      },
+      "pair_both": {
+       "k": 1,
+       "n": 500,
+       "pct": 0.2,
+       "lo": 0.0,
+       "hi": 1.1
+      }
+     }
+    },
+    "companies on chart": {
+     "4-6": {
+      "item_joint": {
+       "k": 21,
+       "n": 716,
+       "pct": 2.9,
+       "lo": 1.9,
+       "hi": 4.4
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 358,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 1.1
+      }
+     },
+     "7-9": {
+      "item_joint": {
+       "k": 2,
+       "n": 284,
+       "pct": 0.7,
+       "lo": 0.2,
+       "hi": 2.5
+      },
+      "pair_both": {
+       "k": 1,
+       "n": 142,
+       "pct": 0.7,
+       "lo": 0.1,
+       "hi": 3.9
+      }
+     }
+    },
+    "arrows on chart": {
+     "8-11": {
+      "item_joint": {
+       "k": 0,
+       "n": 26,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 12.9
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 13,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 22.8
+      }
+     },
+     "≤7": {
+      "item_joint": {
+       "k": 23,
+       "n": 974,
+       "pct": 2.4,
+       "lo": 1.6,
+       "hi": 3.5
+      },
+      "pair_both": {
+       "k": 1,
+       "n": 487,
+       "pct": 0.2,
+       "lo": 0.0,
+       "hi": 1.2
+      }
+     }
+    },
+    "traps": {
+     "0": {
+      "item_joint": {
+       "k": 23,
+       "n": 1000,
+       "pct": 2.3,
+       "lo": 1.5,
+       "hi": 3.4
+      },
+      "pair_both": {
+       "k": 1,
+       "n": 500,
+       "pct": 0.2,
+       "lo": 0.0,
+       "hi": 1.1
+      }
+     }
+    }
+   },
+   "failure_categories": {
+    "both_wrong": 694,
+    "evidence_only": 273,
+    "answer_only": 8,
+    "unreadable": 1,
+    "malformed_json": 1
+   }
+  },
+  "gemma-scale-v2-L1": {
+   "strict_format_check": {
+    "missing_percent_sign": 113,
+    "of_which_numerically_right": 0,
+    "name_question_answered_with_a_number": {
+     "k": 299,
+     "n": 334,
+     "pct": 89.5,
+     "lo": 85.8,
+     "hi": 92.4
+    }
+   },
+   "run_id": "gemma-scale-v2-L1",
+   "model_label": "ollama/gemma3n:e4b",
+   "model_version": "0a377808afeaafcbf5dcc2b1844594a1b60a50cd18e7e3e469cfd64e7bb7faa5",
+   "scale_run": "scale-v2-L1",
+   "settings": {
+    "options": {
+     "temperature": 0,
+     "seed": 0,
+     "num_ctx": 8192,
+     "num_predict": 4096
+    }
+   },
+   "cases_scored": 500,
+   "pairs": 500,
+   "headline_pairs_both_right": {
+    "k": 0,
+    "n": 500,
+    "pct": 0.0,
+    "lo": 0,
+    "hi": 0.8,
+    "bootstrap95": {
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "original_right_changed_wrong": 2,
+   "changed_right_original_wrong": 0,
+   "mcnemar_p": 0.5,
+   "answer_moved_with_arrow": {
+    "k": 131,
+    "n": 498,
+    "pct": 26.3,
+    "lo": 22.6,
+    "hi": 30.3
+   },
+   "redraw_kept_answer": {
+    "k": 124,
+    "n": 497,
+    "pct": 24.9,
+    "lo": 21.3,
+    "hi": 28.9
+   },
+   "item_joint": {
+    "k": 2,
+    "n": 1000,
+    "pct": 0.2,
+    "lo": 0.1,
+    "hi": 0.7
+   },
+   "item_answer": {
+    "k": 3,
+    "n": 1000,
+    "pct": 0.3,
+    "lo": 0.1,
+    "hi": 0.9
+   },
+   "item_path": {
+    "k": 70,
+    "n": 1000,
+    "pct": 7.0,
+    "lo": 5.6,
+    "hi": 8.8
+   },
+   "by_factor": {
+    "family": {
+     "intermediary": {
+      "item_joint": {
+       "k": 2,
+       "n": 334,
+       "pct": 0.6,
+       "lo": 0.2,
+       "hi": 2.2
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 167,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 2.2
+      }
+     },
+     "single_path": {
+      "item_joint": {
+       "k": 0,
+       "n": 334,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 1.1
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 167,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 2.2
+      }
+     },
+     "two_path_total": {
+      "item_joint": {
+       "k": 0,
+       "n": 332,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 1.1
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 166,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 2.3
+      }
+     }
+    },
+    "hops (longest reference path)": {
+     "2": {
+      "item_joint": {
+       "k": 2,
+       "n": 460,
+       "pct": 0.4,
+       "lo": 0.1,
+       "hi": 1.6
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 230,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 1.6
+      }
+     },
+     "3": {
+      "item_joint": {
+       "k": 0,
+       "n": 422,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 0.9
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 211,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 1.8
+      }
+     },
+     "4": {
+      "item_joint": {
+       "k": 0,
+       "n": 118,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 3.2
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 59,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 6.1
+      }
+     }
+    },
+    "companies on chart": {
+     "10-12": {
+      "item_joint": {
+       "k": 1,
+       "n": 560,
+       "pct": 0.2,
+       "lo": 0.0,
+       "hi": 1.0
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 280,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 1.4
+      }
+     },
+     "13+": {
+      "item_joint": {
+       "k": 0,
+       "n": 230,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 1.6
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 115,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 3.2
+      }
+     },
+     "7-9": {
+      "item_joint": {
+       "k": 1,
+       "n": 210,
+       "pct": 0.5,
+       "lo": 0.1,
+       "hi": 2.6
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 105,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 3.5
+      }
+     }
+    },
+    "arrows on chart": {
+     "12-15": {
+      "item_joint": {
+       "k": 0,
+       "n": 396,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 1.0
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 198,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 1.9
+      }
+     },
+     "16+": {
+      "item_joint": {
+       "k": 0,
+       "n": 10,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 27.8
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 5,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 43.4
+      }
+     },
+     "8-11": {
+      "item_joint": {
+       "k": 2,
+       "n": 594,
+       "pct": 0.3,
+       "lo": 0.1,
+       "hi": 1.2
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 297,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 1.3
+      }
+     }
+    },
+    "traps": {
+     "1": {
+      "item_joint": {
+       "k": 0,
+       "n": 8,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 32.4
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 4,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 49.0
+      }
+     },
+     "2": {
+      "item_joint": {
+       "k": 1,
+       "n": 106,
+       "pct": 0.9,
+       "lo": 0.2,
+       "hi": 5.2
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 53,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 6.8
+      }
+     },
+     "3+": {
+      "item_joint": {
+       "k": 1,
+       "n": 886,
+       "pct": 0.1,
+       "lo": 0.0,
+       "hi": 0.6
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 443,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 0.9
+      }
+     }
+    }
+   },
+   "failure_categories": {
+    "both_wrong": 927,
+    "evidence_only": 68,
+    "unreadable": 1,
+    "malformed_json": 1,
+    "answer_only": 1
+   }
+  },
+  "gemma-scale-v2-L2": {
+   "strict_format_check": {
+    "missing_percent_sign": 40,
+    "of_which_numerically_right": 0,
+    "name_question_answered_with_a_number": {
+     "k": 191,
+     "n": 243,
+     "pct": 78.6,
+     "lo": 73.0,
+     "hi": 83.3
+    }
+   },
+   "run_id": "gemma-scale-v2-L2",
+   "model_label": "ollama/gemma3n:e4b",
+   "model_version": "0a377808afeaafcbf5dcc2b1844594a1b60a50cd18e7e3e469cfd64e7bb7faa5",
+   "scale_run": "scale-v2-L2",
+   "settings": {
+    "options": {
+     "temperature": 0,
+     "seed": 0,
+     "num_ctx": 8192,
+     "num_predict": 4096
+    }
+   },
+   "cases_scored": 364,
+   "pairs": 363,
+   "headline_pairs_both_right": {
+    "k": 0,
+    "n": 363,
+    "pct": 0.0,
+    "lo": 0,
+    "hi": 1.0,
+    "bootstrap95": {
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "original_right_changed_wrong": 0,
+   "changed_right_original_wrong": 0,
+   "mcnemar_p": 1.0,
+   "answer_moved_with_arrow": {
+    "k": 144,
+    "n": 361,
+    "pct": 39.9,
+    "lo": 35.0,
+    "hi": 45.0
+   },
+   "redraw_kept_answer": {
+    "k": 94,
+    "n": 363,
+    "pct": 25.9,
+    "lo": 21.7,
+    "hi": 30.6
+   },
+   "item_joint": {
+    "k": 0,
+    "n": 727,
+    "pct": 0.0,
+    "lo": 0.0,
+    "hi": 0.5
+   },
+   "item_answer": {
+    "k": 0,
+    "n": 727,
+    "pct": 0.0,
+    "lo": 0.0,
+    "hi": 0.5
+   },
+   "item_path": {
+    "k": 41,
+    "n": 727,
+    "pct": 5.6,
+    "lo": 4.2,
+    "hi": 7.6
+   },
+   "by_factor": {
+    "family": {
+     "intermediary": {
+      "item_joint": {
+       "k": 0,
+       "n": 243,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 1.6
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 121,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 3.1
+      }
+     },
+     "single_path": {
+      "item_joint": {
+       "k": 0,
+       "n": 242,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 1.6
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 121,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 3.1
+      }
+     },
+     "two_path_total": {
+      "item_joint": {
+       "k": 0,
+       "n": 242,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 1.6
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 121,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 3.1
+      }
+     }
+    },
+    "hops (longest reference path)": {
+     "2": {
+      "item_joint": {
+       "k": 0,
+       "n": 345,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 1.1
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 172,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 2.2
+      }
+     },
+     "3": {
+      "item_joint": {
+       "k": 0,
+       "n": 290,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 1.3
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 145,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 2.6
+      }
+     },
+     "4": {
+      "item_joint": {
+       "k": 0,
+       "n": 92,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 4.0
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 46,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 7.7
+      }
+     }
+    },
+    "companies on chart": {
+     "10-12": {
+      "item_joint": {
+       "k": 0,
+       "n": 379,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 1.0
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 189,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 2.0
+      }
+     },
+     "13+": {
+      "item_joint": {
+       "k": 0,
+       "n": 136,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 2.7
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 68,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 5.3
+      }
+     },
+     "7-9": {
+      "item_joint": {
+       "k": 0,
+       "n": 212,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 106,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 3.5
+      }
+     }
+    },
+    "arrows on chart": {
+     "12-15": {
+      "item_joint": {
+       "k": 0,
+       "n": 257,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 1.5
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 128,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 2.9
+      }
+     },
+     "16+": {
+      "item_joint": {
+       "k": 0,
+       "n": 4,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 49.0
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 2,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 65.8
+      }
+     },
+     "8-11": {
+      "item_joint": {
+       "k": 0,
+       "n": 466,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 0.8
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 233,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 1.6
+      }
+     }
+    },
+    "traps": {
+     "1": {
+      "item_joint": {
+       "k": 0,
+       "n": 10,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 27.8
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 5,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 43.4
+      }
+     },
+     "2": {
+      "item_joint": {
+       "k": 0,
+       "n": 82,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 4.5
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 41,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 8.6
+      }
+     },
+     "3+": {
+      "item_joint": {
+       "k": 0,
+       "n": 635,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 0.6
+      },
+      "pair_both": {
+       "k": 0,
+       "n": 317,
+       "pct": 0.0,
+       "lo": 0,
+       "hi": 1.2
+      }
+     }
+    }
+   },
+   "failure_categories": {
+    "both_wrong": 684,
+    "evidence_only": 41,
+    "malformed_json": 2
+   }
+  }
+ }
+}

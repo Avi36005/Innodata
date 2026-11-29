@@ -1,0 +1,16 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Delta Infra Pvt Ltd owns 73% of Corvo Finance Limited
+- Delta Infra Pvt Ltd owns 17.5% of Ridge Holdings Pvt Ltd
+- Delta Infra Pvt Ltd owns 15% of Vesper Industries Limited
+- Heron Ventures Pvt Ltd owns 80% of Delta Infra Pvt Ltd
+- Jasper Realty Pvt Ltd owns 11% of Kestrel Securities Limited
+- Kestrel Securities Limited owns 22.5% of Fable Capital LLP
+- Lumen Capital LLP owns 17% of Kestrel Securities Limited
+- Nimbus Enterprises Pvt Ltd owns 66% of Kelp Trading LLP
+- Nimbus Enterprises Pvt Ltd owns 35% of Kestrel Securities Limited
+- Nimbus Enterprises Pvt Ltd owns 40% of Rowan Ventures Pvt Ltd
+- Ridge Holdings Pvt Ltd owns 74% of Yarrow Trading LLP
+- Vesper Industries Limited owns 45% of Nimbus Enterprises Pvt Ltd
+Question: Applying a 10% reporting threshold to Delta Infra Pvt Ltd's total interest in Kestrel Securities Limited, adding every path shown, does Delta Infra Pvt Ltd reach the threshold? Answer Yes or No and give the supporting paths.
+Return one JSON object with two fields. Put the answer the question asks for in "answer": a percentage including its % sign, a company name, or Yes or No. Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested; use an empty list if there is no ownership path. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

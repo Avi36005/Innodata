@@ -1,0 +1,7 @@
+model_label:
+interface:
+started_at:
+finished_at:
+visible_settings:
+tools_or_memory_state:
+notes:

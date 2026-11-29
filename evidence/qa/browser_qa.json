@@ -1,0 +1,291 @@
+{
+ "ran_utc": "2026-11-28T19:38:26Z",
+ "base": "http://127.0.0.1:8765",
+ "chrome": "system Chrome via Playwright 1.55 (headless)",
+ "passed": 47,
+ "total": 47,
+ "results": [
+  {
+   "check": "contrast: ink on white",
+   "pass": true,
+   "detail": "15.63:1 (need 4.5)",
+   "evidence": ""
+  },
+  {
+   "check": "contrast: slate on white",
+   "pass": true,
+   "detail": "7.58:1 (need 4.5)",
+   "evidence": ""
+  },
+  {
+   "check": "contrast: white on blue button",
+   "pass": true,
+   "detail": "8.58:1 (need 4.5)",
+   "evidence": ""
+  },
+  {
+   "check": "contrast: confirmed",
+   "pass": true,
+   "detail": "6.61:1 (need 4.5)",
+   "evidence": ""
+  },
+  {
+   "check": "contrast: changed",
+   "pass": true,
+   "detail": "6.59:1 (need 4.5)",
+   "evidence": ""
+  },
+  {
+   "check": "contrast: incorrect",
+   "pass": true,
+   "detail": "6.70:1 (need 4.5)",
+   "evidence": ""
+  },
+  {
+   "check": "contrast: slate on surface",
+   "pass": true,
+   "detail": "7.05:1 (need 4.5)",
+   "evidence": ""
+  },
+  {
+   "check": "contrast: focus ring vs white",
+   "pass": true,
+   "detail": "8.58:1 (need 3.0)",
+   "evidence": ""
+  },
+  {
+   "check": "contrast: control stroke vs white",
+   "pass": true,
+   "detail": "4.58:1 (need 3.0)",
+   "evidence": ""
+  },
+  {
+   "check": "starter 1440x900: chart and Reveal both in view",
+   "pass": true,
+   "detail": "chart top 370, reveal bottom 430",
+   "evidence": "qa_starter_1440x900.png"
+  },
+  {
+   "check": "starter 1440x900: no answer before reveal",
+   "pass": true,
+   "detail": "",
+   "evidence": "qa_starter_1440x900.png"
+  },
+  {
+   "check": "starter 1440x900: answer absent from accessibility tree",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "starter 1440x900: zero external requests",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "starter 1280x720: chart and Reveal both in view",
+   "pass": true,
+   "detail": "chart top 451, reveal bottom 511",
+   "evidence": "qa_starter_1280x720.png"
+  },
+  {
+   "check": "starter 1280x720: no answer before reveal",
+   "pass": true,
+   "detail": "",
+   "evidence": "qa_starter_1280x720.png"
+  },
+  {
+   "check": "starter 1280x720: answer absent from accessibility tree",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "starter 1280x720: zero external requests",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "worked A original: 18.00% via Nova \u2192 Elm \u2192 Target",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "switching variant hides the proof again",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "worked A changed: 6.00% via Kite and names the 30% arrow",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "blind PNG unchanged after reveal overlay",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "worked C redraw keeps 20.00% and both paths",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "grading: right total + one path \u2192 answer correct, evidence incorrect",
+   "pass": true,
+   "detail": "\u2713 Answer correct \u2717 Path evidence incorrect. A contributing path is missing.  Graded by the same scorer as the CLI as {\"a",
+   "evidence": ""
+  },
+  {
+   "check": "grading: both paths \u2192 both correct",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "grading: reversed path flagged",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "grading: unitless value rejected and input preserved",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "grading: unknown company rejected with a readable message",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "new seed clears the previous proof and attempt",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "switching views preserves the active case",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "same seed reproduces the same image",
+   "pass": true,
+   "detail": "e500d3ed2f2ae3c8",
+   "evidence": ""
+  },
+  {
+   "check": "invalid seed explained next to the field; previous chart kept",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "a slower earlier request never replaces the later selection",
+   "pass": true,
+   "detail": "One-chain percentage \u00b7 Level 0 \u00b7 clean \u00b7 seed 7",
+   "evidence": ""
+  },
+  {
+   "check": "keyboard: Tab reaches Generate, Move one arrow and Reveal",
+   "pass": true,
+   "detail": "Skip to content \u2192 nav-explore \u2192 nav-results \u2192 family \u2192 level \u2192 seed \u2192 btn-generate \u2192 worked \u2192 btn-enlarge \u2192 btn-move \u2192 btn-redraw \u2192 Relationships on thi \u2192 btn-reveal \u2192 Try an answer \u2192 Skip to content\n\n  C \u2192 Skip to content",
+   "evidence": ""
+  },
+  {
+   "check": "keyboard: move + reveal via Enter",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "keyboard: Enlarge opens, Escape closes, focus returns to the button",
+   "pass": true,
+   "detail": "focus=btn-enlarge",
+   "evidence": ""
+  },
+  {
+   "check": "keyboard: visible focus indicator",
+   "pass": true,
+   "detail": "solid 3px",
+   "evidence": ""
+  },
+  {
+   "check": "tablet 768px: content fits the width (no horizontal scroll)",
+   "pass": true,
+   "detail": "main 768px, chart 702px",
+   "evidence": ""
+  },
+  {
+   "check": "tablet: principal controls \u2265 44\u00d744 px",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "phone 390px: content fits the width (no horizontal scroll)",
+   "pass": true,
+   "detail": "main 390px, chart 356px",
+   "evidence": ""
+  },
+  {
+   "check": "phone: principal controls \u2265 44\u00d744 px",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "320px 320px: content fits the width (no horizontal scroll)",
+   "pass": true,
+   "detail": "main 320px, chart 286px",
+   "evidence": ""
+  },
+  {
+   "check": "320px: principal controls \u2265 44\u00d744 px",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "dark OS preference keeps the white page",
+   "pass": true,
+   "detail": "pixel (255, 255, 255)",
+   "evidence": ""
+  },
+  {
+   "check": "forced-colors mode renders the app",
+   "pass": true,
+   "detail": "",
+   "evidence": "qa_forced_colors.png"
+  },
+  {
+   "check": "offline: fresh chart generated and revealed with external network blocked",
+   "pass": true,
+   "detail": "blocked=[]",
+   "evidence": ""
+  },
+  {
+   "check": "offline: Model results loads from local evidence",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "web server imports no model runner (no paid or local model calls possible)",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  }
+ ]
+}

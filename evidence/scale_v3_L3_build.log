@@ -1,0 +1,74 @@
+  200/600 cases  554s
+  400/600 cases  1093s
+  600/600 cases  1577s
+{
+ "traps": {
+  "decoy_branch": 600,
+  "near_target": 354,
+  "reverse_trap": 148,
+  "target_sub": 350,
+  "upstream": 348,
+  "co_owner": 428
+ },
+ "cases_ok": 600,
+ "cases_failed": 0,
+ "cases_by_family": {
+  "intermediary": 200,
+  "single_path": 200,
+  "two_path_total": 200
+ },
+ "model_facing_images": 1800,
+ "pixel_readback_passed": 1800,
+ "semantic_attempts": 2611,
+ "mean_attempts_per_case": 4.35,
+ "rejections_by_stage": {
+  "layout": 1023,
+  "semantic": 984,
+  "pixel_readback": 4
+ },
+ "rejections_by_reason": {
+  "semantic:incoming_over_100": 672,
+  "layout:no_valid_layout": 406,
+  "layout:rewire_route": 405,
+  "layout:rewire_would_point_upward": 204,
+  "semantic:path_length": 192,
+  "semantic:path_count": 80,
+  "semantic:cycle": 39,
+  "layout:no_valid_redraw": 8,
+  "pixel_readback:readback_mismatch": 4,
+  "semantic:pair_answer_unchanged": 1
+ },
+ "distinct_topology_signatures": {
+  "intermediary": 198,
+  "single_path": 197,
+  "two_path_total": 189
+ },
+ "distinct_templates": {
+  "intermediary": 26,
+  "single_path": 65,
+  "two_path_total": 68
+ },
+ "redraw_transforms": {
+  "relayout": 600
+ },
+ "unexpected_duplicate_scenes": 0,
+ "collisions_with_frozen_dataset": 0,
+ "answer_spread_percent": {
+  "single_path": {
+   "n": 600,
+   "min": 0.04,
+   "median": 7.08,
+   "max": 72.63,
+   "share_non_integer": 0.9
+  },
+  "two_path_total": {
+   "n": 600,
+   "min": 1.82,
+   "median": 20.57,
+   "max": 77.25,
+   "share_non_integer": 0.975
+  }
+ },
+ "wall_seconds": 1577.1,
+ "workers": 4
+}

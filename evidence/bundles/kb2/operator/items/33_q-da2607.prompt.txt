@@ -1,0 +1,14 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Aster owns 43% of Thorn
+- Fable owns 10% of Sorrel
+- Fable owns 12% of Yarrow
+- Sorrel owns 24% of Garnet
+- Sorrel owns 37.5% of Indigo
+- Sorrel owns 35% of Sable
+- Sorrel owns 12.5% of Zephyr
+- Thorn owns 22.5% of Sorrel
+- Thorn owns 13% of Yarrow
+- Zephyr owns 80% of Pebble
+Question: Through which company does Thorn own part of Zephyr? Give the supporting path.
+Return one JSON object with two fields. Put the percentage including its % sign or the company name in "answer". Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

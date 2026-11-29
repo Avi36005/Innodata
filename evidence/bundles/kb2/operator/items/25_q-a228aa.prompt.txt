@@ -1,0 +1,16 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Aster Holdings Ltd owns 23% of Indigo Resources Ltd
+- Brook Group plc owns 45% of Orchid Capital LLP
+- Dune Finance BV owns 54% of Orchid Capital LLP
+- Fable Trading Pte Ltd owns 15% of Heron Group plc
+- Fable Trading Pte Ltd owns 55% of Indigo Resources Ltd
+- Fable Trading Pte Ltd owns 77% of Kestrel Industries GmbH
+- Fable Trading Pte Ltd owns 35% of Ulmo Ventures Inc
+- Heron Group plc owns 25% of Brook Group plc
+- Indigo Resources Ltd owns 10% of Dune Finance BV
+- Orchid Capital LLP owns 30% of Alder Capital LLP
+- Orchid Capital LLP owns 22.5% of Ulmo Ventures Inc
+- Orchid Capital LLP owns 80% of Willow Ventures Inc
+Question: What is Fable Trading Pte Ltd's total percentage interest in Orchid Capital LLP, adding every path shown? Give the supporting paths.
+Return one JSON object with two fields. Put the percentage including its % sign or the company name in "answer". Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

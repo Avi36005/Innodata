@@ -1,0 +1,541 @@
+/Users/avinashgehi3/projects/innodata/ownership-factory/evidence/bundles/kx1
+== kb2__ollama-gemma3n-e4b Sat Nov 28 20:20:59 UTC 2026
+  kb2__ollama-gemma3n-e4b: 01_q-4245c5 done (1)
+  kb2__ollama-gemma3n-e4b: 02_q-150b06 done (2)
+  kb2__ollama-gemma3n-e4b: 03_q-1998e2 done (3)
+  kb2__ollama-gemma3n-e4b: 04_q-1fb595 done (4)
+  kb2__ollama-gemma3n-e4b: 05_q-3845be done (5)
+  kb2__ollama-gemma3n-e4b: 06_q-9f045b done (6)
+  kb2__ollama-gemma3n-e4b: 07_q-59f0fb done (7)
+  kb2__ollama-gemma3n-e4b: 08_q-77bcbf done (8)
+  kb2__ollama-gemma3n-e4b: 09_q-f60a9e done (9)
+  kb2__ollama-gemma3n-e4b: 10_q-60a920 done (10)
+  kb2__ollama-gemma3n-e4b: 11_q-5b75f1 done (11)
+  kb2__ollama-gemma3n-e4b: 12_q-d377d5 done (12)
+  kb2__ollama-gemma3n-e4b: 13_q-2dce36 done (13)
+  kb2__ollama-gemma3n-e4b: 14_q-5ea9c6 done (14)
+  kb2__ollama-gemma3n-e4b: 15_q-1ae382 done (15)
+  kb2__ollama-gemma3n-e4b: 16_q-34d821 done (16)
+  kb2__ollama-gemma3n-e4b: 17_q-b23388 done (17)
+  kb2__ollama-gemma3n-e4b: 18_q-2d8615 done (18)
+  kb2__ollama-gemma3n-e4b: 19_q-676a96 done (19)
+  kb2__ollama-gemma3n-e4b: 20_q-52982e done (20)
+  kb2__ollama-gemma3n-e4b: 21_q-55e941 done (21)
+  kb2__ollama-gemma3n-e4b: 22_q-9538f5 done (22)
+  kb2__ollama-gemma3n-e4b: 23_q-4d7515 done (23)
+  kb2__ollama-gemma3n-e4b: 24_q-6aad6e done (24)
+  kb2__ollama-gemma3n-e4b: 25_q-a228aa done (25)
+  kb2__ollama-gemma3n-e4b: 26_q-e48d35 done (26)
+  kb2__ollama-gemma3n-e4b: 27_q-69ab81 done (27)
+  kb2__ollama-gemma3n-e4b: 28_q-30552e done (28)
+  kb2__ollama-gemma3n-e4b: 29_q-68fb52 done (29)
+  kb2__ollama-gemma3n-e4b: 30_q-776e80 done (30)
+  kb2__ollama-gemma3n-e4b: 31_q-efaa75 done (31)
+  kb2__ollama-gemma3n-e4b: 32_q-42c89d done (32)
+  kb2__ollama-gemma3n-e4b: 33_q-da2607 done (33)
+  kb2__ollama-gemma3n-e4b: 34_q-45931e done (34)
+  kb2__ollama-gemma3n-e4b: 35_q-37f453 done (35)
+  kb2__ollama-gemma3n-e4b: 36_q-4e294a done (36)
+{'run_id': 'kb2__ollama-gemma3n-e4b', 'new_items': 36}
+36
+== kc1__ollama-gemma3n-e4b Sat Nov 28 20:27:01 UTC 2026
+  kc1__ollama-gemma3n-e4b: 01_q-f291db done (1)
+  kc1__ollama-gemma3n-e4b: 02_q-2af650 done (2)
+  kc1__ollama-gemma3n-e4b: 03_q-d57d20 done (3)
+  kc1__ollama-gemma3n-e4b: 04_q-316a4a done (4)
+  kc1__ollama-gemma3n-e4b: 05_q-db2ad7 done (5)
+  kc1__ollama-gemma3n-e4b: 06_q-92be5e done (6)
+{'run_id': 'kc1__ollama-gemma3n-e4b', 'new_items': 6}
+6
+== kc2__ollama-gemma3n-e4b Sat Nov 28 20:27:46 UTC 2026
+  kc2__ollama-gemma3n-e4b: 01_q-0e38ef done (1)
+  kc2__ollama-gemma3n-e4b: 02_q-64df14 done (2)
+  kc2__ollama-gemma3n-e4b: 03_q-adb434 done (3)
+  kc2__ollama-gemma3n-e4b: 04_q-417cce done (4)
+  kc2__ollama-gemma3n-e4b: 05_q-f9d43d done (5)
+  kc2__ollama-gemma3n-e4b: 06_q-a39689 done (6)
+  kc2__ollama-gemma3n-e4b: 07_q-5398e9 done (7)
+  kc2__ollama-gemma3n-e4b: 08_q-8f3f9c done (8)
+  kc2__ollama-gemma3n-e4b: 09_q-3e4043 done (9)
+  kc2__ollama-gemma3n-e4b: 10_q-fef47f done (10)
+  kc2__ollama-gemma3n-e4b: 11_q-2e4705 done (11)
+  kc2__ollama-gemma3n-e4b: 12_q-5f9e8c done (12)
+{'run_id': 'kc2__ollama-gemma3n-e4b', 'new_items': 12}
+12
+== kb3__ollama-gemma3n-e4b Sat Nov 28 20:29:41 UTC 2026
+  kb3__ollama-gemma3n-e4b: 01_q-b2aa6b done (1)
+  kb3__ollama-gemma3n-e4b: 02_q-4b6611 done (2)
+  kb3__ollama-gemma3n-e4b: 03_q-cb300d done (3)
+  kb3__ollama-gemma3n-e4b: 04_q-eb141c done (4)
+  kb3__ollama-gemma3n-e4b: 05_q-49b392 done (5)
+  kb3__ollama-gemma3n-e4b: 06_q-0920cb done (6)
+  kb3__ollama-gemma3n-e4b: 07_q-7c064f done (7)
+  kb3__ollama-gemma3n-e4b: 08_q-82cf1c done (8)
+  kb3__ollama-gemma3n-e4b: 09_q-103127 done (9)
+  kb3__ollama-gemma3n-e4b: 10_q-89c1d9 done (10)
+  kb3__ollama-gemma3n-e4b: 11_q-1d4d4d done (11)
+  kb3__ollama-gemma3n-e4b: 12_q-113ba3 done (12)
+  kb3__ollama-gemma3n-e4b: 13_q-b159b4 done (13)
+  kb3__ollama-gemma3n-e4b: 14_q-e7921f done (14)
+  kb3__ollama-gemma3n-e4b: 15_q-ec34ae done (15)
+  kb3__ollama-gemma3n-e4b: 16_q-e28285 done (16)
+  kb3__ollama-gemma3n-e4b: 17_q-33918e done (17)
+  kb3__ollama-gemma3n-e4b: 18_q-2ac2e3 done (18)
+{'run_id': 'kb3__ollama-gemma3n-e4b', 'new_items': 18}
+18
+== kc3__ollama-gemma3n-e4b Sat Nov 28 20:32:55 UTC 2026
+  kc3__ollama-gemma3n-e4b: 01_q-b3abab done (1)
+  kc3__ollama-gemma3n-e4b: 02_q-d16676 done (2)
+  kc3__ollama-gemma3n-e4b: 03_q-406c00 done (3)
+  kc3__ollama-gemma3n-e4b: 04_q-3e85c8 done (4)
+  kc3__ollama-gemma3n-e4b: 05_q-1d84dc done (5)
+  kc3__ollama-gemma3n-e4b: 06_q-bf1717 done (6)
+{'run_id': 'kc3__ollama-gemma3n-e4b', 'new_items': 6}
+6
+== kx1__ollama-gemma3n-e4b Sat Nov 28 20:33:54 UTC 2026
+  kx1__ollama-gemma3n-e4b: 01_q-2d29d2 done (1)
+  kx1__ollama-gemma3n-e4b: 02_q-9e961f done (2)
+  kx1__ollama-gemma3n-e4b: 03_q-8cc6b6 done (3)
+  kx1__ollama-gemma3n-e4b: 04_q-36ddc6 done (4)
+  kx1__ollama-gemma3n-e4b: 05_q-bf8780 done (5)
+  kx1__ollama-gemma3n-e4b: 06_q-89826f done (6)
+  kx1__ollama-gemma3n-e4b: 07_q-c28cce done (7)
+  kx1__ollama-gemma3n-e4b: 08_q-18200c done (8)
+  kx1__ollama-gemma3n-e4b: 09_q-bc1bff done (9)
+  kx1__ollama-gemma3n-e4b: 10_q-a4aa6f done (10)
+  kx1__ollama-gemma3n-e4b: 11_q-1ccd32 done (11)
+  kx1__ollama-gemma3n-e4b: 12_q-70bb15 done (12)
+  kx1__ollama-gemma3n-e4b: 13_q-484c10 done (13)
+  kx1__ollama-gemma3n-e4b: 14_q-4ac536 done (14)
+  kx1__ollama-gemma3n-e4b: 15_q-ae734d done (15)
+  kx1__ollama-gemma3n-e4b: 16_q-fa5bc7 done (16)
+  kx1__ollama-gemma3n-e4b: 17_q-115104 done (17)
+  kx1__ollama-gemma3n-e4b: 18_q-869902 done (18)
+  kx1__ollama-gemma3n-e4b: 19_q-c165da done (19)
+  kx1__ollama-gemma3n-e4b: 20_q-81980b done (20)
+  kx1__ollama-gemma3n-e4b: 21_q-438853 done (21)
+  kx1__ollama-gemma3n-e4b: 22_q-ebf8a2 done (22)
+  kx1__ollama-gemma3n-e4b: 23_q-77718c done (23)
+  kx1__ollama-gemma3n-e4b: 24_q-c891d4 done (24)
+  kx1__ollama-gemma3n-e4b: 25_q-c6cf72 done (25)
+  kx1__ollama-gemma3n-e4b: 26_q-b460ee done (26)
+  kx1__ollama-gemma3n-e4b: 27_q-d72c6a done (27)
+  kx1__ollama-gemma3n-e4b: 28_q-88b7a8 done (28)
+  kx1__ollama-gemma3n-e4b: 29_q-0a7409 done (29)
+  kx1__ollama-gemma3n-e4b: 30_q-4b9cc9 done (30)
+  kx1__ollama-gemma3n-e4b: 31_q-f1d082 done (31)
+  kx1__ollama-gemma3n-e4b: 32_q-5f40d5 done (32)
+  kx1__ollama-gemma3n-e4b: 33_q-f47e11 done (33)
+  kx1__ollama-gemma3n-e4b: 34_q-62694c done (34)
+  kx1__ollama-gemma3n-e4b: 35_q-3f53bf done (35)
+  kx1__ollama-gemma3n-e4b: 36_q-5b6d00 done (36)
+  kx1__ollama-gemma3n-e4b: 37_q-c6a3d0 done (37)
+  kx1__ollama-gemma3n-e4b: 38_q-382725 done (38)
+  kx1__ollama-gemma3n-e4b: 39_q-d98f59 done (39)
+  kx1__ollama-gemma3n-e4b: 40_q-6fc36b done (40)
+  kx1__ollama-gemma3n-e4b: 41_q-f15684 done (41)
+  kx1__ollama-gemma3n-e4b: 42_q-743d4f done (42)
+  kx1__ollama-gemma3n-e4b: 43_q-a6502c done (43)
+  kx1__ollama-gemma3n-e4b: 44_q-4b130c done (44)
+  kx1__ollama-gemma3n-e4b: 45_q-880935 done (45)
+  kx1__ollama-gemma3n-e4b: 46_q-c2dca2 done (46)
+  kx1__ollama-gemma3n-e4b: 47_q-c6e19f done (47)
+  kx1__ollama-gemma3n-e4b: 48_q-7cc1b5 done (48)
+{'run_id': 'kx1__ollama-gemma3n-e4b', 'new_items': 48}
+{'run_id': 'kx1__ollama-gemma3n-e4b', 'model_label': 'ollama/gemma3n:e4b', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 0.431, 'micro_recall': 0.5, 'micro_f1': 0.463, 'exact_graphs': 1, 'reversed_arrows': 5, 'wrong_stakes': 6}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 0.32, 'micro_recall': 0.356, 'micro_f1': 0.337, 'exact_graphs': 0, 'reversed_arrows': 2, 'wrong_stakes': 11}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.272, 'micro_recall': 0.283, 'micro_f1': 0.277, 'exact_graphs': 0, 'reversed_arrows': 17, 'wrong_stakes': 14}}}
+== kb1__ollama-qwen3-vl-4b-instruct-q4_K_M Sat Nov 28 20:48:12 UTC 2026
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 01_q-9f75d7 done (1)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 02_q-a82923 done (2)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 03_q-d91c2d done (3)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 04_q-c9a8c1 done (4)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 05_q-17e473 done (5)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 06_q-e706c6 done (6)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 07_q-f3cb73 done (7)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 08_q-0ea5ed done (8)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 09_q-3ee170 done (9)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 10_q-d6083b done (10)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 11_q-450e37 done (11)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 12_q-357ff4 done (12)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 13_q-350e00 done (13)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 14_q-310adb done (14)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 15_q-796133 done (15)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 16_q-bdc3a4 done (16)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 17_q-d1a45d done (17)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 18_q-59db7e done (18)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 19_q-144aeb done (19)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 20_q-7fb08c done (20)
+  kb1__ollama-qwen3-vl-4b-instruct-q4_K_M: 21_q-7e1ea2 done (21)
+{'run_id': 'kb1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'new_items': 21}
+21
+== kb2__ollama-qwen3-vl-4b-instruct-q4_K_M Sat Nov 28 20:52:22 UTC 2026
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 01_q-4245c5 done (1)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 02_q-150b06 done (2)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 03_q-1998e2 done (3)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 04_q-1fb595 done (4)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 05_q-3845be done (5)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 06_q-9f045b done (6)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 07_q-59f0fb done (7)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 08_q-77bcbf done (8)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 09_q-f60a9e done (9)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 10_q-60a920 done (10)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 11_q-5b75f1 done (11)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 12_q-d377d5 done (12)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 13_q-2dce36 done (13)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 14_q-5ea9c6 done (14)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 15_q-1ae382 done (15)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 16_q-34d821 done (16)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 17_q-b23388 done (17)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 18_q-2d8615 done (18)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 19_q-676a96 done (19)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 20_q-52982e done (20)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 21_q-55e941 done (21)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 22_q-9538f5 done (22)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 23_q-4d7515 done (23)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 24_q-6aad6e done (24)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 25_q-a228aa done (25)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 26_q-e48d35 done (26)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 27_q-69ab81 done (27)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 28_q-30552e done (28)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 29_q-68fb52 done (29)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 30_q-776e80 done (30)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 31_q-efaa75 done (31)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 32_q-42c89d done (32)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 33_q-da2607 done (33)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 34_q-45931e done (34)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 35_q-37f453 done (35)
+  kb2__ollama-qwen3-vl-4b-instruct-q4_K_M: 36_q-4e294a done (36)
+{'run_id': 'kb2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'new_items': 36}
+36
+== kb3__ollama-qwen3-vl-4b-instruct-q4_K_M Sat Nov 28 21:07:53 UTC 2026
+  kb3__ollama-qwen3-vl-4b-instruct-q4_K_M: 01_q-b2aa6b done (1)
+  kb3__ollama-qwen3-vl-4b-instruct-q4_K_M: 02_q-4b6611 done (2)
+  kb3__ollama-qwen3-vl-4b-instruct-q4_K_M: 03_q-cb300d done (3)
+  kb3__ollama-qwen3-vl-4b-instruct-q4_K_M: 04_q-eb141c done (4)
+  kb3__ollama-qwen3-vl-4b-instruct-q4_K_M: 05_q-49b392 done (5)
+  kb3__ollama-qwen3-vl-4b-instruct-q4_K_M: 06_q-0920cb done (6)
+  kb3__ollama-qwen3-vl-4b-instruct-q4_K_M: 07_q-7c064f done (7)
+  kb3__ollama-qwen3-vl-4b-instruct-q4_K_M: 08_q-82cf1c done (8)
+  kb3__ollama-qwen3-vl-4b-instruct-q4_K_M: 09_q-103127 done (9)
+  kb3__ollama-qwen3-vl-4b-instruct-q4_K_M: 10_q-89c1d9 done (10)
+  kb3__ollama-qwen3-vl-4b-instruct-q4_K_M: 11_q-1d4d4d done (11)
+  kb3__ollama-qwen3-vl-4b-instruct-q4_K_M: 12_q-113ba3 done (12)
+  kb3__ollama-qwen3-vl-4b-instruct-q4_K_M: 13_q-b159b4 done (13)
+  kb3__ollama-qwen3-vl-4b-instruct-q4_K_M: 14_q-e7921f done (14)
+  kb3__ollama-qwen3-vl-4b-instruct-q4_K_M: 15_q-ec34ae done (15)
+  kb3__ollama-qwen3-vl-4b-instruct-q4_K_M: 16_q-e28285 done (16)
+  kb3__ollama-qwen3-vl-4b-instruct-q4_K_M: 17_q-33918e done (17)
+  kb3__ollama-qwen3-vl-4b-instruct-q4_K_M: 18_q-2ac2e3 done (18)
+{'run_id': 'kb3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'new_items': 18}
+18
+== kc1__ollama-qwen3-vl-4b-instruct-q4_K_M Sat Nov 28 21:14:45 UTC 2026
+  kc1__ollama-qwen3-vl-4b-instruct-q4_K_M: 01_q-f291db done (1)
+  kc1__ollama-qwen3-vl-4b-instruct-q4_K_M: 02_q-2af650 done (2)
+  kc1__ollama-qwen3-vl-4b-instruct-q4_K_M: 03_q-d57d20 done (3)
+  kc1__ollama-qwen3-vl-4b-instruct-q4_K_M: 04_q-316a4a done (4)
+  kc1__ollama-qwen3-vl-4b-instruct-q4_K_M: 05_q-db2ad7 done (5)
+  kc1__ollama-qwen3-vl-4b-instruct-q4_K_M: 06_q-92be5e done (6)
+{'run_id': 'kc1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'new_items': 6}
+6
+== kc2__ollama-qwen3-vl-4b-instruct-q4_K_M Sat Nov 28 21:15:29 UTC 2026
+  kc2__ollama-qwen3-vl-4b-instruct-q4_K_M: 01_q-0e38ef done (1)
+  kc2__ollama-qwen3-vl-4b-instruct-q4_K_M: 02_q-64df14 done (2)
+  kc2__ollama-qwen3-vl-4b-instruct-q4_K_M: 03_q-adb434 done (3)
+  kc2__ollama-qwen3-vl-4b-instruct-q4_K_M: 04_q-417cce done (4)
+  kc2__ollama-qwen3-vl-4b-instruct-q4_K_M: 05_q-f9d43d done (5)
+  kc2__ollama-qwen3-vl-4b-instruct-q4_K_M: 06_q-a39689 done (6)
+  kc2__ollama-qwen3-vl-4b-instruct-q4_K_M: 07_q-5398e9 done (7)
+  kc2__ollama-qwen3-vl-4b-instruct-q4_K_M: 08_q-8f3f9c done (8)
+  kc2__ollama-qwen3-vl-4b-instruct-q4_K_M: 09_q-3e4043 done (9)
+  kc2__ollama-qwen3-vl-4b-instruct-q4_K_M: 10_q-fef47f done (10)
+  kc2__ollama-qwen3-vl-4b-instruct-q4_K_M: 11_q-2e4705 done (11)
+  kc2__ollama-qwen3-vl-4b-instruct-q4_K_M: 12_q-5f9e8c done (12)
+{'run_id': 'kc2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'new_items': 12}
+12
+== kc3__ollama-qwen3-vl-4b-instruct-q4_K_M Sat Nov 28 21:17:50 UTC 2026
+  kc3__ollama-qwen3-vl-4b-instruct-q4_K_M: 01_q-b3abab done (1)
+  kc3__ollama-qwen3-vl-4b-instruct-q4_K_M: 02_q-d16676 done (2)
+  kc3__ollama-qwen3-vl-4b-instruct-q4_K_M: 03_q-406c00 done (3)
+  kc3__ollama-qwen3-vl-4b-instruct-q4_K_M: 04_q-3e85c8 done (4)
+  kc3__ollama-qwen3-vl-4b-instruct-q4_K_M: 05_q-1d84dc done (5)
+  kc3__ollama-qwen3-vl-4b-instruct-q4_K_M: 06_q-bf1717 done (6)
+{'run_id': 'kc3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'new_items': 6}
+6
+== kb1__ollama-qwen3-vl-8b-instruct-q4_K_M Sat Nov 28 21:19:33 UTC 2026
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 01_q-9f75d7 done (1)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 02_q-a82923 done (2)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 03_q-d91c2d done (3)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 04_q-c9a8c1 done (4)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 05_q-17e473 done (5)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 06_q-e706c6 done (6)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 07_q-f3cb73 done (7)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 08_q-0ea5ed done (8)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 09_q-3ee170 done (9)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 10_q-d6083b done (10)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 11_q-450e37 done (11)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 12_q-357ff4 done (12)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 13_q-350e00 done (13)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 14_q-310adb done (14)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 15_q-796133 done (15)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 16_q-bdc3a4 done (16)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 17_q-d1a45d done (17)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 18_q-59db7e done (18)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 19_q-144aeb done (19)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 20_q-7fb08c done (20)
+  kb1__ollama-qwen3-vl-8b-instruct-q4_K_M: 21_q-7e1ea2 done (21)
+{'run_id': 'kb1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'new_items': 21}
+21
+== kb2__ollama-qwen3-vl-8b-instruct-q4_K_M Sat Nov 28 21:26:02 UTC 2026
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 01_q-4245c5 done (1)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 02_q-150b06 done (2)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 03_q-1998e2 done (3)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 04_q-1fb595 done (4)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 05_q-3845be done (5)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 06_q-9f045b done (6)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 07_q-59f0fb done (7)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 08_q-77bcbf done (8)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 09_q-f60a9e done (9)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 10_q-60a920 done (10)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 11_q-5b75f1 done (11)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 12_q-d377d5 done (12)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 13_q-2dce36 done (13)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 14_q-5ea9c6 done (14)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 15_q-1ae382 done (15)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 16_q-34d821 done (16)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 17_q-b23388 done (17)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 18_q-2d8615 done (18)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 19_q-676a96 done (19)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 20_q-52982e done (20)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 21_q-55e941 done (21)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 22_q-9538f5 done (22)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 23_q-4d7515 done (23)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 24_q-6aad6e done (24)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 25_q-a228aa done (25)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 26_q-e48d35 done (26)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 27_q-69ab81 done (27)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 28_q-30552e done (28)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 29_q-68fb52 done (29)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 30_q-776e80 done (30)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 31_q-efaa75 done (31)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 32_q-42c89d done (32)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 33_q-da2607 done (33)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 34_q-45931e done (34)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 35_q-37f453 done (35)
+  kb2__ollama-qwen3-vl-8b-instruct-q4_K_M: 36_q-4e294a done (36)
+{'run_id': 'kb2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'new_items': 36}
+36
+== kb3__ollama-qwen3-vl-8b-instruct-q4_K_M Sat Nov 28 21:44:23 UTC 2026
+  kb3__ollama-qwen3-vl-8b-instruct-q4_K_M: 01_q-b2aa6b done (1)
+  kb3__ollama-qwen3-vl-8b-instruct-q4_K_M: 02_q-4b6611 done (2)
+  kb3__ollama-qwen3-vl-8b-instruct-q4_K_M: 03_q-cb300d done (3)
+  kb3__ollama-qwen3-vl-8b-instruct-q4_K_M: 04_q-eb141c done (4)
+  kb3__ollama-qwen3-vl-8b-instruct-q4_K_M: 05_q-49b392 done (5)
+  kb3__ollama-qwen3-vl-8b-instruct-q4_K_M: 06_q-0920cb done (6)
+  kb3__ollama-qwen3-vl-8b-instruct-q4_K_M: 07_q-7c064f done (7)
+  kb3__ollama-qwen3-vl-8b-instruct-q4_K_M: 08_q-82cf1c done (8)
+  kb3__ollama-qwen3-vl-8b-instruct-q4_K_M: 09_q-103127 done (9)
+  kb3__ollama-qwen3-vl-8b-instruct-q4_K_M: 10_q-89c1d9 done (10)
+  kb3__ollama-qwen3-vl-8b-instruct-q4_K_M: 11_q-1d4d4d done (11)
+  kb3__ollama-qwen3-vl-8b-instruct-q4_K_M: 12_q-113ba3 done (12)
+  kb3__ollama-qwen3-vl-8b-instruct-q4_K_M: 13_q-b159b4 done (13)
+  kb3__ollama-qwen3-vl-8b-instruct-q4_K_M: 14_q-e7921f done (14)
+  kb3__ollama-qwen3-vl-8b-instruct-q4_K_M: 15_q-ec34ae done (15)
+  kb3__ollama-qwen3-vl-8b-instruct-q4_K_M: 16_q-e28285 done (16)
+  kb3__ollama-qwen3-vl-8b-instruct-q4_K_M: 17_q-33918e done (17)
+  kb3__ollama-qwen3-vl-8b-instruct-q4_K_M: 18_q-2ac2e3 done (18)
+{'run_id': 'kb3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'new_items': 18}
+18
+== kc1__ollama-qwen3-vl-8b-instruct-q4_K_M Sat Nov 28 21:54:54 UTC 2026
+  kc1__ollama-qwen3-vl-8b-instruct-q4_K_M: 01_q-f291db done (1)
+  kc1__ollama-qwen3-vl-8b-instruct-q4_K_M: 02_q-2af650 done (2)
+  kc1__ollama-qwen3-vl-8b-instruct-q4_K_M: 03_q-d57d20 done (3)
+  kc1__ollama-qwen3-vl-8b-instruct-q4_K_M: 04_q-316a4a done (4)
+  kc1__ollama-qwen3-vl-8b-instruct-q4_K_M: 05_q-db2ad7 done (5)
+  kc1__ollama-qwen3-vl-8b-instruct-q4_K_M: 06_q-92be5e done (6)
+{'run_id': 'kc1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'new_items': 6}
+6
+== kc2__ollama-qwen3-vl-8b-instruct-q4_K_M Sat Nov 28 21:56:10 UTC 2026
+  kc2__ollama-qwen3-vl-8b-instruct-q4_K_M: 01_q-0e38ef done (1)
+  kc2__ollama-qwen3-vl-8b-instruct-q4_K_M: 02_q-64df14 done (2)
+  kc2__ollama-qwen3-vl-8b-instruct-q4_K_M: 03_q-adb434 done (3)
+  kc2__ollama-qwen3-vl-8b-instruct-q4_K_M: 04_q-417cce done (4)
+  kc2__ollama-qwen3-vl-8b-instruct-q4_K_M: 05_q-f9d43d done (5)
+  kc2__ollama-qwen3-vl-8b-instruct-q4_K_M: 06_q-a39689 done (6)
+  kc2__ollama-qwen3-vl-8b-instruct-q4_K_M: 07_q-5398e9 done (7)
+  kc2__ollama-qwen3-vl-8b-instruct-q4_K_M: 08_q-8f3f9c done (8)
+  kc2__ollama-qwen3-vl-8b-instruct-q4_K_M: 09_q-3e4043 done (9)
+  kc2__ollama-qwen3-vl-8b-instruct-q4_K_M: 10_q-fef47f done (10)
+  kc2__ollama-qwen3-vl-8b-instruct-q4_K_M: 11_q-2e4705 done (11)
+  kc2__ollama-qwen3-vl-8b-instruct-q4_K_M: 12_q-5f9e8c done (12)
+{'run_id': 'kc2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'new_items': 12}
+12
+== kc3__ollama-qwen3-vl-8b-instruct-q4_K_M Sat Nov 28 22:00:29 UTC 2026
+  kc3__ollama-qwen3-vl-8b-instruct-q4_K_M: 01_q-b3abab done (1)
+  kc3__ollama-qwen3-vl-8b-instruct-q4_K_M: 02_q-d16676 done (2)
+  kc3__ollama-qwen3-vl-8b-instruct-q4_K_M: 03_q-406c00 done (3)
+  kc3__ollama-qwen3-vl-8b-instruct-q4_K_M: 04_q-3e85c8 done (4)
+  kc3__ollama-qwen3-vl-8b-instruct-q4_K_M: 05_q-1d84dc done (5)
+  kc3__ollama-qwen3-vl-8b-instruct-q4_K_M: 06_q-bf1717 done (6)
+{'run_id': 'kc3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'new_items': 6}
+6
+{'heldout_runs': ['kb1__ollama-gemma3n-e4b', 'kb1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb1__ollama-qwen3.5-9b-think', 'kb2__ollama-gemma3n-e4b', 'kb2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb3__ollama-gemma3n-e4b', 'kb3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc1__ollama-gemma3n-e4b', 'kc1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc2__ollama-gemma3n-e4b', 'kc2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc3__ollama-gemma3n-e4b', 'kc3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc3__ollama-qwen3-vl-8b-instruct-q4_K_M'], 'scale_runs': [], 'items': 318, 'out': '/Users/avinashgehi3/projects/innodata/ownership-factory/evidence/report', 'snapshot': '/Users/avinashgehi3/projects/innodata/ownership-factory/evidence/report/history/20261128T220311Z'}
+== gemma scale scale-v1 to 600 items Sat Nov 28 22:03:11 UTC 2026
+  gemma-scale-v1: 25/600  8.5s/item effective  ETA 1.4h
+  gemma-scale-v1: 50/600  8.3s/item effective  ETA 1.3h
+  gemma-scale-v1: 75/600  8.3s/item effective  ETA 1.2h
+  gemma-scale-v1: 100/600  8.2s/item effective  ETA 1.1h
+  gemma-scale-v1: 125/600  8.2s/item effective  ETA 1.1h
+  gemma-scale-v1: 150/600  8.1s/item effective  ETA 1.0h
+  gemma-scale-v1: 175/600  8.1s/item effective  ETA 1.0h
+  gemma-scale-v1: 200/600  8.1s/item effective  ETA 0.9h
+  gemma-scale-v1: 225/600  8.0s/item effective  ETA 0.8h
+  gemma-scale-v1: 250/600  8.0s/item effective  ETA 0.8h
+  gemma-scale-v1: 275/600  8.0s/item effective  ETA 0.7h
+  gemma-scale-v1: 300/600  7.9s/item effective  ETA 0.7h
+  gemma-scale-v1: 325/600  7.9s/item effective  ETA 0.6h
+  gemma-scale-v1: 350/600  8.0s/item effective  ETA 0.6h
+  gemma-scale-v1: 375/600  8.0s/item effective  ETA 0.5h
+  gemma-scale-v1: 400/600  8.0s/item effective  ETA 0.4h
+  gemma-scale-v1: 425/600  8.0s/item effective  ETA 0.4h
+  gemma-scale-v1: 450/600  8.0s/item effective  ETA 0.3h
+  gemma-scale-v1: 475/600  8.0s/item effective  ETA 0.3h
+  gemma-scale-v1: 500/600  8.0s/item effective  ETA 0.2h
+  gemma-scale-v1: 525/600  8.0s/item effective  ETA 0.2h
+  gemma-scale-v1: 550/600  8.0s/item effective  ETA 0.1h
+  gemma-scale-v1: 575/600  8.0s/item effective  ETA 0.1h
+  gemma-scale-v1: 600/600  8.0s/item effective  ETA 0.0h
+{'run_id': 'gemma-scale-v1', 'sent': 600, 'seconds': 4782.4}
+{'scored': 600}
+== gemma scale scale-v2-L1 to 600 items Sat Nov 28 23:22:54 UTC 2026
+  gemma-scale-v2-L1: 25/600  16.2s/item effective  ETA 2.6h
+  gemma-scale-v2-L1: 50/600  12.0s/item effective  ETA 1.8h
+  gemma-scale-v2-L1: 75/600  10.8s/item effective  ETA 1.6h
+  gemma-scale-v2-L1: 100/600  10.2s/item effective  ETA 1.4h
+  gemma-scale-v2-L1: 125/600  9.7s/item effective  ETA 1.3h
+  gemma-scale-v2-L1: 150/600  9.4s/item effective  ETA 1.2h
+  gemma-scale-v2-L1: 175/600  9.3s/item effective  ETA 1.1h
+  gemma-scale-v2-L1: 200/600  9.2s/item effective  ETA 1.0h
+  gemma-scale-v2-L1: 225/600  9.1s/item effective  ETA 0.9h
+  gemma-scale-v2-L1: 250/600  9.0s/item effective  ETA 0.9h
+  gemma-scale-v2-L1: 275/600  9.0s/item effective  ETA 0.8h
+  gemma-scale-v2-L1: 300/600  9.0s/item effective  ETA 0.8h
+  gemma-scale-v2-L1: 325/600  8.9s/item effective  ETA 0.7h
+  gemma-scale-v2-L1: 350/600  8.9s/item effective  ETA 0.6h
+  gemma-scale-v2-L1: 375/600  8.8s/item effective  ETA 0.6h
+  gemma-scale-v2-L1: 400/600  8.7s/item effective  ETA 0.5h
+  gemma-scale-v2-L1: 425/600  8.7s/item effective  ETA 0.4h
+  gemma-scale-v2-L1: 450/600  8.7s/item effective  ETA 0.4h
+  gemma-scale-v2-L1: 475/600  8.7s/item effective  ETA 0.3h
+  gemma-scale-v2-L1: 500/600  8.6s/item effective  ETA 0.2h
+  gemma-scale-v2-L1: 525/600  8.6s/item effective  ETA 0.2h
+  gemma-scale-v2-L1: 550/600  8.6s/item effective  ETA 0.1h
+  gemma-scale-v2-L1: 575/600  8.6s/item effective  ETA 0.1h
+  gemma-scale-v2-L1: 600/600  8.6s/item effective  ETA 0.0h
+{'run_id': 'gemma-scale-v2-L1', 'sent': 600, 'seconds': 5144.5}
+{'scored': 600}
+== gemma scale scale-v2-L2 to 600 items Sun Nov 29 00:48:39 UTC 2026
+  gemma-scale-v2-L2: 25/600  8.3s/item effective  ETA 1.3h
+  gemma-scale-v2-L2: 50/600  8.3s/item effective  ETA 1.3h
+  gemma-scale-v2-L2: 75/600  8.3s/item effective  ETA 1.2h
+  gemma-scale-v2-L2: 100/600  8.2s/item effective  ETA 1.1h
+  gemma-scale-v2-L2: 125/600  8.3s/item effective  ETA 1.1h
+  gemma-scale-v2-L2: 150/600  8.3s/item effective  ETA 1.0h
+  gemma-scale-v2-L2: 175/600  8.3s/item effective  ETA 1.0h
+  gemma-scale-v2-L2: 200/600  8.3s/item effective  ETA 0.9h
+  gemma-scale-v2-L2: 225/600  8.3s/item effective  ETA 0.9h
+  gemma-scale-v2-L2: 250/600  8.3s/item effective  ETA 0.8h
+  gemma-scale-v2-L2: 275/600  8.3s/item effective  ETA 0.8h
+  gemma-scale-v2-L2: 300/600  8.3s/item effective  ETA 0.7h
+  gemma-scale-v2-L2: 325/600  8.3s/item effective  ETA 0.6h
+  gemma-scale-v2-L2: 350/600  8.3s/item effective  ETA 0.6h
+  gemma-scale-v2-L2: 375/600  9.0s/item effective  ETA 0.6h
+  gemma-scale-v2-L2: 400/600  9.0s/item effective  ETA 0.5h
+  gemma-scale-v2-L2: 425/600  8.9s/item effective  ETA 0.4h
+  gemma-scale-v2-L2: 450/600  9.3s/item effective  ETA 0.4h
+  gemma-scale-v2-L2: 475/600  9.3s/item effective  ETA 0.3h
+  gemma-scale-v2-L2: 500/600  9.2s/item effective  ETA 0.3h
+  gemma-scale-v2-L2: 525/600  9.2s/item effective  ETA 0.2h
+  gemma-scale-v2-L2: 550/600  9.1s/item effective  ETA 0.1h
+  gemma-scale-v2-L2: 575/600  9.1s/item effective  ETA 0.1h
+  gemma-scale-v2-L2: 600/600  9.0s/item effective  ETA 0.0h
+{'run_id': 'gemma-scale-v2-L2', 'sent': 600, 'seconds': 5417.7}
+{'scored': 600}
+== gemma scale scale-v1 to 1500 items Sun Nov 29 02:18:57 UTC 2026
+  gemma-scale-v1: 25/900  7.8s/item effective  ETA 1.9h
+  gemma-scale-v1: 50/900  7.8s/item effective  ETA 1.9h
+  gemma-scale-v1: 75/900  7.6s/item effective  ETA 1.8h
+  gemma-scale-v1: 100/900  7.6s/item effective  ETA 1.7h
+  gemma-scale-v1: 125/900  7.6s/item effective  ETA 1.6h
+  gemma-scale-v1: 150/900  7.5s/item effective  ETA 1.6h
+  gemma-scale-v1: 175/900  7.5s/item effective  ETA 1.5h
+  gemma-scale-v1: 200/900  7.5s/item effective  ETA 1.5h
+  gemma-scale-v1: 225/900  7.5s/item effective  ETA 1.4h
+  gemma-scale-v1: 250/900  7.5s/item effective  ETA 1.4h
+  gemma-scale-v1: 275/900  7.5s/item effective  ETA 1.3h
+  gemma-scale-v1: 300/900  7.5s/item effective  ETA 1.3h
+  gemma-scale-v1: 325/900  7.5s/item effective  ETA 1.2h
+  gemma-scale-v1: 350/900  7.5s/item effective  ETA 1.1h
+  gemma-scale-v1: 375/900  7.5s/item effective  ETA 1.1h
+  gemma-scale-v1: 400/900  7.5s/item effective  ETA 1.0h
+  gemma-scale-v1: 425/900  7.5s/item effective  ETA 1.0h
+  gemma-scale-v1: 450/900  7.5s/item effective  ETA 0.9h
+  gemma-scale-v1: 475/900  7.5s/item effective  ETA 0.9h
+  gemma-scale-v1: 500/900  7.5s/item effective  ETA 0.8h
+  gemma-scale-v1: 525/900  7.5s/item effective  ETA 0.8h
+  gemma-scale-v1: 550/900  7.5s/item effective  ETA 0.7h
+  gemma-scale-v1: 575/900  7.5s/item effective  ETA 0.7h
+  gemma-scale-v1: 600/900  7.5s/item effective  ETA 0.6h
+  gemma-scale-v1: 625/900  7.5s/item effective  ETA 0.6h
+  gemma-scale-v1: 650/900  7.5s/item effective  ETA 0.5h
+  gemma-scale-v1: 675/900  7.5s/item effective  ETA 0.5h
+  gemma-scale-v1: 700/900  7.5s/item effective  ETA 0.4h
+  gemma-scale-v1: 725/900  7.5s/item effective  ETA 0.4h
+  gemma-scale-v1: 750/900  7.5s/item effective  ETA 0.3h
+  gemma-scale-v1: 775/900  7.5s/item effective  ETA 0.3h
+  gemma-scale-v1: 800/900  7.5s/item effective  ETA 0.2h
+  gemma-scale-v1: 825/900  7.5s/item effective  ETA 0.2h
+  gemma-scale-v1: 850/900  7.5s/item effective  ETA 0.1h
+  gemma-scale-v1: 875/900  7.5s/item effective  ETA 0.1h
+  gemma-scale-v1: 900/900  7.8s/item effective  ETA 0.0h
+{'run_id': 'gemma-scale-v1', 'sent': 900, 'seconds': 6989.3}
+{'scored': 1500}
+== gemma scale scale-v2-L1 to 1500 items Sun Nov 29 04:15:27 UTC 2026
+  gemma-scale-v2-L1: 25/900  7.7s/item effective  ETA 1.9h
+  gemma-scale-v2-L1: 50/900  7.7s/item effective  ETA 1.8h
+  gemma-scale-v2-L1: 75/900  8.3s/item effective  ETA 1.9h
+  gemma-scale-v2-L1: 100/900  8.2s/item effective  ETA 1.8h
+  gemma-scale-v2-L1: 125/900  8.0s/item effective  ETA 1.7h
+  gemma-scale-v2-L1: 150/900  9.4s/item effective  ETA 1.9h
+  gemma-scale-v2-L1: 175/900  9.1s/item effective  ETA 1.8h
+  gemma-scale-v2-L1: 200/900  8.9s/item effective  ETA 1.7h
+  gemma-scale-v2-L1: 225/900  8.9s/item effective  ETA 1.7h
+  gemma-scale-v2-L1: 250/900  8.7s/item effective  ETA 1.6h
+  gemma-scale-v2-L1: 275/900  8.7s/item effective  ETA 1.5h
+  gemma-scale-v2-L1: 300/900  8.6s/item effective  ETA 1.4h
+  gemma-scale-v2-L1: 325/900  8.7s/item effective  ETA 1.4h
+  gemma-scale-v2-L1: 350/900  8.7s/item effective  ETA 1.3h
+  gemma-scale-v2-L1: 375/900  8.7s/item effective  ETA 1.3h
+  gemma-scale-v2-L1: 400/900  8.7s/item effective  ETA 1.2h
+  gemma-scale-v2-L1: 425/900  8.7s/item effective  ETA 1.1h
+  gemma-scale-v2-L1: 450/900  8.6s/item effective  ETA 1.1h
+  gemma-scale-v2-L1: 475/900  8.6s/item effective  ETA 1.0h
+  gemma-scale-v2-L1: 500/900  8.5s/item effective  ETA 0.9h
+  gemma-scale-v2-L1: 525/900  8.5s/item effective  ETA 0.9h
+  gemma-scale-v2-L1: 550/900  8.5s/item effective  ETA 0.8h
+  gemma-scale-v2-L1: 575/900  8.5s/item effective  ETA 0.8h
+  gemma-scale-v2-L1: 600/900  8.4s/item effective  ETA 0.7h
+  gemma-scale-v2-L1: 625/900  8.4s/item effective  ETA 0.6h
+  gemma-scale-v2-L1: 650/900  8.4s/item effective  ETA 0.6h
+  gemma-scale-v2-L1: 675/900  8.4s/item effective  ETA 0.5h
+  gemma-scale-v2-L1: 700/900  8.3s/item effective  ETA 0.5h
+  gemma-scale-v2-L1: 725/900  8.4s/item effective  ETA 0.4h
+  gemma-scale-v2-L1: 750/900  8.3s/item effective  ETA 0.3h
+  gemma-scale-v2-L1: 775/900  8.3s/item effective  ETA 0.3h
+  gemma-scale-v2-L1: 800/900  8.3s/item effective  ETA 0.2h
+  gemma-scale-v2-L1: 825/900  8.3s/item effective  ETA 0.2h
+  gemma-scale-v2-L1: 850/900  8.2s/item effective  ETA 0.1h
+  gemma-scale-v2-L1: 875/900  8.2s/item effective  ETA 0.1h
+  gemma-scale-v2-L1: 900/900  8.2s/item effective  ETA 0.0h
+{'run_id': 'gemma-scale-v2-L1', 'sent': 900, 'seconds': 7385.4}
+{'scored': 1500}
+== gemma scale scale-v2-L2 to 1500 items Sun Nov 29 06:18:34 UTC 2026
+== stopped by Claude at Sun Nov 29 08:45:14 UTC 2026 on team lead's go for qwen3.5 (resumable)

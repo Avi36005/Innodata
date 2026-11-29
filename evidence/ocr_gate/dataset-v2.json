@@ -1,0 +1,41 @@
+{
+ "dataset": "dataset-v2",
+ "source": "cached raw OCR (PaddleOCR PP-OCRv5 mobile)",
+ "images": 108,
+ "passed": 105,
+ "failed": 3,
+ "tokens_expected": 3060,
+ "tokens_matched": 3058,
+ "failures": [
+  {
+   "case_id": "L1:single_path:5100002",
+   "variant": "rewire",
+   "level": 1,
+   "problems": [
+    "unexpected_text:'V7' at [1222, 577, 1238, 589]"
+   ],
+   "expected": 25,
+   "matched": 25
+  },
+  {
+   "case_id": "L2:single_path:6100000",
+   "variant": "base",
+   "level": 2,
+   "problems": [
+    "label_not_read:7% at Orchid Holdings Ltd->Grove Group plc got []"
+   ],
+   "expected": 42,
+   "matched": 41
+  },
+  {
+   "case_id": "L2:single_path:6100001",
+   "variant": "base",
+   "level": 2,
+   "problems": [
+    "label_not_read:80% at Nettle Industries GmbH->Nimbus Ventures Inc got []"
+   ],
+   "expected": 29,
+   "matched": 28
+  }
+ ]
+}

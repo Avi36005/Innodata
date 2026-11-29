@@ -1,0 +1,31 @@
+{
+ "run_id": "gemma-scale-v2-L2",
+ "model_label": "ollama/gemma3n:e4b",
+ "model_version": "0a377808afeaafcbf5dcc2b1844594a1b60a50cd18e7e3e469cfd64e7bb7faa5",
+ "model_details": {
+  "digest": "0a377808afeaafcbf5dcc2b1844594a1b60a50cd18e7e3e469cfd64e7bb7faa5",
+  "quantization": "Q4_K_M",
+  "parameter_size": "6.9B",
+  "family": "gemma3n",
+  "capabilities": [
+   "completion",
+   "vision"
+  ]
+ },
+ "interface": "ollama-local-api",
+ "kind": "local",
+ "scale_run": "scale-v2-L2",
+ "settings": {
+  "options": {
+   "temperature": 0,
+   "seed": 0,
+   "num_ctx": 8192,
+   "num_predict": 4096
+  }
+ },
+ "concurrency": 2,
+ "prompt_template_hash": "a39520856e52838e12febe115fa30340d453e55e1c303f98132b3c97a48d816f",
+ "parser_version": "1.2",
+ "cost_usd": 0.0,
+ "created_utc": "2026-11-29T00:48:39Z"
+}

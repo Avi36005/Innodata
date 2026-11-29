@@ -1,0 +1,15 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Aster Ventures Pvt Ltd owns 65% of Kestrel Finance Limited
+- Aster Ventures Pvt Ltd owns 85% of Willow Securities Limited
+- Aster Ventures Pvt Ltd owns 33% of Zephyr Infra Pvt Ltd
+- Jasper Infra Pvt Ltd owns 37.5% of Yarrow Realty Pvt Ltd
+- Moss Trading LLP owns 31% of Aster Ventures Pvt Ltd
+- Moss Trading LLP owns 12.5% of Vale Securities Limited
+- Opal Holdings Pvt Ltd owns 90% of Ulmo Industries Limited
+- Ulmo Industries Limited owns 45% of Jasper Infra Pvt Ltd
+- Ulmo Industries Limited owns 42% of Moss Trading LLP
+- Ulmo Industries Limited owns 60% of Tansy Realty Pvt Ltd
+- Yarrow Realty Pvt Ltd owns 70% of Heron Capital LLP
+Question: Applying a 10% reporting threshold to Ulmo Industries Limited's total interest in Kestrel Finance Limited, adding every path shown, does Ulmo Industries Limited reach the threshold? Answer Yes or No and give the supporting paths.
+Return one JSON object with two fields. Put the answer the question asks for in "answer": a percentage including its % sign, a company name, or Yes or No. Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested; use an empty list if there is no ownership path. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

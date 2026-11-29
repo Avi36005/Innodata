@@ -1,0 +1,14 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Birch Energy SE owns 38% of Garnet Finance BV
+- Birch Energy SE owns 70% of Indigo Trading Pte Ltd
+- Birch Energy SE owns 80% of Pebble Resources Ltd
+- Birch Energy SE owns 15% of Vesper Energy SE
+- Garnet Finance BV owns 87.5% of Moss Industries GmbH
+- Kestrel Investments SA owns 10% of Larch Holdings Ltd
+- Larch Holdings Ltd owns 30% of Indigo Trading Pte Ltd
+- Pebble Resources Ltd owns 35% of Kestrel Investments SA
+- Umber Partners LP owns 55% of Larch Holdings Ltd
+- Vesper Energy SE owns 45% of Umber Partners LP
+Question: What is Birch Energy SE's total percentage interest in Larch Holdings Ltd, adding every path shown? Give the supporting paths.
+Return one JSON object with two fields. Put the percentage including its % sign or the company name in "answer". Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

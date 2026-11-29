@@ -1,0 +1,39 @@
+{
+ "dataset": "dataset",
+ "engine": "PaddleOCR 3.3.2 (PP-OCR, PaddlePaddle 3.2.1)",
+ "images": 110,
+ "passed": 108,
+ "failed": 2,
+ "tokens_expected": 1207,
+ "tokens_matched": 1207,
+ "mean_seconds_per_image": 9.57,
+ "wall_seconds": 1057.9
+}
+single_path:20007 base ["unexpected_text:'- 17.5%' at [797, 361, 888, 390]"]
+single_path:20007 rewire ["unexpected_text:'- 17.5%' at [796, 359, 889, 391]"]
+{
+ "dataset": "dataset-v2",
+ "engine": "PaddleOCR 3.3.2 (PP-OCR, PaddlePaddle 3.2.1)",
+ "images": 108,
+ "passed": 105,
+ "failed": 3,
+ "tokens_expected": 3060,
+ "tokens_matched": 3058,
+ "mean_seconds_per_image": 18.13,
+ "wall_seconds": 1961.4
+}
+L1:single_path:5100002 rewire ["unexpected_text:'V7' at [1222, 577, 1238, 589]"]
+L2:single_path:6100000 base ['label_not_read:7% at Orchid Holdings Ltd->Grove Group plc got []']
+L2:single_path:6100001 base ['label_not_read:80% at Nettle Industries GmbH->Nimbus Ventures Inc got []']
+{
+ "dataset": "dataset-v3",
+ "engine": "PaddleOCR 3.3.2 (PP-OCR, PaddlePaddle 3.2.1)",
+ "images": 54,
+ "passed": 53,
+ "failed": 1,
+ "tokens_expected": 1944,
+ "tokens_matched": 1943,
+ "mean_seconds_per_image": 9.96,
+ "wall_seconds": 538.3
+}
+P:no_path:7200020 rewire ["label_not_read:7% at Delta Trading LLP->Vale Enterprises Pvt Ltd got ['7%%']", "unexpected_text:'7%%' at [1165, 464, 1218, 526]"]

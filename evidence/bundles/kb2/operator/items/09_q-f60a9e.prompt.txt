@@ -1,0 +1,16 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Alder Group plc owns 26% of Fable Industries GmbH
+- Brook Resources Ltd owns 4% of Alder Group plc
+- Brook Resources Ltd owns 20% of Dune Industries GmbH
+- Dune Industries GmbH owns 48% of Haven Energy SE
+- Garnet Resources Ltd owns 35% of Alder Group plc
+- Moss Logistics Ltd owns 15% of Quill Logistics Ltd
+- Quill Logistics Ltd owns 51% of Dune Industries GmbH
+- Quill Logistics Ltd owns 50% of Garnet Resources Ltd
+- Rowan Trading Pte Ltd owns 24% of Alder Group plc
+- Sorrel Capital LLP owns 12% of Alder Group plc
+- Umber Ventures Inc owns 16% of Dune Industries GmbH
+- Umber Ventures Inc owns 11% of Garnet Resources Ltd
+Question: Through which company does Quill Logistics Ltd own part of Alder Group plc? Give the supporting path.
+Return one JSON object with two fields. Put the percentage including its % sign or the company name in "answer". Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

@@ -1,0 +1,14 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Ember owns 50% of Kestrel
+- Ember owns 6% of Sable
+- Kestrel owns 60% of Pike
+- Nimbus owns 25% of Kestrel
+- Nimbus owns 28% of Sable
+- Orchid owns 20% of Quill
+- Pike owns 30% of Quill
+- Quill owns 31% of Aster
+- Quill owns 12.5% of Dune
+- Vale owns 12% of Quill
+Question: What percentage of Aster does Ember own through the chain shown? Give the supporting path.
+Return one JSON object with two fields. Put the percentage including its % sign or the company name in "answer". Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

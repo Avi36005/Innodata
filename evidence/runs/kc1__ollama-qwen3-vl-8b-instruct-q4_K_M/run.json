@@ -1,0 +1,29 @@
+{
+ "model_label": "ollama/qwen3-vl:8b-instruct-q4_K_M",
+ "model_version": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+ "model_details": {
+  "digest": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+  "quantization": "Q4_K_M",
+  "parameter_size": "8.2B",
+  "family": "qwen3vl",
+  "capabilities": [
+   "completion",
+   "vision",
+   "tools"
+  ]
+ },
+ "interface": "ollama-local-api",
+ "kind": "local",
+ "bundle_id": "kc1",
+ "settings": {
+  "options": {
+   "temperature": 0,
+   "seed": 0,
+   "num_ctx": 8192,
+   "num_predict": 4096
+  }
+ },
+ "operator": "automated (Claude Code session)",
+ "cost_usd": 0.0,
+ "created_utc": "2026-11-28T21:54:54Z"
+}

@@ -1,0 +1,10 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Corvo owns 39% of Ember
+- Corvo owns 56% of Ridge
+- Corvo owns 62.5% of Vale
+- Ember owns 20% of Flint
+- Grove owns 60% of Jasper
+- Vale owns 30% of Jasper
+Question: What percentage of Jasper does Corvo own through the chain shown? Give the supporting path.
+Return one JSON object with two fields. Put the percentage including its % sign or the company name in "answer". Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

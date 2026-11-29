@@ -1,0 +1,102 @@
+{
+ "runs/kb1__ollama-gemma3n-e4b": {
+  "attempts_sha256": "30584019a6d11facbdb43022dc321766dc6d90aa2cfc8d90ce0c2df882a0ff24",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "5f4a5c6f38d1b0d7a217b0de9cf011ee9957f8a23804e369d0b3dd4d86cf8c00",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "908e83128b23c290e379bd2390b95bbf74aef28551f6d2b46269c45d9635fb18",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__ollama-qwen3.5-9b-think": {
+  "attempts_sha256": "c3c016779e50d8ca96c928ce55ddf6ed1a1b292435c0f022961fa2d15321db95",
+  "attempt_lines": 23,
+  "returned": 21
+ },
+ "runs/kb2__ollama-gemma3n-e4b": {
+  "attempts_sha256": "9521dc1c156283edfb42ae37b9a75c057381e8fb26801627aed82877b4a3ce9f",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "d59ddaae0359136f716737673956a6fce1c7b87423d2e75b28312be40d39b15b",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "7bdd3162646e607eaf517bdfa7756726235c407e94867fae0bd4d0aba4b1dc76",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb3__ollama-gemma3n-e4b": {
+  "attempts_sha256": "0b1b5a175d520111376cbc2ecaa2c2e90b5537616e6c87ce31347b504d5f77d4",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "ea7d2e27da9021f8f7ea96915a0cc5dfdea09d52b08f7211f0e6fcac903fa513",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "43b8e5a0dec497449959c2d93ce57663c39fd3161a5e4ebeca4e8e6b7ffd21aa",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kc1__ollama-gemma3n-e4b": {
+  "attempts_sha256": "bb4e8f89b2380d0b41729c3389650f93437ce38baff20219a8b59409dd41a471",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "1cc86170b8e30c3051c6599b90d62c3d21cac514705c5e03a20f2bb14bc80dfb",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "d68e0d9dd9869f8cda4a0b61d7cdd295ba27a71e9f5de95e6882be11320d587e",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc2__ollama-gemma3n-e4b": {
+  "attempts_sha256": "555e699540a6db9159e1f533b8bef59c7e9eaf8178d7b90060c9b6d57191f641",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "a1967d23788af1e262537428e015c6b8b494e51f1f75eea7ad65f68847cc4c17",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "54b3b0389ab8a319c390e3ed317198c1363ba4f00f9fdfa75999657c08a5cd2b",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc3__ollama-gemma3n-e4b": {
+  "attempts_sha256": "3a75b6d8306126fd718857a0b14b814265e184d85f680c58c46dc1be0f83ef51",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "89a987be3b2ec6fe9ab50bfd5f1eb7aae7d58efcf360eb0d64d8a84b3ccd3167",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "e6cce4963eaed92064303d5adb0b116d53273aa41cc83338e96e130ecf41ab91",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kx1__ollama-gemma3n-e4b": {
+  "attempts_sha256": "51f6b64f6e90f97b392c89fc5ade9a1b8d79434197981d12b2cef3cae7c31b74",
+  "attempt_lines": 48,
+  "returned": 48
+ }
+}

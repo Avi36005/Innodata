@@ -1,0 +1,37 @@
+{
+ "run_id": "kx1__ollama-gemma3n-e4b",
+ "model_label": "ollama/gemma3n:e4b",
+ "items": 48,
+ "by_level": {
+  "0": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 0.431,
+   "micro_recall": 0.5,
+   "micro_f1": 0.463,
+   "exact_graphs": 1,
+   "reversed_arrows": 5,
+   "wrong_stakes": 6
+  },
+  "1": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 0.32,
+   "micro_recall": 0.356,
+   "micro_f1": 0.337,
+   "exact_graphs": 0,
+   "reversed_arrows": 2,
+   "wrong_stakes": 11
+  },
+  "2": {
+   "charts": 24,
+   "answered": 24,
+   "micro_precision": 0.272,
+   "micro_recall": 0.283,
+   "micro_f1": 0.277,
+   "exact_graphs": 0,
+   "reversed_arrows": 17,
+   "wrong_stakes": 14
+  }
+ }
+}

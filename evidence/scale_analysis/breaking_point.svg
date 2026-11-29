@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="sans-serif" font-size="12">
+<text x="60" y="18" font-size="13" font-weight="600">Answer and path both right, by hops in the ownership chain</text>
+<line x1="60" x2="610" y1="310.0" y2="310.0" stroke="#ddd"/><text x="52" y="314.0" text-anchor="end">0%</text>
+<line x1="60" x2="610" y1="240.0" y2="240.0" stroke="#ddd"/><text x="52" y="244.0" text-anchor="end">25%</text>
+<line x1="60" x2="610" y1="170.0" y2="170.0" stroke="#ddd"/><text x="52" y="174.0" text-anchor="end">50%</text>
+<line x1="60" x2="610" y1="100.0" y2="100.0" stroke="#ddd"/><text x="52" y="104.0" text-anchor="end">75%</text>
+<line x1="60" x2="610" y1="30.0" y2="30.0" stroke="#ddd"/><text x="52" y="34.0" text-anchor="end">100%</text>
+<text x="60.0" y="328" text-anchor="middle">2</text>
+<text x="335.0" y="328" text-anchor="middle">3</text>
+<text x="610.0" y="328" text-anchor="middle">4</text>
+<text x="350.0" y="348" text-anchor="middle">hops (arrows on the longest correct path)</text>
+<line x1="60.0" x2="60.0" y1="305.8" y2="300.48" stroke="#1f4e79" stroke-opacity=".5"/>
+<polyline fill="none" stroke="#1f4e79" stroke-width="2" points="60.0,303.6"/>
+<text x="608" y="44" text-anchor="end" fill="#1f4e79">ollama/gemma3n:e4b · scale-v1</text>
+<line x1="60.0" x2="60.0" y1="309.72" y2="305.52" stroke="#c0504d" stroke-opacity=".5"/>
+<line x1="335.0" x2="335.0" y1="310.0" y2="307.48" stroke="#c0504d" stroke-opacity=".5"/>
+<line x1="610.0" x2="610.0" y1="310.0" y2="301.03999999999996" stroke="#c0504d" stroke-opacity=".5"/>
+<polyline fill="none" stroke="#c0504d" stroke-width="2" points="60.0,308.9 335.0,310.0 610.0,310.0"/>
+<text x="608" y="60" text-anchor="end" fill="#c0504d">ollama/gemma3n:e4b · scale-v2-L1</text>
+<line x1="60.0" x2="60.0" y1="310.0" y2="306.92" stroke="#4f8f3a" stroke-opacity=".5"/>
+<line x1="335.0" x2="335.0" y1="310.0" y2="306.36" stroke="#4f8f3a" stroke-opacity=".5"/>
+<line x1="610.0" x2="610.0" y1="310.0" y2="298.8" stroke="#4f8f3a" stroke-opacity=".5"/>
+<polyline fill="none" stroke="#4f8f3a" stroke-width="2" points="60.0,310.0 335.0,310.0 610.0,310.0"/>
+<text x="608" y="76" text-anchor="end" fill="#4f8f3a">ollama/gemma3n:e4b · scale-v2-L2</text>
+</svg>

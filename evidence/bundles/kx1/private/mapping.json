@@ -1,0 +1,969 @@
+{
+ "bundle_id": "kx1",
+ "kind": "graph_extraction",
+ "prompt_version": "1.0",
+ "created_utc": "2026-11-28T20:20:59Z",
+ "n_items": 48,
+ "items": [
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L2:two_path_total:6200002",
+   "variant": "base",
+   "item_id": "it-18331787d3dc-x",
+   "source_item_id": "it-18331787d3dc",
+   "level": 2,
+   "family": "two_path_total",
+   "number": 1,
+   "blind_id": "q-2d29d2",
+   "stem": "01_q-2d29d2",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "e78c85542b61af8d874146860ad5b7ae43986010cb0a9b0867b231aa021c8a36",
+   "pixel_hash": "a8943c5d324398b06a78ff1d41eea6c62385cfac38bdf2807e8779f0988b9bae",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-18331787d3dc"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L2:intermediary:6000003",
+   "variant": "base",
+   "item_id": "it-67d32313e9a8-x",
+   "source_item_id": "it-67d32313e9a8",
+   "level": 2,
+   "family": "intermediary",
+   "number": 2,
+   "blind_id": "q-9e961f",
+   "stem": "02_q-9e961f",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "75ce66da091d09ce96bb69e25cec8a4fdfb43ad298b30d042f27571769088f17",
+   "pixel_hash": "10353045db3fd5a318d923cb0046c31e4e6bcdfbbfcc4de88139a9d84ff26073",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-67d32313e9a8"
+   ]
+  },
+  {
+   "dataset": "dataset",
+   "case_id": "two_path_total:30000",
+   "variant": "base",
+   "item_id": "it-0c406f940960-x",
+   "source_item_id": "it-0c406f940960",
+   "level": 0,
+   "family": "two_path_total",
+   "number": 3,
+   "blind_id": "q-8cc6b6",
+   "stem": "03_q-8cc6b6",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "ef3c7254a8c1b53512bbe3486455072ad2afcfeb8cb32510d88bc3eceb46c83f",
+   "pixel_hash": "882bd2fd74aafbf87c5b6a2025886217a949eb30401a58f07fdbe2b931f78d36",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-0c406f940960"
+   ]
+  },
+  {
+   "dataset": "dataset-v3",
+   "case_id": "P:no_path:7200005",
+   "variant": "rewire",
+   "item_id": "it-dece43f91a63-x",
+   "source_item_id": "it-dece43f91a63",
+   "level": 2,
+   "family": "no_path",
+   "number": 4,
+   "blind_id": "q-36ddc6",
+   "stem": "04_q-36ddc6",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "0ab460b83bf614b3bf9c35a7eba2d46b441c15fa621bcecef5bd316e8bc3dad2",
+   "pixel_hash": "5a09c63d3e135c55389ccb7154c1b8f36350b918b30362e386adfd86062739c9",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-dece43f91a63"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L1:intermediary:5000000",
+   "variant": "base",
+   "item_id": "it-acebc574106f-x",
+   "source_item_id": "it-acebc574106f",
+   "level": 1,
+   "family": "intermediary",
+   "number": 5,
+   "blind_id": "q-bf8780",
+   "stem": "05_q-bf8780",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "b899e190385e5a006b65c7920242b6cb39d94e43411f69b652b89f5f154e83e4",
+   "pixel_hash": "e3f9fb2e796793e60d94c2daed2d18a44e4076d56ad59cbab07ba403d9ceefd6",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-acebc574106f"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L2:single_path:6100000",
+   "variant": "base",
+   "item_id": "it-e6ffaa173d0b-x",
+   "source_item_id": "it-e6ffaa173d0b",
+   "level": 2,
+   "family": "single_path",
+   "number": 6,
+   "blind_id": "q-89826f",
+   "stem": "06_q-89826f",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "4a10fa191f974efe28334affafc4af9605289659afc50598b2fa9334ed7e848d",
+   "pixel_hash": "7c99ce8050bdf7ffcb5ce0ff24e34a3652011beda3daa900811214f268c4857d",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-e6ffaa173d0b"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L1:two_path_total:5200004",
+   "variant": "rewire",
+   "item_id": "it-1ff73053dc7e-x",
+   "source_item_id": "it-1ff73053dc7e",
+   "level": 1,
+   "family": "two_path_total",
+   "number": 7,
+   "blind_id": "q-c28cce",
+   "stem": "07_q-c28cce",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "98942ca9996d6f5c708ac3536ba22342a584af1dd5ba5bda190973da3223e2e3",
+   "pixel_hash": "70861d363dac870d71ed1294e8b3989a7e2c9ca244270f51872d2bcbc27b7c26",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-1ff73053dc7e"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L1:intermediary:5000005",
+   "variant": "base",
+   "item_id": "it-246795ce551a-x",
+   "source_item_id": "it-246795ce551a",
+   "level": 1,
+   "family": "intermediary",
+   "number": 8,
+   "blind_id": "q-18200c",
+   "stem": "08_q-18200c",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "8c7bb6225bbbc385b1a045395d22c52e6a53c295cc0935fda6719fdaaf1665f5",
+   "pixel_hash": "fcb60d29bb6422fdc15fedc39827554921c2217bf94e6dde6d422f66064e7790",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-246795ce551a"
+   ]
+  },
+  {
+   "dataset": "dataset-v3",
+   "case_id": "P:largest_owner:7100002",
+   "variant": "base",
+   "item_id": "it-a8b19588eb27-x",
+   "source_item_id": "it-a8b19588eb27",
+   "level": 2,
+   "family": "largest_owner",
+   "number": 9,
+   "blind_id": "q-bc1bff",
+   "stem": "09_q-bc1bff",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "12bfcc16a09d04246d2f8a883307b2437a32c958308e7eee0b36b7c88f3a5884",
+   "pixel_hash": "53c404af685fe3abf37d5ba1bb6f1d09c6866948e16e688638d2a016e3626bd2",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-a8b19588eb27"
+   ]
+  },
+  {
+   "dataset": "dataset-v3",
+   "case_id": "P:largest_owner:7100005",
+   "variant": "base",
+   "item_id": "it-f3d6190944cd-x",
+   "source_item_id": "it-f3d6190944cd",
+   "level": 2,
+   "family": "largest_owner",
+   "number": 10,
+   "blind_id": "q-a4aa6f",
+   "stem": "10_q-a4aa6f",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "e5b5c07422b8459407fdc455e2fcb78fa99377c48cae5abcb66ba4e3a4d06ba2",
+   "pixel_hash": "334063b2e6d27bba6305f78e302adc4c54b541e8d359ff2c84c606b7ee1087e6",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-f3d6190944cd"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L2:intermediary:6000003",
+   "variant": "rewire",
+   "item_id": "it-8d7b6a220fca-x",
+   "source_item_id": "it-8d7b6a220fca",
+   "level": 2,
+   "family": "intermediary",
+   "number": 11,
+   "blind_id": "q-1ccd32",
+   "stem": "11_q-1ccd32",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "ada971ea111c69099b0c7ba779ae2279e80b4be07cd314d4db9b89203aec73c4",
+   "pixel_hash": "0745c1d65d795764dc7693f9a15a3e98faa5c363f0d5a46006f50b69ca6c42bf",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-8d7b6a220fca"
+   ]
+  },
+  {
+   "dataset": "dataset-v3",
+   "case_id": "P:threshold_screen:7000004",
+   "variant": "rewire",
+   "item_id": "it-aa549768d431-x",
+   "source_item_id": "it-aa549768d431",
+   "level": 2,
+   "family": "threshold_screen",
+   "number": 12,
+   "blind_id": "q-70bb15",
+   "stem": "12_q-70bb15",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "61d4adfdd50764e72a21a230e2be4fcb879ba394ded09e47ab21d47c28535f3f",
+   "pixel_hash": "936881c39c32e48b52eabbe62f8c26676c2a83f19f59ae67359c30d68b3eb959",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-aa549768d431"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L1:intermediary:5000005",
+   "variant": "rewire",
+   "item_id": "it-41b851fc49bb-x",
+   "source_item_id": "it-41b851fc49bb",
+   "level": 1,
+   "family": "intermediary",
+   "number": 13,
+   "blind_id": "q-484c10",
+   "stem": "13_q-484c10",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "8a0fe681683165c3f5beec96e118ea589a6e42a2a75bb0dce014083c951a7b3e",
+   "pixel_hash": "ddba22d338aef53b648632239a73cc4232a19f66a3a4896b9b6ac0c26f3adfe4",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-41b851fc49bb"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L2:intermediary:6000005",
+   "variant": "rewire",
+   "item_id": "it-3411da093ebe-x",
+   "source_item_id": "it-3411da093ebe",
+   "level": 2,
+   "family": "intermediary",
+   "number": 14,
+   "blind_id": "q-4ac536",
+   "stem": "14_q-4ac536",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "c466f40bfcb744bd75ddebc1bd03941ed8d0853c3de0e6b5b74f686ea55231b4",
+   "pixel_hash": "2df774290f7590de54692c19d2d6df402bb80e16e784a5597af165b4f4d8d050",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-3411da093ebe"
+   ]
+  },
+  {
+   "dataset": "dataset-v3",
+   "case_id": "P:no_path:7200015",
+   "variant": "rewire",
+   "item_id": "it-a02c01d34ecb-x",
+   "source_item_id": "it-a02c01d34ecb",
+   "level": 2,
+   "family": "no_path",
+   "number": 15,
+   "blind_id": "q-ae734d",
+   "stem": "15_q-ae734d",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "a4cac03efe9d1c1df9ec151711747dd6745b65c246216a716e631009cb5fe586",
+   "pixel_hash": "102c7262c051ee790002a41f9f683151cfae63f11adfc61c1c3e7df274531655",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-a02c01d34ecb"
+   ]
+  },
+  {
+   "dataset": "dataset",
+   "case_id": "single_path:20008",
+   "variant": "base",
+   "item_id": "it-ee0ddd0e0cfd-x",
+   "source_item_id": "it-ee0ddd0e0cfd",
+   "level": 0,
+   "family": "single_path",
+   "number": 16,
+   "blind_id": "q-fa5bc7",
+   "stem": "16_q-fa5bc7",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "819408b5099ae95afdc9d68978654f36ec6b4a4aea453b5ca81b9868d0a605d3",
+   "pixel_hash": "ff1b49f3cddccf1d41d4e5b2a1e5e12876629ae489f949a714c9e48ced48d13b",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-ee0ddd0e0cfd"
+   ]
+  },
+  {
+   "dataset": "dataset",
+   "case_id": "two_path_total:30000",
+   "variant": "rewire",
+   "item_id": "it-606cd5d60c67-x",
+   "source_item_id": "it-606cd5d60c67",
+   "level": 0,
+   "family": "two_path_total",
+   "number": 17,
+   "blind_id": "q-115104",
+   "stem": "17_q-115104",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "e5921b5ddde7ce2158a61c09ca44a8e28981dfde675f630b19de0f70220a4156",
+   "pixel_hash": "3c4d1a2bd3182d7cc0fc1c66fe68f0df3861097cdbec3c8ef85549c2ffcc5217",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-606cd5d60c67"
+   ]
+  },
+  {
+   "dataset": "dataset-v3",
+   "case_id": "P:no_path:7200005",
+   "variant": "base",
+   "item_id": "it-f64ea4d008f3-x",
+   "source_item_id": "it-f64ea4d008f3",
+   "level": 2,
+   "family": "no_path",
+   "number": 18,
+   "blind_id": "q-869902",
+   "stem": "18_q-869902",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "b135d2e10bc5888ea2ccb4b995284e3a8fa45a5ac51359c70fff484942769b32",
+   "pixel_hash": "e21b0f559936c52e725010229c01053528586cc64e09794ffb2367bf5cafcb93",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-f64ea4d008f3"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L1:intermediary:5000000",
+   "variant": "rewire",
+   "item_id": "it-5bce021237b6-x",
+   "source_item_id": "it-5bce021237b6",
+   "level": 1,
+   "family": "intermediary",
+   "number": 19,
+   "blind_id": "q-c165da",
+   "stem": "19_q-c165da",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "b46100488b3068942229bc82fda2f3d3e1dd4baa0a0e8336bca2ce2aa8cb5cd4",
+   "pixel_hash": "33a581d4dd13b68fa972dac2b4fbfb189113e00726a12e1c0c558d9f90086ce5",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-5bce021237b6"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L2:intermediary:6000005",
+   "variant": "base",
+   "item_id": "it-0e4a0e528a42-x",
+   "source_item_id": "it-0e4a0e528a42",
+   "level": 2,
+   "family": "intermediary",
+   "number": 20,
+   "blind_id": "q-81980b",
+   "stem": "20_q-81980b",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "9ed48524cd7ff5a3eab00656574e85d6d7d1d1f66bfe106406342fa14c4c37e2",
+   "pixel_hash": "9a488bb15bccbca4cb4792eeeb9c6a2367cd9ec3de403ac9b8dd66fe564ebec2",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-0e4a0e528a42"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L2:two_path_total:6200004",
+   "variant": "rewire",
+   "item_id": "it-c9156db80d00-x",
+   "source_item_id": "it-c9156db80d00",
+   "level": 2,
+   "family": "two_path_total",
+   "number": 21,
+   "blind_id": "q-438853",
+   "stem": "21_q-438853",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "4999d01e90e8ce4c585cdf6b32d17e6fcc8085014fb8956314898bf695c8e212",
+   "pixel_hash": "bb233cdef01bbffe1637f57ac6d505542677b4cdb99c6fed96338e7d8671f5c3",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-c9156db80d00"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L1:two_path_total:5200000",
+   "variant": "base",
+   "item_id": "it-bdf4c8e0164a-x",
+   "source_item_id": "it-bdf4c8e0164a",
+   "level": 1,
+   "family": "two_path_total",
+   "number": 22,
+   "blind_id": "q-ebf8a2",
+   "stem": "22_q-ebf8a2",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "c1f3a276e5e7330bb5b48bfcbf8a604d2fb6e6d106b47b13f3d8c5c91b4b998f",
+   "pixel_hash": "84a1d4f58f7cb47a1c4175d881e0459ca91d8639b0650b77ef69a9960403e20f",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-bdf4c8e0164a"
+   ]
+  },
+  {
+   "dataset": "dataset",
+   "case_id": "two_path_total:30005",
+   "variant": "base",
+   "item_id": "it-054084a2cdda-x",
+   "source_item_id": "it-054084a2cdda",
+   "level": 0,
+   "family": "two_path_total",
+   "number": 23,
+   "blind_id": "q-77718c",
+   "stem": "23_q-77718c",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "eb964a6cc1ec0d9ff6e67fb769f23f8844d9b24532495459f56b60c22ad1bba8",
+   "pixel_hash": "1589db31ec48d2252b365e29f6189ef474980d56bb5868a68a77d288695ec4fe",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-054084a2cdda"
+   ]
+  },
+  {
+   "dataset": "dataset",
+   "case_id": "intermediary:10009",
+   "variant": "base",
+   "item_id": "it-bb49f5d60ede-x",
+   "source_item_id": "it-bb49f5d60ede",
+   "level": 0,
+   "family": "intermediary",
+   "number": 24,
+   "blind_id": "q-c891d4",
+   "stem": "24_q-c891d4",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "bae6c029cd9916c8db0d3f2002571113a9adecd39d5c9473108e0c889a6ce3e5",
+   "pixel_hash": "90d92617a48f3f94c3d09658da9bd7c4aacd802ecad29c292a1636785ccb8d1a",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-bb49f5d60ede"
+   ]
+  },
+  {
+   "dataset": "dataset-v3",
+   "case_id": "P:largest_owner:7100005",
+   "variant": "rewire",
+   "item_id": "it-093e2b2099c9-x",
+   "source_item_id": "it-093e2b2099c9",
+   "level": 2,
+   "family": "largest_owner",
+   "number": 25,
+   "blind_id": "q-c6cf72",
+   "stem": "25_q-c6cf72",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "1c36a659066ffd2402085278ee99aeb07a359a8141344558725d29451b7056fc",
+   "pixel_hash": "2f6fc7910b8c42193fb3dc537f01f8931bc6f08b025a8480af48387a4947c2ee",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-093e2b2099c9"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L2:single_path:6100004",
+   "variant": "base",
+   "item_id": "it-7c3322b65a4a-x",
+   "source_item_id": "it-7c3322b65a4a",
+   "level": 2,
+   "family": "single_path",
+   "number": 26,
+   "blind_id": "q-b460ee",
+   "stem": "26_q-b460ee",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "cbe41a8af25d73946f2edaecab8c7210b7fdfa2d245eab6f6ad3bd0e84dbb2cc",
+   "pixel_hash": "687a3db72db39f088637613b95a110141c0e53ee8e6215b1d22adf687533fafd",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-7c3322b65a4a"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L2:single_path:6100000",
+   "variant": "rewire",
+   "item_id": "it-659ce1f5f3ba-x",
+   "source_item_id": "it-659ce1f5f3ba",
+   "level": 2,
+   "family": "single_path",
+   "number": 27,
+   "blind_id": "q-d72c6a",
+   "stem": "27_q-d72c6a",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "e0032b4d5fd6cd70307a398ae1438f763934b6a93774b92f4a6860d7d8334cf7",
+   "pixel_hash": "b747d06b6a2d3af4467b1062857fc6a90372bb99f921e6d7c156878e96c16719",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-659ce1f5f3ba"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L1:single_path:5100004",
+   "variant": "rewire",
+   "item_id": "it-1d0c144f5130-x",
+   "source_item_id": "it-1d0c144f5130",
+   "level": 1,
+   "family": "single_path",
+   "number": 28,
+   "blind_id": "q-88b7a8",
+   "stem": "28_q-88b7a8",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "6f84138d7e64c44a711a12e2d15860cdb42343e38944d243e4e8540742651931",
+   "pixel_hash": "6a11ed7fcfecb5965f666c4a00f8cce847ce44056071635ab3783e9cf3f2170e",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-1d0c144f5130"
+   ]
+  },
+  {
+   "dataset": "dataset-v3",
+   "case_id": "P:no_path:7200015",
+   "variant": "base",
+   "item_id": "it-8271ac34612f-x",
+   "source_item_id": "it-8271ac34612f",
+   "level": 2,
+   "family": "no_path",
+   "number": 29,
+   "blind_id": "q-0a7409",
+   "stem": "29_q-0a7409",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "1cc1a7b376bf7689e3ec3b55931ffdca59a1bfd2aead6da91557446e58bb4d81",
+   "pixel_hash": "dd82f37c4dd6e8ddcaac44107b30540da4a8cef2ab91e88da5d7330a1800705a",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-8271ac34612f"
+   ]
+  },
+  {
+   "dataset": "dataset",
+   "case_id": "intermediary:10009",
+   "variant": "rewire",
+   "item_id": "it-81353592605c-x",
+   "source_item_id": "it-81353592605c",
+   "level": 0,
+   "family": "intermediary",
+   "number": 30,
+   "blind_id": "q-4b9cc9",
+   "stem": "30_q-4b9cc9",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "863627a5c08dba339ae003535728d382e24bf6c28ca735b8e9365e11b4820b38",
+   "pixel_hash": "0ae822e1bcf66222e60cbcd2d1bce0894c3b62e6c04075f6ec80d7331dd98109",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-81353592605c"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L1:single_path:5100001",
+   "variant": "rewire",
+   "item_id": "it-b7cc7925affb-x",
+   "source_item_id": "it-b7cc7925affb",
+   "level": 1,
+   "family": "single_path",
+   "number": 31,
+   "blind_id": "q-f1d082",
+   "stem": "31_q-f1d082",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "996b5d4fb4df0bcd3881b4e44221010eefff1cfbd13e3fe6ee3b88f323bd7b8c",
+   "pixel_hash": "e27a1a2be94d74ea01fc0a5f44b95d8a93a04c16d2cc67afb686bd3b11a6a9ac",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-b7cc7925affb"
+   ]
+  },
+  {
+   "dataset": "dataset",
+   "case_id": "two_path_total:30005",
+   "variant": "rewire",
+   "item_id": "it-cfb6a637230c-x",
+   "source_item_id": "it-cfb6a637230c",
+   "level": 0,
+   "family": "two_path_total",
+   "number": 32,
+   "blind_id": "q-5f40d5",
+   "stem": "32_q-5f40d5",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "4a0a41e889a36c66eed2c80d6ba5d13cd1c90f860a2eafb0e6525bdc594a592a",
+   "pixel_hash": "825dfcffe51b77d9201833756691632de09c8d14915f5ca80d18c65c62157155",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-cfb6a637230c"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L1:two_path_total:5200000",
+   "variant": "rewire",
+   "item_id": "it-15072c7715e4-x",
+   "source_item_id": "it-15072c7715e4",
+   "level": 1,
+   "family": "two_path_total",
+   "number": 33,
+   "blind_id": "q-f47e11",
+   "stem": "33_q-f47e11",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "6c09ceee8c2b2ac886822cd710cdfad5db19c63f52b3abbb54cc1a251d4f4e00",
+   "pixel_hash": "391109897b91475a75ef6227a2ca943ae96e22b065921ad2e310ff8e8aa16c4f",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-15072c7715e4"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L1:single_path:5100001",
+   "variant": "base",
+   "item_id": "it-d4536e07b5ce-x",
+   "source_item_id": "it-d4536e07b5ce",
+   "level": 1,
+   "family": "single_path",
+   "number": 34,
+   "blind_id": "q-62694c",
+   "stem": "34_q-62694c",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "dc6a400504b583d1af70db7a9df8c4966df020a2283b354771740c95e6c91f1c",
+   "pixel_hash": "98e5b698e0ccd9443c54f72d9be01acf54e80a199a396c90ca8f89de4efa5091",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-d4536e07b5ce"
+   ]
+  },
+  {
+   "dataset": "dataset",
+   "case_id": "single_path:20007",
+   "variant": "rewire",
+   "item_id": "it-c7c53073b070-x",
+   "source_item_id": "it-c7c53073b070",
+   "level": 0,
+   "family": "single_path",
+   "number": 35,
+   "blind_id": "q-3f53bf",
+   "stem": "35_q-3f53bf",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "b0cf30df596d83cc93775bcc20fa60b38e580602f9d9f37f2fdd6cf17b61b523",
+   "pixel_hash": "1e3308621589ea615a819e29af9f37d59a143a1b73df5dccd094ddea3b4fe835",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-c7c53073b070"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L2:two_path_total:6200004",
+   "variant": "base",
+   "item_id": "it-d770d02aac07-x",
+   "source_item_id": "it-d770d02aac07",
+   "level": 2,
+   "family": "two_path_total",
+   "number": 36,
+   "blind_id": "q-5b6d00",
+   "stem": "36_q-5b6d00",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "7a29252273cf4faa164c4375565d4e875e2f87a23f4f45afa493a5cacc08d12a",
+   "pixel_hash": "4225feac81cf187bdfd5c49c5485f1cc6c490a1dff905c024385d45308fbf555",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-d770d02aac07"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L2:two_path_total:6200002",
+   "variant": "rewire",
+   "item_id": "it-d7fcae7f0c0b-x",
+   "source_item_id": "it-d7fcae7f0c0b",
+   "level": 2,
+   "family": "two_path_total",
+   "number": 37,
+   "blind_id": "q-c6a3d0",
+   "stem": "37_q-c6a3d0",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "bec47f07d7d5a16deb5a1fea3f1058cf84ff44b91b1cbcc054c5065be0a21efe",
+   "pixel_hash": "cb4665e91c6cd4d924ecb9d820a67a6b99d788b4493f8fa7148face42992d38e",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-d7fcae7f0c0b"
+   ]
+  },
+  {
+   "dataset": "dataset-v3",
+   "case_id": "P:largest_owner:7100002",
+   "variant": "rewire",
+   "item_id": "it-8e6f5dbe84e3-x",
+   "source_item_id": "it-8e6f5dbe84e3",
+   "level": 2,
+   "family": "largest_owner",
+   "number": 38,
+   "blind_id": "q-382725",
+   "stem": "38_q-382725",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "774ab3218f33af2b4d4ae3dddd42db98bd775a1649b148bdd44bddbd59c8c4a6",
+   "pixel_hash": "ca9459d2940de2852048ba16874cae03291ad0edce832bb1ee82bde5aa11709b",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-8e6f5dbe84e3"
+   ]
+  },
+  {
+   "dataset": "dataset-v3",
+   "case_id": "P:threshold_screen:7000005",
+   "variant": "rewire",
+   "item_id": "it-00b460038770-x",
+   "source_item_id": "it-00b460038770",
+   "level": 2,
+   "family": "threshold_screen",
+   "number": 39,
+   "blind_id": "q-d98f59",
+   "stem": "39_q-d98f59",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "dd4a09db9047045cc994bb98681527ad7e378ff1c7f37133654cc686103fced3",
+   "pixel_hash": "cd328c3d39a14f86334a56962fa7199754ee66b1549514d51995e20ce18b6212",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-00b460038770"
+   ]
+  },
+  {
+   "dataset": "dataset",
+   "case_id": "single_path:20008",
+   "variant": "rewire",
+   "item_id": "it-b73f238a9e26-x",
+   "source_item_id": "it-b73f238a9e26",
+   "level": 0,
+   "family": "single_path",
+   "number": 40,
+   "blind_id": "q-6fc36b",
+   "stem": "40_q-6fc36b",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "b5b09e7a8d79d62987e61d8086e879793d51ec9963de69f9a339eb930ab8602e",
+   "pixel_hash": "aed719ac34b0b1d2c51bc7e360a5f88cd73895f8119083d7607c1785268601d5",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-b73f238a9e26"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L2:single_path:6100004",
+   "variant": "rewire",
+   "item_id": "it-aff792c273f6-x",
+   "source_item_id": "it-aff792c273f6",
+   "level": 2,
+   "family": "single_path",
+   "number": 41,
+   "blind_id": "q-f15684",
+   "stem": "41_q-f15684",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "ab81660951151cd325d082322edc55e490d801ebae1cebc96a6bc0dc8fbe6a3a",
+   "pixel_hash": "e537c24eaf8b93fef42e6bdfd49acc6b9fdad3299b2aeca027767dccf2396424",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-aff792c273f6"
+   ]
+  },
+  {
+   "dataset": "dataset",
+   "case_id": "intermediary:10001",
+   "variant": "base",
+   "item_id": "it-2c08823d6c45-x",
+   "source_item_id": "it-2c08823d6c45",
+   "level": 0,
+   "family": "intermediary",
+   "number": 42,
+   "blind_id": "q-743d4f",
+   "stem": "42_q-743d4f",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "ca6049381bf4009120901c43cabdca82f164028cf9eacb19bfe7b8b0933a1194",
+   "pixel_hash": "9027dc647b52f18182874323005c3cf47aa3bdc683bb3cd090ce0a0c3847807f",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-2c08823d6c45"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L1:single_path:5100004",
+   "variant": "base",
+   "item_id": "it-7f0ac90e3156-x",
+   "source_item_id": "it-7f0ac90e3156",
+   "level": 1,
+   "family": "single_path",
+   "number": 43,
+   "blind_id": "q-a6502c",
+   "stem": "43_q-a6502c",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "1c25801f1891bf279d19c21e69ec459e4d8798f04e1fdbe5d3bcb4ed66de70bd",
+   "pixel_hash": "b110959d7062708e974b58b0d3bc45d7adf41636019d47bdee08150a4227f183",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-7f0ac90e3156"
+   ]
+  },
+  {
+   "dataset": "dataset",
+   "case_id": "single_path:20007",
+   "variant": "base",
+   "item_id": "it-6f4fbbd46cae-x",
+   "source_item_id": "it-6f4fbbd46cae",
+   "level": 0,
+   "family": "single_path",
+   "number": 44,
+   "blind_id": "q-4b130c",
+   "stem": "44_q-4b130c",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "9a10137bcae6e685e1eeb7896d4f77e45b7203c294fb27bf70f8132e0849f117",
+   "pixel_hash": "015295340820066eaefcaf5035b24501ce95f978fa653e1db843616648f16b97",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-6f4fbbd46cae"
+   ]
+  },
+  {
+   "dataset": "dataset-v2",
+   "case_id": "L1:two_path_total:5200004",
+   "variant": "base",
+   "item_id": "it-db549c59911b-x",
+   "source_item_id": "it-db549c59911b",
+   "level": 1,
+   "family": "two_path_total",
+   "number": 45,
+   "blind_id": "q-880935",
+   "stem": "45_q-880935",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "5f22da2ad7567e52ac3d74e86614d7eb569a4852eb233c25a161da135c9b8981",
+   "pixel_hash": "81a04ebc2b975d6881c76772fcfd58ded44cdc4feb0c0a7e25ba62b326c0b980",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-db549c59911b"
+   ]
+  },
+  {
+   "dataset": "dataset-v3",
+   "case_id": "P:threshold_screen:7000005",
+   "variant": "base",
+   "item_id": "it-b80282590d22-x",
+   "source_item_id": "it-b80282590d22",
+   "level": 2,
+   "family": "threshold_screen",
+   "number": 46,
+   "blind_id": "q-c2dca2",
+   "stem": "46_q-c2dca2",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "d30e294b7c6d49fbdf16021908522b4718bf97b5820c559911b59deafdce7b5d",
+   "pixel_hash": "964358965ca238c9bd9e3b01a2f63393d7a70a5ed0297086836180562ec8d542",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-b80282590d22"
+   ]
+  },
+  {
+   "dataset": "dataset",
+   "case_id": "intermediary:10001",
+   "variant": "rewire",
+   "item_id": "it-debf69f9d979-x",
+   "source_item_id": "it-debf69f9d979",
+   "level": 0,
+   "family": "intermediary",
+   "number": 47,
+   "blind_id": "q-c6e19f",
+   "stem": "47_q-c6e19f",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "5b6c43217e82c8181178635df4a2b268bfb2383eba0eb4a3914216d5a3a6aded",
+   "pixel_hash": "b157a1c6266f8b5ebed724461701c34b9818d1bc375facca79a53fad9804a3dd",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-debf69f9d979"
+   ]
+  },
+  {
+   "dataset": "dataset-v3",
+   "case_id": "P:threshold_screen:7000004",
+   "variant": "base",
+   "item_id": "it-ead122d12951-x",
+   "source_item_id": "it-ead122d12951",
+   "level": 2,
+   "family": "threshold_screen",
+   "number": 48,
+   "blind_id": "q-7cc1b5",
+   "stem": "48_q-7cc1b5",
+   "input_type": "image",
+   "condition": "graph_extraction",
+   "image_hash": "d15db6c6060e2b2c415348d57600d7ff9b185e2c56dd56fbcdd5501b71914024",
+   "pixel_hash": "b6231f32acb289420405fe65f2216b3f658ed142df292bc99c392d8148d2d186",
+   "prompt_hash": "22e5b15c7169599ecedaa60f87e24ef156a584ea5cae937ce699579650889a2c",
+   "keys": [
+    "it-ead122d12951"
+   ]
+  }
+ ]
+}

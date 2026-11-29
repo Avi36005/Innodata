@@ -1,0 +1,7 @@
+number,image_file,prompt_file,input_type,reply_file
+1,,items/01_q-f291db.prompt.txt,text,01_q-f291db.reply.txt
+2,,items/02_q-2af650.prompt.txt,text,02_q-2af650.reply.txt
+3,items/03_q-d57d20.png,items/03_q-d57d20.prompt.txt,image,03_q-d57d20.reply.txt
+4,items/04_q-316a4a.png,items/04_q-316a4a.prompt.txt,image,04_q-316a4a.reply.txt
+5,,items/05_q-db2ad7.prompt.txt,text,05_q-db2ad7.reply.txt
+6,items/06_q-92be5e.png,items/06_q-92be5e.prompt.txt,image,06_q-92be5e.reply.txt
