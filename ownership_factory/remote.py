@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import base64
+import http.client
 import json
 import os
 import time
@@ -67,6 +68,43 @@ def model_info(provider: str, model: str, key: str) -> dict:
         if not info["images"]:
             raise GuardrailViolation(f"{model} does not accept images on OpenRouter")
     return info
+
+
+STREAM_PROVIDERS = ("nvidia", "google")  # free tiers: stream so a long reply is not cut by a ~5-minute gateway limit
+STREAM_IDLE_TIMEOUT_S = 300  # no byte for this long = a stalled stream (transport error, retried)
+
+
+def _stream_completion(req: urllib.request.Request, body: dict) -> dict:
+    """Send the same request with stream=true and rebuild a normal (non-streamed) response from the SSE chunks.
+    Only the transport changes: model, messages, temperature and max_tokens are identical."""
+    sbody = dict(body, stream=True, stream_options={"include_usage": True})
+    sreq = urllib.request.Request(req.full_url, data=json.dumps(sbody).encode(), headers=dict(req.header_items()))
+    content, reasoning, finish, model_seen, usage = [], [], None, None, {}
+    with urllib.request.urlopen(sreq, timeout=STREAM_IDLE_TIMEOUT_S) as r:
+        for raw in r:
+            line = raw.decode("utf-8", "replace").strip()
+            if not line.startswith("data:"):
+                continue
+            data = line[5:].strip()
+            if data == "[DONE]":
+                break
+            chunk = json.loads(data)
+            model_seen = chunk.get("model") or model_seen
+            if chunk.get("usage"):
+                usage = chunk["usage"]
+            for c in chunk.get("choices") or []:
+                d = c.get("delta") or {}
+                if d.get("content"):
+                    content.append(d["content"])
+                if d.get("reasoning_content") or d.get("reasoning"):
+                    reasoning.append(d.get("reasoning_content") or d.get("reasoning"))
+                if c.get("finish_reason"):
+                    finish = c["finish_reason"]
+    if finish is None:
+        raise http.client.HTTPException("stream ended without a finish_reason")
+    usage = dict(usage, transport="stream", reasoning_chars=sum(map(len, reasoning)))
+    return {"model": model_seen, "usage": usage,
+            "choices": [{"message": {"content": "".join(content)}, "finish_reason": finish}]}
 
 
 def run(provider: str, model: str, bundle_id: str, max_tokens: int = 16000, run_id: str | None = None,
@@ -132,8 +170,11 @@ def run(provider: str, model: str, bundle_id: str, max_tokens: int = 16000, run_
                 req = urllib.request.Request(f"{PROVIDERS[provider]['base']}/chat/completions",
                                              data=json.dumps(body).encode(),
                                              headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
-                with urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT_S) as r:
-                    resp = json.loads(r.read())
+                if provider in STREAM_PROVIDERS:
+                    resp = _stream_completion(req, body)
+                else:
+                    with urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT_S) as r:
+                        resp = json.loads(r.read())
                 ch = resp["choices"][0]
                 usage = resp.get("usage", {})
                 cost_estimated = False
@@ -163,7 +204,8 @@ def run(provider: str, model: str, bundle_id: str, max_tokens: int = 16000, run_
                 if attempt >= 3:
                     break
                 time.sleep(10 * attempt)
-            except (urllib.error.URLError, TimeoutError) as e:
+            except (urllib.error.URLError, TimeoutError, http.client.HTTPException, ConnectionError) as e:
+                # includes a server closing the connection without a response (http.client.RemoteDisconnected)
                 rec.update(status="transport_error", error=str(e)[:200], raw_reply=None,
                            seconds=round(time.time() - t0, 2))
                 append_attempt(run_id, rec)

@@ -1,4 +1,4 @@
-/Users/avinashgehi3/projects/innodata/ownership-factory/evidence/bundles/kx1
+~/projects/innodata/ownership-factory/evidence/bundles/kx1
 == kb2__ollama-gemma3n-e4b Sat Nov 28 20:20:59 UTC 2026
   kb2__ollama-gemma3n-e4b: 01_q-4245c5 done (1)
   kb2__ollama-gemma3n-e4b: 02_q-150b06 done (2)
@@ -377,7 +377,7 @@
   kc3__ollama-qwen3-vl-8b-instruct-q4_K_M: 06_q-bf1717 done (6)
 {'run_id': 'kc3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'new_items': 6}
 6
-{'heldout_runs': ['kb1__ollama-gemma3n-e4b', 'kb1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb1__ollama-qwen3.5-9b-think', 'kb2__ollama-gemma3n-e4b', 'kb2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb3__ollama-gemma3n-e4b', 'kb3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc1__ollama-gemma3n-e4b', 'kc1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc2__ollama-gemma3n-e4b', 'kc2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc3__ollama-gemma3n-e4b', 'kc3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc3__ollama-qwen3-vl-8b-instruct-q4_K_M'], 'scale_runs': [], 'items': 318, 'out': '/Users/avinashgehi3/projects/innodata/ownership-factory/evidence/report', 'snapshot': '/Users/avinashgehi3/projects/innodata/ownership-factory/evidence/report/history/20261128T220311Z'}
+{'heldout_runs': ['kb1__ollama-gemma3n-e4b', 'kb1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb1__ollama-qwen3.5-9b-think', 'kb2__ollama-gemma3n-e4b', 'kb2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb3__ollama-gemma3n-e4b', 'kb3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc1__ollama-gemma3n-e4b', 'kc1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc2__ollama-gemma3n-e4b', 'kc2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc3__ollama-gemma3n-e4b', 'kc3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc3__ollama-qwen3-vl-8b-instruct-q4_K_M'], 'scale_runs': [], 'items': 318, 'out': '~/projects/innodata/ownership-factory/evidence/report', 'snapshot': '~/projects/innodata/ownership-factory/evidence/report/history/20261128T220311Z'}
 == gemma scale scale-v1 to 600 items Sat Nov 28 22:03:11 UTC 2026
   gemma-scale-v1: 25/600  8.5s/item effective  ETA 1.4h
   gemma-scale-v1: 50/600  8.3s/item effective  ETA 1.3h

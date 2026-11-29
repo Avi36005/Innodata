@@ -281,6 +281,38 @@ async def main():
             f"blocked={blocked[:2]}")
         rec("offline: Model results loads from local evidence", "Frozen held-out set" in res_txt or "No runs yet" in res_txt)
         await pg.screenshot(path=str(SHOTS / "qa_offline_results.png"), full_page=True)
+        # level 3 (phone photo): the proof overlay is warped onto the photographed page
+        await pg.click("#nav-explore")
+        await pg.select_option("#family", "two_path_total")
+        await pg.select_option("#level", "3")
+        await pg.fill("#seed", "3000123")
+        await pg.click("#btn-generate")
+        await pg.wait_for_selector('#case-title:has-text("Level 3")', timeout=120000)
+        await wait_case(pg)
+        await pg.click("#btn-reveal")
+        await pg.wait_for_selector("#overlay polyline", state="attached")
+        vb = await pg.get_attribute("#overlay", "viewBox")
+        payload = await (await pg.request.get(BASE + "/api/case?family=two_path_total&level=3&seed=3000123")).json()
+        rec("level 3: photo canvas and perspective transform drive the overlay",
+            "homography" in payload["variants"]["base"] and vb == "0 0 %d %d" % tuple(payload["variants"]["base"]["canvas"]),
+            f"viewBox={vb}")
+        await pg.locator("#chart-frame").screenshot(path=str(SHOTS / "qa_l3_photo_overlay.png"))
+        # hidden-stake probe: the stained stake must not leak through the text alternative
+        await pg.select_option("#family", "hidden_stake")
+        await pg.fill("#seed", "9000000")
+        await pg.click("#btn-generate")
+        await pg.wait_for_selector('#case-title:has-text("hidden")', timeout=120000)
+        await wait_case(pg)
+        base_txt = await pg.text_content("#edge-list")
+        await pg.click("#btn-move")
+        await pg.wait_for_timeout(300)
+        on_txt = await pg.text_content("#edge-list")
+        rec("hidden stake: text list hides the stained stake (no leak)",
+            "17.5%" in base_txt and "17.5%" not in on_txt and "hidden percentage" in on_txt)
+        await pg.click("#btn-reveal")
+        await pg.wait_for_selector("#proof .change")
+        rec("hidden stake: reveal explains Cannot determine", "Cannot determine" in await pg.inner_text("#proof"))
+        await pg.screenshot(path=str(SHOTS / "qa_hidden_stake.png"))
         await ctx.close()
         await b.close()
 

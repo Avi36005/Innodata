@@ -5,7 +5,15 @@
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 const SVGNS = "http://www.w3.org/2000/svg";
-const VARIANT_LABEL = { base: "Original", rewire: "Changed", redraw: "Redrawn" };
+const VARIANT_LABEL = { base: "Original", rewire: "Changed", redraw: "Redrawn", hidden_on: "Stake hidden on the chain", hidden_off: "Stake hidden elsewhere" };
+/* level-3 photos: map page coordinates onto the photographed page with the known perspective transform */
+function warp(p) {
+  const h = state.kase && state.kase.variants[state.variant].homography;
+  if (!h) return p;
+  const [x, y] = p, w = h[6] * x + h[7] * y + 1;
+  return [(h[0] * x + h[1] * y + h[2]) / w, (h[3] * x + h[4] * y + h[5]) / w];
+}
+const ptsAttr = pts => pts.map(warp).map(p => p.map(v => v.toFixed(1)).join(",")).join(" ");
 
 const state = {
   meta: null, kase: null, variant: "base", seen: new Set(["base"]),
@@ -48,6 +56,8 @@ function showView(v) {
 /* ---------------- explore: loading cases ---------------- */
 async function loadCase(params, { focus = false } = {}) {
   const token = ++state.reqToken;
+  // what the form held when this request was made: a late reply must never overwrite newer edits
+  state.submitted = { family: $("#family").value, level: $("#level").value, seed: $("#seed").value };
   $("#busy").hidden = false;
   $("#busy span").textContent = params.level && params.level !== "0" ? "Drawing a dense chart and checking every arrow from its pixels (about 5–20 s)…" : "Drawing and checking a new chart…";
   setSeedMsg("");
@@ -82,15 +92,21 @@ function renderCase() {
   const c = state.kase;
   $("#case-badge").textContent = c.worked ? "Worked example" : "Generated chart";
   $("#case-title").textContent = c.worked ? c.title : (c.pack ? `${c.family_label} · Indian group-structure page · seed ${c.seed}` : `${c.family_label} · ${c.level_label} · seed ${c.seed}`);
-  $("#family").value = c.family;
-  if (!c.worked) $("#level").value = String(c.level);
-  if (!c.worked) $("#seed").value = c.seed;
+  const sub = state.submitted;
+  const untouched = !sub || (["family", "level", "seed"].every(k => $("#" + k).value === sub[k]));
+  if (untouched) {
+    $("#family").value = c.family;
+    if (!c.worked) $("#level").value = String(c.level);
+    if (!c.worked) $("#seed").value = c.seed;
+  }
   $("#worked").value = c.worked ? c.case_id : "";
   $(".workspace").classList.toggle("wide", (c.level || 0) > 0);
   const v = c.versions || state.meta.versions;
   $("#versions").textContent = `Benchmark ${v.benchmark} · generator ${v.generator} · renderer ${v.renderer} · parser ${v.parser}`;
-  $("#btn-move").disabled = !c.has_rewire;
-  $("#btn-move").title = c.has_rewire ? "" : "This worked example only demonstrates a redraw.";
+  $("#btn-move").textContent = c.probe ? "Hide a stake on the chain" : "Move one arrow";
+  $("#btn-redraw").textContent = c.probe ? "Hide a stake elsewhere" : "Redraw layout";
+  $("#btn-move").disabled = !(c.has_rewire || c.probe);
+  $("#btn-move").title = (c.has_rewire || c.probe) ? "" : "This worked example only demonstrates a redraw.";
   showVariant("base");
 }
 
@@ -115,7 +131,9 @@ function showVariant(v) {
     b.setAttribute("aria-pressed", String(vv === v));
   });
   $("#variant-note").textContent = v === "rewire" ? "One arrow moved. Same names, same percentages, same question."
-    : v === "redraw" ? "Same relationships, new positions." : "";
+    : v === "redraw" ? "Same relationships, new positions."
+    : v === "hidden_on" ? "A stain hides one stake on the asked chain. Same question."
+    : v === "hidden_off" ? "A stain hides one stake that is not on the asked chain. Same question." : "";
   // text alternative from the validated rendering
   const ul = $("#edge-list"); ul.replaceChildren();
   pv.edges_text.forEach(e => ul.append(el("li", { text: `${e.owner} owns ${e.label} of ${e.owned}` })));
@@ -187,6 +205,11 @@ function renderProof() {
         el("div", {}, el("div", { class: "kv", text: "Changed" }), el("strong", { text: ch.changed_answer }),
           ...data.proof.paths.map(p => el("div", {}, pathLine(p)))))));
   }
+  if (data.hidden) {
+    box.append(el("div", { class: data.hidden.on_chain ? "change" : "invariant" },
+      el("strong", { text: data.hidden.on_chain ? "Why Cannot determine: " : "Why the answer is unchanged: " }), data.hidden.sentence,
+      el("div", { class: "kv", text: `Answer with every stake readable: ${data.hidden.original_answer} · this page: ${data.proof.answer}` })));
+  }
   if (data.invariant) {
     box.append(el("div", { class: "invariant" }, data.invariant,
       el("div", { class: "kv", text: `Original answer ${data.original_proof.answer} · redrawn answer ${data.proof.answer}` })));
@@ -203,14 +226,14 @@ function drawOverlay() {
       c.steps.forEach(s => {
         const g = s.geom;
         const line = document.createElementNS(SVGNS, "polyline");
-        line.setAttribute("points", (g.points || [g.tail, g.line_end]).map(p => p.join(",")).join(" "));
+        line.setAttribute("points", ptsAttr(g.points || [g.tail, g.line_end]));
         line.setAttribute("class", "ov-path"); svg.append(line);
         const head = document.createElementNS(SVGNS, "polygon");
-        head.setAttribute("points", g.head.map(p => p.join(",")).join(" ")); head.setAttribute("class", "ov-head"); svg.append(head);
+        head.setAttribute("points", ptsAttr(g.head)); head.setAttribute("class", "ov-head"); svg.append(head);
       });
       const s0 = c.steps[0].geom;
       const badge = document.createElementNS(SVGNS, "g"); badge.setAttribute("class", "ov-badge");
-      const pl = s0.points || [s0.tail, s0.line_end];
+      const pl = (s0.points || [s0.tail, s0.line_end]).map(warp);
       const mid = pl[Math.floor((pl.length - 1) / 2)], nxt = pl[Math.floor((pl.length - 1) / 2) + 1] || mid;
       const mx = (mid[0] + nxt[0]) / 2 + 22, my = (mid[1] + nxt[1]) / 2 - 18;
       const circ = document.createElementNS(SVGNS, "circle"); circ.setAttribute("cx", mx); circ.setAttribute("cy", my); circ.setAttribute("r", 14);
@@ -221,7 +244,7 @@ function drawOverlay() {
       const g = state.variant === "rewire" ? data.change.rewire_geom : data.change.base_geom;
       if (g) {
         const l = document.createElementNS(SVGNS, "polyline");
-        const cpts = (g.points || [g.tail, g.line_end]).concat([g.tip]);
+        const cpts = (g.points || [g.tail, g.line_end]).concat([g.tip]).map(warp);
         l.setAttribute("points", cpts.map(p => p.join(",")).join(" "));
         l.setAttribute("class", "ov-change"); svg.append(l);
         const lab = document.createElementNS(SVGNS, "g"); lab.setAttribute("class", "ov-change-label");
@@ -237,11 +260,14 @@ function drawOverlay() {
 
 /* ---------------- variants ---------------- */
 function moveArrow() {
+  if (state.kase.probe) { showVariant("hidden_on"); announce("Showing the page with a stake hidden on the asked chain. Answer hidden."); return; }
   if (!state.kase.has_rewire) return;
   showVariant("rewire");
   announce("Showing the changed chart: one arrow now starts at a different company. Answer hidden.");
 }
-function redraw() { showVariant("redraw"); announce("Showing the redrawn chart: same relationships, new positions. Answer hidden."); }
+function redraw() {
+  if (state.kase.probe) { showVariant("hidden_off"); announce("Showing the page with an irrelevant stake hidden. Answer hidden."); return; }
+  showVariant("redraw"); announce("Showing the redrawn chart: same relationships, new positions. Answer hidden."); }
 
 /* ---------------- recorded runs for this chart ---------------- */
 function renderRecorded() {
@@ -412,7 +438,7 @@ function renderResults() {
     && (!lvl || String(i.level || 0) === lvl));
   if (!rows.length) tb.append(el("tr", {}, el("td", { colspan: "7", class: "muted", text: "No runs yet." })));
   rows.forEach((it, k) => {
-    const lbl = it.condition === "full_image" ? (it.variant === "rewire" ? "Changed" : "Original") : ({ redraw_image: "Redrawn", labels_only_image: "Labels only", edge_list_text: "Text list" })[it.condition];
+    const lbl = it.condition === "full_image" ? (VARIANT_LABEL[it.variant] || "Original") : ({ redraw_image: "Redrawn", labels_only_image: "Labels only", edge_list_text: "Text list" })[it.condition];
     const open = el("button", { type: "button", class: "btn ghost", text: "Inspect", "aria-label": `Inspect ${it.model_label} ${it.family} ${lbl}`, onclick: () => selectRow(it, tr) });
     const tr = el("tr", {},
       el("td", { text: it.model_label }), el("td", { text: (state.meta.families.find(f => f.id === it.family) || {}).label || it.family }),

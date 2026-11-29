@@ -1,0 +1,16 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Alder Capital LLP owns 35% of Ember Ventures Inc
+- Alder Capital LLP owns 58% of Moss Logistics Ltd
+- Aster Group plc owns 60% of Alder Capital LLP
+- Ember Ventures Inc owns 10% of Iris Finance BV
+- Ember Ventures Inc owns 75% of Umber Ventures Inc
+- Iris Finance BV owns 80% of Heron Investments SA
+- Moss Logistics Ltd owns 31% of Kelp Energy SE
+- Moss Logistics Ltd owns 85% of Quill Capital LLP
+- Moss Logistics Ltd owns 15% of Zephyr Resources Ltd
+- Opal Group plc owns 40% of Alder Capital LLP
+- Quill Capital LLP owns 20% of Quartz Partners LP
+- Quill Capital LLP owns 55% of Thorn Trading Pte Ltd
+Question: Through which company does Alder Capital LLP own part of Quill Capital LLP? Give the supporting path.
+Return one JSON object with two fields. Put the percentage including its % sign or the company name in "answer". Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

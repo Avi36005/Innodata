@@ -1,0 +1,18 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Ember Holdings Ltd owns 35% of Nettle Partners LP
+- Fable Trading Pte Ltd owns 18% of Lumen Ventures Inc
+- Juno Group plc owns 50% of Sable Industries GmbH
+- Kelp Trading Pte Ltd owns 25% of Juno Group plc
+- Lumen Ventures Inc owns 14% of Dune Logistics Ltd
+- Lumen Ventures Inc owns 12% of Indigo Investments SA
+- Lumen Ventures Inc owns 65% of Opal Industries GmbH
+- Lumen Ventures Inc owns 67% of Sorrel Resources Ltd
+- Maple Energy SE owns 17.5% of Opal Industries GmbH
+- Maple Energy SE owns 60% of Quill Partners LP
+- Nettle Partners LP owns 90% of Kelp Trading Pte Ltd
+- Nettle Partners LP owns 20% of Lumen Ventures Inc
+- Nettle Partners LP owns 12.5% of Maple Energy SE
+- Opal Industries GmbH owns 85% of Zephyr Capital LLP
+Question: What is Nettle Partners LP's total percentage interest in Opal Industries GmbH, adding every path shown? Give the supporting paths.
+Return one JSON object with two fields. Put the percentage including its % sign or the company name in "answer". Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

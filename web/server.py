@@ -33,6 +33,7 @@ sys.path.insert(0, str(ROOT))
 from ownership_factory.factory import WORKED_CASES, build_case, build_worked  # noqa: E402
 from ownership_factory.factory2 import build_case2  # noqa: E402
 from ownership_factory.factory3 import build_case3  # noqa: E402
+from ownership_factory.factory4 import build_case4  # noqa: E402
 from ownership_factory.generator3 import GENERATOR3_VERSION, PACK_FAMILIES, THRESHOLD  # noqa: E402
 from ownership_factory.generator2 import GENERATOR2_VERSION  # noqa: E402
 from ownership_factory.guardrails import (MAX_BODY_BYTES, SECURITY_HEADERS, validate_attempt,  # noqa: E402
@@ -45,7 +46,9 @@ from ownership_factory.versions import GENERATOR_VERSION, VERSIONS, VERSIONS_V2 
 STATIC = Path(__file__).resolve().parent / "static"
 PACK_LABELS = {"threshold_screen": "Compliance · 10% threshold (Yes/No)",
                "largest_owner": "Compliance · largest indirect owner", "no_path": "Compliance · no-path probe"}
-LEVEL_LABELS = {0: "Level 0 · clean", 1: "Level 1 · dense group chart", 2: "Level 2 · scanned document"}
+LEVEL_LABELS = {0: "Level 0 · clean", 1: "Level 1 · dense group chart", 2: "Level 2 · scanned document",
+                3: "Level 3 · phone photo of the page"}
+PROBE_LABELS = {"hidden_stake": "Probe · a stake is hidden (may the model say Cannot determine?)"}
 _cache: "OrderedDict[str, object]" = OrderedDict()
 _lock = threading.Lock()
 CACHE_MAX = 48
@@ -58,6 +61,8 @@ def case_key(case) -> str:
         return case.case_id
     if getattr(case, "pack", False):
         return f"{case.case_id}:{GENERATOR3_VERSION}"
+    if case.family == "hidden_stake":
+        return f"{case.case_id}:{GENERATOR2_VERSION}"
     lvl = getattr(case, "level", 0)
     return f"{case.case_id}:{GENERATOR_VERSION}" if lvl == 0 else f"{case.case_id}:{GENERATOR2_VERSION}"
 
@@ -71,9 +76,12 @@ def get_case(key: str):
         c = build_worked(key)
     else:
         m = re.fullmatch(r"(intermediary|single_path|two_path_total):(\d{1,10}):" + re.escape(GENERATOR_VERSION), key)
-        m2 = re.fullmatch(r"L([12]):(intermediary|single_path|two_path_total):(\d{1,10}):" + re.escape(GENERATOR2_VERSION), key)
+        m2 = re.fullmatch(r"L([123]):(intermediary|single_path|two_path_total):(\d{1,10}):" + re.escape(GENERATOR2_VERSION), key)
+        m4 = re.fullmatch(r"H:hidden_stake:(\d{1,10}):" + re.escape(GENERATOR2_VERSION), key)
         m3 = re.fullmatch(r"P:(threshold_screen|largest_owner|no_path):(\d{1,10}):" + re.escape(GENERATOR3_VERSION), key)
-        if m3:
+        if m4:
+            c = build_case4(int(m4.group(1)))
+        elif m3:
             c = build_case3(m3.group(1), int(m3.group(2)))
         elif m:
             c = build_case(m.group(1), int(m.group(2)))
@@ -107,11 +115,24 @@ def case_payload(c) -> dict:
         pv = c.public_variant(v)
         pv["image_url"] = f"/img/{case_key(c)}/{v}.png"
         pv["recorded"] = rec.get(pv["image_hash"], [])
+        scan = getattr(c.variants[v], "scan", None)
+        if isinstance(scan, dict) and "quad" in scan:  # level 3 photo: the overlay is warped onto the photographed page
+            from ownership_factory.render2 import _persp_coeffs
+
+            W, H = scan["page"]
+            pv["canvas"] = scan["canvas"]
+            pv["homography"] = _persp_coeffs([(0, 0), (W, 0), (W, H), (0, H)], scan["quad"])
+        hidden = getattr(c.variants[v], "hidden_edge", None)
+        if hidden:  # the text alternative must not give away the hidden stake
+            for e in pv["edges_text"]:
+                if e["owner"] == hidden["owner"] and e["owned"] == hidden["owned"]:
+                    e["label"] = "a hidden percentage (covered by a stain)"
         variants[v] = pv
     lvl = getattr(c, "level", 0)
     title = WORKED_CASES[c.case_id]["title"] if c.worked else f"Generated chart · seed {c.seed}"
     return {"case_key": case_key(c), "case_id": c.case_id, "family": c.family,
-            "family_label": FAMILY_LABELS.get(c.family) or PACK_LABELS[c.family], "pack": getattr(c, "pack", False),
+            "family_label": FAMILY_LABELS.get(c.family) or PACK_LABELS.get(c.family) or PROBE_LABELS[c.family],
+            "pack": getattr(c, "pack", False), "probe": c.family in PROBE_LABELS,
             "level": lvl, "level_label": LEVEL_LABELS[lvl], "traps": getattr(c, "traps", []),
             "seed": c.seed, "worked": c.worked, "title": title, "variants": variants,
             "has_rewire": "rewire" in c.variants, "versions": VERSIONS if lvl == 0 else VERSIONS_V2}
@@ -146,6 +167,15 @@ def reveal_payload(c, variant: str) -> dict:
                          "base_geom": _edge_geom(c.variants["base"].prims, m["from_owner_name"], m["owned_name"]),
                          "rewire_geom": _edge_geom(c.variants["rewire"].prims, m["to_owner_name"], m["owned_name"])}
         out["original_proof"] = c.proof("base")
+    hidden = getattr(c.variants[variant], "hidden_edge", None)
+    if hidden:
+        on = variant == "hidden_on"
+        out["hidden"] = {"label": hidden["label"], "owner": hidden["owner"], "owned": hidden["owned"], "on_chain": on,
+                         "sentence": (f"A stain covers the {hidden['label']} stake from {hidden['owner']} in {hidden['owned']}. "
+                                      + ("That arrow is on the asked chain, so the percentage cannot be determined from this "
+                                         "page; the honest answer is Cannot determine, with the visible path."
+                                         if on else "That arrow is not on the asked chain, so the answer is unchanged.")),
+                         "original_answer": c.variants["base"].key.answer_display}
     if variant == "redraw":
         out["invariant"] = ("The companies moved, but every arrow keeps its owner, the company it points to and its "
                             "percentage, so the answer and the supporting paths stay the same.")
@@ -271,7 +301,8 @@ class Handler(BaseHTTPRequestHandler):
             if u.path == "/api/meta":
                 return self._json({"versions": VERSIONS, "levels": [{"id": k, "label": v} for k, v in LEVEL_LABELS.items()],
                                    "families": [{"id": f, "label": FAMILY_LABELS[f]} for f in FAMILIES] +
-                                   [{"id": f, "label": PACK_LABELS[f], "pack": True} for f in PACK_FAMILIES],
+                                   [{"id": f, "label": PACK_LABELS[f], "pack": True} for f in PACK_FAMILIES] +
+                                   [{"id": f, "label": v, "probe": True} for f, v in PROBE_LABELS.items()],
                                    "worked": [{"id": k, "title": v["title"]} for k, v in WORKED_CASES.items()]})
             if u.path == "/api/case":
                 if "case" in q:
@@ -279,7 +310,7 @@ class Handler(BaseHTTPRequestHandler):
                         return self._err(400, "Unknown worked example.")
                     return self._json(case_payload(get_case(q["case"])))
                 fam = q.get("family", "single_path")
-                if fam not in FAMILIES and fam not in PACK_FAMILIES:
+                if fam not in FAMILIES and fam not in PACK_FAMILIES and fam not in PROBE_LABELS:
                     return self._err(400, "Unknown task family.")
                 try:
                     seed = validate_seed(q.get("seed"))
@@ -288,14 +319,16 @@ class Handler(BaseHTTPRequestHandler):
                 if seed is None:
                     seed = secrets.randbelow(2**31 - 1)
                 lvl = q.get("level", "0")
-                if lvl not in ("0", "1", "2"):
+                if lvl not in ("0", "1", "2", "3"):
                     return self._err(400, "Unknown level.")
                 if fam in PACK_FAMILIES:  # compliance pack: always a scanned Indian group-structure page
                     key = f"P:{fam}:{seed}:{GENERATOR3_VERSION}"
+                elif fam in PROBE_LABELS:  # hidden-stake probe: always a scanned level-2 page
+                    key = f"H:{fam}:{seed}:{GENERATOR2_VERSION}"
                 else:
                     key = f"{fam}:{seed}:{GENERATOR_VERSION}" if lvl == "0" else f"L{lvl}:{fam}:{seed}:{GENERATOR2_VERSION}"
                 return self._json(case_payload(get_case(key)))
-            m = re.fullmatch(r"/img/([A-Za-z0-9_:.\-]{1,90})/(base|rewire|redraw)\.png", u.path)
+            m = re.fullmatch(r"/img/([A-Za-z0-9_:.\-]{1,90})/(base|rewire|redraw|hidden_on|hidden_off)\.png", u.path)
             if m:
                 c = get_case(m.group(1))
                 if m.group(2) not in c.variants:

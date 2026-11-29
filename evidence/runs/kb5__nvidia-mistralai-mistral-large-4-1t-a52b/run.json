@@ -1,0 +1,16 @@
+{
+ "model_label": "mistralai/mistral-large-4-1t-a52b",
+ "model_version": "mistralai/mistral-large-4-1t-a52b",
+ "interface": "nvidia-api",
+ "kind": "remote-free",
+ "bundle_id": "kb5",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "operator": "automated (Claude Code session)",
+ "paid": false,
+ "key_variable": "NVIDIA_API_KEY",
+ "pricing_usd_per_token": {},
+ "created_utc": "2026-11-29T09:55:57Z"
+}

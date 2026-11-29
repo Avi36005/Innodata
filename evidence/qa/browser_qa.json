@@ -1,9 +1,9 @@
 {
- "ran_utc": "2026-11-28T19:38:26Z",
+ "ran_utc": "2026-11-29T10:05:58Z",
  "base": "http://127.0.0.1:8765",
  "chrome": "system Chrome via Playwright 1.55 (headless)",
- "passed": 47,
- "total": 47,
+ "passed": 50,
+ "total": 50,
  "results": [
   {
    "check": "contrast: ink on white",
@@ -62,7 +62,7 @@
   {
    "check": "starter 1440x900: chart and Reveal both in view",
    "pass": true,
-   "detail": "chart top 370, reveal bottom 430",
+   "detail": "chart top 451, reveal bottom 511",
    "evidence": "qa_starter_1440x900.png"
   },
   {
@@ -277,6 +277,24 @@
   },
   {
    "check": "offline: Model results loads from local evidence",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "level 3: photo canvas and perspective transform drive the overlay",
+   "pass": true,
+   "detail": "viewBox=0 0 1792 1433",
+   "evidence": ""
+  },
+  {
+   "check": "hidden stake: text list hides the stained stake (no leak)",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "hidden stake: reveal explains Cannot determine",
    "pass": true,
    "detail": "",
    "evidence": ""

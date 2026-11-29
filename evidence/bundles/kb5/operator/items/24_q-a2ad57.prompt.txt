@@ -1,0 +1,12 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Birch Investments SA owns 10% of Cedar Logistics Ltd
+- Birch Investments SA owns 15% of Iris Ventures Inc
+- Birch Investments SA owns 55% of Kelp Energy SE
+- Birch Investments SA owns 20% of Pike Resources Ltd
+- Heron Finance BV owns 13% of Birch Investments SA
+- Orchid Partners LP owns 80% of Birch Investments SA
+- Orchid Partners LP owns 62.5% of Larch Group plc
+- Vale Resources Ltd owns 15% of Cedar Logistics Ltd
+Question: What percentage of Cedar Logistics Ltd does Orchid Partners LP own through the chain shown? Give the supporting path.
+Return one JSON object with two fields. Put the percentage including its % sign or the company name in "answer". Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

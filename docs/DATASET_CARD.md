@@ -15,7 +15,10 @@ not for training models to give legal or financial advice.
 | dev | Worked examples A–C (hand-checked) and 3 dev pairs | `data/dataset` (`partition: dev`) | 7 cases |
 | level 0 frozen | 30 validated base groups (10/family); 6 held-out groups selected by sha256 rule; 24 offline | `data/dataset/manifest.json` | 110 images |
 | levels 1–2 frozen | 6 groups per level and family; 2 held-out each; 1 diagnostic each | `data/dataset-v2/manifest.json` | 108 images |
-| scale (development evidence) | Thousands of pixel-verified cases per level; not used for held-out claims | `data/scale/*` | see `evidence/DATA_QUALITY.md` |
+| compliance pack frozen | threshold screening (10%, Yes/No), largest indirect owner, no-path probe; scanned Indian group-structure pages | `data/dataset-v3/manifest.json` | 54 images |
+| hidden-stake probe frozen | one scanned page in three versions (all readable / a stake on the chain hidden / a stake elsewhere hidden); prompt 2.1, parser 1.3 | `data/dataset-v4/manifest.json` (bundle `kb4`) | 36 images (18 held out) |
+| level 3 frozen (photographed) | the level-2 page photographed on a desk; 2 held-out groups per family + redraw and text controls for every held-out group | `data/dataset-v5/manifest.json` (bundle `kb5`) | 54 images |
+| scale (development evidence) | Thousands of pixel-verified cases per level (L0, L1, L2, L3 photo); not used for held-out claims | `data/scale/*` | see `evidence/DATA_QUALITY.md` |
 
 Families:
 1. Name the unique intermediary (two-edge path).
@@ -47,7 +50,10 @@ Every released image passed the following (see `docs/VISUAL_QA.md`):
 - the pair contract;
 - geometric legibility checks;
 - a pixel readback that reproduces every arrow and label;
-- level 2 only: a second readback of the scanned page.
+- level 2 only: a second readback of the scanned page;
+- level 3 only: a readback of the photographed page after undoing only the known page geometry and light field
+  (blur, noise and JPEG loss are not undone, so the content must survive them);
+- hidden-stake pages: the readback must recover every other arrow exactly AND must fail to read the stained stake.
 
 Rejections are logged with reasons in each manifest and scale summary. Planted faults are caught
 (`tests/`). A blind human readback kit is in `evidence/human_readback/kit/`.

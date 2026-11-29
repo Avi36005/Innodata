@@ -191,7 +191,7 @@ def import_replies(bundle_id: str, slot: str, run_id: str, model_label: str, int
 
 def _keys_and_names(dataset_dir: Path | None = None):
     """Private keys from every frozen dataset (level 0 = data/dataset, levels 1-2 = data/dataset-v2)."""
-    dirs = [dataset_dir] if dataset_dir else [DATA / "dataset", DATA / "dataset-v2", DATA / "dataset-v3", DATA / "dataset-v4"]
+    dirs = [dataset_dir] if dataset_dir else [DATA / "dataset", DATA / "dataset-v2", DATA / "dataset-v3", DATA / "dataset-v4", DATA / "dataset-v5"]
     keys, names = {}, {}
     for d in dirs:
         if not (Path(d) / "manifest.json").exists():

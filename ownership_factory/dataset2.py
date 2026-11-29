@@ -20,7 +20,7 @@ from .paths import DATA, EVIDENCE
 from .schema import FAMILIES, sha256_json
 from .versions import VERSIONS_V2
 
-POOL_SEED_START2 = {1: 5_000_000, 2: 6_000_000}
+POOL_SEED_START2 = {1: 5_000_000, 2: 6_000_000, 3: 8_000_000}  # 3: photographed pages (dataset-v5)
 FAMILY_OFFSET = {"intermediary": 0, "single_path": 100_000, "two_path_total": 200_000}
 POOL_PER_FAMILY2 = 6
 HELDOUT_PER_FAMILY2 = 2
@@ -70,7 +70,11 @@ def build_dataset2(out: Path | None = None, levels=(1, 2)) -> dict:
                         diag.append(c.case_id)
                         rec["diagnostic"] = True
                 records.append(rec)
-    m = {"manifest_version": "1", "versions": VERSIONS_V2, "environment": environment(),
+    versions = dict(VERSIONS_V2)
+    if 3 in levels:
+        from .render2 import PHOTO_VERSION
+        versions["photo"] = PHOTO_VERSION
+    m = {"manifest_version": "1", "versions": versions, "environment": environment(),
          "built_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "build_seconds": round(time.time() - t0, 1),
          "selection_rule": "per level and family: sort validated pool by sha256(group_id); first 2 -> heldout; first "
                            "heldout -> diagnostic (redraw + edge-list text)",

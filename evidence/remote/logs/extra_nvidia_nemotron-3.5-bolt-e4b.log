@@ -1,0 +1,4 @@
+== kb5 Sun Nov 29 09:55:56 UTC 2026
+{'run_id': 'kb5__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'sent': 24, 'scored': 24}
+== kx1 Sun Nov 29 09:57:04 UTC 2026
+{'run_id': 'kx1__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'sent': 48, 'summary': {'run_id': 'kx1__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'model_label': 'nvidia/nemotron-3.5-bolt-e4b', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 0.631, 'micro_recall': 0.661, 'micro_f1': 0.646, 'exact_graphs': 2, 'reversed_arrows': 0, 'wrong_stakes': 1}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 0.232, 'micro_recall': 0.22, 'micro_f1': 0.226, 'exact_graphs': 0, 'reversed_arrows': 17, 'wrong_stakes': 15}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.312, 'micro_recall': 0.272, 'micro_f1': 0.291, 'exact_graphs': 0, 'reversed_arrows': 7, 'wrong_stakes': 35}}}}

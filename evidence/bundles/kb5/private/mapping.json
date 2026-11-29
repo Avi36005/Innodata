@@ -1,0 +1,477 @@
+{
+ "bundle_id": "kb5",
+ "created_utc": "2026-11-29T09:55:33Z",
+ "manifest_hash": "a5729f5c6e7f6df445ccfcc397af1307c32f9c845575fc7c0ac7e692f962dc83",
+ "versions": {
+  "benchmark": "ps2-ownership-2.2",
+  "schema": "1.0",
+  "generator": "2.0",
+  "renderer": "2.2",
+  "prompt": "1.0",
+  "parser": "1.3",
+  "photo": "1.0"
+ },
+ "n_items": 24,
+ "slots": [
+  "MODEL_A",
+  "MODEL_B"
+ ],
+ "items": [
+  {
+   "condition": "edge_list_text",
+   "case_id": "L3:two_path_total:8200004",
+   "variant": "base_text",
+   "item_id": "it-3be2fc9b5b30-text",
+   "family": "two_path_total",
+   "keys": [
+    "it-3be2fc9b5b30"
+   ],
+   "level": 3,
+   "number": 1,
+   "blind_id": "q-9b5be7",
+   "stem": "01_q-9b5be7",
+   "input_type": "text",
+   "image_hash": null,
+   "pixel_hash": null,
+   "expected_image_hash": null,
+   "prompt_hash": "21bc520337d3e6ee41c9c8d010d054a2e63aa6fc6a69c44075ff0bb04d4bab1e"
+  },
+  {
+   "condition": "full_image",
+   "case_id": "L3:two_path_total:8200003",
+   "variant": "rewire",
+   "item_id": "it-b8c687fd8d39",
+   "family": "two_path_total",
+   "keys": [
+    "it-b8c687fd8d39"
+   ],
+   "level": 3,
+   "number": 2,
+   "blind_id": "q-60747c",
+   "stem": "02_q-60747c",
+   "input_type": "image",
+   "image_hash": "253e27f3d68d23fe6f900955c2d6ae2e1155e4f7bc86244b1c4fda83946ff8bd",
+   "pixel_hash": "f6796a9a015075fdd6b729aa3091b8cb4619ebbe130aa8af0c8f5b69d256b1a8",
+   "expected_image_hash": "253e27f3d68d23fe6f900955c2d6ae2e1155e4f7bc86244b1c4fda83946ff8bd",
+   "prompt_hash": "d174189aa549c8c10146c116b796ba33e9ef5fac612adb673f28cf3f793ef0b0"
+  },
+  {
+   "condition": "full_image",
+   "case_id": "L3:intermediary:8000000",
+   "variant": "rewire",
+   "item_id": "it-471df68607eb",
+   "family": "intermediary",
+   "keys": [
+    "it-471df68607eb"
+   ],
+   "level": 3,
+   "number": 3,
+   "blind_id": "q-e82ae1",
+   "stem": "03_q-e82ae1",
+   "input_type": "image",
+   "image_hash": "723ffe31129407b16f3db9dc8cca037a986efddee464209907bec25ff677d037",
+   "pixel_hash": "f29fdd67668a00fcc0275e32bdbd3846dd6fe0aa29aaebb9477ffdd303ea1831",
+   "expected_image_hash": "723ffe31129407b16f3db9dc8cca037a986efddee464209907bec25ff677d037",
+   "prompt_hash": "3e817cbca11f3ef0fbfeeb2c42c3e42c6ba5dbdd92a81371bd60fa268b80d606"
+  },
+  {
+   "condition": "redraw_image",
+   "case_id": "L3:intermediary:8000004",
+   "variant": "redraw",
+   "item_id": "it-fd452628c43b",
+   "family": "intermediary",
+   "keys": [
+    "it-fd452628c43b"
+   ],
+   "level": 3,
+   "number": 4,
+   "blind_id": "q-7d445f",
+   "stem": "04_q-7d445f",
+   "input_type": "image",
+   "image_hash": "7e041c23b696870db3ccb5829c588c6eee5c69902c2d6b62e9790e96c72e14f5",
+   "pixel_hash": "41d3405a3a11dfbd4a8dd0393ddbc8a52cb2d8758ef892cb1e1684f58b9733b8",
+   "expected_image_hash": "7e041c23b696870db3ccb5829c588c6eee5c69902c2d6b62e9790e96c72e14f5",
+   "prompt_hash": "cd1dd7d626b113b5784e5cc600b8b34ed16b7869e2d993d987689c6af0fcf5b8"
+  },
+  {
+   "condition": "full_image",
+   "case_id": "L3:intermediary:8000000",
+   "variant": "base",
+   "item_id": "it-42f6bcadc0ff",
+   "family": "intermediary",
+   "keys": [
+    "it-42f6bcadc0ff"
+   ],
+   "level": 3,
+   "number": 5,
+   "blind_id": "q-922222",
+   "stem": "05_q-922222",
+   "input_type": "image",
+   "image_hash": "18b1c0a677e500c42907f4acb72f8cf4abbf5c2d51846db06f62bbaeb96865f1",
+   "pixel_hash": "b7c9aa4ee3c3352da69fbf94305715cfa7382994bc86dd0f620684b5321dc289",
+   "expected_image_hash": "18b1c0a677e500c42907f4acb72f8cf4abbf5c2d51846db06f62bbaeb96865f1",
+   "prompt_hash": "3e817cbca11f3ef0fbfeeb2c42c3e42c6ba5dbdd92a81371bd60fa268b80d606"
+  },
+  {
+   "condition": "full_image",
+   "case_id": "L3:single_path:8100002",
+   "variant": "base",
+   "item_id": "it-c1a31543371c",
+   "family": "single_path",
+   "keys": [
+    "it-c1a31543371c"
+   ],
+   "level": 3,
+   "number": 6,
+   "blind_id": "q-3c2950",
+   "stem": "06_q-3c2950",
+   "input_type": "image",
+   "image_hash": "a0dde0f0ac768826b78caff7bba5d5fba2cd4202b394d0a74c9e03debcef5c94",
+   "pixel_hash": "81f37290b8feacb68020a32b01949b2ac1458ea3a7865da0b61ded401f3a7af8",
+   "expected_image_hash": "a0dde0f0ac768826b78caff7bba5d5fba2cd4202b394d0a74c9e03debcef5c94",
+   "prompt_hash": "4a48efb6e59f15082785a6d081785232536d373e624f72a98f6d1cbd0ab50032"
+  },
+  {
+   "condition": "full_image",
+   "case_id": "L3:single_path:8100005",
+   "variant": "rewire",
+   "item_id": "it-776b5ef13b0a",
+   "family": "single_path",
+   "keys": [
+    "it-776b5ef13b0a"
+   ],
+   "level": 3,
+   "number": 7,
+   "blind_id": "q-8d60d6",
+   "stem": "07_q-8d60d6",
+   "input_type": "image",
+   "image_hash": "518a54b55e7c379077bc8b860c250f04dba7db4b611e678ce475af83f26ab883",
+   "pixel_hash": "3e0d4aaed94c75174f4146a4d54312d0a19bce2c8b0fa441bae0da9dea6cc6a4",
+   "expected_image_hash": "518a54b55e7c379077bc8b860c250f04dba7db4b611e678ce475af83f26ab883",
+   "prompt_hash": "827b7db34b752b40fd33c77d8a087817bc5b6ac6a478a05929557ab698f9ec7b"
+  },
+  {
+   "condition": "redraw_image",
+   "case_id": "L3:single_path:8100002",
+   "variant": "redraw",
+   "item_id": "it-a9a90492e925",
+   "family": "single_path",
+   "keys": [
+    "it-a9a90492e925"
+   ],
+   "level": 3,
+   "number": 8,
+   "blind_id": "q-8adcac",
+   "stem": "08_q-8adcac",
+   "input_type": "image",
+   "image_hash": "a0495a88708ea66c1caf98558aca4357becdad6db7e1688ea7096d8c67ee5e65",
+   "pixel_hash": "1f5b75899035d9599c8b7aa796495cd703eff4d25f94854aa399b27b3d306793",
+   "expected_image_hash": "a0495a88708ea66c1caf98558aca4357becdad6db7e1688ea7096d8c67ee5e65",
+   "prompt_hash": "4a48efb6e59f15082785a6d081785232536d373e624f72a98f6d1cbd0ab50032"
+  },
+  {
+   "condition": "edge_list_text",
+   "case_id": "L3:single_path:8100005",
+   "variant": "base_text",
+   "item_id": "it-396c64ffb1b3-text",
+   "family": "single_path",
+   "keys": [
+    "it-396c64ffb1b3"
+   ],
+   "level": 3,
+   "number": 9,
+   "blind_id": "q-eac29b",
+   "stem": "09_q-eac29b",
+   "input_type": "text",
+   "image_hash": null,
+   "pixel_hash": null,
+   "expected_image_hash": null,
+   "prompt_hash": "f9c7aa1ff642ed187778c70fede62e7dc04a71f544341a19246c11b14ce060a5"
+  },
+  {
+   "condition": "full_image",
+   "case_id": "L3:single_path:8100002",
+   "variant": "rewire",
+   "item_id": "it-f2be47ce1c07",
+   "family": "single_path",
+   "keys": [
+    "it-f2be47ce1c07"
+   ],
+   "level": 3,
+   "number": 10,
+   "blind_id": "q-681147",
+   "stem": "10_q-681147",
+   "input_type": "image",
+   "image_hash": "8e002146705f7ba2414963ec9f17ffda56d203e0b5a34db9b0c02f7f4194292c",
+   "pixel_hash": "68e228a99de848db8d8ff67ecf07e56f15b849d3a58cba01f477269f6b68e1f4",
+   "expected_image_hash": "8e002146705f7ba2414963ec9f17ffda56d203e0b5a34db9b0c02f7f4194292c",
+   "prompt_hash": "4a48efb6e59f15082785a6d081785232536d373e624f72a98f6d1cbd0ab50032"
+  },
+  {
+   "condition": "redraw_image",
+   "case_id": "L3:intermediary:8000000",
+   "variant": "redraw",
+   "item_id": "it-1f1aec74a10a",
+   "family": "intermediary",
+   "keys": [
+    "it-1f1aec74a10a"
+   ],
+   "level": 3,
+   "number": 11,
+   "blind_id": "q-8e5ac1",
+   "stem": "11_q-8e5ac1",
+   "input_type": "image",
+   "image_hash": "9c7b3b91f02c089c26da24636d542232b5f8d0256b3d6848a94dce9077f272e3",
+   "pixel_hash": "e7c1ba0871f6ac3e484d49b8ff612f9e156486717df209d2031494a362bc3622",
+   "expected_image_hash": "9c7b3b91f02c089c26da24636d542232b5f8d0256b3d6848a94dce9077f272e3",
+   "prompt_hash": "3e817cbca11f3ef0fbfeeb2c42c3e42c6ba5dbdd92a81371bd60fa268b80d606"
+  },
+  {
+   "condition": "full_image",
+   "case_id": "L3:two_path_total:8200004",
+   "variant": "base",
+   "item_id": "it-3be2fc9b5b30",
+   "family": "two_path_total",
+   "keys": [
+    "it-3be2fc9b5b30"
+   ],
+   "level": 3,
+   "number": 12,
+   "blind_id": "q-d50ba7",
+   "stem": "12_q-d50ba7",
+   "input_type": "image",
+   "image_hash": "4c90bb33a0c9aeb481e830fd0fb7babe73b4cd61f7b921ecca1279987a4af44a",
+   "pixel_hash": "26f6dcd0886c45fcd9a4d54a21b4115b38dd88b7c672bc27b6e815595e10bb6a",
+   "expected_image_hash": "4c90bb33a0c9aeb481e830fd0fb7babe73b4cd61f7b921ecca1279987a4af44a",
+   "prompt_hash": "365ec12c419eea78292d1eec4fc2834e8eaedddfdc1ecaebaa2e78b39874c467"
+  },
+  {
+   "condition": "redraw_image",
+   "case_id": "L3:two_path_total:8200003",
+   "variant": "redraw",
+   "item_id": "it-d47fdd988cad",
+   "family": "two_path_total",
+   "keys": [
+    "it-d47fdd988cad"
+   ],
+   "level": 3,
+   "number": 13,
+   "blind_id": "q-869ea2",
+   "stem": "13_q-869ea2",
+   "input_type": "image",
+   "image_hash": "9858939a06f9de00ba2e020ed646e50281bed4e875f4b0048683b8416b933fb2",
+   "pixel_hash": "fd93b9f7eeaa7b8b923fa603cce45fa556eaa46d7dac76b0e61ae45359e8dedd",
+   "expected_image_hash": "9858939a06f9de00ba2e020ed646e50281bed4e875f4b0048683b8416b933fb2",
+   "prompt_hash": "d174189aa549c8c10146c116b796ba33e9ef5fac612adb673f28cf3f793ef0b0"
+  },
+  {
+   "condition": "edge_list_text",
+   "case_id": "L3:intermediary:8000000",
+   "variant": "base_text",
+   "item_id": "it-42f6bcadc0ff-text",
+   "family": "intermediary",
+   "keys": [
+    "it-42f6bcadc0ff"
+   ],
+   "level": 3,
+   "number": 14,
+   "blind_id": "q-4fc092",
+   "stem": "14_q-4fc092",
+   "input_type": "text",
+   "image_hash": null,
+   "pixel_hash": null,
+   "expected_image_hash": null,
+   "prompt_hash": "e24765f09d514e5cb5e6393a72340e4ad48f63b7a9fa832987ed3772fa121254"
+  },
+  {
+   "condition": "full_image",
+   "case_id": "L3:two_path_total:8200003",
+   "variant": "base",
+   "item_id": "it-4487561276fe",
+   "family": "two_path_total",
+   "keys": [
+    "it-4487561276fe"
+   ],
+   "level": 3,
+   "number": 15,
+   "blind_id": "q-97cfb6",
+   "stem": "15_q-97cfb6",
+   "input_type": "image",
+   "image_hash": "d4f02825b9bd5fbd3eb7cca148bec9b2c79820aad1dfb4d4d47f959c52c2a5ed",
+   "pixel_hash": "b3d8c50020a821b819b74bfbd9c8436d62309c13195937dc87f488ddf2b41c4b",
+   "expected_image_hash": "d4f02825b9bd5fbd3eb7cca148bec9b2c79820aad1dfb4d4d47f959c52c2a5ed",
+   "prompt_hash": "d174189aa549c8c10146c116b796ba33e9ef5fac612adb673f28cf3f793ef0b0"
+  },
+  {
+   "condition": "redraw_image",
+   "case_id": "L3:two_path_total:8200004",
+   "variant": "redraw",
+   "item_id": "it-07c07baa5203",
+   "family": "two_path_total",
+   "keys": [
+    "it-07c07baa5203"
+   ],
+   "level": 3,
+   "number": 16,
+   "blind_id": "q-e24c9e",
+   "stem": "16_q-e24c9e",
+   "input_type": "image",
+   "image_hash": "7c4a9011915a3e04909d1fbff0a3ceedb2f6fb8d02777a1594d8dfdc7f03259d",
+   "pixel_hash": "d59fcca43dcf949976f0888404e570fecc2de20c3df09b4792d0e4328545a221",
+   "expected_image_hash": "7c4a9011915a3e04909d1fbff0a3ceedb2f6fb8d02777a1594d8dfdc7f03259d",
+   "prompt_hash": "365ec12c419eea78292d1eec4fc2834e8eaedddfdc1ecaebaa2e78b39874c467"
+  },
+  {
+   "condition": "full_image",
+   "case_id": "L3:intermediary:8000004",
+   "variant": "base",
+   "item_id": "it-c4fb686e1402",
+   "family": "intermediary",
+   "keys": [
+    "it-c4fb686e1402"
+   ],
+   "level": 3,
+   "number": 17,
+   "blind_id": "q-309fcc",
+   "stem": "17_q-309fcc",
+   "input_type": "image",
+   "image_hash": "ae45814ea416402ddb4680bd0eaa9e5071b6644d0902e5d76b097f116b01fc49",
+   "pixel_hash": "ae23cf0c916e30bc0f5e1476205dcaff55dd13073613b43e21ea6600bd97f21e",
+   "expected_image_hash": "ae45814ea416402ddb4680bd0eaa9e5071b6644d0902e5d76b097f116b01fc49",
+   "prompt_hash": "cd1dd7d626b113b5784e5cc600b8b34ed16b7869e2d993d987689c6af0fcf5b8"
+  },
+  {
+   "condition": "full_image",
+   "case_id": "L3:intermediary:8000004",
+   "variant": "rewire",
+   "item_id": "it-34a125d4b50f",
+   "family": "intermediary",
+   "keys": [
+    "it-34a125d4b50f"
+   ],
+   "level": 3,
+   "number": 18,
+   "blind_id": "q-b3c92e",
+   "stem": "18_q-b3c92e",
+   "input_type": "image",
+   "image_hash": "8cd215e5cdb6e34a3075a4af00cd662773fac8169e09153378dcfe95c556d7aa",
+   "pixel_hash": "53aa52f9affcc378136a730b5b978315676931462bd558c1c3a358df7b59f44b",
+   "expected_image_hash": "8cd215e5cdb6e34a3075a4af00cd662773fac8169e09153378dcfe95c556d7aa",
+   "prompt_hash": "cd1dd7d626b113b5784e5cc600b8b34ed16b7869e2d993d987689c6af0fcf5b8"
+  },
+  {
+   "condition": "edge_list_text",
+   "case_id": "L3:intermediary:8000004",
+   "variant": "base_text",
+   "item_id": "it-c4fb686e1402-text",
+   "family": "intermediary",
+   "keys": [
+    "it-c4fb686e1402"
+   ],
+   "level": 3,
+   "number": 19,
+   "blind_id": "q-961d12",
+   "stem": "19_q-961d12",
+   "input_type": "text",
+   "image_hash": null,
+   "pixel_hash": null,
+   "expected_image_hash": null,
+   "prompt_hash": "06b1d27f851fd03c5af3efffbb173f8fb8203842c9d022360a8e661e0b0d824d"
+  },
+  {
+   "condition": "full_image",
+   "case_id": "L3:two_path_total:8200004",
+   "variant": "rewire",
+   "item_id": "it-1281ad92f5a2",
+   "family": "two_path_total",
+   "keys": [
+    "it-1281ad92f5a2"
+   ],
+   "level": 3,
+   "number": 20,
+   "blind_id": "q-08a109",
+   "stem": "20_q-08a109",
+   "input_type": "image",
+   "image_hash": "e39356b8ddd5c0789b1f8d27e9c000cda4ebbe0ab6eee67c2dd5c4684326aa0a",
+   "pixel_hash": "695fc7c30f9c2320af30c169862cabbb403a5adfde9313b7762f4dbffba840c1",
+   "expected_image_hash": "e39356b8ddd5c0789b1f8d27e9c000cda4ebbe0ab6eee67c2dd5c4684326aa0a",
+   "prompt_hash": "365ec12c419eea78292d1eec4fc2834e8eaedddfdc1ecaebaa2e78b39874c467"
+  },
+  {
+   "condition": "edge_list_text",
+   "case_id": "L3:two_path_total:8200003",
+   "variant": "base_text",
+   "item_id": "it-4487561276fe-text",
+   "family": "two_path_total",
+   "keys": [
+    "it-4487561276fe"
+   ],
+   "level": 3,
+   "number": 21,
+   "blind_id": "q-7c4012",
+   "stem": "21_q-7c4012",
+   "input_type": "text",
+   "image_hash": null,
+   "pixel_hash": null,
+   "expected_image_hash": null,
+   "prompt_hash": "1b95422cdefb6b63d1bec625f5942be0e30a735d651b1d780e78c38d50607199"
+  },
+  {
+   "condition": "full_image",
+   "case_id": "L3:single_path:8100005",
+   "variant": "base",
+   "item_id": "it-396c64ffb1b3",
+   "family": "single_path",
+   "keys": [
+    "it-396c64ffb1b3"
+   ],
+   "level": 3,
+   "number": 22,
+   "blind_id": "q-2faae0",
+   "stem": "22_q-2faae0",
+   "input_type": "image",
+   "image_hash": "eb04c43b69a55e1f436c0d1686d7cb8ac9c3040ede53e04b148dd8a0af1759bb",
+   "pixel_hash": "d90a113f37f7bf1a111ff3c343c4f916ad9f67c7452c3176e18e637fe3088525",
+   "expected_image_hash": "eb04c43b69a55e1f436c0d1686d7cb8ac9c3040ede53e04b148dd8a0af1759bb",
+   "prompt_hash": "827b7db34b752b40fd33c77d8a087817bc5b6ac6a478a05929557ab698f9ec7b"
+  },
+  {
+   "condition": "redraw_image",
+   "case_id": "L3:single_path:8100005",
+   "variant": "redraw",
+   "item_id": "it-c3e6c207e2a7",
+   "family": "single_path",
+   "keys": [
+    "it-c3e6c207e2a7"
+   ],
+   "level": 3,
+   "number": 23,
+   "blind_id": "q-f25256",
+   "stem": "23_q-f25256",
+   "input_type": "image",
+   "image_hash": "0c9153aa81d9177a3c1dc8ff6aaf5861395803f7390189fa04c608ff3622ebfd",
+   "pixel_hash": "58e83abd74a25aa6cea911fc1d27d652a0580ebbbca2ec3e4c015a551a1923b6",
+   "expected_image_hash": "0c9153aa81d9177a3c1dc8ff6aaf5861395803f7390189fa04c608ff3622ebfd",
+   "prompt_hash": "827b7db34b752b40fd33c77d8a087817bc5b6ac6a478a05929557ab698f9ec7b"
+  },
+  {
+   "condition": "edge_list_text",
+   "case_id": "L3:single_path:8100002",
+   "variant": "base_text",
+   "item_id": "it-c1a31543371c-text",
+   "family": "single_path",
+   "keys": [
+    "it-c1a31543371c"
+   ],
+   "level": 3,
+   "number": 24,
+   "blind_id": "q-a2ad57",
+   "stem": "24_q-a2ad57",
+   "input_type": "text",
+   "image_hash": null,
+   "pixel_hash": null,
+   "expected_image_hash": null,
+   "prompt_hash": "5bd87d7b6a5b8b6ea7638a6ba8de06a2bce6665323be5b015d9f3bf36f0f6dd9"
+  }
+ ]
+}

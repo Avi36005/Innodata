@@ -1,0 +1,13 @@
+Read the ownership list below. Each line names an owner, the company it owns and that owner's direct percentage in it. Only the relationships listed count. Multiply fractions along a path. If the question asks for a total, add all contributing paths. Round a percentage once, at the end, to two decimal places.
+Ownership list:
+- Haven Partners LP owns 10% of Pebble Partners LP
+- Juno Ventures Inc owns 80% of Sorrel Energy SE
+- Pebble Partners LP owns 40% of Ember Capital LLP
+- Ridge Logistics Ltd owns 87.5% of Haven Partners LP
+- Ridge Logistics Ltd owns 39% of Juno Ventures Inc
+- Ridge Logistics Ltd owns 30% of Quill Investments SA
+- Sorrel Energy SE owns 85% of Cedar Trading Pte Ltd
+- Thorn Resources Ltd owns 7% of Haven Partners LP
+- Thorn Resources Ltd owns 22% of Juno Ventures Inc
+Question: Through which company does Ridge Logistics Ltd own part of Pebble Partners LP? Give the supporting path.
+Return one JSON object with two fields. Put the percentage including its % sign or the company name in "answer". Put the supporting paths in "paths" as a list of lists of company names, ordered from owner to target. Include every contributing path requested. If the list cannot be read, put "unreadable" in "answer" and use an empty list for "paths".

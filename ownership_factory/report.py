@@ -123,7 +123,12 @@ def rescore_all() -> dict:
 MAIN_BUNDLES = ("kb1", "kb2", "kb3")  # the 24 one-arrow pairs: 6 + 12 + 6
 
 
+EXTRA_PAIR_BUNDLES = ("kb5",)  # photographed pages: reported next to the 24, never inside them
+
+
 def _bundle_of(case_id: str) -> str:
+    if case_id.startswith("L3:"):
+        return "kb5"
     return "kb3" if case_id.startswith("P:") else "kb2" if case_id.startswith("L") else "kb1"
 
 
@@ -133,7 +138,7 @@ def combined_pairs(held: dict) -> dict:
     acc = {}
     for r in held.values():
         meta = r["meta"]
-        if meta["bundle_id"] not in MAIN_BUNDLES:
+        if meta["bundle_id"] not in MAIN_BUNDLES + EXTRA_PAIR_BUNDLES:
             continue
         m = acc.setdefault(meta["model_label"], {"bundles_run": set(), "pairs": {}})
         m["bundles_run"].add(meta["bundle_id"])
@@ -143,14 +148,17 @@ def combined_pairs(held: dict) -> dict:
     res = {}
     for model, m in acc.items():
         pairs = m["pairs"]
-        completed = [c for c, v in pairs.items()
-                     if all(v.get(k, {}).get("coverage") == "answered" for k in ("base", "rewire"))]
+        done_all = [c for c, v in pairs.items()
+                    if all(v.get(k, {}).get("coverage") == "answered" for k in ("base", "rewire"))]
+        completed = [c for c in done_all if _bundle_of(c) in MAIN_BUNDLES]
         correct = [c for c in completed if pairs[c]["base"].get("joint_ok") and pairs[c]["rewire"].get("joint_ok")]
         res[model] = {"scheduled_pairs": 24, "bundles_run": sorted(m["bundles_run"]),
                       "pairs_completed": len(completed), "pairs_fully_correct": len(correct),
-                      "by_bundle": {b: {"completed": sum(1 for c in completed if _bundle_of(c) == b),
-                                        "correct": sum(1 for c in correct if _bundle_of(c) == b)}
-                                    for b in MAIN_BUNDLES}}
+                      "by_bundle": {b: {"completed": sum(1 for c in done_all if _bundle_of(c) == b),
+                                        "correct": sum(1 for c in done_all if _bundle_of(c) == b
+                                                       and pairs[c]["base"].get("joint_ok")
+                                                       and pairs[c]["rewire"].get("joint_ok"))}
+                                    for b in MAIN_BUNDLES + EXTRA_PAIR_BUNDLES}}
     return res
 
 
@@ -397,12 +405,14 @@ def findings_md(s: dict) -> str:
               "chain (only right answer: Cannot determine); a stain over a stake OFF the chain (answer unchanged).", ""]
     if s.get("headline_pairs"):
         L += ["## Headline: the 24 one-arrow pairs (answer and path right on BOTH images)", "",
-              "| Model | Pairs completed (both images answered) | Pairs fully correct | kb1 (6) | kb2 (12) | kb3 (6) |",
-              "|---|---|---|---|---|---|"]
+              "| Model | Pairs completed (both images answered) | Pairs fully correct | kb1 (6) | kb2 (12) | kb3 (6) | "
+              "Photo kb5 (6, not in the 24) |",
+              "|---|---|---|---|---|---|---|"]
         for model, h in s["headline_pairs"].items():
             bb = h["by_bundle"]
             L.append(f"| {model} | {h['pairs_completed']}/24 | {h['pairs_fully_correct']}/24 | "
-                     + " | ".join(f"{bb[b]['correct']} of {bb[b]['completed']} completed" for b in MAIN_BUNDLES) + " |")
+                     + " | ".join(f"{bb[b]['correct']} of {bb[b]['completed']} completed"
+                                  for b in MAIN_BUNDLES + EXTRA_PAIR_BUNDLES) + " |")
         L += ["", "Recomputed from the raw reply ledgers by `ofactory report`. A pair counts as completed only when both "
               "images were answered; an unrun pair is never counted as right or wrong.", ""]
     if not s["heldout_runs"]:

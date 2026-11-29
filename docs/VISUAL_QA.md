@@ -73,6 +73,24 @@ swapped labels. Results for all frozen images: `evidence/ocr_gate/*.json`.
 | arrowhead reversed / removed | caught (`reversed_arrow`) | caught |
 | stray extra line | caught (`unexplained_ink`) | caught |
 
+## Level 3 (phone photo) and the hidden-stake probe
+
+- **Photo capture** (`render2.photo_effect`, photo 1.0) is deterministic from the seed: keystone and rotation of the page
+  on a desk, an uneven light field, an optional soft shadow, a colour cast, defocus, sensor noise and JPEG. The check
+  (`render2.unphoto`) undoes only the known geometry, light and colour cast, then runs the full pixel readback with a
+  0.12 label tolerance. On the 600-case level-3 scale build, 4 candidates failed this readback and were rejected.
+- **Hidden stake** (`factory4.py`): an opaque stain (luminance about 0.73, lighter than ink so it can neither create nor
+  break a line) covers one label plate. Each stained page is accepted only if the readback recovers every other
+  edge exactly and reports the stained label as unreadable. In the web app the text alternative also says
+  "a hidden percentage", so the stake cannot leak through accessibility text (browser QA check).
+
+## Grader stress test (`python -m ownership_factory.grader_sweep`)
+
+449,602 generated replies over 21,419 task keys: 351,909 faults (wrong company, value off by 0.01, fraction without
+%, early rounding, reversed / dropped / substituted / invented / duplicated / missing paths, contract violations) and
+97,693 harmless rewrites (fenced JSON, key order, case, trailing zero, path order). Surprises: 0. Five deliberately
+broken graders were planted and each was flagged. Results: `evidence/grader_sweep/`.
+
 ## What these checks cannot catch
 
 - A human misreading a glyph that is technically legible, or following a crossing the wrong way.
