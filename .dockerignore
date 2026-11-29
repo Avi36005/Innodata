@@ -1,0 +1,12 @@
+.venv
+**/__pycache__
+.pytest_cache
+data/scale
+data/*.log
+evidence/scale_runs
+evidence/qa
+evidence/human_readback
+research
+out
+.env
+*.log

@@ -1,0 +1,22 @@
+[project]
+name = "ownership-factory"
+version = "1.0.0"
+description = "Can AI Follow the Ownership Chain? A visual task factory for ownership diagrams (Innodata PS2, Team Kryptonite)"
+requires-python = ">=3.11"
+dependencies = ["pillow==11.3.0", "numpy==2.2.6"]
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.2", "playwright==1.55.0"]
+
+[project.scripts]
+ofactory = "ownership_factory.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["ownership_factory", "web"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

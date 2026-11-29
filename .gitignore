@@ -1,0 +1,30 @@
+# environments and caches
+.venv/
+.venv-ocr/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.DS_Store
+out/
+
+# secrets: never commit
+.env
+.env.*
+!.env.example
+
+# large regenerable data (rebuild from seeds: python -m ownership_factory.scale)
+data/scale/
+data/*.log
+
+# logs: only evidence logs are kept
+*.log
+!evidence/**/*.log
+
+# internal working notes (not part of the repository)
+research/
+STATUS.md
+
+# left for teammates (their own commits): submission package, blind human readback results
+submission/
+evidence/human_readback/
