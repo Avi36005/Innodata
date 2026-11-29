@@ -1,0 +1,10 @@
+{
+ "source": "scale-v2-L1",
+ "counts": {
+  "sft": 180,
+  "dpo": 441,
+  "rlvr": 180
+ },
+ "heldout_excluded": true,
+ "note": "Every image passed the pixel readback; references come from the two-solver proof. DPO negatives are deterministic predicted mistakes (named), not model outputs."
+}

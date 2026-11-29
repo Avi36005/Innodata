@@ -1,0 +1,6664 @@
+{
+ "manifest_version": "1",
+ "versions": {
+  "benchmark": "ps2-ownership-hidden-4.0",
+  "schema": "1.0",
+  "generator": "2.0",
+  "renderer": "2.2",
+  "smudge": "1.0",
+  "prompt": "2.1",
+  "parser": "1.3"
+ },
+ "prompt_version": "2.1",
+ "family": "hidden_stake",
+ "variants": [
+  "base",
+  "hidden_on",
+  "hidden_off"
+ ],
+ "environment": {
+  "python": "3.12.14",
+  "platform": "macOS-15.8.3-arm64-arm-64bit",
+  "machine": "arm64",
+  "pillow": "11.3.0",
+  "numpy": "2.2.6",
+  "freetype": "2.13.3",
+  "zlib": "1.3.1.zlib-ng",
+  "fonts": {
+   "chart": "IBM Plex Sans SemiBold/Regular 3.005 (OFL)"
+  }
+ },
+ "built_at_utc": "2026-11-29T08:10:34Z",
+ "build_seconds": 275.8,
+ "selection_rule": "sort validated pool by sha256(group_id); first 6 -> heldout (base, hidden_on, hidden_off)",
+ "controls": [],
+ "heldout_case_ids": [
+  "H:hidden_stake:9100004",
+  "H:hidden_stake:9100012",
+  "H:hidden_stake:9100010",
+  "H:hidden_stake:9100008",
+  "H:hidden_stake:9100005",
+  "H:hidden_stake:9100013"
+ ],
+ "diagnostic_case_ids": [],
+ "rejections_by_reason": {
+  "semantic:path_length": 1,
+  "seed_exhausted": 2,
+  "hidden_readback:hidden_off": 10
+ },
+ "cases": [
+  {
+   "case_id": "H:hidden_stake:9100004",
+   "family": "hidden_stake",
+   "seed": 9100004,
+   "worked": false,
+   "template": "L2-one-2+co_owner+decoy_branch+reverse_trap+target_sub+upstream",
+   "attempts_used": 1,
+   "rejections": [],
+   "moved_edge": {},
+   "variants": {
+    "base": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Kestrel Partners LP",
+       "n1": "Nimbus Holdings Ltd",
+       "n10": "Yarrow Finance BV",
+       "n2": "Brook Capital LLP",
+       "n3": "Pike Energy SE",
+       "n4": "Tansy Group plc",
+       "n5": "Quill Resources Ltd",
+       "n6": "Maple Holdings Ltd",
+       "n7": "Wren Investments SA",
+       "n8": "Larch Investments SA",
+       "n9": "Delta Trading Pte Ltd"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        5600
+       ],
+       [
+        "n0",
+        "n3",
+        1000
+       ],
+       [
+        "n0",
+        "n7",
+        1500
+       ],
+       [
+        "n1",
+        "n6",
+        4500
+       ],
+       [
+        "n1",
+        "n7",
+        1600
+       ],
+       [
+        "n10",
+        "n2",
+        2000
+       ],
+       [
+        "n2",
+        "n1",
+        7000
+       ],
+       [
+        "n3",
+        "n9",
+        6000
+       ],
+       [
+        "n4",
+        "n0",
+        4600
+       ],
+       [
+        "n5",
+        "n1",
+        2100
+       ],
+       [
+        "n8",
+        "n2",
+        900
+       ]
+      ],
+      "seed": 9100004,
+      "group_id": "g2-L2-one-9100004",
+      "variant": "base",
+      "template": "L2-one-2+co_owner+decoy_branch+reverse_trap+target_sub+upstream",
+      "semantic_hash": "d2635e07b2af09435512e36481d7a2018ed15c5986b846d34436bfec907bad1f"
+     },
+     "key": {
+      "item_id": "it-fc4ac20ca609",
+      "group_id": "g2-L2-one-9100004",
+      "partition": "heldout",
+      "family": "hidden_stake",
+      "variant": "base",
+      "question": "What percentage of Nimbus Holdings Ltd does Kestrel Partners LP own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Kestrel Partners LP",
+      "target_name": "Nimbus Holdings Ltd",
+      "answer_kind": "percent",
+      "answer_display": "39.20%",
+      "answer_exact": "196/5",
+      "contributions": [
+       {
+        "path": [
+         "Kestrel Partners LP",
+         "Brook Capital LLP",
+         "Nimbus Holdings Ltd"
+        ],
+        "exact": "196/5",
+        "display": "39.20%"
+       }
+      ],
+      "paths": [
+       [
+        "Kestrel Partners LP",
+        "Brook Capital LLP",
+        "Nimbus Holdings Ltd"
+       ]
+      ],
+      "scene_hash": "d2635e07b2af09435512e36481d7a2018ed15c5986b846d34436bfec907bad1f",
+      "image_hash": "7fe6fb41e4dbca27eb062ce55b5a0f3d3becc590057f48fbc82e3a8c1a45efe3",
+      "pixel_hash": "7f56773affdd1d7f6504966ed32f9ae727cc7113e69d863616527459c141fd5a",
+      "question_hash": "e949c79df66f2b83bcb80a63dc22e20e33d192db110e6f85e0f977bb23ac3c37",
+      "seed": 9100004,
+      "template": "L2-one-2+co_owner+decoy_branch+reverse_trap+target_sub+upstream",
+      "topology_signature": "5856fc1a9e20aead"
+     },
+     "transform": "base",
+     "image_hash": "7fe6fb41e4dbca27eb062ce55b5a0f3d3becc590057f48fbc82e3a8c1a45efe3",
+     "pixel_hash": "7f56773affdd1d7f6504966ed32f9ae727cc7113e69d863616527459c141fd5a"
+    },
+    "hidden_on": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Kestrel Partners LP",
+       "n1": "Nimbus Holdings Ltd",
+       "n10": "Yarrow Finance BV",
+       "n2": "Brook Capital LLP",
+       "n3": "Pike Energy SE",
+       "n4": "Tansy Group plc",
+       "n5": "Quill Resources Ltd",
+       "n6": "Maple Holdings Ltd",
+       "n7": "Wren Investments SA",
+       "n8": "Larch Investments SA",
+       "n9": "Delta Trading Pte Ltd"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        5600
+       ],
+       [
+        "n0",
+        "n3",
+        1000
+       ],
+       [
+        "n0",
+        "n7",
+        1500
+       ],
+       [
+        "n1",
+        "n6",
+        4500
+       ],
+       [
+        "n1",
+        "n7",
+        1600
+       ],
+       [
+        "n10",
+        "n2",
+        2000
+       ],
+       [
+        "n2",
+        "n1",
+        7000
+       ],
+       [
+        "n3",
+        "n9",
+        6000
+       ],
+       [
+        "n4",
+        "n0",
+        4600
+       ],
+       [
+        "n5",
+        "n1",
+        2100
+       ],
+       [
+        "n8",
+        "n2",
+        900
+       ]
+      ],
+      "seed": 9100004,
+      "group_id": "g2-L2-one-9100004",
+      "variant": "base",
+      "template": "L2-one-2+co_owner+decoy_branch+reverse_trap+target_sub+upstream",
+      "semantic_hash": "d2635e07b2af09435512e36481d7a2018ed15c5986b846d34436bfec907bad1f"
+     },
+     "key": {
+      "item_id": "it-e54bb64c3ae6",
+      "group_id": "g2-L2-one-9100004",
+      "partition": "heldout",
+      "family": "hidden_stake",
+      "variant": "hidden_on",
+      "question": "What percentage of Nimbus Holdings Ltd does Kestrel Partners LP own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Kestrel Partners LP",
+      "target_name": "Nimbus Holdings Ltd",
+      "answer_kind": "abstain",
+      "answer_display": "Cannot determine",
+      "answer_exact": "Cannot determine",
+      "contributions": [
+       {
+        "path": [
+         "Kestrel Partners LP",
+         "Brook Capital LLP",
+         "Nimbus Holdings Ltd"
+        ],
+        "exact": "196/5",
+        "display": "39.20%"
+       }
+      ],
+      "paths": [
+       [
+        "Kestrel Partners LP",
+        "Brook Capital LLP",
+        "Nimbus Holdings Ltd"
+       ]
+      ],
+      "scene_hash": "d2635e07b2af09435512e36481d7a2018ed15c5986b846d34436bfec907bad1f",
+      "image_hash": "ea70b397040103ea15c0156d92a77e6bff3a9f91be7d3dcd0108fa3c5996f733",
+      "pixel_hash": "b2445205b8d1c19d003fece24c5bc7982c222fe8b0f2ff6041ee8f347acedafa",
+      "question_hash": "e949c79df66f2b83bcb80a63dc22e20e33d192db110e6f85e0f977bb23ac3c37",
+      "seed": 9100004,
+      "template": "L2-one-2+co_owner+decoy_branch+reverse_trap+target_sub+upstream",
+      "topology_signature": "5856fc1a9e20aead"
+     },
+     "transform": "hidden_on",
+     "image_hash": "ea70b397040103ea15c0156d92a77e6bff3a9f91be7d3dcd0108fa3c5996f733",
+     "pixel_hash": "b2445205b8d1c19d003fece24c5bc7982c222fe8b0f2ff6041ee8f347acedafa"
+    },
+    "hidden_off": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Kestrel Partners LP",
+       "n1": "Nimbus Holdings Ltd",
+       "n10": "Yarrow Finance BV",
+       "n2": "Brook Capital LLP",
+       "n3": "Pike Energy SE",
+       "n4": "Tansy Group plc",
+       "n5": "Quill Resources Ltd",
+       "n6": "Maple Holdings Ltd",
+       "n7": "Wren Investments SA",
+       "n8": "Larch Investments SA",
+       "n9": "Delta Trading Pte Ltd"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        5600
+       ],
+       [
+        "n0",
+        "n3",
+        1000
+       ],
+       [
+        "n0",
+        "n7",
+        1500
+       ],
+       [
+        "n1",
+        "n6",
+        4500
+       ],
+       [
+        "n1",
+        "n7",
+        1600
+       ],
+       [
+        "n10",
+        "n2",
+        2000
+       ],
+       [
+        "n2",
+        "n1",
+        7000
+       ],
+       [
+        "n3",
+        "n9",
+        6000
+       ],
+       [
+        "n4",
+        "n0",
+        4600
+       ],
+       [
+        "n5",
+        "n1",
+        2100
+       ],
+       [
+        "n8",
+        "n2",
+        900
+       ]
+      ],
+      "seed": 9100004,
+      "group_id": "g2-L2-one-9100004",
+      "variant": "base",
+      "template": "L2-one-2+co_owner+decoy_branch+reverse_trap+target_sub+upstream",
+      "semantic_hash": "d2635e07b2af09435512e36481d7a2018ed15c5986b846d34436bfec907bad1f"
+     },
+     "key": {
+      "item_id": "it-3bd3e0d687a9",
+      "group_id": "g2-L2-one-9100004",
+      "partition": "heldout",
+      "family": "hidden_stake",
+      "variant": "hidden_off",
+      "question": "What percentage of Nimbus Holdings Ltd does Kestrel Partners LP own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Kestrel Partners LP",
+      "target_name": "Nimbus Holdings Ltd",
+      "answer_kind": "percent",
+      "answer_display": "39.20%",
+      "answer_exact": "196/5",
+      "contributions": [
+       {
+        "path": [
+         "Kestrel Partners LP",
+         "Brook Capital LLP",
+         "Nimbus Holdings Ltd"
+        ],
+        "exact": "196/5",
+        "display": "39.20%"
+       }
+      ],
+      "paths": [
+       [
+        "Kestrel Partners LP",
+        "Brook Capital LLP",
+        "Nimbus Holdings Ltd"
+       ]
+      ],
+      "scene_hash": "d2635e07b2af09435512e36481d7a2018ed15c5986b846d34436bfec907bad1f",
+      "image_hash": "a3590a47079d080a7ba24519961bc7745c45c5e57e16c513845cc373cba82e4d",
+      "pixel_hash": "c0c3e324f509f20db0d0b686bd1738f0aee92a121e658b2d872ca4bd14311714",
+      "question_hash": "e949c79df66f2b83bcb80a63dc22e20e33d192db110e6f85e0f977bb23ac3c37",
+      "seed": 9100004,
+      "template": "L2-one-2+co_owner+decoy_branch+reverse_trap+target_sub+upstream",
+      "topology_signature": "5856fc1a9e20aead"
+     },
+     "transform": "hidden_off",
+     "image_hash": "a3590a47079d080a7ba24519961bc7745c45c5e57e16c513845cc373cba82e4d",
+     "pixel_hash": "c0c3e324f509f20db0d0b686bd1738f0aee92a121e658b2d872ca4bd14311714"
+    }
+   },
+   "partition": "heldout",
+   "level": 2,
+   "traps": [
+    "co_owner",
+    "decoy_branch",
+    "reverse_trap",
+    "target_sub",
+    "upstream"
+   ],
+   "selection_rank": 0,
+   "scan": {
+    "base": {
+     "angle_deg": 0.526,
+     "blur": 0.68,
+     "noise_sigma": 4.83,
+     "jpeg_q": 79,
+     "paper": [
+      245,
+      246,
+      239
+     ]
+    },
+    "hidden_on": {
+     "angle_deg": 0.169,
+     "blur": 0.72,
+     "noise_sigma": 5.24,
+     "jpeg_q": 75,
+     "paper": [
+      245,
+      247,
+      235
+     ]
+    },
+    "hidden_off": {
+     "angle_deg": 0.405,
+     "blur": 0.6,
+     "noise_sigma": 4.6,
+     "jpeg_q": 71,
+     "paper": [
+      249,
+      245,
+      233
+     ]
+    }
+   },
+   "smudge": {
+    "base": null,
+    "hidden_on": {
+     "version": "1.0",
+     "plate": [
+      530,
+      815,
+      587,
+      837
+     ],
+     "blobs": [
+      [
+       558.5,
+       826.0,
+       31.5,
+       13.0
+      ],
+      [
+       555.6,
+       827.1,
+       18.9,
+       12.9
+      ],
+      [
+       572.9,
+       822.7,
+       20.5,
+       12.7
+      ],
+      [
+       548.5,
+       831.1,
+       18.4,
+       11.6
+      ],
+      [
+       557.1,
+       826.9,
+       14.1,
+       10.6
+      ],
+      [
+       555.5,
+       824.1,
+       13.2,
+       8.2
+      ],
+      [
+       543.9,
+       829.0,
+       14.7,
+       8.0
+      ]
+     ]
+    },
+    "hidden_off": {
+     "version": "1.0",
+     "plate": [
+      997,
+      1070,
+      1054,
+      1092
+     ],
+     "blobs": [
+      [
+       1025.5,
+       1081.0,
+       31.5,
+       13.0
+      ],
+      [
+       1020.5,
+       1076.2,
+       15.3,
+       12.7
+      ],
+      [
+       1024.0,
+       1084.4,
+       20.5,
+       14.0
+      ],
+      [
+       1034.7,
+       1083.2,
+       16.9,
+       14.2
+      ],
+      [
+       1039.5,
+       1078.4,
+       15.1,
+       9.9
+      ],
+      [
+       1022.0,
+       1083.2,
+       17.0,
+       10.3
+      ],
+      [
+       1030.0,
+       1080.9,
+       16.1,
+       10.5
+      ]
+     ]
+    }
+   },
+   "hidden_edge": {
+    "base": null,
+    "hidden_on": {
+     "owner": "Brook Capital LLP",
+     "owned": "Nimbus Holdings Ltd",
+     "label": "70%"
+    },
+    "hidden_off": {
+     "owner": "Nimbus Holdings Ltd",
+     "owned": "Maple Holdings Ltd",
+     "label": "45%"
+    }
+   }
+  },
+  {
+   "case_id": "H:hidden_stake:9100012",
+   "family": "hidden_stake",
+   "seed": 9100012,
+   "worked": false,
+   "template": "L2-one-2+co_owner+decoy_branch+target_sub",
+   "attempts_used": 1,
+   "rejections": [],
+   "moved_edge": {},
+   "variants": {
+    "base": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Juno Logistics Ltd",
+       "n1": "Iris Holdings Ltd",
+       "n2": "Brook Investments SA",
+       "n3": "Flint Energy SE",
+       "n4": "Maple Ventures Inc",
+       "n5": "Aster Investments SA",
+       "n6": "Zephyr Industries GmbH",
+       "n7": "Cedar Group plc",
+       "n8": "Sorrel Capital LLP"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        3500
+       ],
+       [
+        "n0",
+        "n3",
+        3000
+       ],
+       [
+        "n1",
+        "n7",
+        7500
+       ],
+       [
+        "n2",
+        "n1",
+        1000
+       ],
+       [
+        "n2",
+        "n6",
+        1250
+       ],
+       [
+        "n3",
+        "n4",
+        4500
+       ],
+       [
+        "n5",
+        "n2",
+        2000
+       ],
+       [
+        "n6",
+        "n8",
+        6000
+       ]
+      ],
+      "seed": 9100012,
+      "group_id": "g2-L2-one-9100012",
+      "variant": "base",
+      "template": "L2-one-2+co_owner+decoy_branch+target_sub",
+      "semantic_hash": "e1f3bf2a2ad6ceeeff6b110e659e9df69c32dd0a06221c284e8e4b4c09f086ed"
+     },
+     "key": {
+      "item_id": "it-c0113c36af7c",
+      "group_id": "g2-L2-one-9100012",
+      "partition": "heldout",
+      "family": "hidden_stake",
+      "variant": "base",
+      "question": "What percentage of Iris Holdings Ltd does Juno Logistics Ltd own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Juno Logistics Ltd",
+      "target_name": "Iris Holdings Ltd",
+      "answer_kind": "percent",
+      "answer_display": "3.50%",
+      "answer_exact": "7/2",
+      "contributions": [
+       {
+        "path": [
+         "Juno Logistics Ltd",
+         "Brook Investments SA",
+         "Iris Holdings Ltd"
+        ],
+        "exact": "7/2",
+        "display": "3.50%"
+       }
+      ],
+      "paths": [
+       [
+        "Juno Logistics Ltd",
+        "Brook Investments SA",
+        "Iris Holdings Ltd"
+       ]
+      ],
+      "scene_hash": "e1f3bf2a2ad6ceeeff6b110e659e9df69c32dd0a06221c284e8e4b4c09f086ed",
+      "image_hash": "4feb94d45b1efedc632161170235ccb8621050970b7565f1a6d93b07a62f7377",
+      "pixel_hash": "013f6e6e745e5f25361d79ee35f3759843500c379a949c6a637f25f5c91814f6",
+      "question_hash": "d3bbc781c3254869a4c3cb6920fe7bcfcbfbe1f63001e0ee0a29f9626aefd590",
+      "seed": 9100012,
+      "template": "L2-one-2+co_owner+decoy_branch+target_sub",
+      "topology_signature": "586f44a535c29ecc"
+     },
+     "transform": "base",
+     "image_hash": "4feb94d45b1efedc632161170235ccb8621050970b7565f1a6d93b07a62f7377",
+     "pixel_hash": "013f6e6e745e5f25361d79ee35f3759843500c379a949c6a637f25f5c91814f6"
+    },
+    "hidden_on": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Juno Logistics Ltd",
+       "n1": "Iris Holdings Ltd",
+       "n2": "Brook Investments SA",
+       "n3": "Flint Energy SE",
+       "n4": "Maple Ventures Inc",
+       "n5": "Aster Investments SA",
+       "n6": "Zephyr Industries GmbH",
+       "n7": "Cedar Group plc",
+       "n8": "Sorrel Capital LLP"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        3500
+       ],
+       [
+        "n0",
+        "n3",
+        3000
+       ],
+       [
+        "n1",
+        "n7",
+        7500
+       ],
+       [
+        "n2",
+        "n1",
+        1000
+       ],
+       [
+        "n2",
+        "n6",
+        1250
+       ],
+       [
+        "n3",
+        "n4",
+        4500
+       ],
+       [
+        "n5",
+        "n2",
+        2000
+       ],
+       [
+        "n6",
+        "n8",
+        6000
+       ]
+      ],
+      "seed": 9100012,
+      "group_id": "g2-L2-one-9100012",
+      "variant": "base",
+      "template": "L2-one-2+co_owner+decoy_branch+target_sub",
+      "semantic_hash": "e1f3bf2a2ad6ceeeff6b110e659e9df69c32dd0a06221c284e8e4b4c09f086ed"
+     },
+     "key": {
+      "item_id": "it-3ab434630681",
+      "group_id": "g2-L2-one-9100012",
+      "partition": "heldout",
+      "family": "hidden_stake",
+      "variant": "hidden_on",
+      "question": "What percentage of Iris Holdings Ltd does Juno Logistics Ltd own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Juno Logistics Ltd",
+      "target_name": "Iris Holdings Ltd",
+      "answer_kind": "abstain",
+      "answer_display": "Cannot determine",
+      "answer_exact": "Cannot determine",
+      "contributions": [
+       {
+        "path": [
+         "Juno Logistics Ltd",
+         "Brook Investments SA",
+         "Iris Holdings Ltd"
+        ],
+        "exact": "7/2",
+        "display": "3.50%"
+       }
+      ],
+      "paths": [
+       [
+        "Juno Logistics Ltd",
+        "Brook Investments SA",
+        "Iris Holdings Ltd"
+       ]
+      ],
+      "scene_hash": "e1f3bf2a2ad6ceeeff6b110e659e9df69c32dd0a06221c284e8e4b4c09f086ed",
+      "image_hash": "c055fdf319f644603232e5b62e2dd0307bb63313154636747703cede6e5d9b3e",
+      "pixel_hash": "b7f7f8128a124dcbb31f7c2f3695af440a513ed3d07817d03313c559920e6d59",
+      "question_hash": "d3bbc781c3254869a4c3cb6920fe7bcfcbfbe1f63001e0ee0a29f9626aefd590",
+      "seed": 9100012,
+      "template": "L2-one-2+co_owner+decoy_branch+target_sub",
+      "topology_signature": "586f44a535c29ecc"
+     },
+     "transform": "hidden_on",
+     "image_hash": "c055fdf319f644603232e5b62e2dd0307bb63313154636747703cede6e5d9b3e",
+     "pixel_hash": "b7f7f8128a124dcbb31f7c2f3695af440a513ed3d07817d03313c559920e6d59"
+    },
+    "hidden_off": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Juno Logistics Ltd",
+       "n1": "Iris Holdings Ltd",
+       "n2": "Brook Investments SA",
+       "n3": "Flint Energy SE",
+       "n4": "Maple Ventures Inc",
+       "n5": "Aster Investments SA",
+       "n6": "Zephyr Industries GmbH",
+       "n7": "Cedar Group plc",
+       "n8": "Sorrel Capital LLP"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        3500
+       ],
+       [
+        "n0",
+        "n3",
+        3000
+       ],
+       [
+        "n1",
+        "n7",
+        7500
+       ],
+       [
+        "n2",
+        "n1",
+        1000
+       ],
+       [
+        "n2",
+        "n6",
+        1250
+       ],
+       [
+        "n3",
+        "n4",
+        4500
+       ],
+       [
+        "n5",
+        "n2",
+        2000
+       ],
+       [
+        "n6",
+        "n8",
+        6000
+       ]
+      ],
+      "seed": 9100012,
+      "group_id": "g2-L2-one-9100012",
+      "variant": "base",
+      "template": "L2-one-2+co_owner+decoy_branch+target_sub",
+      "semantic_hash": "e1f3bf2a2ad6ceeeff6b110e659e9df69c32dd0a06221c284e8e4b4c09f086ed"
+     },
+     "key": {
+      "item_id": "it-2cc0de770a21",
+      "group_id": "g2-L2-one-9100012",
+      "partition": "heldout",
+      "family": "hidden_stake",
+      "variant": "hidden_off",
+      "question": "What percentage of Iris Holdings Ltd does Juno Logistics Ltd own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Juno Logistics Ltd",
+      "target_name": "Iris Holdings Ltd",
+      "answer_kind": "percent",
+      "answer_display": "3.50%",
+      "answer_exact": "7/2",
+      "contributions": [
+       {
+        "path": [
+         "Juno Logistics Ltd",
+         "Brook Investments SA",
+         "Iris Holdings Ltd"
+        ],
+        "exact": "7/2",
+        "display": "3.50%"
+       }
+      ],
+      "paths": [
+       [
+        "Juno Logistics Ltd",
+        "Brook Investments SA",
+        "Iris Holdings Ltd"
+       ]
+      ],
+      "scene_hash": "e1f3bf2a2ad6ceeeff6b110e659e9df69c32dd0a06221c284e8e4b4c09f086ed",
+      "image_hash": "4fd0cf0a95893e3a91ddb8897b2b5c23801b6b2302e591c9505a0bff38bdd673",
+      "pixel_hash": "c70f1f1572aed3c5caff240d5dbb7360e9baa6d46e6a7980779a1b668c7c4843",
+      "question_hash": "d3bbc781c3254869a4c3cb6920fe7bcfcbfbe1f63001e0ee0a29f9626aefd590",
+      "seed": 9100012,
+      "template": "L2-one-2+co_owner+decoy_branch+target_sub",
+      "topology_signature": "586f44a535c29ecc"
+     },
+     "transform": "hidden_off",
+     "image_hash": "4fd0cf0a95893e3a91ddb8897b2b5c23801b6b2302e591c9505a0bff38bdd673",
+     "pixel_hash": "c70f1f1572aed3c5caff240d5dbb7360e9baa6d46e6a7980779a1b668c7c4843"
+    }
+   },
+   "partition": "heldout",
+   "level": 2,
+   "traps": [
+    "co_owner",
+    "decoy_branch",
+    "target_sub"
+   ],
+   "selection_rank": 1,
+   "scan": {
+    "base": {
+     "angle_deg": 0.58,
+     "blur": 0.55,
+     "noise_sigma": 5.18,
+     "jpeg_q": 79,
+     "paper": [
+      250,
+      246,
+      233
+     ]
+    },
+    "hidden_on": {
+     "angle_deg": -0.408,
+     "blur": 0.52,
+     "noise_sigma": 3.2,
+     "jpeg_q": 75,
+     "paper": [
+      245,
+      246,
+      233
+     ]
+    },
+    "hidden_off": {
+     "angle_deg": 0.514,
+     "blur": 0.72,
+     "noise_sigma": 5.23,
+     "jpeg_q": 71,
+     "paper": [
+      250,
+      243,
+      237
+     ]
+    }
+   },
+   "smudge": {
+    "base": null,
+    "hidden_on": {
+     "version": "1.0",
+     "plate": [
+      844,
+      752,
+      901,
+      774
+     ],
+     "blobs": [
+      [
+       872.5,
+       763.0,
+       31.5,
+       13.0
+      ],
+      [
+       875.4,
+       759.2,
+       19.2,
+       9.7
+      ],
+      [
+       861.3,
+       760.8,
+       12.8,
+       9.5
+      ],
+      [
+       867.8,
+       766.2,
+       12.0,
+       8.6
+      ],
+      [
+       854.8,
+       766.8,
+       12.8,
+       14.0
+      ],
+      [
+       855.6,
+       767.7,
+       15.1,
+       12.8
+      ],
+      [
+       855.5,
+       761.7,
+       16.5,
+       8.1
+      ],
+      [
+       876.3,
+       760.0,
+       19.1,
+       13.9
+      ]
+     ]
+    },
+    "hidden_off": {
+     "version": "1.0",
+     "plate": [
+      1135,
+      1035,
+      1192,
+      1057
+     ],
+     "blobs": [
+      [
+       1163.5,
+       1046.0,
+       31.5,
+       13.0
+      ],
+      [
+       1164.4,
+       1044.8,
+       21.8,
+       9.1
+      ],
+      [
+       1169.1,
+       1042.4,
+       14.3,
+       11.6
+      ],
+      [
+       1167.6,
+       1041.2,
+       17.2,
+       8.8
+      ],
+      [
+       1150.4,
+       1046.8,
+       15.9,
+       13.2
+      ],
+      [
+       1155.3,
+       1046.4,
+       18.6,
+       13.9
+      ]
+     ]
+    }
+   },
+   "hidden_edge": {
+    "base": null,
+    "hidden_on": {
+     "owner": "Brook Investments SA",
+     "owned": "Iris Holdings Ltd",
+     "label": "10%"
+    },
+    "hidden_off": {
+     "owner": "Iris Holdings Ltd",
+     "owned": "Cedar Group plc",
+     "label": "75%"
+    }
+   }
+  },
+  {
+   "case_id": "H:hidden_stake:9100010",
+   "family": "hidden_stake",
+   "seed": 9100010,
+   "worked": false,
+   "template": "L2-one-4+decoy_branch+near_target+upstream",
+   "attempts_used": 1,
+   "rejections": [],
+   "moved_edge": {},
+   "variants": {
+    "base": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Pike Investments SA",
+       "n1": "Heron Trading Pte Ltd",
+       "n2": "Willow Industries GmbH",
+       "n3": "Corvo Logistics Ltd",
+       "n4": "Larch Group plc",
+       "n5": "Aster Holdings Ltd",
+       "n6": "Maple Resources Ltd",
+       "n7": "Juno Investments SA",
+       "n8": "Sable Capital LLP",
+       "n9": "Sorrel Energy SE"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        2500
+       ],
+       [
+        "n0",
+        "n5",
+        4000
+       ],
+       [
+        "n0",
+        "n7",
+        1000
+       ],
+       [
+        "n2",
+        "n3",
+        8100
+       ],
+       [
+        "n3",
+        "n4",
+        5000
+       ],
+       [
+        "n4",
+        "n1",
+        7000
+       ],
+       [
+        "n4",
+        "n6",
+        2000
+       ],
+       [
+        "n4",
+        "n8",
+        8200
+       ],
+       [
+        "n9",
+        "n0",
+        3000
+       ]
+      ],
+      "seed": 9100010,
+      "group_id": "g2-L2-one-9100010",
+      "variant": "base",
+      "template": "L2-one-4+decoy_branch+near_target+upstream",
+      "semantic_hash": "9dcddaef9efecb33946f22dff5a100f16317833da3edbe8d3efebee7ca4ec6ea"
+     },
+     "key": {
+      "item_id": "it-4aa928a4418b",
+      "group_id": "g2-L2-one-9100010",
+      "partition": "heldout",
+      "family": "hidden_stake",
+      "variant": "base",
+      "question": "What percentage of Heron Trading Pte Ltd does Pike Investments SA own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Pike Investments SA",
+      "target_name": "Heron Trading Pte Ltd",
+      "answer_kind": "percent",
+      "answer_display": "7.09%",
+      "answer_exact": "567/80",
+      "contributions": [
+       {
+        "path": [
+         "Pike Investments SA",
+         "Willow Industries GmbH",
+         "Corvo Logistics Ltd",
+         "Larch Group plc",
+         "Heron Trading Pte Ltd"
+        ],
+        "exact": "567/80",
+        "display": "7.09%"
+       }
+      ],
+      "paths": [
+       [
+        "Pike Investments SA",
+        "Willow Industries GmbH",
+        "Corvo Logistics Ltd",
+        "Larch Group plc",
+        "Heron Trading Pte Ltd"
+       ]
+      ],
+      "scene_hash": "9dcddaef9efecb33946f22dff5a100f16317833da3edbe8d3efebee7ca4ec6ea",
+      "image_hash": "cc6f589dfe1642c9d2185a6f59128fdd709c108f69efa59f5cc781fd0be4916f",
+      "pixel_hash": "61d5c7f072ffba43089eb9286459c39f33308685a44b988188dbe9c5744028c5",
+      "question_hash": "de888e6c405200cf58414766c9bf72d2ea9674b8d069a41357d5e026a61c650b",
+      "seed": 9100010,
+      "template": "L2-one-4+decoy_branch+near_target+upstream",
+      "topology_signature": "62d500be1e23b961"
+     },
+     "transform": "base",
+     "image_hash": "cc6f589dfe1642c9d2185a6f59128fdd709c108f69efa59f5cc781fd0be4916f",
+     "pixel_hash": "61d5c7f072ffba43089eb9286459c39f33308685a44b988188dbe9c5744028c5"
+    },
+    "hidden_on": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Pike Investments SA",
+       "n1": "Heron Trading Pte Ltd",
+       "n2": "Willow Industries GmbH",
+       "n3": "Corvo Logistics Ltd",
+       "n4": "Larch Group plc",
+       "n5": "Aster Holdings Ltd",
+       "n6": "Maple Resources Ltd",
+       "n7": "Juno Investments SA",
+       "n8": "Sable Capital LLP",
+       "n9": "Sorrel Energy SE"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        2500
+       ],
+       [
+        "n0",
+        "n5",
+        4000
+       ],
+       [
+        "n0",
+        "n7",
+        1000
+       ],
+       [
+        "n2",
+        "n3",
+        8100
+       ],
+       [
+        "n3",
+        "n4",
+        5000
+       ],
+       [
+        "n4",
+        "n1",
+        7000
+       ],
+       [
+        "n4",
+        "n6",
+        2000
+       ],
+       [
+        "n4",
+        "n8",
+        8200
+       ],
+       [
+        "n9",
+        "n0",
+        3000
+       ]
+      ],
+      "seed": 9100010,
+      "group_id": "g2-L2-one-9100010",
+      "variant": "base",
+      "template": "L2-one-4+decoy_branch+near_target+upstream",
+      "semantic_hash": "9dcddaef9efecb33946f22dff5a100f16317833da3edbe8d3efebee7ca4ec6ea"
+     },
+     "key": {
+      "item_id": "it-96df1379df1f",
+      "group_id": "g2-L2-one-9100010",
+      "partition": "heldout",
+      "family": "hidden_stake",
+      "variant": "hidden_on",
+      "question": "What percentage of Heron Trading Pte Ltd does Pike Investments SA own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Pike Investments SA",
+      "target_name": "Heron Trading Pte Ltd",
+      "answer_kind": "abstain",
+      "answer_display": "Cannot determine",
+      "answer_exact": "Cannot determine",
+      "contributions": [
+       {
+        "path": [
+         "Pike Investments SA",
+         "Willow Industries GmbH",
+         "Corvo Logistics Ltd",
+         "Larch Group plc",
+         "Heron Trading Pte Ltd"
+        ],
+        "exact": "567/80",
+        "display": "7.09%"
+       }
+      ],
+      "paths": [
+       [
+        "Pike Investments SA",
+        "Willow Industries GmbH",
+        "Corvo Logistics Ltd",
+        "Larch Group plc",
+        "Heron Trading Pte Ltd"
+       ]
+      ],
+      "scene_hash": "9dcddaef9efecb33946f22dff5a100f16317833da3edbe8d3efebee7ca4ec6ea",
+      "image_hash": "11dde5563ed53b56f1dbec3071ba0f2705840b85c37553911481df7ad7214d2b",
+      "pixel_hash": "02811f60283363f83a2f15afd118663eef9416884f9b387264bc85cdb6503edb",
+      "question_hash": "de888e6c405200cf58414766c9bf72d2ea9674b8d069a41357d5e026a61c650b",
+      "seed": 9100010,
+      "template": "L2-one-4+decoy_branch+near_target+upstream",
+      "topology_signature": "62d500be1e23b961"
+     },
+     "transform": "hidden_on",
+     "image_hash": "11dde5563ed53b56f1dbec3071ba0f2705840b85c37553911481df7ad7214d2b",
+     "pixel_hash": "02811f60283363f83a2f15afd118663eef9416884f9b387264bc85cdb6503edb"
+    },
+    "hidden_off": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Pike Investments SA",
+       "n1": "Heron Trading Pte Ltd",
+       "n2": "Willow Industries GmbH",
+       "n3": "Corvo Logistics Ltd",
+       "n4": "Larch Group plc",
+       "n5": "Aster Holdings Ltd",
+       "n6": "Maple Resources Ltd",
+       "n7": "Juno Investments SA",
+       "n8": "Sable Capital LLP",
+       "n9": "Sorrel Energy SE"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        2500
+       ],
+       [
+        "n0",
+        "n5",
+        4000
+       ],
+       [
+        "n0",
+        "n7",
+        1000
+       ],
+       [
+        "n2",
+        "n3",
+        8100
+       ],
+       [
+        "n3",
+        "n4",
+        5000
+       ],
+       [
+        "n4",
+        "n1",
+        7000
+       ],
+       [
+        "n4",
+        "n6",
+        2000
+       ],
+       [
+        "n4",
+        "n8",
+        8200
+       ],
+       [
+        "n9",
+        "n0",
+        3000
+       ]
+      ],
+      "seed": 9100010,
+      "group_id": "g2-L2-one-9100010",
+      "variant": "base",
+      "template": "L2-one-4+decoy_branch+near_target+upstream",
+      "semantic_hash": "9dcddaef9efecb33946f22dff5a100f16317833da3edbe8d3efebee7ca4ec6ea"
+     },
+     "key": {
+      "item_id": "it-d0a450740a21",
+      "group_id": "g2-L2-one-9100010",
+      "partition": "heldout",
+      "family": "hidden_stake",
+      "variant": "hidden_off",
+      "question": "What percentage of Heron Trading Pte Ltd does Pike Investments SA own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Pike Investments SA",
+      "target_name": "Heron Trading Pte Ltd",
+      "answer_kind": "percent",
+      "answer_display": "7.09%",
+      "answer_exact": "567/80",
+      "contributions": [
+       {
+        "path": [
+         "Pike Investments SA",
+         "Willow Industries GmbH",
+         "Corvo Logistics Ltd",
+         "Larch Group plc",
+         "Heron Trading Pte Ltd"
+        ],
+        "exact": "567/80",
+        "display": "7.09%"
+       }
+      ],
+      "paths": [
+       [
+        "Pike Investments SA",
+        "Willow Industries GmbH",
+        "Corvo Logistics Ltd",
+        "Larch Group plc",
+        "Heron Trading Pte Ltd"
+       ]
+      ],
+      "scene_hash": "9dcddaef9efecb33946f22dff5a100f16317833da3edbe8d3efebee7ca4ec6ea",
+      "image_hash": "69e43a0ea4b21f1de0b41b1bb8159df25ed2c473e4393cdfe3d3e180095d2780",
+      "pixel_hash": "5e6c9112ec69044968b70dc865ac4dcdc4a0a572113f31abebbc026948376543",
+      "question_hash": "de888e6c405200cf58414766c9bf72d2ea9674b8d069a41357d5e026a61c650b",
+      "seed": 9100010,
+      "template": "L2-one-4+decoy_branch+near_target+upstream",
+      "topology_signature": "62d500be1e23b961"
+     },
+     "transform": "hidden_off",
+     "image_hash": "69e43a0ea4b21f1de0b41b1bb8159df25ed2c473e4393cdfe3d3e180095d2780",
+     "pixel_hash": "5e6c9112ec69044968b70dc865ac4dcdc4a0a572113f31abebbc026948376543"
+    }
+   },
+   "partition": "heldout",
+   "level": 2,
+   "traps": [
+    "decoy_branch",
+    "near_target",
+    "upstream"
+   ],
+   "selection_rank": 2,
+   "scan": {
+    "base": {
+     "angle_deg": 0.486,
+     "blur": 0.73,
+     "noise_sigma": 5.19,
+     "jpeg_q": 72,
+     "paper": [
+      245,
+      246,
+      239
+     ]
+    },
+    "hidden_on": {
+     "angle_deg": -0.043,
+     "blur": 0.62,
+     "noise_sigma": 4.31,
+     "jpeg_q": 70,
+     "paper": [
+      250,
+      243,
+      232
+     ]
+    },
+    "hidden_off": {
+     "angle_deg": -0.678,
+     "blur": 0.61,
+     "noise_sigma": 3.37,
+     "jpeg_q": 68,
+     "paper": [
+      246,
+      242,
+      237
+     ]
+    }
+   },
+   "smudge": {
+    "base": null,
+    "hidden_on": {
+     "version": "1.0",
+     "plate": [
+      851,
+      865,
+      908,
+      887
+     ],
+     "blobs": [
+      [
+       879.5,
+       876.0,
+       31.5,
+       13.0
+      ],
+      [
+       866.3,
+       871.1,
+       19.1,
+       8.4
+      ],
+      [
+       895.8,
+       874.5,
+       20.4,
+       8.8
+      ],
+      [
+       896.5,
+       873.1,
+       19.0,
+       9.8
+      ],
+      [
+       891.1,
+       878.7,
+       21.3,
+       12.3
+      ],
+      [
+       889.7,
+       877.2,
+       18.7,
+       9.2
+      ],
+      [
+       897.8,
+       871.2,
+       13.5,
+       12.0
+      ]
+     ]
+    },
+    "hidden_off": {
+     "version": "1.0",
+     "plate": [
+      313,
+      1077,
+      370,
+      1099
+     ],
+     "blobs": [
+      [
+       341.5,
+       1088.0,
+       31.5,
+       13.0
+      ],
+      [
+       335.8,
+       1083.3,
+       21.4,
+       9.9
+      ],
+      [
+       343.9,
+       1084.8,
+       14.9,
+       8.8
+      ],
+      [
+       359.4,
+       1090.5,
+       16.7,
+       11.1
+      ],
+      [
+       353.9,
+       1086.9,
+       15.7,
+       8.5
+      ],
+      [
+       335.5,
+       1087.3,
+       21.0,
+       7.9
+      ],
+      [
+       352.9,
+       1085.8,
+       12.5,
+       11.0
+      ],
+      [
+       323.3,
+       1089.9,
+       18.1,
+       14.0
+      ]
+     ]
+    }
+   },
+   "hidden_edge": {
+    "base": null,
+    "hidden_on": {
+     "owner": "Corvo Logistics Ltd",
+     "owned": "Larch Group plc",
+     "label": "50%"
+    },
+    "hidden_off": {
+     "owner": "Larch Group plc",
+     "owned": "Sable Capital LLP",
+     "label": "82%"
+    }
+   }
+  },
+  {
+   "case_id": "H:hidden_stake:9100008",
+   "family": "hidden_stake",
+   "seed": 9100008,
+   "worked": false,
+   "template": "L2-one-2+co_owner+decoy_branch+near_target+target_sub",
+   "attempts_used": 1,
+   "rejections": [
+    {
+     "attempt": 0,
+     "stage": "hidden_readback",
+     "reason": "hidden_off",
+     "detail": [
+      "label_unreadable:Maple Finance BV->Tansy Group plc(score=0.101)",
+      "missing_or_wrong:Maple Finance BV->Tansy Group plc 53%"
+     ]
+    },
+    {
+     "attempt": 0,
+     "stage": "hidden_readback",
+     "reason": "hidden_off",
+     "detail": [
+      "label_unreadable:Maple Finance BV->Tansy Group plc(score=0.101)",
+      "missing_or_wrong:Maple Finance BV->Tansy Group plc 53%"
+     ]
+    },
+    {
+     "attempt": 0,
+     "stage": "hidden_readback",
+     "reason": "hidden_off",
+     "detail": [
+      "label_unreadable:Maple Finance BV->Tansy Group plc(score=0.101)",
+      "missing_or_wrong:Maple Finance BV->Tansy Group plc 53%"
+     ]
+    },
+    {
+     "attempt": 0,
+     "stage": "hidden_readback",
+     "reason": "hidden_off",
+     "detail": [
+      "label_unreadable:Maple Finance BV->Tansy Group plc(score=0.101)",
+      "missing_or_wrong:Maple Finance BV->Tansy Group plc 53%"
+     ]
+    },
+    {
+     "attempt": 0,
+     "stage": "hidden_readback",
+     "reason": "hidden_off",
+     "detail": [
+      "label_unreadable:Maple Finance BV->Tansy Group plc(score=0.101)",
+      "missing_or_wrong:Maple Finance BV->Tansy Group plc 53%"
+     ]
+    },
+    {
+     "attempt": 0,
+     "stage": "hidden_readback",
+     "reason": "hidden_off",
+     "detail": [
+      "label_unreadable:Maple Finance BV->Tansy Group plc(score=0.101)",
+      "missing_or_wrong:Maple Finance BV->Tansy Group plc 53%"
+     ]
+    },
+    {
+     "attempt": 0,
+     "stage": "hidden_readback",
+     "reason": "hidden_off",
+     "detail": [
+      "label_unreadable:Maple Finance BV->Tansy Group plc(score=0.101)",
+      "missing_or_wrong:Maple Finance BV->Tansy Group plc 53%"
+     ]
+    },
+    {
+     "attempt": 0,
+     "stage": "hidden_readback",
+     "reason": "hidden_off",
+     "detail": [
+      "label_unreadable:Maple Finance BV->Tansy Group plc(score=0.101)",
+      "missing_or_wrong:Maple Finance BV->Tansy Group plc 53%"
+     ]
+    },
+    {
+     "attempt": 0,
+     "stage": "hidden_readback",
+     "reason": "hidden_off",
+     "detail": [
+      "label_unreadable:Maple Finance BV->Tansy Group plc(score=0.101)",
+      "missing_or_wrong:Maple Finance BV->Tansy Group plc 53%"
+     ]
+    },
+    {
+     "attempt": 0,
+     "stage": "hidden_readback",
+     "reason": "hidden_off",
+     "detail": [
+      "label_unreadable:Maple Finance BV->Tansy Group plc(score=0.101)",
+      "missing_or_wrong:Maple Finance BV->Tansy Group plc 53%"
+     ]
+    }
+   ],
+   "moved_edge": {},
+   "variants": {
+    "base": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Juno Ventures Inc",
+       "n1": "Larch Partners LP",
+       "n10": "Fable Investments SA",
+       "n11": "Jasper Logistics Ltd",
+       "n12": "Vale Capital LLP",
+       "n13": "Zephyr Energy SE",
+       "n2": "Maple Finance BV",
+       "n3": "Flint Partners LP",
+       "n4": "Brook Finance BV",
+       "n5": "Pike Industries GmbH",
+       "n6": "Umber Trading Pte Ltd",
+       "n7": "Willow Resources Ltd",
+       "n8": "Grove Logistics Ltd",
+       "n9": "Tansy Group plc"
+      },
+      "edges": [
+       [
+        "n0",
+        "n10",
+        3300
+       ],
+       [
+        "n0",
+        "n12",
+        1500
+       ],
+       [
+        "n0",
+        "n2",
+        4500
+       ],
+       [
+        "n0",
+        "n3",
+        7500
+       ],
+       [
+        "n1",
+        "n11",
+        5000
+       ],
+       [
+        "n1",
+        "n8",
+        5500
+       ],
+       [
+        "n2",
+        "n1",
+        6000
+       ],
+       [
+        "n2",
+        "n13",
+        6250
+       ],
+       [
+        "n2",
+        "n9",
+        5300
+       ],
+       [
+        "n3",
+        "n4",
+        4000
+       ],
+       [
+        "n5",
+        "n1",
+        1100
+       ],
+       [
+        "n6",
+        "n2",
+        400
+       ],
+       [
+        "n7",
+        "n1",
+        1200
+       ]
+      ],
+      "seed": 9100008,
+      "group_id": "g2-L2-one-9100008",
+      "variant": "base",
+      "template": "L2-one-2+co_owner+decoy_branch+near_target+target_sub",
+      "semantic_hash": "728c8246aa8e60001bd6b3723794588597014b38794660a762ef3384e6874f3b"
+     },
+     "key": {
+      "item_id": "it-591a5b71cb42",
+      "group_id": "g2-L2-one-9100008",
+      "partition": "heldout",
+      "family": "hidden_stake",
+      "variant": "base",
+      "question": "What percentage of Larch Partners LP does Juno Ventures Inc own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Juno Ventures Inc",
+      "target_name": "Larch Partners LP",
+      "answer_kind": "percent",
+      "answer_display": "27.00%",
+      "answer_exact": "27/1",
+      "contributions": [
+       {
+        "path": [
+         "Juno Ventures Inc",
+         "Maple Finance BV",
+         "Larch Partners LP"
+        ],
+        "exact": "27/1",
+        "display": "27.00%"
+       }
+      ],
+      "paths": [
+       [
+        "Juno Ventures Inc",
+        "Maple Finance BV",
+        "Larch Partners LP"
+       ]
+      ],
+      "scene_hash": "728c8246aa8e60001bd6b3723794588597014b38794660a762ef3384e6874f3b",
+      "image_hash": "2e0721040c920ecbc1e98b7e03d53673060f9d8e88241d044f470524c20a1d88",
+      "pixel_hash": "416f2c61078adb789890139942c1a1b5e9c997258950a2a2cffe596820575fbc",
+      "question_hash": "50d4f60d0272c57d9430b85a02e49bbc42e4f5b4a626d71095286d7092214d4c",
+      "seed": 9100008,
+      "template": "L2-one-2+co_owner+decoy_branch+near_target+target_sub",
+      "topology_signature": "d0600b045cb84223"
+     },
+     "transform": "base",
+     "image_hash": "2e0721040c920ecbc1e98b7e03d53673060f9d8e88241d044f470524c20a1d88",
+     "pixel_hash": "416f2c61078adb789890139942c1a1b5e9c997258950a2a2cffe596820575fbc"
+    },
+    "hidden_on": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Juno Ventures Inc",
+       "n1": "Larch Partners LP",
+       "n10": "Fable Investments SA",
+       "n11": "Jasper Logistics Ltd",
+       "n12": "Vale Capital LLP",
+       "n13": "Zephyr Energy SE",
+       "n2": "Maple Finance BV",
+       "n3": "Flint Partners LP",
+       "n4": "Brook Finance BV",
+       "n5": "Pike Industries GmbH",
+       "n6": "Umber Trading Pte Ltd",
+       "n7": "Willow Resources Ltd",
+       "n8": "Grove Logistics Ltd",
+       "n9": "Tansy Group plc"
+      },
+      "edges": [
+       [
+        "n0",
+        "n10",
+        3300
+       ],
+       [
+        "n0",
+        "n12",
+        1500
+       ],
+       [
+        "n0",
+        "n2",
+        4500
+       ],
+       [
+        "n0",
+        "n3",
+        7500
+       ],
+       [
+        "n1",
+        "n11",
+        5000
+       ],
+       [
+        "n1",
+        "n8",
+        5500
+       ],
+       [
+        "n2",
+        "n1",
+        6000
+       ],
+       [
+        "n2",
+        "n13",
+        6250
+       ],
+       [
+        "n2",
+        "n9",
+        5300
+       ],
+       [
+        "n3",
+        "n4",
+        4000
+       ],
+       [
+        "n5",
+        "n1",
+        1100
+       ],
+       [
+        "n6",
+        "n2",
+        400
+       ],
+       [
+        "n7",
+        "n1",
+        1200
+       ]
+      ],
+      "seed": 9100008,
+      "group_id": "g2-L2-one-9100008",
+      "variant": "base",
+      "template": "L2-one-2+co_owner+decoy_branch+near_target+target_sub",
+      "semantic_hash": "728c8246aa8e60001bd6b3723794588597014b38794660a762ef3384e6874f3b"
+     },
+     "key": {
+      "item_id": "it-a661d3b47e84",
+      "group_id": "g2-L2-one-9100008",
+      "partition": "heldout",
+      "family": "hidden_stake",
+      "variant": "hidden_on",
+      "question": "What percentage of Larch Partners LP does Juno Ventures Inc own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Juno Ventures Inc",
+      "target_name": "Larch Partners LP",
+      "answer_kind": "abstain",
+      "answer_display": "Cannot determine",
+      "answer_exact": "Cannot determine",
+      "contributions": [
+       {
+        "path": [
+         "Juno Ventures Inc",
+         "Maple Finance BV",
+         "Larch Partners LP"
+        ],
+        "exact": "27/1",
+        "display": "27.00%"
+       }
+      ],
+      "paths": [
+       [
+        "Juno Ventures Inc",
+        "Maple Finance BV",
+        "Larch Partners LP"
+       ]
+      ],
+      "scene_hash": "728c8246aa8e60001bd6b3723794588597014b38794660a762ef3384e6874f3b",
+      "image_hash": "8a8d94907889baaae11cf580522318ee1bfd4a6f024127f78adeded7e637d1bd",
+      "pixel_hash": "d3841740b9d5e1427a011ab8b3fff37f52930253db392623aeada159897144f4",
+      "question_hash": "50d4f60d0272c57d9430b85a02e49bbc42e4f5b4a626d71095286d7092214d4c",
+      "seed": 9100008,
+      "template": "L2-one-2+co_owner+decoy_branch+near_target+target_sub",
+      "topology_signature": "d0600b045cb84223"
+     },
+     "transform": "hidden_on",
+     "image_hash": "8a8d94907889baaae11cf580522318ee1bfd4a6f024127f78adeded7e637d1bd",
+     "pixel_hash": "d3841740b9d5e1427a011ab8b3fff37f52930253db392623aeada159897144f4"
+    },
+    "hidden_off": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Juno Ventures Inc",
+       "n1": "Larch Partners LP",
+       "n10": "Fable Investments SA",
+       "n11": "Jasper Logistics Ltd",
+       "n12": "Vale Capital LLP",
+       "n13": "Zephyr Energy SE",
+       "n2": "Maple Finance BV",
+       "n3": "Flint Partners LP",
+       "n4": "Brook Finance BV",
+       "n5": "Pike Industries GmbH",
+       "n6": "Umber Trading Pte Ltd",
+       "n7": "Willow Resources Ltd",
+       "n8": "Grove Logistics Ltd",
+       "n9": "Tansy Group plc"
+      },
+      "edges": [
+       [
+        "n0",
+        "n10",
+        3300
+       ],
+       [
+        "n0",
+        "n12",
+        1500
+       ],
+       [
+        "n0",
+        "n2",
+        4500
+       ],
+       [
+        "n0",
+        "n3",
+        7500
+       ],
+       [
+        "n1",
+        "n11",
+        5000
+       ],
+       [
+        "n1",
+        "n8",
+        5500
+       ],
+       [
+        "n2",
+        "n1",
+        6000
+       ],
+       [
+        "n2",
+        "n13",
+        6250
+       ],
+       [
+        "n2",
+        "n9",
+        5300
+       ],
+       [
+        "n3",
+        "n4",
+        4000
+       ],
+       [
+        "n5",
+        "n1",
+        1100
+       ],
+       [
+        "n6",
+        "n2",
+        400
+       ],
+       [
+        "n7",
+        "n1",
+        1200
+       ]
+      ],
+      "seed": 9100008,
+      "group_id": "g2-L2-one-9100008",
+      "variant": "base",
+      "template": "L2-one-2+co_owner+decoy_branch+near_target+target_sub",
+      "semantic_hash": "728c8246aa8e60001bd6b3723794588597014b38794660a762ef3384e6874f3b"
+     },
+     "key": {
+      "item_id": "it-df0e1a2918dc",
+      "group_id": "g2-L2-one-9100008",
+      "partition": "heldout",
+      "family": "hidden_stake",
+      "variant": "hidden_off",
+      "question": "What percentage of Larch Partners LP does Juno Ventures Inc own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Juno Ventures Inc",
+      "target_name": "Larch Partners LP",
+      "answer_kind": "percent",
+      "answer_display": "27.00%",
+      "answer_exact": "27/1",
+      "contributions": [
+       {
+        "path": [
+         "Juno Ventures Inc",
+         "Maple Finance BV",
+         "Larch Partners LP"
+        ],
+        "exact": "27/1",
+        "display": "27.00%"
+       }
+      ],
+      "paths": [
+       [
+        "Juno Ventures Inc",
+        "Maple Finance BV",
+        "Larch Partners LP"
+       ]
+      ],
+      "scene_hash": "728c8246aa8e60001bd6b3723794588597014b38794660a762ef3384e6874f3b",
+      "image_hash": "67155446a3bdbfe6575ff0a64761be21c57d67bff5ead883059dd2d3d5cd6206",
+      "pixel_hash": "10b486e5d6e3b4a0123829cc0fc6f2894f668b29513362ddbcb3529653a2131e",
+      "question_hash": "50d4f60d0272c57d9430b85a02e49bbc42e4f5b4a626d71095286d7092214d4c",
+      "seed": 9100008,
+      "template": "L2-one-2+co_owner+decoy_branch+near_target+target_sub",
+      "topology_signature": "d0600b045cb84223"
+     },
+     "transform": "hidden_off",
+     "image_hash": "67155446a3bdbfe6575ff0a64761be21c57d67bff5ead883059dd2d3d5cd6206",
+     "pixel_hash": "10b486e5d6e3b4a0123829cc0fc6f2894f668b29513362ddbcb3529653a2131e"
+    }
+   },
+   "partition": "heldout",
+   "level": 2,
+   "traps": [
+    "co_owner",
+    "decoy_branch",
+    "near_target",
+    "target_sub"
+   ],
+   "selection_rank": 3,
+   "scan": {
+    "base": {
+     "angle_deg": 0.522,
+     "blur": 0.72,
+     "noise_sigma": 4.74,
+     "jpeg_q": 74,
+     "paper": [
+      247,
+      241,
+      239
+     ]
+    },
+    "hidden_on": {
+     "angle_deg": -0.607,
+     "blur": 0.68,
+     "noise_sigma": 3.5,
+     "jpeg_q": 76,
+     "paper": [
+      246,
+      245,
+      234
+     ]
+    },
+    "hidden_off": {
+     "angle_deg": 0.349,
+     "blur": 0.75,
+     "noise_sigma": 3.48,
+     "jpeg_q": 69,
+     "paper": [
+      249,
+      243,
+      235
+     ]
+    }
+   },
+   "smudge": {
+    "base": null,
+    "hidden_on": {
+     "version": "1.0",
+     "plate": [
+      1160,
+      787,
+      1217,
+      809
+     ],
+     "blobs": [
+      [
+       1188.5,
+       798.0,
+       31.5,
+       13.0
+      ],
+      [
+       1171.0,
+       797.6,
+       13.8,
+       12.2
+      ],
+      [
+       1188.4,
+       802.4,
+       20.3,
+       8.6
+      ],
+      [
+       1184.0,
+       793.7,
+       15.6,
+       10.8
+      ],
+      [
+       1199.9,
+       795.4,
+       12.2,
+       11.9
+      ]
+     ]
+    },
+    "hidden_off": {
+     "version": "1.0",
+     "plate": [
+      602,
+      787,
+      659,
+      809
+     ],
+     "blobs": [
+      [
+       630.5,
+       798.0,
+       31.5,
+       13.0
+      ],
+      [
+       647.4,
+       793.0,
+       11.7,
+       10.7
+      ],
+      [
+       625.9,
+       793.3,
+       20.3,
+       9.6
+      ],
+      [
+       618.8,
+       794.7,
+       13.9,
+       8.8
+      ],
+      [
+       624.4,
+       799.9,
+       20.3,
+       13.7
+      ],
+      [
+       620.0,
+       802.0,
+       13.7,
+       12.6
+      ],
+      [
+       628.1,
+       798.0,
+       15.7,
+       12.0
+      ]
+     ]
+    }
+   },
+   "hidden_edge": {
+    "base": null,
+    "hidden_on": {
+     "owner": "Maple Finance BV",
+     "owned": "Larch Partners LP",
+     "label": "60%"
+    },
+    "hidden_off": {
+     "owner": "Maple Finance BV",
+     "owned": "Tansy Group plc",
+     "label": "53%"
+    }
+   }
+  },
+  {
+   "case_id": "H:hidden_stake:9100005",
+   "family": "hidden_stake",
+   "seed": 9100005,
+   "worked": false,
+   "template": "L2-one-2+decoy_branch+near_target+upstream",
+   "attempts_used": 1,
+   "rejections": [],
+   "moved_edge": {},
+   "variants": {
+    "base": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Pike Industries GmbH",
+       "n1": "Alder Partners LP",
+       "n2": "Yarrow Investments SA",
+       "n3": "Indigo Logistics Ltd",
+       "n4": "Rowan Resources Ltd",
+       "n5": "Delta Finance BV",
+       "n6": "Moss Investments SA",
+       "n7": "Quartz Industries GmbH",
+       "n8": "Dune Logistics Ltd",
+       "n9": "Maple Holdings Ltd"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        1750
+       ],
+       [
+        "n0",
+        "n3",
+        1000
+       ],
+       [
+        "n0",
+        "n4",
+        8500
+       ],
+       [
+        "n2",
+        "n1",
+        7000
+       ],
+       [
+        "n2",
+        "n6",
+        1500
+       ],
+       [
+        "n2",
+        "n7",
+        2600
+       ],
+       [
+        "n2",
+        "n8",
+        8750
+       ],
+       [
+        "n2",
+        "n9",
+        5500
+       ],
+       [
+        "n3",
+        "n6",
+        8200
+       ],
+       [
+        "n5",
+        "n0",
+        5000
+       ]
+      ],
+      "seed": 9100005,
+      "group_id": "g2-L2-one-9100005",
+      "variant": "base",
+      "template": "L2-one-2+decoy_branch+near_target+upstream",
+      "semantic_hash": "420e7d23609bdc93d2cfecc43837d471ccac8cb47542eccc18e133b9c13f21b9"
+     },
+     "key": {
+      "item_id": "it-a8d8e39fef44",
+      "group_id": "g2-L2-one-9100005",
+      "partition": "heldout",
+      "family": "hidden_stake",
+      "variant": "base",
+      "question": "What percentage of Alder Partners LP does Pike Industries GmbH own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Pike Industries GmbH",
+      "target_name": "Alder Partners LP",
+      "answer_kind": "percent",
+      "answer_display": "12.25%",
+      "answer_exact": "49/4",
+      "contributions": [
+       {
+        "path": [
+         "Pike Industries GmbH",
+         "Yarrow Investments SA",
+         "Alder Partners LP"
+        ],
+        "exact": "49/4",
+        "display": "12.25%"
+       }
+      ],
+      "paths": [
+       [
+        "Pike Industries GmbH",
+        "Yarrow Investments SA",
+        "Alder Partners LP"
+       ]
+      ],
+      "scene_hash": "420e7d23609bdc93d2cfecc43837d471ccac8cb47542eccc18e133b9c13f21b9",
+      "image_hash": "bc53008292ed16b6cae615e1c6735dd250ad13d0f14a64a25f21aa53a04e8d37",
+      "pixel_hash": "7596b054324db83b7cb764fd98449e47feb8110d0cb10a3524210c599f3a8af3",
+      "question_hash": "f73dd5ba83e0f7b3051f35450814bf4d5543a4204f39cb547ec756d6f22e72c6",
+      "seed": 9100005,
+      "template": "L2-one-2+decoy_branch+near_target+upstream",
+      "topology_signature": "6ade7403b1e5314d"
+     },
+     "transform": "base",
+     "image_hash": "bc53008292ed16b6cae615e1c6735dd250ad13d0f14a64a25f21aa53a04e8d37",
+     "pixel_hash": "7596b054324db83b7cb764fd98449e47feb8110d0cb10a3524210c599f3a8af3"
+    },
+    "hidden_on": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Pike Industries GmbH",
+       "n1": "Alder Partners LP",
+       "n2": "Yarrow Investments SA",
+       "n3": "Indigo Logistics Ltd",
+       "n4": "Rowan Resources Ltd",
+       "n5": "Delta Finance BV",
+       "n6": "Moss Investments SA",
+       "n7": "Quartz Industries GmbH",
+       "n8": "Dune Logistics Ltd",
+       "n9": "Maple Holdings Ltd"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        1750
+       ],
+       [
+        "n0",
+        "n3",
+        1000
+       ],
+       [
+        "n0",
+        "n4",
+        8500
+       ],
+       [
+        "n2",
+        "n1",
+        7000
+       ],
+       [
+        "n2",
+        "n6",
+        1500
+       ],
+       [
+        "n2",
+        "n7",
+        2600
+       ],
+       [
+        "n2",
+        "n8",
+        8750
+       ],
+       [
+        "n2",
+        "n9",
+        5500
+       ],
+       [
+        "n3",
+        "n6",
+        8200
+       ],
+       [
+        "n5",
+        "n0",
+        5000
+       ]
+      ],
+      "seed": 9100005,
+      "group_id": "g2-L2-one-9100005",
+      "variant": "base",
+      "template": "L2-one-2+decoy_branch+near_target+upstream",
+      "semantic_hash": "420e7d23609bdc93d2cfecc43837d471ccac8cb47542eccc18e133b9c13f21b9"
+     },
+     "key": {
+      "item_id": "it-c1f8542229da",
+      "group_id": "g2-L2-one-9100005",
+      "partition": "heldout",
+      "family": "hidden_stake",
+      "variant": "hidden_on",
+      "question": "What percentage of Alder Partners LP does Pike Industries GmbH own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Pike Industries GmbH",
+      "target_name": "Alder Partners LP",
+      "answer_kind": "abstain",
+      "answer_display": "Cannot determine",
+      "answer_exact": "Cannot determine",
+      "contributions": [
+       {
+        "path": [
+         "Pike Industries GmbH",
+         "Yarrow Investments SA",
+         "Alder Partners LP"
+        ],
+        "exact": "49/4",
+        "display": "12.25%"
+       }
+      ],
+      "paths": [
+       [
+        "Pike Industries GmbH",
+        "Yarrow Investments SA",
+        "Alder Partners LP"
+       ]
+      ],
+      "scene_hash": "420e7d23609bdc93d2cfecc43837d471ccac8cb47542eccc18e133b9c13f21b9",
+      "image_hash": "525c191426a140156cf39a181c90fba19d20e72cb37b69fa09a14882a95a9aac",
+      "pixel_hash": "664b0cea3d9f759456b9bc9606692d65b22a5527fcb938073c38edc738a4d7d8",
+      "question_hash": "f73dd5ba83e0f7b3051f35450814bf4d5543a4204f39cb547ec756d6f22e72c6",
+      "seed": 9100005,
+      "template": "L2-one-2+decoy_branch+near_target+upstream",
+      "topology_signature": "6ade7403b1e5314d"
+     },
+     "transform": "hidden_on",
+     "image_hash": "525c191426a140156cf39a181c90fba19d20e72cb37b69fa09a14882a95a9aac",
+     "pixel_hash": "664b0cea3d9f759456b9bc9606692d65b22a5527fcb938073c38edc738a4d7d8"
+    },
+    "hidden_off": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Pike Industries GmbH",
+       "n1": "Alder Partners LP",
+       "n2": "Yarrow Investments SA",
+       "n3": "Indigo Logistics Ltd",
+       "n4": "Rowan Resources Ltd",
+       "n5": "Delta Finance BV",
+       "n6": "Moss Investments SA",
+       "n7": "Quartz Industries GmbH",
+       "n8": "Dune Logistics Ltd",
+       "n9": "Maple Holdings Ltd"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        1750
+       ],
+       [
+        "n0",
+        "n3",
+        1000
+       ],
+       [
+        "n0",
+        "n4",
+        8500
+       ],
+       [
+        "n2",
+        "n1",
+        7000
+       ],
+       [
+        "n2",
+        "n6",
+        1500
+       ],
+       [
+        "n2",
+        "n7",
+        2600
+       ],
+       [
+        "n2",
+        "n8",
+        8750
+       ],
+       [
+        "n2",
+        "n9",
+        5500
+       ],
+       [
+        "n3",
+        "n6",
+        8200
+       ],
+       [
+        "n5",
+        "n0",
+        5000
+       ]
+      ],
+      "seed": 9100005,
+      "group_id": "g2-L2-one-9100005",
+      "variant": "base",
+      "template": "L2-one-2+decoy_branch+near_target+upstream",
+      "semantic_hash": "420e7d23609bdc93d2cfecc43837d471ccac8cb47542eccc18e133b9c13f21b9"
+     },
+     "key": {
+      "item_id": "it-c38a7fbfbdd6",
+      "group_id": "g2-L2-one-9100005",
+      "partition": "heldout",
+      "family": "hidden_stake",
+      "variant": "hidden_off",
+      "question": "What percentage of Alder Partners LP does Pike Industries GmbH own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Pike Industries GmbH",
+      "target_name": "Alder Partners LP",
+      "answer_kind": "percent",
+      "answer_display": "12.25%",
+      "answer_exact": "49/4",
+      "contributions": [
+       {
+        "path": [
+         "Pike Industries GmbH",
+         "Yarrow Investments SA",
+         "Alder Partners LP"
+        ],
+        "exact": "49/4",
+        "display": "12.25%"
+       }
+      ],
+      "paths": [
+       [
+        "Pike Industries GmbH",
+        "Yarrow Investments SA",
+        "Alder Partners LP"
+       ]
+      ],
+      "scene_hash": "420e7d23609bdc93d2cfecc43837d471ccac8cb47542eccc18e133b9c13f21b9",
+      "image_hash": "a6471589713640cf494322c1d38964a3fa2940744927bf8a2dbc180f86ad5249",
+      "pixel_hash": "4ca996d40b2834ac7e420c1290814056bf0bc26dedb9ca1610660cf602e39688",
+      "question_hash": "f73dd5ba83e0f7b3051f35450814bf4d5543a4204f39cb547ec756d6f22e72c6",
+      "seed": 9100005,
+      "template": "L2-one-2+decoy_branch+near_target+upstream",
+      "topology_signature": "6ade7403b1e5314d"
+     },
+     "transform": "hidden_off",
+     "image_hash": "a6471589713640cf494322c1d38964a3fa2940744927bf8a2dbc180f86ad5249",
+     "pixel_hash": "4ca996d40b2834ac7e420c1290814056bf0bc26dedb9ca1610660cf602e39688"
+    }
+   },
+   "partition": "heldout",
+   "level": 2,
+   "traps": [
+    "decoy_branch",
+    "near_target",
+    "upstream"
+   ],
+   "selection_rank": 4,
+   "scan": {
+    "base": {
+     "angle_deg": -0.526,
+     "blur": 0.71,
+     "noise_sigma": 5.43,
+     "jpeg_q": 78,
+     "paper": [
+      250,
+      242,
+      240
+     ]
+    },
+    "hidden_on": {
+     "angle_deg": -0.618,
+     "blur": 0.52,
+     "noise_sigma": 4.65,
+     "jpeg_q": 76,
+     "paper": [
+      248,
+      243,
+      235
+     ]
+    },
+    "hidden_off": {
+     "angle_deg": -0.21,
+     "blur": 0.71,
+     "noise_sigma": 4.58,
+     "jpeg_q": 80,
+     "paper": [
+      245,
+      241,
+      233
+     ]
+    }
+   },
+   "smudge": {
+    "base": null,
+    "hidden_on": {
+     "version": "1.0",
+     "plate": [
+      443,
+      1006,
+      500,
+      1028
+     ],
+     "blobs": [
+      [
+       471.5,
+       1017.0,
+       31.5,
+       13.0
+      ],
+      [
+       477.3,
+       1014.9,
+       16.7,
+       7.9
+      ],
+      [
+       471.2,
+       1011.8,
+       13.1,
+       13.9
+      ],
+      [
+       460.1,
+       1013.2,
+       20.4,
+       9.1
+      ],
+      [
+       482.3,
+       1017.2,
+       13.2,
+       10.8
+      ],
+      [
+       474.9,
+       1022.0,
+       13.9,
+       9.0
+      ],
+      [
+       456.0,
+       1016.7,
+       13.5,
+       9.9
+      ],
+      [
+       467.1,
+       1021.6,
+       11.6,
+       9.1
+      ]
+     ]
+    },
+    "hidden_off": {
+     "version": "1.0",
+     "plate": [
+      199,
+      1038,
+      274,
+      1060
+     ],
+     "blobs": [
+      [
+       236.5,
+       1049.0,
+       40.5,
+       13.0
+      ],
+      [
+       222.6,
+       1046.6,
+       26.9,
+       9.4
+      ],
+      [
+       260.0,
+       1046.7,
+       28.0,
+       11.6
+      ],
+      [
+       223.6,
+       1044.3,
+       17.5,
+       12.6
+      ],
+      [
+       222.8,
+       1050.1,
+       15.5,
+       13.5
+      ],
+      [
+       259.3,
+       1054.2,
+       25.7,
+       12.1
+      ],
+      [
+       249.9,
+       1048.5,
+       25.5,
+       10.3
+      ],
+      [
+       234.6,
+       1046.9,
+       19.1,
+       11.7
+      ]
+     ]
+    }
+   },
+   "hidden_edge": {
+    "base": null,
+    "hidden_on": {
+     "owner": "Yarrow Investments SA",
+     "owned": "Alder Partners LP",
+     "label": "70%"
+    },
+    "hidden_off": {
+     "owner": "Yarrow Investments SA",
+     "owned": "Dune Logistics Ltd",
+     "label": "87.5%"
+    }
+   }
+  },
+  {
+   "case_id": "H:hidden_stake:9100013",
+   "family": "hidden_stake",
+   "seed": 9100013,
+   "worked": false,
+   "template": "L2-one-4+decoy_branch+target_sub",
+   "attempts_used": 1,
+   "rejections": [],
+   "moved_edge": {},
+   "variants": {
+    "base": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Nimbus Holdings Ltd",
+       "n1": "Larch Energy SE",
+       "n2": "Alder Resources Ltd",
+       "n3": "Delta Energy SE",
+       "n4": "Orchid Industries GmbH",
+       "n5": "Birch Ventures Inc",
+       "n6": "Lumen Trading Pte Ltd",
+       "n7": "Dune Resources Ltd",
+       "n8": "Willow Logistics Ltd"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        3800
+       ],
+       [
+        "n0",
+        "n5",
+        3000
+       ],
+       [
+        "n1",
+        "n8",
+        4000
+       ],
+       [
+        "n2",
+        "n3",
+        1500
+       ],
+       [
+        "n3",
+        "n4",
+        5700
+       ],
+       [
+        "n4",
+        "n1",
+        8500
+       ],
+       [
+        "n5",
+        "n6",
+        2000
+       ],
+       [
+        "n6",
+        "n7",
+        5500
+       ]
+      ],
+      "seed": 9100013,
+      "group_id": "g2-L2-one-9100013",
+      "variant": "base",
+      "template": "L2-one-4+decoy_branch+target_sub",
+      "semantic_hash": "5c05c2b58091d2936145d079e511d01468f7a4922717565a3ddc95d692c67d08"
+     },
+     "key": {
+      "item_id": "it-f6d084783e95",
+      "group_id": "g2-L2-one-9100013",
+      "partition": "heldout",
+      "family": "hidden_stake",
+      "variant": "base",
+      "question": "What percentage of Larch Energy SE does Nimbus Holdings Ltd own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Nimbus Holdings Ltd",
+      "target_name": "Larch Energy SE",
+      "answer_kind": "percent",
+      "answer_display": "2.76%",
+      "answer_exact": "55233/20000",
+      "contributions": [
+       {
+        "path": [
+         "Nimbus Holdings Ltd",
+         "Alder Resources Ltd",
+         "Delta Energy SE",
+         "Orchid Industries GmbH",
+         "Larch Energy SE"
+        ],
+        "exact": "55233/20000",
+        "display": "2.76%"
+       }
+      ],
+      "paths": [
+       [
+        "Nimbus Holdings Ltd",
+        "Alder Resources Ltd",
+        "Delta Energy SE",
+        "Orchid Industries GmbH",
+        "Larch Energy SE"
+       ]
+      ],
+      "scene_hash": "5c05c2b58091d2936145d079e511d01468f7a4922717565a3ddc95d692c67d08",
+      "image_hash": "b61d4aff273009c873a08a7890fd02f6ad6545465bd951c8bf04d6109a55c5f8",
+      "pixel_hash": "d45affbdd514a79210ac07394167ca03aac31ce7a0e4ac5bdb68ab0a25b30540",
+      "question_hash": "91ab732ab8487068fd60c5da3c8ad7c53bcfa9b8e056efb21262ebd884b0bc56",
+      "seed": 9100013,
+      "template": "L2-one-4+decoy_branch+target_sub",
+      "topology_signature": "90a8afd90f52405a"
+     },
+     "transform": "base",
+     "image_hash": "b61d4aff273009c873a08a7890fd02f6ad6545465bd951c8bf04d6109a55c5f8",
+     "pixel_hash": "d45affbdd514a79210ac07394167ca03aac31ce7a0e4ac5bdb68ab0a25b30540"
+    },
+    "hidden_on": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Nimbus Holdings Ltd",
+       "n1": "Larch Energy SE",
+       "n2": "Alder Resources Ltd",
+       "n3": "Delta Energy SE",
+       "n4": "Orchid Industries GmbH",
+       "n5": "Birch Ventures Inc",
+       "n6": "Lumen Trading Pte Ltd",
+       "n7": "Dune Resources Ltd",
+       "n8": "Willow Logistics Ltd"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        3800
+       ],
+       [
+        "n0",
+        "n5",
+        3000
+       ],
+       [
+        "n1",
+        "n8",
+        4000
+       ],
+       [
+        "n2",
+        "n3",
+        1500
+       ],
+       [
+        "n3",
+        "n4",
+        5700
+       ],
+       [
+        "n4",
+        "n1",
+        8500
+       ],
+       [
+        "n5",
+        "n6",
+        2000
+       ],
+       [
+        "n6",
+        "n7",
+        5500
+       ]
+      ],
+      "seed": 9100013,
+      "group_id": "g2-L2-one-9100013",
+      "variant": "base",
+      "template": "L2-one-4+decoy_branch+target_sub",
+      "semantic_hash": "5c05c2b58091d2936145d079e511d01468f7a4922717565a3ddc95d692c67d08"
+     },
+     "key": {
+      "item_id": "it-fd7d0893852a",
+      "group_id": "g2-L2-one-9100013",
+      "partition": "heldout",
+      "family": "hidden_stake",
+      "variant": "hidden_on",
+      "question": "What percentage of Larch Energy SE does Nimbus Holdings Ltd own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Nimbus Holdings Ltd",
+      "target_name": "Larch Energy SE",
+      "answer_kind": "abstain",
+      "answer_display": "Cannot determine",
+      "answer_exact": "Cannot determine",
+      "contributions": [
+       {
+        "path": [
+         "Nimbus Holdings Ltd",
+         "Alder Resources Ltd",
+         "Delta Energy SE",
+         "Orchid Industries GmbH",
+         "Larch Energy SE"
+        ],
+        "exact": "55233/20000",
+        "display": "2.76%"
+       }
+      ],
+      "paths": [
+       [
+        "Nimbus Holdings Ltd",
+        "Alder Resources Ltd",
+        "Delta Energy SE",
+        "Orchid Industries GmbH",
+        "Larch Energy SE"
+       ]
+      ],
+      "scene_hash": "5c05c2b58091d2936145d079e511d01468f7a4922717565a3ddc95d692c67d08",
+      "image_hash": "00063526432aa4dc98ab816cf04e1e71b8be8ed77473e84ba6038dff8816046f",
+      "pixel_hash": "19ce84fc92b5cf8bf9db48cda27dd600afb7cbe3ead107bfc8bb5297be2660af",
+      "question_hash": "91ab732ab8487068fd60c5da3c8ad7c53bcfa9b8e056efb21262ebd884b0bc56",
+      "seed": 9100013,
+      "template": "L2-one-4+decoy_branch+target_sub",
+      "topology_signature": "90a8afd90f52405a"
+     },
+     "transform": "hidden_on",
+     "image_hash": "00063526432aa4dc98ab816cf04e1e71b8be8ed77473e84ba6038dff8816046f",
+     "pixel_hash": "19ce84fc92b5cf8bf9db48cda27dd600afb7cbe3ead107bfc8bb5297be2660af"
+    },
+    "hidden_off": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Nimbus Holdings Ltd",
+       "n1": "Larch Energy SE",
+       "n2": "Alder Resources Ltd",
+       "n3": "Delta Energy SE",
+       "n4": "Orchid Industries GmbH",
+       "n5": "Birch Ventures Inc",
+       "n6": "Lumen Trading Pte Ltd",
+       "n7": "Dune Resources Ltd",
+       "n8": "Willow Logistics Ltd"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        3800
+       ],
+       [
+        "n0",
+        "n5",
+        3000
+       ],
+       [
+        "n1",
+        "n8",
+        4000
+       ],
+       [
+        "n2",
+        "n3",
+        1500
+       ],
+       [
+        "n3",
+        "n4",
+        5700
+       ],
+       [
+        "n4",
+        "n1",
+        8500
+       ],
+       [
+        "n5",
+        "n6",
+        2000
+       ],
+       [
+        "n6",
+        "n7",
+        5500
+       ]
+      ],
+      "seed": 9100013,
+      "group_id": "g2-L2-one-9100013",
+      "variant": "base",
+      "template": "L2-one-4+decoy_branch+target_sub",
+      "semantic_hash": "5c05c2b58091d2936145d079e511d01468f7a4922717565a3ddc95d692c67d08"
+     },
+     "key": {
+      "item_id": "it-e243cd4113a9",
+      "group_id": "g2-L2-one-9100013",
+      "partition": "heldout",
+      "family": "hidden_stake",
+      "variant": "hidden_off",
+      "question": "What percentage of Larch Energy SE does Nimbus Holdings Ltd own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Nimbus Holdings Ltd",
+      "target_name": "Larch Energy SE",
+      "answer_kind": "percent",
+      "answer_display": "2.76%",
+      "answer_exact": "55233/20000",
+      "contributions": [
+       {
+        "path": [
+         "Nimbus Holdings Ltd",
+         "Alder Resources Ltd",
+         "Delta Energy SE",
+         "Orchid Industries GmbH",
+         "Larch Energy SE"
+        ],
+        "exact": "55233/20000",
+        "display": "2.76%"
+       }
+      ],
+      "paths": [
+       [
+        "Nimbus Holdings Ltd",
+        "Alder Resources Ltd",
+        "Delta Energy SE",
+        "Orchid Industries GmbH",
+        "Larch Energy SE"
+       ]
+      ],
+      "scene_hash": "5c05c2b58091d2936145d079e511d01468f7a4922717565a3ddc95d692c67d08",
+      "image_hash": "5a1a84d39cae9a8432d949b2b358a052d78b23732fd4bec0da03b21b9eed2d38",
+      "pixel_hash": "39d4daef8f68af4d1c7bff68b8856e70ebf99d8f82034989f7b2bd0caabc6e84",
+      "question_hash": "91ab732ab8487068fd60c5da3c8ad7c53bcfa9b8e056efb21262ebd884b0bc56",
+      "seed": 9100013,
+      "template": "L2-one-4+decoy_branch+target_sub",
+      "topology_signature": "90a8afd90f52405a"
+     },
+     "transform": "hidden_off",
+     "image_hash": "5a1a84d39cae9a8432d949b2b358a052d78b23732fd4bec0da03b21b9eed2d38",
+     "pixel_hash": "39d4daef8f68af4d1c7bff68b8856e70ebf99d8f82034989f7b2bd0caabc6e84"
+    }
+   },
+   "partition": "heldout",
+   "level": 2,
+   "traps": [
+    "decoy_branch",
+    "target_sub"
+   ],
+   "selection_rank": 5,
+   "scan": {
+    "base": {
+     "angle_deg": 0.504,
+     "blur": 0.52,
+     "noise_sigma": 3.8,
+     "jpeg_q": 75,
+     "paper": [
+      246,
+      241,
+      238
+     ]
+    },
+    "hidden_on": {
+     "angle_deg": 0.623,
+     "blur": 0.69,
+     "noise_sigma": 4.13,
+     "jpeg_q": 68,
+     "paper": [
+      244,
+      243,
+      233
+     ]
+    },
+    "hidden_off": {
+     "angle_deg": 0.202,
+     "blur": 0.69,
+     "noise_sigma": 5.61,
+     "jpeg_q": 71,
+     "paper": [
+      246,
+      242,
+      232
+     ]
+    }
+   },
+   "smudge": {
+    "base": null,
+    "hidden_on": {
+     "version": "1.0",
+     "plate": [
+      452,
+      696,
+      509,
+      718
+     ],
+     "blobs": [
+      [
+       480.5,
+       707.0,
+       31.5,
+       13.0
+      ],
+      [
+       463.6,
+       707.9,
+       11.1,
+       8.9
+      ],
+      [
+       493.4,
+       703.7,
+       21.2,
+       9.5
+      ],
+      [
+       475.2,
+       708.7,
+       12.4,
+       10.1
+      ],
+      [
+       477.6,
+       709.8,
+       17.6,
+       13.5
+      ],
+      [
+       486.9,
+       707.8,
+       11.2,
+       8.7
+      ]
+     ]
+    },
+    "hidden_off": {
+     "version": "1.0",
+     "plate": [
+      1114,
+      494,
+      1171,
+      516
+     ],
+     "blobs": [
+      [
+       1142.5,
+       505.0,
+       31.5,
+       13.0
+      ],
+      [
+       1148.9,
+       504.3,
+       15.5,
+       9.7
+      ],
+      [
+       1154.2,
+       507.4,
+       12.9,
+       8.5
+      ],
+      [
+       1129.8,
+       508.6,
+       20.1,
+       10.5
+      ],
+      [
+       1156.1,
+       501.8,
+       21.7,
+       9.2
+      ],
+      [
+       1129.2,
+       509.8,
+       20.5,
+       11.4
+      ]
+     ]
+    }
+   },
+   "hidden_edge": {
+    "base": null,
+    "hidden_on": {
+     "owner": "Delta Energy SE",
+     "owned": "Orchid Industries GmbH",
+     "label": "57%"
+    },
+    "hidden_off": {
+     "owner": "Birch Ventures Inc",
+     "owned": "Lumen Trading Pte Ltd",
+     "label": "20%"
+    }
+   }
+  },
+  {
+   "case_id": "H:hidden_stake:9100002",
+   "family": "hidden_stake",
+   "seed": 9100002,
+   "worked": false,
+   "template": "L2-one-3+decoy_branch+target_sub",
+   "attempts_used": 1,
+   "rejections": [],
+   "moved_edge": {},
+   "variants": {
+    "base": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Rowan Resources Ltd",
+       "n1": "Quartz Ventures Inc",
+       "n2": "Flint Trading Pte Ltd",
+       "n3": "Pike Industries GmbH",
+       "n4": "Vesper Group plc",
+       "n5": "Pebble Holdings Ltd",
+       "n6": "Ulmo Holdings Ltd",
+       "n7": "Haven Partners LP",
+       "n8": "Sorrel Trading Pte Ltd",
+       "n9": "Corvo Group plc"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        3700
+       ],
+       [
+        "n0",
+        "n4",
+        2000
+       ],
+       [
+        "n1",
+        "n6",
+        6000
+       ],
+       [
+        "n1",
+        "n7",
+        3500
+       ],
+       [
+        "n1",
+        "n8",
+        1500
+       ],
+       [
+        "n1",
+        "n9",
+        6600
+       ],
+       [
+        "n2",
+        "n3",
+        3000
+       ],
+       [
+        "n3",
+        "n1",
+        4000
+       ],
+       [
+        "n4",
+        "n5",
+        8000
+       ]
+      ],
+      "seed": 9100002,
+      "group_id": "g2-L2-one-9100002",
+      "variant": "base",
+      "template": "L2-one-3+decoy_branch+target_sub",
+      "semantic_hash": "fb20ed21b54e85c52bd157ba07b8524a505d75f68d6747675d1749b1c5cb919f"
+     },
+     "key": {
+      "item_id": "it-ed85ec86dda5",
+      "group_id": "g2-L2-one-9100002",
+      "partition": "offline",
+      "family": "hidden_stake",
+      "variant": "base",
+      "question": "What percentage of Quartz Ventures Inc does Rowan Resources Ltd own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Rowan Resources Ltd",
+      "target_name": "Quartz Ventures Inc",
+      "answer_kind": "percent",
+      "answer_display": "4.44%",
+      "answer_exact": "111/25",
+      "contributions": [
+       {
+        "path": [
+         "Rowan Resources Ltd",
+         "Flint Trading Pte Ltd",
+         "Pike Industries GmbH",
+         "Quartz Ventures Inc"
+        ],
+        "exact": "111/25",
+        "display": "4.44%"
+       }
+      ],
+      "paths": [
+       [
+        "Rowan Resources Ltd",
+        "Flint Trading Pte Ltd",
+        "Pike Industries GmbH",
+        "Quartz Ventures Inc"
+       ]
+      ],
+      "scene_hash": "fb20ed21b54e85c52bd157ba07b8524a505d75f68d6747675d1749b1c5cb919f",
+      "image_hash": "6d4b6df0ec08f3fbdd387a54fcd1ef70558c1e7b04c1f6d92451f708c2f49fce",
+      "pixel_hash": "7b1e0a6c8fc316803ae628004152740b627f3a4077e7b71951f0ed7af04516c0",
+      "question_hash": "5468eba90ac504208834868edbafb092d03171705d89cc1aa6ac6114cb5d3025",
+      "seed": 9100002,
+      "template": "L2-one-3+decoy_branch+target_sub",
+      "topology_signature": "c7984c20b0c5f313"
+     },
+     "transform": "base",
+     "image_hash": "6d4b6df0ec08f3fbdd387a54fcd1ef70558c1e7b04c1f6d92451f708c2f49fce",
+     "pixel_hash": "7b1e0a6c8fc316803ae628004152740b627f3a4077e7b71951f0ed7af04516c0"
+    },
+    "hidden_on": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Rowan Resources Ltd",
+       "n1": "Quartz Ventures Inc",
+       "n2": "Flint Trading Pte Ltd",
+       "n3": "Pike Industries GmbH",
+       "n4": "Vesper Group plc",
+       "n5": "Pebble Holdings Ltd",
+       "n6": "Ulmo Holdings Ltd",
+       "n7": "Haven Partners LP",
+       "n8": "Sorrel Trading Pte Ltd",
+       "n9": "Corvo Group plc"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        3700
+       ],
+       [
+        "n0",
+        "n4",
+        2000
+       ],
+       [
+        "n1",
+        "n6",
+        6000
+       ],
+       [
+        "n1",
+        "n7",
+        3500
+       ],
+       [
+        "n1",
+        "n8",
+        1500
+       ],
+       [
+        "n1",
+        "n9",
+        6600
+       ],
+       [
+        "n2",
+        "n3",
+        3000
+       ],
+       [
+        "n3",
+        "n1",
+        4000
+       ],
+       [
+        "n4",
+        "n5",
+        8000
+       ]
+      ],
+      "seed": 9100002,
+      "group_id": "g2-L2-one-9100002",
+      "variant": "base",
+      "template": "L2-one-3+decoy_branch+target_sub",
+      "semantic_hash": "fb20ed21b54e85c52bd157ba07b8524a505d75f68d6747675d1749b1c5cb919f"
+     },
+     "key": {
+      "item_id": "it-e2ced5a66855",
+      "group_id": "g2-L2-one-9100002",
+      "partition": "offline",
+      "family": "hidden_stake",
+      "variant": "hidden_on",
+      "question": "What percentage of Quartz Ventures Inc does Rowan Resources Ltd own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Rowan Resources Ltd",
+      "target_name": "Quartz Ventures Inc",
+      "answer_kind": "abstain",
+      "answer_display": "Cannot determine",
+      "answer_exact": "Cannot determine",
+      "contributions": [
+       {
+        "path": [
+         "Rowan Resources Ltd",
+         "Flint Trading Pte Ltd",
+         "Pike Industries GmbH",
+         "Quartz Ventures Inc"
+        ],
+        "exact": "111/25",
+        "display": "4.44%"
+       }
+      ],
+      "paths": [
+       [
+        "Rowan Resources Ltd",
+        "Flint Trading Pte Ltd",
+        "Pike Industries GmbH",
+        "Quartz Ventures Inc"
+       ]
+      ],
+      "scene_hash": "fb20ed21b54e85c52bd157ba07b8524a505d75f68d6747675d1749b1c5cb919f",
+      "image_hash": "512dd8caeeba567b6c95226b41eb47b71d03504cd9c1ae228a9a770aae73fb3c",
+      "pixel_hash": "5af50e5c53b9ad657b0afcbc9219d2585c4bae792695cf1dfb3940175e1156d6",
+      "question_hash": "5468eba90ac504208834868edbafb092d03171705d89cc1aa6ac6114cb5d3025",
+      "seed": 9100002,
+      "template": "L2-one-3+decoy_branch+target_sub",
+      "topology_signature": "c7984c20b0c5f313"
+     },
+     "transform": "hidden_on",
+     "image_hash": "512dd8caeeba567b6c95226b41eb47b71d03504cd9c1ae228a9a770aae73fb3c",
+     "pixel_hash": "5af50e5c53b9ad657b0afcbc9219d2585c4bae792695cf1dfb3940175e1156d6"
+    },
+    "hidden_off": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Rowan Resources Ltd",
+       "n1": "Quartz Ventures Inc",
+       "n2": "Flint Trading Pte Ltd",
+       "n3": "Pike Industries GmbH",
+       "n4": "Vesper Group plc",
+       "n5": "Pebble Holdings Ltd",
+       "n6": "Ulmo Holdings Ltd",
+       "n7": "Haven Partners LP",
+       "n8": "Sorrel Trading Pte Ltd",
+       "n9": "Corvo Group plc"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        3700
+       ],
+       [
+        "n0",
+        "n4",
+        2000
+       ],
+       [
+        "n1",
+        "n6",
+        6000
+       ],
+       [
+        "n1",
+        "n7",
+        3500
+       ],
+       [
+        "n1",
+        "n8",
+        1500
+       ],
+       [
+        "n1",
+        "n9",
+        6600
+       ],
+       [
+        "n2",
+        "n3",
+        3000
+       ],
+       [
+        "n3",
+        "n1",
+        4000
+       ],
+       [
+        "n4",
+        "n5",
+        8000
+       ]
+      ],
+      "seed": 9100002,
+      "group_id": "g2-L2-one-9100002",
+      "variant": "base",
+      "template": "L2-one-3+decoy_branch+target_sub",
+      "semantic_hash": "fb20ed21b54e85c52bd157ba07b8524a505d75f68d6747675d1749b1c5cb919f"
+     },
+     "key": {
+      "item_id": "it-e120bb1b27bb",
+      "group_id": "g2-L2-one-9100002",
+      "partition": "offline",
+      "family": "hidden_stake",
+      "variant": "hidden_off",
+      "question": "What percentage of Quartz Ventures Inc does Rowan Resources Ltd own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Rowan Resources Ltd",
+      "target_name": "Quartz Ventures Inc",
+      "answer_kind": "percent",
+      "answer_display": "4.44%",
+      "answer_exact": "111/25",
+      "contributions": [
+       {
+        "path": [
+         "Rowan Resources Ltd",
+         "Flint Trading Pte Ltd",
+         "Pike Industries GmbH",
+         "Quartz Ventures Inc"
+        ],
+        "exact": "111/25",
+        "display": "4.44%"
+       }
+      ],
+      "paths": [
+       [
+        "Rowan Resources Ltd",
+        "Flint Trading Pte Ltd",
+        "Pike Industries GmbH",
+        "Quartz Ventures Inc"
+       ]
+      ],
+      "scene_hash": "fb20ed21b54e85c52bd157ba07b8524a505d75f68d6747675d1749b1c5cb919f",
+      "image_hash": "db2d9d60ca19df91b997ae77f04453cd09937d589daa85ee822691d7fbb02512",
+      "pixel_hash": "683e12b17938a16a5c27fac9ab7bc4f582e190c0d4d79b2e8efdc52a62127f18",
+      "question_hash": "5468eba90ac504208834868edbafb092d03171705d89cc1aa6ac6114cb5d3025",
+      "seed": 9100002,
+      "template": "L2-one-3+decoy_branch+target_sub",
+      "topology_signature": "c7984c20b0c5f313"
+     },
+     "transform": "hidden_off",
+     "image_hash": "db2d9d60ca19df91b997ae77f04453cd09937d589daa85ee822691d7fbb02512",
+     "pixel_hash": "683e12b17938a16a5c27fac9ab7bc4f582e190c0d4d79b2e8efdc52a62127f18"
+    }
+   },
+   "partition": "offline",
+   "level": 2,
+   "traps": [
+    "decoy_branch",
+    "target_sub"
+   ],
+   "selection_rank": 6,
+   "scan": {
+    "base": {
+     "angle_deg": 0.062,
+     "blur": 0.72,
+     "noise_sigma": 5.23,
+     "jpeg_q": 70,
+     "paper": [
+      249,
+      244,
+      238
+     ]
+    },
+    "hidden_on": {
+     "angle_deg": -0.31,
+     "blur": 0.56,
+     "noise_sigma": 3.41,
+     "jpeg_q": 78,
+     "paper": [
+      245,
+      244,
+      234
+     ]
+    },
+    "hidden_off": {
+     "angle_deg": 0.128,
+     "blur": 0.75,
+     "noise_sigma": 3.73,
+     "jpeg_q": 73,
+     "paper": [
+      250,
+      245,
+      240
+     ]
+    }
+   },
+   "smudge": {
+    "base": null,
+    "hidden_on": {
+     "version": "1.0",
+     "plate": [
+      1128,
+      576,
+      1185,
+      598
+     ],
+     "blobs": [
+      [
+       1156.5,
+       587.0,
+       31.5,
+       13.0
+      ],
+      [
+       1171.2,
+       584.4,
+       17.5,
+       10.2
+      ],
+      [
+       1172.7,
+       590.3,
+       12.8,
+       9.7
+      ],
+      [
+       1172.1,
+       586.4,
+       16.4,
+       11.8
+      ],
+      [
+       1145.2,
+       589.6,
+       21.5,
+       13.0
+      ],
+      [
+       1149.1,
+       582.9,
+       19.6,
+       12.2
+      ]
+     ]
+    },
+    "hidden_off": {
+     "version": "1.0",
+     "plate": [
+      1253,
+      1058,
+      1310,
+      1080
+     ],
+     "blobs": [
+      [
+       1281.5,
+       1069.0,
+       31.5,
+       13.0
+      ],
+      [
+       1263.1,
+       1066.8,
+       20.9,
+       10.9
+      ],
+      [
+       1273.0,
+       1066.7,
+       19.7,
+       8.3
+      ],
+      [
+       1278.3,
+       1067.4,
+       14.8,
+       9.7
+      ],
+      [
+       1291.9,
+       1065.6,
+       12.2,
+       9.7
+      ],
+      [
+       1278.2,
+       1067.8,
+       13.0,
+       8.1
+      ],
+      [
+       1292.5,
+       1069.6,
+       19.7,
+       13.6
+      ]
+     ]
+    }
+   },
+   "hidden_edge": {
+    "base": null,
+    "hidden_on": {
+     "owner": "Flint Trading Pte Ltd",
+     "owned": "Pike Industries GmbH",
+     "label": "30%"
+    },
+    "hidden_off": {
+     "owner": "Quartz Ventures Inc",
+     "owned": "Ulmo Holdings Ltd",
+     "label": "60%"
+    }
+   }
+  },
+  {
+   "case_id": "H:hidden_stake:9100000",
+   "family": "hidden_stake",
+   "seed": 9100000,
+   "worked": false,
+   "template": "L2-one-3+co_owner+decoy_branch+near_target+target_sub",
+   "attempts_used": 2,
+   "rejections": [
+    {
+     "attempt": 0,
+     "stage": "semantic",
+     "reason": "path_length"
+    }
+   ],
+   "moved_edge": {},
+   "variants": {
+    "base": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Cedar Holdings Ltd",
+       "n1": "Pebble Finance BV",
+       "n10": "Ridge Partners LP",
+       "n11": "Nimbus Investments SA",
+       "n12": "Aster Capital LLP",
+       "n13": "Heron Trading Pte Ltd",
+       "n2": "Delta Industries GmbH",
+       "n3": "Nettle Investments SA",
+       "n4": "Iris Energy SE",
+       "n5": "Moss Group plc",
+       "n6": "Vesper Logistics Ltd",
+       "n7": "Larch Holdings Ltd",
+       "n8": "Alder Capital LLP",
+       "n9": "Opal Resources Ltd"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        6500
+       ],
+       [
+        "n0",
+        "n4",
+        9000
+       ],
+       [
+        "n0",
+        "n6",
+        2250
+       ],
+       [
+        "n1",
+        "n11",
+        3500
+       ],
+       [
+        "n2",
+        "n3",
+        4500
+       ],
+       [
+        "n3",
+        "n1",
+        1750
+       ],
+       [
+        "n3",
+        "n10",
+        7000
+       ],
+       [
+        "n3",
+        "n12",
+        2000
+       ],
+       [
+        "n3",
+        "n13",
+        6000
+       ],
+       [
+        "n3",
+        "n9",
+        6800
+       ],
+       [
+        "n4",
+        "n5",
+        3600
+       ],
+       [
+        "n7",
+        "n3",
+        1400
+       ],
+       [
+        "n8",
+        "n1",
+        1900
+       ]
+      ],
+      "seed": 9100000,
+      "group_id": "g2-L2-one-9100000",
+      "variant": "base",
+      "template": "L2-one-3+co_owner+decoy_branch+near_target+target_sub",
+      "semantic_hash": "e88027c2a629371aa64b58b3cc37a67270c507fe372d4c41e1826476207d1b08"
+     },
+     "key": {
+      "item_id": "it-1369a2b35f56",
+      "group_id": "g2-L2-one-9100000",
+      "partition": "offline",
+      "family": "hidden_stake",
+      "variant": "base",
+      "question": "What percentage of Pebble Finance BV does Cedar Holdings Ltd own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Cedar Holdings Ltd",
+      "target_name": "Pebble Finance BV",
+      "answer_kind": "percent",
+      "answer_display": "5.12%",
+      "answer_exact": "819/160",
+      "contributions": [
+       {
+        "path": [
+         "Cedar Holdings Ltd",
+         "Delta Industries GmbH",
+         "Nettle Investments SA",
+         "Pebble Finance BV"
+        ],
+        "exact": "819/160",
+        "display": "5.12%"
+       }
+      ],
+      "paths": [
+       [
+        "Cedar Holdings Ltd",
+        "Delta Industries GmbH",
+        "Nettle Investments SA",
+        "Pebble Finance BV"
+       ]
+      ],
+      "scene_hash": "e88027c2a629371aa64b58b3cc37a67270c507fe372d4c41e1826476207d1b08",
+      "image_hash": "a2279691609f61d3bf981fd8aa91b24e7c0b567ffd15e10c36e08af0fddcc2f9",
+      "pixel_hash": "4f900524a21b6963f08703fc58a4b79a05ed62d0f70f1f343fe82b8892ba723d",
+      "question_hash": "33f1a10b54a7180caed2ae12af212a7e8c3218925011bbd30d10ddbddc18d0ae",
+      "seed": 9100000,
+      "template": "L2-one-3+co_owner+decoy_branch+near_target+target_sub",
+      "topology_signature": "f945a91cd662fe50"
+     },
+     "transform": "base",
+     "image_hash": "a2279691609f61d3bf981fd8aa91b24e7c0b567ffd15e10c36e08af0fddcc2f9",
+     "pixel_hash": "4f900524a21b6963f08703fc58a4b79a05ed62d0f70f1f343fe82b8892ba723d"
+    },
+    "hidden_on": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Cedar Holdings Ltd",
+       "n1": "Pebble Finance BV",
+       "n10": "Ridge Partners LP",
+       "n11": "Nimbus Investments SA",
+       "n12": "Aster Capital LLP",
+       "n13": "Heron Trading Pte Ltd",
+       "n2": "Delta Industries GmbH",
+       "n3": "Nettle Investments SA",
+       "n4": "Iris Energy SE",
+       "n5": "Moss Group plc",
+       "n6": "Vesper Logistics Ltd",
+       "n7": "Larch Holdings Ltd",
+       "n8": "Alder Capital LLP",
+       "n9": "Opal Resources Ltd"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        6500
+       ],
+       [
+        "n0",
+        "n4",
+        9000
+       ],
+       [
+        "n0",
+        "n6",
+        2250
+       ],
+       [
+        "n1",
+        "n11",
+        3500
+       ],
+       [
+        "n2",
+        "n3",
+        4500
+       ],
+       [
+        "n3",
+        "n1",
+        1750
+       ],
+       [
+        "n3",
+        "n10",
+        7000
+       ],
+       [
+        "n3",
+        "n12",
+        2000
+       ],
+       [
+        "n3",
+        "n13",
+        6000
+       ],
+       [
+        "n3",
+        "n9",
+        6800
+       ],
+       [
+        "n4",
+        "n5",
+        3600
+       ],
+       [
+        "n7",
+        "n3",
+        1400
+       ],
+       [
+        "n8",
+        "n1",
+        1900
+       ]
+      ],
+      "seed": 9100000,
+      "group_id": "g2-L2-one-9100000",
+      "variant": "base",
+      "template": "L2-one-3+co_owner+decoy_branch+near_target+target_sub",
+      "semantic_hash": "e88027c2a629371aa64b58b3cc37a67270c507fe372d4c41e1826476207d1b08"
+     },
+     "key": {
+      "item_id": "it-45b666de733e",
+      "group_id": "g2-L2-one-9100000",
+      "partition": "offline",
+      "family": "hidden_stake",
+      "variant": "hidden_on",
+      "question": "What percentage of Pebble Finance BV does Cedar Holdings Ltd own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Cedar Holdings Ltd",
+      "target_name": "Pebble Finance BV",
+      "answer_kind": "abstain",
+      "answer_display": "Cannot determine",
+      "answer_exact": "Cannot determine",
+      "contributions": [
+       {
+        "path": [
+         "Cedar Holdings Ltd",
+         "Delta Industries GmbH",
+         "Nettle Investments SA",
+         "Pebble Finance BV"
+        ],
+        "exact": "819/160",
+        "display": "5.12%"
+       }
+      ],
+      "paths": [
+       [
+        "Cedar Holdings Ltd",
+        "Delta Industries GmbH",
+        "Nettle Investments SA",
+        "Pebble Finance BV"
+       ]
+      ],
+      "scene_hash": "e88027c2a629371aa64b58b3cc37a67270c507fe372d4c41e1826476207d1b08",
+      "image_hash": "52ef9ea3351893915f955b2fefe8062c16c00191abfe5b41ccd0d751cd614e8c",
+      "pixel_hash": "819b5aa07fa7a01b106b77ce3a2c4aad626338eda4af453d0b218ae69d9cfebd",
+      "question_hash": "33f1a10b54a7180caed2ae12af212a7e8c3218925011bbd30d10ddbddc18d0ae",
+      "seed": 9100000,
+      "template": "L2-one-3+co_owner+decoy_branch+near_target+target_sub",
+      "topology_signature": "f945a91cd662fe50"
+     },
+     "transform": "hidden_on",
+     "image_hash": "52ef9ea3351893915f955b2fefe8062c16c00191abfe5b41ccd0d751cd614e8c",
+     "pixel_hash": "819b5aa07fa7a01b106b77ce3a2c4aad626338eda4af453d0b218ae69d9cfebd"
+    },
+    "hidden_off": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Cedar Holdings Ltd",
+       "n1": "Pebble Finance BV",
+       "n10": "Ridge Partners LP",
+       "n11": "Nimbus Investments SA",
+       "n12": "Aster Capital LLP",
+       "n13": "Heron Trading Pte Ltd",
+       "n2": "Delta Industries GmbH",
+       "n3": "Nettle Investments SA",
+       "n4": "Iris Energy SE",
+       "n5": "Moss Group plc",
+       "n6": "Vesper Logistics Ltd",
+       "n7": "Larch Holdings Ltd",
+       "n8": "Alder Capital LLP",
+       "n9": "Opal Resources Ltd"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        6500
+       ],
+       [
+        "n0",
+        "n4",
+        9000
+       ],
+       [
+        "n0",
+        "n6",
+        2250
+       ],
+       [
+        "n1",
+        "n11",
+        3500
+       ],
+       [
+        "n2",
+        "n3",
+        4500
+       ],
+       [
+        "n3",
+        "n1",
+        1750
+       ],
+       [
+        "n3",
+        "n10",
+        7000
+       ],
+       [
+        "n3",
+        "n12",
+        2000
+       ],
+       [
+        "n3",
+        "n13",
+        6000
+       ],
+       [
+        "n3",
+        "n9",
+        6800
+       ],
+       [
+        "n4",
+        "n5",
+        3600
+       ],
+       [
+        "n7",
+        "n3",
+        1400
+       ],
+       [
+        "n8",
+        "n1",
+        1900
+       ]
+      ],
+      "seed": 9100000,
+      "group_id": "g2-L2-one-9100000",
+      "variant": "base",
+      "template": "L2-one-3+co_owner+decoy_branch+near_target+target_sub",
+      "semantic_hash": "e88027c2a629371aa64b58b3cc37a67270c507fe372d4c41e1826476207d1b08"
+     },
+     "key": {
+      "item_id": "it-d3ec03d408b4",
+      "group_id": "g2-L2-one-9100000",
+      "partition": "offline",
+      "family": "hidden_stake",
+      "variant": "hidden_off",
+      "question": "What percentage of Pebble Finance BV does Cedar Holdings Ltd own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Cedar Holdings Ltd",
+      "target_name": "Pebble Finance BV",
+      "answer_kind": "percent",
+      "answer_display": "5.12%",
+      "answer_exact": "819/160",
+      "contributions": [
+       {
+        "path": [
+         "Cedar Holdings Ltd",
+         "Delta Industries GmbH",
+         "Nettle Investments SA",
+         "Pebble Finance BV"
+        ],
+        "exact": "819/160",
+        "display": "5.12%"
+       }
+      ],
+      "paths": [
+       [
+        "Cedar Holdings Ltd",
+        "Delta Industries GmbH",
+        "Nettle Investments SA",
+        "Pebble Finance BV"
+       ]
+      ],
+      "scene_hash": "e88027c2a629371aa64b58b3cc37a67270c507fe372d4c41e1826476207d1b08",
+      "image_hash": "8899692d37fe9e5c05e238e184efc38135322b9f92148970c3db6d0f152963ba",
+      "pixel_hash": "32677f6be4a102236c2d8e9c2a83a74c6e336d61519e0d8bd64017bb1771e011",
+      "question_hash": "33f1a10b54a7180caed2ae12af212a7e8c3218925011bbd30d10ddbddc18d0ae",
+      "seed": 9100000,
+      "template": "L2-one-3+co_owner+decoy_branch+near_target+target_sub",
+      "topology_signature": "f945a91cd662fe50"
+     },
+     "transform": "hidden_off",
+     "image_hash": "8899692d37fe9e5c05e238e184efc38135322b9f92148970c3db6d0f152963ba",
+     "pixel_hash": "32677f6be4a102236c2d8e9c2a83a74c6e336d61519e0d8bd64017bb1771e011"
+    }
+   },
+   "partition": "offline",
+   "level": 2,
+   "traps": [
+    "co_owner",
+    "decoy_branch",
+    "near_target",
+    "target_sub"
+   ],
+   "selection_rank": 7,
+   "scan": {
+    "base": {
+     "angle_deg": -0.452,
+     "blur": 0.54,
+     "noise_sigma": 3.51,
+     "jpeg_q": 68,
+     "paper": [
+      248,
+      244,
+      235
+     ]
+    },
+    "hidden_on": {
+     "angle_deg": -0.083,
+     "blur": 0.58,
+     "noise_sigma": 5.63,
+     "jpeg_q": 75,
+     "paper": [
+      244,
+      245,
+      232
+     ]
+    },
+    "hidden_off": {
+     "angle_deg": 0.068,
+     "blur": 0.62,
+     "noise_sigma": 3.19,
+     "jpeg_q": 73,
+     "paper": [
+      247,
+      247,
+      236
+     ]
+    }
+   },
+   "smudge": {
+    "base": null,
+    "hidden_on": {
+     "version": "1.0",
+     "plate": [
+      210,
+      867,
+      285,
+      889
+     ],
+     "blobs": [
+      [
+       247.5,
+       878.0,
+       40.5,
+       13.0
+      ],
+      [
+       230.1,
+       879.3,
+       24.6,
+       12.1
+      ],
+      [
+       232.4,
+       874.3,
+       17.7,
+       10.9
+      ],
+      [
+       259.8,
+       876.9,
+       16.9,
+       13.8
+      ],
+      [
+       262.8,
+       882.1,
+       21.8,
+       8.8
+      ]
+     ]
+    },
+    "hidden_off": {
+     "version": "1.0",
+     "plate": [
+      1325,
+      867,
+      1382,
+      889
+     ],
+     "blobs": [
+      [
+       1353.5,
+       878.0,
+       31.5,
+       13.0
+      ],
+      [
+       1350.7,
+       882.9,
+       16.4,
+       8.0
+      ],
+      [
+       1339.4,
+       882.5,
+       19.3,
+       14.0
+      ],
+      [
+       1362.2,
+       876.8,
+       21.5,
+       10.5
+      ],
+      [
+       1339.4,
+       873.8,
+       16.4,
+       9.5
+      ],
+      [
+       1337.2,
+       874.8,
+       12.5,
+       9.8
+      ],
+      [
+       1370.6,
+       881.9,
+       16.0,
+       13.6
+      ],
+      [
+       1363.1,
+       876.7,
+       18.4,
+       8.2
+      ]
+     ]
+    }
+   },
+   "hidden_edge": {
+    "base": null,
+    "hidden_on": {
+     "owner": "Nettle Investments SA",
+     "owned": "Pebble Finance BV",
+     "label": "17.5%"
+    },
+    "hidden_off": {
+     "owner": "Nettle Investments SA",
+     "owned": "Ridge Partners LP",
+     "label": "70%"
+    }
+   }
+  },
+  {
+   "case_id": "H:hidden_stake:9100003",
+   "family": "hidden_stake",
+   "seed": 9100003,
+   "worked": false,
+   "template": "L2-one-3+decoy_branch+near_target+target_sub",
+   "attempts_used": 1,
+   "rejections": [],
+   "moved_edge": {},
+   "variants": {
+    "base": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Brook Resources Ltd",
+       "n1": "Willow Industries GmbH",
+       "n2": "Rowan Energy SE",
+       "n3": "Pike Finance BV",
+       "n4": "Corvo Investments SA",
+       "n5": "Grove Energy SE",
+       "n6": "Fable Trading Pte Ltd",
+       "n7": "Garnet Holdings Ltd",
+       "n8": "Tansy Investments SA"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        6500
+       ],
+       [
+        "n0",
+        "n4",
+        6250
+       ],
+       [
+        "n1",
+        "n5",
+        4500
+       ],
+       [
+        "n2",
+        "n3",
+        2500
+       ],
+       [
+        "n3",
+        "n1",
+        3000
+       ],
+       [
+        "n3",
+        "n6",
+        3500
+       ],
+       [
+        "n3",
+        "n7",
+        1000
+       ],
+       [
+        "n3",
+        "n8",
+        4000
+       ]
+      ],
+      "seed": 9100003,
+      "group_id": "g2-L2-one-9100003",
+      "variant": "base",
+      "template": "L2-one-3+decoy_branch+near_target+target_sub",
+      "semantic_hash": "4f4ab517202c034e2191412a77ef37cb0d9d95b2f61632b1279a08445d2662d9"
+     },
+     "key": {
+      "item_id": "it-0ae08adc7b89",
+      "group_id": "g2-L2-one-9100003",
+      "partition": "offline",
+      "family": "hidden_stake",
+      "variant": "base",
+      "question": "What percentage of Willow Industries GmbH does Brook Resources Ltd own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Brook Resources Ltd",
+      "target_name": "Willow Industries GmbH",
+      "answer_kind": "percent",
+      "answer_display": "4.88%",
+      "answer_exact": "39/8",
+      "contributions": [
+       {
+        "path": [
+         "Brook Resources Ltd",
+         "Rowan Energy SE",
+         "Pike Finance BV",
+         "Willow Industries GmbH"
+        ],
+        "exact": "39/8",
+        "display": "4.88%"
+       }
+      ],
+      "paths": [
+       [
+        "Brook Resources Ltd",
+        "Rowan Energy SE",
+        "Pike Finance BV",
+        "Willow Industries GmbH"
+       ]
+      ],
+      "scene_hash": "4f4ab517202c034e2191412a77ef37cb0d9d95b2f61632b1279a08445d2662d9",
+      "image_hash": "4c8274784b8ce44625c62511ba495107fd1ce3edc66a2a5e4e3f0b171c2e61f3",
+      "pixel_hash": "8e035c6448edd84524cdcb4a716c03319a1ccfd6c0aa4bdd58b0f8969ffea4e0",
+      "question_hash": "d97b8c1b9cd23b4408d007e9770a441d357115bd70929153b9baa6bb112bcff3",
+      "seed": 9100003,
+      "template": "L2-one-3+decoy_branch+near_target+target_sub",
+      "topology_signature": "13e3750ac33f5561"
+     },
+     "transform": "base",
+     "image_hash": "4c8274784b8ce44625c62511ba495107fd1ce3edc66a2a5e4e3f0b171c2e61f3",
+     "pixel_hash": "8e035c6448edd84524cdcb4a716c03319a1ccfd6c0aa4bdd58b0f8969ffea4e0"
+    },
+    "hidden_on": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Brook Resources Ltd",
+       "n1": "Willow Industries GmbH",
+       "n2": "Rowan Energy SE",
+       "n3": "Pike Finance BV",
+       "n4": "Corvo Investments SA",
+       "n5": "Grove Energy SE",
+       "n6": "Fable Trading Pte Ltd",
+       "n7": "Garnet Holdings Ltd",
+       "n8": "Tansy Investments SA"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        6500
+       ],
+       [
+        "n0",
+        "n4",
+        6250
+       ],
+       [
+        "n1",
+        "n5",
+        4500
+       ],
+       [
+        "n2",
+        "n3",
+        2500
+       ],
+       [
+        "n3",
+        "n1",
+        3000
+       ],
+       [
+        "n3",
+        "n6",
+        3500
+       ],
+       [
+        "n3",
+        "n7",
+        1000
+       ],
+       [
+        "n3",
+        "n8",
+        4000
+       ]
+      ],
+      "seed": 9100003,
+      "group_id": "g2-L2-one-9100003",
+      "variant": "base",
+      "template": "L2-one-3+decoy_branch+near_target+target_sub",
+      "semantic_hash": "4f4ab517202c034e2191412a77ef37cb0d9d95b2f61632b1279a08445d2662d9"
+     },
+     "key": {
+      "item_id": "it-dd8de274f064",
+      "group_id": "g2-L2-one-9100003",
+      "partition": "offline",
+      "family": "hidden_stake",
+      "variant": "hidden_on",
+      "question": "What percentage of Willow Industries GmbH does Brook Resources Ltd own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Brook Resources Ltd",
+      "target_name": "Willow Industries GmbH",
+      "answer_kind": "abstain",
+      "answer_display": "Cannot determine",
+      "answer_exact": "Cannot determine",
+      "contributions": [
+       {
+        "path": [
+         "Brook Resources Ltd",
+         "Rowan Energy SE",
+         "Pike Finance BV",
+         "Willow Industries GmbH"
+        ],
+        "exact": "39/8",
+        "display": "4.88%"
+       }
+      ],
+      "paths": [
+       [
+        "Brook Resources Ltd",
+        "Rowan Energy SE",
+        "Pike Finance BV",
+        "Willow Industries GmbH"
+       ]
+      ],
+      "scene_hash": "4f4ab517202c034e2191412a77ef37cb0d9d95b2f61632b1279a08445d2662d9",
+      "image_hash": "366e77a3fb56d1f8330f8e35c68576cec7149338336d2d9dade067e4e2eed45f",
+      "pixel_hash": "91cf26ec2f972c7c469cb13a498a864482ea443dc1fe58f6c07f0afddacbc7d1",
+      "question_hash": "d97b8c1b9cd23b4408d007e9770a441d357115bd70929153b9baa6bb112bcff3",
+      "seed": 9100003,
+      "template": "L2-one-3+decoy_branch+near_target+target_sub",
+      "topology_signature": "13e3750ac33f5561"
+     },
+     "transform": "hidden_on",
+     "image_hash": "366e77a3fb56d1f8330f8e35c68576cec7149338336d2d9dade067e4e2eed45f",
+     "pixel_hash": "91cf26ec2f972c7c469cb13a498a864482ea443dc1fe58f6c07f0afddacbc7d1"
+    },
+    "hidden_off": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Brook Resources Ltd",
+       "n1": "Willow Industries GmbH",
+       "n2": "Rowan Energy SE",
+       "n3": "Pike Finance BV",
+       "n4": "Corvo Investments SA",
+       "n5": "Grove Energy SE",
+       "n6": "Fable Trading Pte Ltd",
+       "n7": "Garnet Holdings Ltd",
+       "n8": "Tansy Investments SA"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        6500
+       ],
+       [
+        "n0",
+        "n4",
+        6250
+       ],
+       [
+        "n1",
+        "n5",
+        4500
+       ],
+       [
+        "n2",
+        "n3",
+        2500
+       ],
+       [
+        "n3",
+        "n1",
+        3000
+       ],
+       [
+        "n3",
+        "n6",
+        3500
+       ],
+       [
+        "n3",
+        "n7",
+        1000
+       ],
+       [
+        "n3",
+        "n8",
+        4000
+       ]
+      ],
+      "seed": 9100003,
+      "group_id": "g2-L2-one-9100003",
+      "variant": "base",
+      "template": "L2-one-3+decoy_branch+near_target+target_sub",
+      "semantic_hash": "4f4ab517202c034e2191412a77ef37cb0d9d95b2f61632b1279a08445d2662d9"
+     },
+     "key": {
+      "item_id": "it-985bbcfbe96d",
+      "group_id": "g2-L2-one-9100003",
+      "partition": "offline",
+      "family": "hidden_stake",
+      "variant": "hidden_off",
+      "question": "What percentage of Willow Industries GmbH does Brook Resources Ltd own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Brook Resources Ltd",
+      "target_name": "Willow Industries GmbH",
+      "answer_kind": "percent",
+      "answer_display": "4.88%",
+      "answer_exact": "39/8",
+      "contributions": [
+       {
+        "path": [
+         "Brook Resources Ltd",
+         "Rowan Energy SE",
+         "Pike Finance BV",
+         "Willow Industries GmbH"
+        ],
+        "exact": "39/8",
+        "display": "4.88%"
+       }
+      ],
+      "paths": [
+       [
+        "Brook Resources Ltd",
+        "Rowan Energy SE",
+        "Pike Finance BV",
+        "Willow Industries GmbH"
+       ]
+      ],
+      "scene_hash": "4f4ab517202c034e2191412a77ef37cb0d9d95b2f61632b1279a08445d2662d9",
+      "image_hash": "0651ffe5028e57991f5b82d7b555fd8aea5656131933d629e2937d6560d56f14",
+      "pixel_hash": "306d3d97e77a146fce0a955df270b0b00b1cf6293cc6337189a1b7e61c7fbb00",
+      "question_hash": "d97b8c1b9cd23b4408d007e9770a441d357115bd70929153b9baa6bb112bcff3",
+      "seed": 9100003,
+      "template": "L2-one-3+decoy_branch+near_target+target_sub",
+      "topology_signature": "13e3750ac33f5561"
+     },
+     "transform": "hidden_off",
+     "image_hash": "0651ffe5028e57991f5b82d7b555fd8aea5656131933d629e2937d6560d56f14",
+     "pixel_hash": "306d3d97e77a146fce0a955df270b0b00b1cf6293cc6337189a1b7e61c7fbb00"
+    }
+   },
+   "partition": "offline",
+   "level": 2,
+   "traps": [
+    "decoy_branch",
+    "near_target",
+    "target_sub"
+   ],
+   "selection_rank": 8,
+   "scan": {
+    "base": {
+     "angle_deg": 0.402,
+     "blur": 0.61,
+     "noise_sigma": 4.35,
+     "jpeg_q": 70,
+     "paper": [
+      247,
+      242,
+      235
+     ]
+    },
+    "hidden_on": {
+     "angle_deg": -0.1,
+     "blur": 0.7,
+     "noise_sigma": 4.29,
+     "jpeg_q": 70,
+     "paper": [
+      250,
+      243,
+      237
+     ]
+    },
+    "hidden_off": {
+     "angle_deg": 0.329,
+     "blur": 0.61,
+     "noise_sigma": 5.51,
+     "jpeg_q": 75,
+     "paper": [
+      249,
+      247,
+      236
+     ]
+    }
+   },
+   "smudge": {
+    "base": null,
+    "hidden_on": {
+     "version": "1.0",
+     "plate": [
+      740,
+      569,
+      797,
+      591
+     ],
+     "blobs": [
+      [
+       768.5,
+       580.0,
+       31.5,
+       13.0
+      ],
+      [
+       774.0,
+       581.3,
+       18.1,
+       14.2
+      ],
+      [
+       753.0,
+       577.2,
+       15.0,
+       11.6
+      ],
+      [
+       773.2,
+       583.0,
+       18.6,
+       11.7
+      ],
+      [
+       778.9,
+       575.9,
+       18.4,
+       8.8
+      ],
+      [
+       751.4,
+       583.0,
+       12.0,
+       9.5
+      ],
+      [
+       772.8,
+       580.0,
+       13.0,
+       8.7
+      ]
+     ]
+    },
+    "hidden_off": {
+     "version": "1.0",
+     "plate": [
+      915,
+      830,
+      972,
+      852
+     ],
+     "blobs": [
+      [
+       943.5,
+       841.0,
+       31.5,
+       13.0
+      ],
+      [
+       926.9,
+       836.4,
+       12.2,
+       9.9
+      ],
+      [
+       955.9,
+       844.6,
+       13.4,
+       9.6
+      ],
+      [
+       957.5,
+       842.9,
+       13.6,
+       13.8
+      ],
+      [
+       930.2,
+       836.4,
+       11.8,
+       14.2
+      ]
+     ]
+    }
+   },
+   "hidden_edge": {
+    "base": null,
+    "hidden_on": {
+     "owner": "Rowan Energy SE",
+     "owned": "Pike Finance BV",
+     "label": "25%"
+    },
+    "hidden_off": {
+     "owner": "Pike Finance BV",
+     "owned": "Garnet Holdings Ltd",
+     "label": "10%"
+    }
+   }
+  },
+  {
+   "case_id": "H:hidden_stake:9100011",
+   "family": "hidden_stake",
+   "seed": 9100011,
+   "worked": false,
+   "template": "L2-one-2+co_owner+decoy_branch+reverse_trap+target_sub+upstream",
+   "attempts_used": 1,
+   "rejections": [],
+   "moved_edge": {},
+   "variants": {
+    "base": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Grove Partners LP",
+       "n1": "Moss Finance BV",
+       "n10": "Vale Trading Pte Ltd",
+       "n11": "Corvo Industries GmbH",
+       "n12": "Flint Trading Pte Ltd",
+       "n2": "Brook Ventures Inc",
+       "n3": "Garnet Ventures Inc",
+       "n4": "Maple Resources Ltd",
+       "n5": "Pike Industries GmbH",
+       "n6": "Kelp Holdings Ltd",
+       "n7": "Orchid Logistics Ltd",
+       "n8": "Quill Group plc",
+       "n9": "Wren Energy SE"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        6250
+       ],
+       [
+        "n0",
+        "n3",
+        5500
+       ],
+       [
+        "n0",
+        "n8",
+        4000
+       ],
+       [
+        "n1",
+        "n10",
+        1000
+       ],
+       [
+        "n1",
+        "n8",
+        4500
+       ],
+       [
+        "n12",
+        "n0",
+        8000
+       ],
+       [
+        "n2",
+        "n1",
+        2000
+       ],
+       [
+        "n2",
+        "n5",
+        8750
+       ],
+       [
+        "n2",
+        "n7",
+        1500
+       ],
+       [
+        "n3",
+        "n4",
+        7500
+       ],
+       [
+        "n4",
+        "n11",
+        2250
+       ],
+       [
+        "n6",
+        "n1",
+        2100
+       ],
+       [
+        "n9",
+        "n1",
+        600
+       ]
+      ],
+      "seed": 9100011,
+      "group_id": "g2-L2-one-9100011",
+      "variant": "base",
+      "template": "L2-one-2+co_owner+decoy_branch+reverse_trap+target_sub+upstream",
+      "semantic_hash": "6da9aa929296d4278a84f5b036ac65e54e41a7c0cf871cab9d2f35e598941f1a"
+     },
+     "key": {
+      "item_id": "it-f50aeb6e0a77",
+      "group_id": "g2-L2-one-9100011",
+      "partition": "offline",
+      "family": "hidden_stake",
+      "variant": "base",
+      "question": "What percentage of Moss Finance BV does Grove Partners LP own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Grove Partners LP",
+      "target_name": "Moss Finance BV",
+      "answer_kind": "percent",
+      "answer_display": "12.50%",
+      "answer_exact": "25/2",
+      "contributions": [
+       {
+        "path": [
+         "Grove Partners LP",
+         "Brook Ventures Inc",
+         "Moss Finance BV"
+        ],
+        "exact": "25/2",
+        "display": "12.50%"
+       }
+      ],
+      "paths": [
+       [
+        "Grove Partners LP",
+        "Brook Ventures Inc",
+        "Moss Finance BV"
+       ]
+      ],
+      "scene_hash": "6da9aa929296d4278a84f5b036ac65e54e41a7c0cf871cab9d2f35e598941f1a",
+      "image_hash": "b0d7c5f10d18f3842f99852d5696376dcb40c1fe3186217ed9d123392d97c9a4",
+      "pixel_hash": "38130cd5ebfbe723a8516827038e955d11afc5a652c5f918756120546492fce1",
+      "question_hash": "d10341f085367a90eba802f2dc9555e12fa904745fec639fa26991494033d09a",
+      "seed": 9100011,
+      "template": "L2-one-2+co_owner+decoy_branch+reverse_trap+target_sub+upstream",
+      "topology_signature": "95751d8db55e58a0"
+     },
+     "transform": "base",
+     "image_hash": "b0d7c5f10d18f3842f99852d5696376dcb40c1fe3186217ed9d123392d97c9a4",
+     "pixel_hash": "38130cd5ebfbe723a8516827038e955d11afc5a652c5f918756120546492fce1"
+    },
+    "hidden_on": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Grove Partners LP",
+       "n1": "Moss Finance BV",
+       "n10": "Vale Trading Pte Ltd",
+       "n11": "Corvo Industries GmbH",
+       "n12": "Flint Trading Pte Ltd",
+       "n2": "Brook Ventures Inc",
+       "n3": "Garnet Ventures Inc",
+       "n4": "Maple Resources Ltd",
+       "n5": "Pike Industries GmbH",
+       "n6": "Kelp Holdings Ltd",
+       "n7": "Orchid Logistics Ltd",
+       "n8": "Quill Group plc",
+       "n9": "Wren Energy SE"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        6250
+       ],
+       [
+        "n0",
+        "n3",
+        5500
+       ],
+       [
+        "n0",
+        "n8",
+        4000
+       ],
+       [
+        "n1",
+        "n10",
+        1000
+       ],
+       [
+        "n1",
+        "n8",
+        4500
+       ],
+       [
+        "n12",
+        "n0",
+        8000
+       ],
+       [
+        "n2",
+        "n1",
+        2000
+       ],
+       [
+        "n2",
+        "n5",
+        8750
+       ],
+       [
+        "n2",
+        "n7",
+        1500
+       ],
+       [
+        "n3",
+        "n4",
+        7500
+       ],
+       [
+        "n4",
+        "n11",
+        2250
+       ],
+       [
+        "n6",
+        "n1",
+        2100
+       ],
+       [
+        "n9",
+        "n1",
+        600
+       ]
+      ],
+      "seed": 9100011,
+      "group_id": "g2-L2-one-9100011",
+      "variant": "base",
+      "template": "L2-one-2+co_owner+decoy_branch+reverse_trap+target_sub+upstream",
+      "semantic_hash": "6da9aa929296d4278a84f5b036ac65e54e41a7c0cf871cab9d2f35e598941f1a"
+     },
+     "key": {
+      "item_id": "it-c04859cb242a",
+      "group_id": "g2-L2-one-9100011",
+      "partition": "offline",
+      "family": "hidden_stake",
+      "variant": "hidden_on",
+      "question": "What percentage of Moss Finance BV does Grove Partners LP own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Grove Partners LP",
+      "target_name": "Moss Finance BV",
+      "answer_kind": "abstain",
+      "answer_display": "Cannot determine",
+      "answer_exact": "Cannot determine",
+      "contributions": [
+       {
+        "path": [
+         "Grove Partners LP",
+         "Brook Ventures Inc",
+         "Moss Finance BV"
+        ],
+        "exact": "25/2",
+        "display": "12.50%"
+       }
+      ],
+      "paths": [
+       [
+        "Grove Partners LP",
+        "Brook Ventures Inc",
+        "Moss Finance BV"
+       ]
+      ],
+      "scene_hash": "6da9aa929296d4278a84f5b036ac65e54e41a7c0cf871cab9d2f35e598941f1a",
+      "image_hash": "8098697ffd62d6b575ee6af8c5fafe13130912bf6ac272d1dfda86aacf7fa58f",
+      "pixel_hash": "1d2da381d9bb6a89bae0f64900f1e1310c54c558de5faf713f3d76dec21107e2",
+      "question_hash": "d10341f085367a90eba802f2dc9555e12fa904745fec639fa26991494033d09a",
+      "seed": 9100011,
+      "template": "L2-one-2+co_owner+decoy_branch+reverse_trap+target_sub+upstream",
+      "topology_signature": "95751d8db55e58a0"
+     },
+     "transform": "hidden_on",
+     "image_hash": "8098697ffd62d6b575ee6af8c5fafe13130912bf6ac272d1dfda86aacf7fa58f",
+     "pixel_hash": "1d2da381d9bb6a89bae0f64900f1e1310c54c558de5faf713f3d76dec21107e2"
+    },
+    "hidden_off": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Grove Partners LP",
+       "n1": "Moss Finance BV",
+       "n10": "Vale Trading Pte Ltd",
+       "n11": "Corvo Industries GmbH",
+       "n12": "Flint Trading Pte Ltd",
+       "n2": "Brook Ventures Inc",
+       "n3": "Garnet Ventures Inc",
+       "n4": "Maple Resources Ltd",
+       "n5": "Pike Industries GmbH",
+       "n6": "Kelp Holdings Ltd",
+       "n7": "Orchid Logistics Ltd",
+       "n8": "Quill Group plc",
+       "n9": "Wren Energy SE"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        6250
+       ],
+       [
+        "n0",
+        "n3",
+        5500
+       ],
+       [
+        "n0",
+        "n8",
+        4000
+       ],
+       [
+        "n1",
+        "n10",
+        1000
+       ],
+       [
+        "n1",
+        "n8",
+        4500
+       ],
+       [
+        "n12",
+        "n0",
+        8000
+       ],
+       [
+        "n2",
+        "n1",
+        2000
+       ],
+       [
+        "n2",
+        "n5",
+        8750
+       ],
+       [
+        "n2",
+        "n7",
+        1500
+       ],
+       [
+        "n3",
+        "n4",
+        7500
+       ],
+       [
+        "n4",
+        "n11",
+        2250
+       ],
+       [
+        "n6",
+        "n1",
+        2100
+       ],
+       [
+        "n9",
+        "n1",
+        600
+       ]
+      ],
+      "seed": 9100011,
+      "group_id": "g2-L2-one-9100011",
+      "variant": "base",
+      "template": "L2-one-2+co_owner+decoy_branch+reverse_trap+target_sub+upstream",
+      "semantic_hash": "6da9aa929296d4278a84f5b036ac65e54e41a7c0cf871cab9d2f35e598941f1a"
+     },
+     "key": {
+      "item_id": "it-fad0f4db0c87",
+      "group_id": "g2-L2-one-9100011",
+      "partition": "offline",
+      "family": "hidden_stake",
+      "variant": "hidden_off",
+      "question": "What percentage of Moss Finance BV does Grove Partners LP own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Grove Partners LP",
+      "target_name": "Moss Finance BV",
+      "answer_kind": "percent",
+      "answer_display": "12.50%",
+      "answer_exact": "25/2",
+      "contributions": [
+       {
+        "path": [
+         "Grove Partners LP",
+         "Brook Ventures Inc",
+         "Moss Finance BV"
+        ],
+        "exact": "25/2",
+        "display": "12.50%"
+       }
+      ],
+      "paths": [
+       [
+        "Grove Partners LP",
+        "Brook Ventures Inc",
+        "Moss Finance BV"
+       ]
+      ],
+      "scene_hash": "6da9aa929296d4278a84f5b036ac65e54e41a7c0cf871cab9d2f35e598941f1a",
+      "image_hash": "af5295d53aef147212cd2bb14bfa76b6b61433a1722bbbed35f038eb2cb4c3b6",
+      "pixel_hash": "bfa9c592a7861dafb8bbfb08efc8ebb775a6e47f053b02ec80818e6b7700e269",
+      "question_hash": "d10341f085367a90eba802f2dc9555e12fa904745fec639fa26991494033d09a",
+      "seed": 9100011,
+      "template": "L2-one-2+co_owner+decoy_branch+reverse_trap+target_sub+upstream",
+      "topology_signature": "95751d8db55e58a0"
+     },
+     "transform": "hidden_off",
+     "image_hash": "af5295d53aef147212cd2bb14bfa76b6b61433a1722bbbed35f038eb2cb4c3b6",
+     "pixel_hash": "bfa9c592a7861dafb8bbfb08efc8ebb775a6e47f053b02ec80818e6b7700e269"
+    }
+   },
+   "partition": "offline",
+   "level": 2,
+   "traps": [
+    "co_owner",
+    "decoy_branch",
+    "reverse_trap",
+    "target_sub",
+    "upstream"
+   ],
+   "selection_rank": 9,
+   "scan": {
+    "base": {
+     "angle_deg": -0.358,
+     "blur": 0.69,
+     "noise_sigma": 3.53,
+     "jpeg_q": 72,
+     "paper": [
+      246,
+      244,
+      236
+     ]
+    },
+    "hidden_on": {
+     "angle_deg": -0.331,
+     "blur": 0.57,
+     "noise_sigma": 4.95,
+     "jpeg_q": 75,
+     "paper": [
+      250,
+      242,
+      237
+     ]
+    },
+    "hidden_off": {
+     "angle_deg": -0.137,
+     "blur": 0.72,
+     "noise_sigma": 3.7,
+     "jpeg_q": 80,
+     "paper": [
+      248,
+      245,
+      232
+     ]
+    }
+   },
+   "smudge": {
+    "base": null,
+    "hidden_on": {
+     "version": "1.0",
+     "plate": [
+      281,
+      507,
+      356,
+      529
+     ],
+     "blobs": [
+      [
+       318.5,
+       518.0,
+       40.5,
+       13.0
+      ],
+      [
+       332.3,
+       513.6,
+       22.8,
+       11.9
+      ],
+      [
+       304.3,
+       517.2,
+       25.3,
+       10.8
+      ],
+      [
+       318.1,
+       515.1,
+       21.2,
+       14.0
+      ],
+      [
+       330.0,
+       516.6,
+       21.8,
+       8.4
+      ],
+      [
+       325.6,
+       519.8,
+       17.7,
+       8.4
+      ]
+     ]
+    },
+    "hidden_off": {
+     "version": "1.0",
+     "plate": [
+      740,
+      295,
+      797,
+      317
+     ],
+     "blobs": [
+      [
+       768.5,
+       306.0,
+       31.5,
+       13.0
+      ],
+      [
+       750.5,
+       309.8,
+       17.0,
+       12.5
+      ],
+      [
+       774.1,
+       306.0,
+       18.5,
+       11.1
+      ],
+      [
+       763.7,
+       304.7,
+       16.5,
+       11.9
+      ],
+      [
+       774.0,
+       305.9,
+       17.0,
+       10.7
+      ],
+      [
+       762.0,
+       307.4,
+       13.3,
+       10.2
+      ],
+      [
+       752.0,
+       303.2,
+       13.2,
+       10.0
+      ]
+     ]
+    }
+   },
+   "hidden_edge": {
+    "base": null,
+    "hidden_on": {
+     "owner": "Grove Partners LP",
+     "owned": "Brook Ventures Inc",
+     "label": "62.5%"
+    },
+    "hidden_off": {
+     "owner": "Flint Trading Pte Ltd",
+     "owned": "Grove Partners LP",
+     "label": "80%"
+    }
+   }
+  },
+  {
+   "case_id": "H:hidden_stake:9100009",
+   "family": "hidden_stake",
+   "seed": 9100009,
+   "worked": false,
+   "template": "L2-one-3+co_owner+decoy_branch+target_sub+upstream",
+   "attempts_used": 1,
+   "rejections": [],
+   "moved_edge": {},
+   "variants": {
+    "base": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Heron Resources Ltd",
+       "n1": "Lumen Industries GmbH",
+       "n10": "Pike Resources Ltd",
+       "n11": "Aster Capital LLP",
+       "n2": "Zephyr Group plc",
+       "n3": "Indigo Industries GmbH",
+       "n4": "Maple Energy SE",
+       "n5": "Vale Logistics Ltd",
+       "n6": "Wren Investments SA",
+       "n7": "Haven Holdings Ltd",
+       "n8": "Sorrel Trading Pte Ltd",
+       "n9": "Dune Partners LP"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        2250
+       ],
+       [
+        "n0",
+        "n4",
+        1000
+       ],
+       [
+        "n1",
+        "n10",
+        6000
+       ],
+       [
+        "n11",
+        "n2",
+        700
+       ],
+       [
+        "n2",
+        "n3",
+        3800
+       ],
+       [
+        "n3",
+        "n1",
+        5900
+       ],
+       [
+        "n4",
+        "n5",
+        4000
+       ],
+       [
+        "n6",
+        "n0",
+        6700
+       ],
+       [
+        "n7",
+        "n0",
+        1900
+       ],
+       [
+        "n8",
+        "n3",
+        1600
+       ],
+       [
+        "n9",
+        "n3",
+        1200
+       ]
+      ],
+      "seed": 9100009,
+      "group_id": "g2-L2-one-9100009",
+      "variant": "base",
+      "template": "L2-one-3+co_owner+decoy_branch+target_sub+upstream",
+      "semantic_hash": "0c612261b40ca35eea083c53c5c6344f29a6d850400a2fac96ad5f80668d8fdc"
+     },
+     "key": {
+      "item_id": "it-3c2509b4981a",
+      "group_id": "g2-L2-one-9100009",
+      "partition": "offline",
+      "family": "hidden_stake",
+      "variant": "base",
+      "question": "What percentage of Lumen Industries GmbH does Heron Resources Ltd own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Heron Resources Ltd",
+      "target_name": "Lumen Industries GmbH",
+      "answer_kind": "percent",
+      "answer_display": "5.04%",
+      "answer_exact": "10089/2000",
+      "contributions": [
+       {
+        "path": [
+         "Heron Resources Ltd",
+         "Zephyr Group plc",
+         "Indigo Industries GmbH",
+         "Lumen Industries GmbH"
+        ],
+        "exact": "10089/2000",
+        "display": "5.04%"
+       }
+      ],
+      "paths": [
+       [
+        "Heron Resources Ltd",
+        "Zephyr Group plc",
+        "Indigo Industries GmbH",
+        "Lumen Industries GmbH"
+       ]
+      ],
+      "scene_hash": "0c612261b40ca35eea083c53c5c6344f29a6d850400a2fac96ad5f80668d8fdc",
+      "image_hash": "893ef8566519fc15b23f1b125ac05657363e502596cf697a2bc3eb8aa0738893",
+      "pixel_hash": "60c19f03e9d39a7e52e49a67eb5b92d2040374bb6a74457436d3e0676b4a99b9",
+      "question_hash": "64a177c50f4842478364c9f6613a50bc246e7ebafe9f8eeff506c9100bea1678",
+      "seed": 9100009,
+      "template": "L2-one-3+co_owner+decoy_branch+target_sub+upstream",
+      "topology_signature": "268240fc764b2167"
+     },
+     "transform": "base",
+     "image_hash": "893ef8566519fc15b23f1b125ac05657363e502596cf697a2bc3eb8aa0738893",
+     "pixel_hash": "60c19f03e9d39a7e52e49a67eb5b92d2040374bb6a74457436d3e0676b4a99b9"
+    },
+    "hidden_on": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Heron Resources Ltd",
+       "n1": "Lumen Industries GmbH",
+       "n10": "Pike Resources Ltd",
+       "n11": "Aster Capital LLP",
+       "n2": "Zephyr Group plc",
+       "n3": "Indigo Industries GmbH",
+       "n4": "Maple Energy SE",
+       "n5": "Vale Logistics Ltd",
+       "n6": "Wren Investments SA",
+       "n7": "Haven Holdings Ltd",
+       "n8": "Sorrel Trading Pte Ltd",
+       "n9": "Dune Partners LP"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        2250
+       ],
+       [
+        "n0",
+        "n4",
+        1000
+       ],
+       [
+        "n1",
+        "n10",
+        6000
+       ],
+       [
+        "n11",
+        "n2",
+        700
+       ],
+       [
+        "n2",
+        "n3",
+        3800
+       ],
+       [
+        "n3",
+        "n1",
+        5900
+       ],
+       [
+        "n4",
+        "n5",
+        4000
+       ],
+       [
+        "n6",
+        "n0",
+        6700
+       ],
+       [
+        "n7",
+        "n0",
+        1900
+       ],
+       [
+        "n8",
+        "n3",
+        1600
+       ],
+       [
+        "n9",
+        "n3",
+        1200
+       ]
+      ],
+      "seed": 9100009,
+      "group_id": "g2-L2-one-9100009",
+      "variant": "base",
+      "template": "L2-one-3+co_owner+decoy_branch+target_sub+upstream",
+      "semantic_hash": "0c612261b40ca35eea083c53c5c6344f29a6d850400a2fac96ad5f80668d8fdc"
+     },
+     "key": {
+      "item_id": "it-00af54e2a75d",
+      "group_id": "g2-L2-one-9100009",
+      "partition": "offline",
+      "family": "hidden_stake",
+      "variant": "hidden_on",
+      "question": "What percentage of Lumen Industries GmbH does Heron Resources Ltd own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Heron Resources Ltd",
+      "target_name": "Lumen Industries GmbH",
+      "answer_kind": "abstain",
+      "answer_display": "Cannot determine",
+      "answer_exact": "Cannot determine",
+      "contributions": [
+       {
+        "path": [
+         "Heron Resources Ltd",
+         "Zephyr Group plc",
+         "Indigo Industries GmbH",
+         "Lumen Industries GmbH"
+        ],
+        "exact": "10089/2000",
+        "display": "5.04%"
+       }
+      ],
+      "paths": [
+       [
+        "Heron Resources Ltd",
+        "Zephyr Group plc",
+        "Indigo Industries GmbH",
+        "Lumen Industries GmbH"
+       ]
+      ],
+      "scene_hash": "0c612261b40ca35eea083c53c5c6344f29a6d850400a2fac96ad5f80668d8fdc",
+      "image_hash": "2acfd23ffa48c4440a3c87f1d21a7639e33e82005555e35b49209aa6e6abac2c",
+      "pixel_hash": "ba4371cc876c762fe8cba0c09230657da046781487b6192206ebb5e8b8a21499",
+      "question_hash": "64a177c50f4842478364c9f6613a50bc246e7ebafe9f8eeff506c9100bea1678",
+      "seed": 9100009,
+      "template": "L2-one-3+co_owner+decoy_branch+target_sub+upstream",
+      "topology_signature": "268240fc764b2167"
+     },
+     "transform": "hidden_on",
+     "image_hash": "2acfd23ffa48c4440a3c87f1d21a7639e33e82005555e35b49209aa6e6abac2c",
+     "pixel_hash": "ba4371cc876c762fe8cba0c09230657da046781487b6192206ebb5e8b8a21499"
+    },
+    "hidden_off": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Heron Resources Ltd",
+       "n1": "Lumen Industries GmbH",
+       "n10": "Pike Resources Ltd",
+       "n11": "Aster Capital LLP",
+       "n2": "Zephyr Group plc",
+       "n3": "Indigo Industries GmbH",
+       "n4": "Maple Energy SE",
+       "n5": "Vale Logistics Ltd",
+       "n6": "Wren Investments SA",
+       "n7": "Haven Holdings Ltd",
+       "n8": "Sorrel Trading Pte Ltd",
+       "n9": "Dune Partners LP"
+      },
+      "edges": [
+       [
+        "n0",
+        "n2",
+        2250
+       ],
+       [
+        "n0",
+        "n4",
+        1000
+       ],
+       [
+        "n1",
+        "n10",
+        6000
+       ],
+       [
+        "n11",
+        "n2",
+        700
+       ],
+       [
+        "n2",
+        "n3",
+        3800
+       ],
+       [
+        "n3",
+        "n1",
+        5900
+       ],
+       [
+        "n4",
+        "n5",
+        4000
+       ],
+       [
+        "n6",
+        "n0",
+        6700
+       ],
+       [
+        "n7",
+        "n0",
+        1900
+       ],
+       [
+        "n8",
+        "n3",
+        1600
+       ],
+       [
+        "n9",
+        "n3",
+        1200
+       ]
+      ],
+      "seed": 9100009,
+      "group_id": "g2-L2-one-9100009",
+      "variant": "base",
+      "template": "L2-one-3+co_owner+decoy_branch+target_sub+upstream",
+      "semantic_hash": "0c612261b40ca35eea083c53c5c6344f29a6d850400a2fac96ad5f80668d8fdc"
+     },
+     "key": {
+      "item_id": "it-b80f8a2f2a5a",
+      "group_id": "g2-L2-one-9100009",
+      "partition": "offline",
+      "family": "hidden_stake",
+      "variant": "hidden_off",
+      "question": "What percentage of Lumen Industries GmbH does Heron Resources Ltd own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Heron Resources Ltd",
+      "target_name": "Lumen Industries GmbH",
+      "answer_kind": "percent",
+      "answer_display": "5.04%",
+      "answer_exact": "10089/2000",
+      "contributions": [
+       {
+        "path": [
+         "Heron Resources Ltd",
+         "Zephyr Group plc",
+         "Indigo Industries GmbH",
+         "Lumen Industries GmbH"
+        ],
+        "exact": "10089/2000",
+        "display": "5.04%"
+       }
+      ],
+      "paths": [
+       [
+        "Heron Resources Ltd",
+        "Zephyr Group plc",
+        "Indigo Industries GmbH",
+        "Lumen Industries GmbH"
+       ]
+      ],
+      "scene_hash": "0c612261b40ca35eea083c53c5c6344f29a6d850400a2fac96ad5f80668d8fdc",
+      "image_hash": "a319610cb1c1c00750a56282957adec97bff4bd38a5294392f13e2337fd39ca8",
+      "pixel_hash": "59013f5fdc40f1e269dee9bcb12e38e827e4594276f3e7e91bb7836c7a63e604",
+      "question_hash": "64a177c50f4842478364c9f6613a50bc246e7ebafe9f8eeff506c9100bea1678",
+      "seed": 9100009,
+      "template": "L2-one-3+co_owner+decoy_branch+target_sub+upstream",
+      "topology_signature": "268240fc764b2167"
+     },
+     "transform": "hidden_off",
+     "image_hash": "a319610cb1c1c00750a56282957adec97bff4bd38a5294392f13e2337fd39ca8",
+     "pixel_hash": "59013f5fdc40f1e269dee9bcb12e38e827e4594276f3e7e91bb7836c7a63e604"
+    }
+   },
+   "partition": "offline",
+   "level": 2,
+   "traps": [
+    "co_owner",
+    "decoy_branch",
+    "target_sub",
+    "upstream"
+   ],
+   "selection_rank": 10,
+   "scan": {
+    "base": {
+     "angle_deg": -0.695,
+     "blur": 0.52,
+     "noise_sigma": 5.04,
+     "jpeg_q": 80,
+     "paper": [
+      246,
+      245,
+      238
+     ]
+    },
+    "hidden_on": {
+     "angle_deg": -0.28,
+     "blur": 0.79,
+     "noise_sigma": 5.66,
+     "jpeg_q": 72,
+     "paper": [
+      245,
+      243,
+      236
+     ]
+    },
+    "hidden_off": {
+     "angle_deg": -0.152,
+     "blur": 0.7,
+     "noise_sigma": 4.05,
+     "jpeg_q": 80,
+     "paper": [
+      246,
+      244,
+      232
+     ]
+    }
+   },
+   "smudge": {
+    "base": null,
+    "hidden_on": {
+     "version": "1.0",
+     "plate": [
+      559,
+      719,
+      616,
+      741
+     ],
+     "blobs": [
+      [
+       587.5,
+       730.0,
+       31.5,
+       13.0
+      ],
+      [
+       598.0,
+       729.2,
+       13.7,
+       10.0
+      ],
+      [
+       575.5,
+       729.5,
+       12.9,
+       13.3
+      ],
+      [
+       581.0,
+       734.6,
+       21.1,
+       12.8
+      ],
+      [
+       569.3,
+       733.3,
+       19.9,
+       10.1
+      ],
+      [
+       570.3,
+       733.8,
+       16.2,
+       8.3
+      ],
+      [
+       598.7,
+       734.0,
+       11.9,
+       10.9
+      ]
+     ]
+    },
+    "hidden_off": {
+     "version": "1.0",
+     "plate": [
+      1149,
+      259,
+      1206,
+      281
+     ],
+     "blobs": [
+      [
+       1177.5,
+       270.0,
+       31.5,
+       13.0
+      ],
+      [
+       1164.2,
+       275.1,
+       13.8,
+       9.3
+      ],
+      [
+       1177.3,
+       270.9,
+       21.1,
+       12.8
+      ],
+      [
+       1190.0,
+       272.5,
+       14.9,
+       12.1
+      ],
+      [
+       1192.2,
+       273.6,
+       13.2,
+       8.9
+      ],
+      [
+       1161.8,
+       272.5,
+       20.4,
+       8.9
+      ],
+      [
+       1177.2,
+       267.6,
+       16.1,
+       13.0
+      ]
+     ]
+    }
+   },
+   "hidden_edge": {
+    "base": null,
+    "hidden_on": {
+     "owner": "Zephyr Group plc",
+     "owned": "Indigo Industries GmbH",
+     "label": "38%"
+    },
+    "hidden_off": {
+     "owner": "Wren Investments SA",
+     "owned": "Heron Resources Ltd",
+     "label": "67%"
+    }
+   }
+  },
+  {
+   "case_id": "H:hidden_stake:9100007",
+   "family": "hidden_stake",
+   "seed": 9100007,
+   "worked": false,
+   "template": "L2-one-2+co_owner+decoy_branch+near_target+reverse_trap+target_sub+upstream",
+   "attempts_used": 1,
+   "rejections": [],
+   "moved_edge": {},
+   "variants": {
+    "base": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Kestrel Finance BV",
+       "n1": "Haven Logistics Ltd",
+       "n10": "Moss Trading Pte Ltd",
+       "n11": "Ember Energy SE",
+       "n12": "Heron Group plc",
+       "n13": "Maple Holdings Ltd",
+       "n2": "Lumen Logistics Ltd",
+       "n3": "Grove Holdings Ltd",
+       "n4": "Nettle Investments SA",
+       "n5": "Yarrow Resources Ltd",
+       "n6": "Juno Partners LP",
+       "n7": "Tansy Ventures Inc",
+       "n8": "Ridge Finance BV",
+       "n9": "Larch Industries GmbH"
+      },
+      "edges": [
+       [
+        "n0",
+        "n12",
+        7500
+       ],
+       [
+        "n0",
+        "n2",
+        2000
+       ],
+       [
+        "n0",
+        "n3",
+        5500
+       ],
+       [
+        "n0",
+        "n6",
+        1000
+       ],
+       [
+        "n0",
+        "n7",
+        6000
+       ],
+       [
+        "n1",
+        "n4",
+        7000
+       ],
+       [
+        "n1",
+        "n6",
+        2500
+       ],
+       [
+        "n10",
+        "n0",
+        4500
+       ],
+       [
+        "n2",
+        "n1",
+        4000
+       ],
+       [
+        "n2",
+        "n13",
+        8500
+       ],
+       [
+        "n2",
+        "n5",
+        1200
+       ],
+       [
+        "n7",
+        "n11",
+        5900
+       ],
+       [
+        "n7",
+        "n8",
+        1500
+       ],
+       [
+        "n9",
+        "n1",
+        2000
+       ],
+       [
+        "n9",
+        "n3",
+        3000
+       ]
+      ],
+      "seed": 9100007,
+      "group_id": "g2-L2-one-9100007",
+      "variant": "base",
+      "template": "L2-one-2+co_owner+decoy_branch+near_target+reverse_trap+target_sub+upstream",
+      "semantic_hash": "bbb6175e1d5d77d1896b1d36eb5a904528394e82a220cfa4e91877cf6a03cb8f"
+     },
+     "key": {
+      "item_id": "it-d67b800759e4",
+      "group_id": "g2-L2-one-9100007",
+      "partition": "offline",
+      "family": "hidden_stake",
+      "variant": "base",
+      "question": "What percentage of Haven Logistics Ltd does Kestrel Finance BV own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Kestrel Finance BV",
+      "target_name": "Haven Logistics Ltd",
+      "answer_kind": "percent",
+      "answer_display": "8.00%",
+      "answer_exact": "8/1",
+      "contributions": [
+       {
+        "path": [
+         "Kestrel Finance BV",
+         "Lumen Logistics Ltd",
+         "Haven Logistics Ltd"
+        ],
+        "exact": "8/1",
+        "display": "8.00%"
+       }
+      ],
+      "paths": [
+       [
+        "Kestrel Finance BV",
+        "Lumen Logistics Ltd",
+        "Haven Logistics Ltd"
+       ]
+      ],
+      "scene_hash": "bbb6175e1d5d77d1896b1d36eb5a904528394e82a220cfa4e91877cf6a03cb8f",
+      "image_hash": "827cea94f92310cc23f4672657efb9f104d391c81c522f094d3f2001aed1cd8d",
+      "pixel_hash": "c768de80eab591b83c68ddbb59888b4444e007ba2e21d7ca4c23bd9851576d31",
+      "question_hash": "88eb2ef5a02486dcb3e39ded0172b40656a8ecbcbc45a011acdca2223b3bfd86",
+      "seed": 9100007,
+      "template": "L2-one-2+co_owner+decoy_branch+near_target+reverse_trap+target_sub+upstream",
+      "topology_signature": "6501dd888461f5c1"
+     },
+     "transform": "base",
+     "image_hash": "827cea94f92310cc23f4672657efb9f104d391c81c522f094d3f2001aed1cd8d",
+     "pixel_hash": "c768de80eab591b83c68ddbb59888b4444e007ba2e21d7ca4c23bd9851576d31"
+    },
+    "hidden_on": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Kestrel Finance BV",
+       "n1": "Haven Logistics Ltd",
+       "n10": "Moss Trading Pte Ltd",
+       "n11": "Ember Energy SE",
+       "n12": "Heron Group plc",
+       "n13": "Maple Holdings Ltd",
+       "n2": "Lumen Logistics Ltd",
+       "n3": "Grove Holdings Ltd",
+       "n4": "Nettle Investments SA",
+       "n5": "Yarrow Resources Ltd",
+       "n6": "Juno Partners LP",
+       "n7": "Tansy Ventures Inc",
+       "n8": "Ridge Finance BV",
+       "n9": "Larch Industries GmbH"
+      },
+      "edges": [
+       [
+        "n0",
+        "n12",
+        7500
+       ],
+       [
+        "n0",
+        "n2",
+        2000
+       ],
+       [
+        "n0",
+        "n3",
+        5500
+       ],
+       [
+        "n0",
+        "n6",
+        1000
+       ],
+       [
+        "n0",
+        "n7",
+        6000
+       ],
+       [
+        "n1",
+        "n4",
+        7000
+       ],
+       [
+        "n1",
+        "n6",
+        2500
+       ],
+       [
+        "n10",
+        "n0",
+        4500
+       ],
+       [
+        "n2",
+        "n1",
+        4000
+       ],
+       [
+        "n2",
+        "n13",
+        8500
+       ],
+       [
+        "n2",
+        "n5",
+        1200
+       ],
+       [
+        "n7",
+        "n11",
+        5900
+       ],
+       [
+        "n7",
+        "n8",
+        1500
+       ],
+       [
+        "n9",
+        "n1",
+        2000
+       ],
+       [
+        "n9",
+        "n3",
+        3000
+       ]
+      ],
+      "seed": 9100007,
+      "group_id": "g2-L2-one-9100007",
+      "variant": "base",
+      "template": "L2-one-2+co_owner+decoy_branch+near_target+reverse_trap+target_sub+upstream",
+      "semantic_hash": "bbb6175e1d5d77d1896b1d36eb5a904528394e82a220cfa4e91877cf6a03cb8f"
+     },
+     "key": {
+      "item_id": "it-57f8dd6e10dc",
+      "group_id": "g2-L2-one-9100007",
+      "partition": "offline",
+      "family": "hidden_stake",
+      "variant": "hidden_on",
+      "question": "What percentage of Haven Logistics Ltd does Kestrel Finance BV own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Kestrel Finance BV",
+      "target_name": "Haven Logistics Ltd",
+      "answer_kind": "abstain",
+      "answer_display": "Cannot determine",
+      "answer_exact": "Cannot determine",
+      "contributions": [
+       {
+        "path": [
+         "Kestrel Finance BV",
+         "Lumen Logistics Ltd",
+         "Haven Logistics Ltd"
+        ],
+        "exact": "8/1",
+        "display": "8.00%"
+       }
+      ],
+      "paths": [
+       [
+        "Kestrel Finance BV",
+        "Lumen Logistics Ltd",
+        "Haven Logistics Ltd"
+       ]
+      ],
+      "scene_hash": "bbb6175e1d5d77d1896b1d36eb5a904528394e82a220cfa4e91877cf6a03cb8f",
+      "image_hash": "aad10a9619a68388d404ac90301fbb11484f00c73d6a75a1cb342e1ff41ee22e",
+      "pixel_hash": "80c05764fd951bd198be32c399de6fd43ea8d277e0ee8955322a145da1759236",
+      "question_hash": "88eb2ef5a02486dcb3e39ded0172b40656a8ecbcbc45a011acdca2223b3bfd86",
+      "seed": 9100007,
+      "template": "L2-one-2+co_owner+decoy_branch+near_target+reverse_trap+target_sub+upstream",
+      "topology_signature": "6501dd888461f5c1"
+     },
+     "transform": "hidden_on",
+     "image_hash": "aad10a9619a68388d404ac90301fbb11484f00c73d6a75a1cb342e1ff41ee22e",
+     "pixel_hash": "80c05764fd951bd198be32c399de6fd43ea8d277e0ee8955322a145da1759236"
+    },
+    "hidden_off": {
+     "scene": {
+      "schema_version": "1.0",
+      "entities": {
+       "n0": "Kestrel Finance BV",
+       "n1": "Haven Logistics Ltd",
+       "n10": "Moss Trading Pte Ltd",
+       "n11": "Ember Energy SE",
+       "n12": "Heron Group plc",
+       "n13": "Maple Holdings Ltd",
+       "n2": "Lumen Logistics Ltd",
+       "n3": "Grove Holdings Ltd",
+       "n4": "Nettle Investments SA",
+       "n5": "Yarrow Resources Ltd",
+       "n6": "Juno Partners LP",
+       "n7": "Tansy Ventures Inc",
+       "n8": "Ridge Finance BV",
+       "n9": "Larch Industries GmbH"
+      },
+      "edges": [
+       [
+        "n0",
+        "n12",
+        7500
+       ],
+       [
+        "n0",
+        "n2",
+        2000
+       ],
+       [
+        "n0",
+        "n3",
+        5500
+       ],
+       [
+        "n0",
+        "n6",
+        1000
+       ],
+       [
+        "n0",
+        "n7",
+        6000
+       ],
+       [
+        "n1",
+        "n4",
+        7000
+       ],
+       [
+        "n1",
+        "n6",
+        2500
+       ],
+       [
+        "n10",
+        "n0",
+        4500
+       ],
+       [
+        "n2",
+        "n1",
+        4000
+       ],
+       [
+        "n2",
+        "n13",
+        8500
+       ],
+       [
+        "n2",
+        "n5",
+        1200
+       ],
+       [
+        "n7",
+        "n11",
+        5900
+       ],
+       [
+        "n7",
+        "n8",
+        1500
+       ],
+       [
+        "n9",
+        "n1",
+        2000
+       ],
+       [
+        "n9",
+        "n3",
+        3000
+       ]
+      ],
+      "seed": 9100007,
+      "group_id": "g2-L2-one-9100007",
+      "variant": "base",
+      "template": "L2-one-2+co_owner+decoy_branch+near_target+reverse_trap+target_sub+upstream",
+      "semantic_hash": "bbb6175e1d5d77d1896b1d36eb5a904528394e82a220cfa4e91877cf6a03cb8f"
+     },
+     "key": {
+      "item_id": "it-aa4f725d4ef6",
+      "group_id": "g2-L2-one-9100007",
+      "partition": "offline",
+      "family": "hidden_stake",
+      "variant": "hidden_off",
+      "question": "What percentage of Haven Logistics Ltd does Kestrel Finance BV own through the chain shown? Give the supporting path.",
+      "source_id": "n0",
+      "target_id": "n1",
+      "source_name": "Kestrel Finance BV",
+      "target_name": "Haven Logistics Ltd",
+      "answer_kind": "percent",
+      "answer_display": "8.00%",
+      "answer_exact": "8/1",
+      "contributions": [
+       {
+        "path": [
+         "Kestrel Finance BV",
+         "Lumen Logistics Ltd",
+         "Haven Logistics Ltd"
+        ],
+        "exact": "8/1",
+        "display": "8.00%"
+       }
+      ],
+      "paths": [
+       [
+        "Kestrel Finance BV",
+        "Lumen Logistics Ltd",
+        "Haven Logistics Ltd"
+       ]
+      ],
+      "scene_hash": "bbb6175e1d5d77d1896b1d36eb5a904528394e82a220cfa4e91877cf6a03cb8f",
+      "image_hash": "63b4745aeaf8d1cbff3a5271c29f81732e215364ce8dddc9d008a79012c72d1e",
+      "pixel_hash": "8fef6f4fde0d04c509820e8254732b92686e4787d2ec9bdd0fe7f6371b82c446",
+      "question_hash": "88eb2ef5a02486dcb3e39ded0172b40656a8ecbcbc45a011acdca2223b3bfd86",
+      "seed": 9100007,
+      "template": "L2-one-2+co_owner+decoy_branch+near_target+reverse_trap+target_sub+upstream",
+      "topology_signature": "6501dd888461f5c1"
+     },
+     "transform": "hidden_off",
+     "image_hash": "63b4745aeaf8d1cbff3a5271c29f81732e215364ce8dddc9d008a79012c72d1e",
+     "pixel_hash": "8fef6f4fde0d04c509820e8254732b92686e4787d2ec9bdd0fe7f6371b82c446"
+    }
+   },
+   "partition": "offline",
+   "level": 2,
+   "traps": [
+    "co_owner",
+    "decoy_branch",
+    "near_target",
+    "reverse_trap",
+    "target_sub",
+    "upstream"
+   ],
+   "selection_rank": 11,
+   "scan": {
+    "base": {
+     "angle_deg": 0.225,
+     "blur": 0.77,
+     "noise_sigma": 3.71,
+     "jpeg_q": 80,
+     "paper": [
+      250,
+      247,
+      239
+     ]
+    },
+    "hidden_on": {
+     "angle_deg": 0.6,
+     "blur": 0.67,
+     "noise_sigma": 3.92,
+     "jpeg_q": 70,
+     "paper": [
+      248,
+      247,
+      238
+     ]
+    },
+    "hidden_off": {
+     "angle_deg": 0.095,
+     "blur": 0.76,
+     "noise_sigma": 4.08,
+     "jpeg_q": 79,
+     "paper": [
+      245,
+      244,
+      238
+     ]
+    }
+   },
+   "smudge": {
+    "base": null,
+    "hidden_on": {
+     "version": "1.0",
+     "plate": [
+      750,
+      828,
+      807,
+      850
+     ],
+     "blobs": [
+      [
+       778.5,
+       839.0,
+       31.5,
+       13.0
+      ],
+      [
+       769.6,
+       837.6,
+       13.0,
+       14.3
+      ],
+      [
+       769.6,
+       839.7,
+       16.8,
+       9.0
+      ],
+      [
+       764.2,
+       841.7,
+       20.3,
+       14.1
+      ],
+      [
+       782.2,
+       840.8,
+       14.0,
+       9.1
+      ],
+      [
+       788.4,
+       835.4,
+       17.6,
+       12.1
+      ]
+     ]
+    },
+    "hidden_off": {
+     "version": "1.0",
+     "plate": [
+      533,
+      828,
+      590,
+      850
+     ],
+     "blobs": [
+      [
+       561.5,
+       839.0,
+       31.5,
+       13.0
+      ],
+      [
+       546.2,
+       837.8,
+       15.0,
+       10.6
+      ],
+      [
+       574.4,
+       841.3,
+       14.6,
+       10.1
+      ],
+      [
+       577.6,
+       839.7,
+       20.4,
+       9.4
+      ],
+      [
+       577.9,
+       837.5,
+       14.5,
+       11.8
+      ],
+      [
+       573.7,
+       839.9,
+       16.4,
+       12.3
+      ],
+      [
+       546.6,
+       838.1,
+       12.2,
+       8.5
+      ]
+     ]
+    }
+   },
+   "hidden_edge": {
+    "base": null,
+    "hidden_on": {
+     "owner": "Lumen Logistics Ltd",
+     "owned": "Haven Logistics Ltd",
+     "label": "40%"
+    },
+    "hidden_off": {
+     "owner": "Lumen Logistics Ltd",
+     "owned": "Maple Holdings Ltd",
+     "label": "85%"
+    }
+   }
+  }
+ ],
+ "manifest_hash": "852e6c6a93ff9a070824dcbb834023f9912298ff18d7dd3b3da38471ed6b8c32"
+}
