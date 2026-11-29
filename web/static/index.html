@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Can AI Follow the Ownership Chain?</title>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/app.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="brand">Can AI Follow the Ownership Chain?</div>
+  <nav aria-label="Views">
+    <button type="button" class="nav" id="nav-explore" aria-current="page">Explore</button>
+    <button type="button" class="nav" id="nav-results">Model results</button>
+  </nav>
+</header>
+
+<main id="main">
+  <!-- ======================= EXPLORE ======================= -->
+  <section id="view-explore" aria-labelledby="question">
+    <div class="taskhead">
+      <p class="eyebrow"><span id="case-badge" class="badge">Worked example</span> <span id="case-title"></span></p>
+      <h1 id="question" tabindex="-1">Loading chart…</h1>
+    </div>
+    <div class="gen-bar">
+      <form id="gen-form" class="gen" novalidate>
+        <label class="field">Task
+          <select id="family"></select>
+        </label>
+        <label class="field">Difficulty
+          <select id="level"></select>
+        </label>
+        <label class="field">Seed
+          <input id="seed" inputmode="numeric" autocomplete="off" spellcheck="false" maxlength="10"
+                 placeholder="blank = new chart" aria-describedby="seed-msg">
+        </label>
+        <button class="btn primary" type="submit" id="btn-generate">Generate chart</button>
+        <label class="field">Worked examples
+          <select id="worked"></select>
+        </label>
+        <p id="seed-msg" class="msg" role="status"></p>
+      </form>
+    </div>
+
+    <div class="workspace">
+      <div class="figure-col">
+        <div class="variant-tabs" role="group" aria-label="Chart version" id="variant-tabs" hidden>
+          <button type="button" class="seg" data-variant="base" aria-pressed="true">Original</button>
+          <button type="button" class="seg" data-variant="rewire" aria-pressed="false" hidden>Changed</button>
+          <button type="button" class="seg" data-variant="redraw" aria-pressed="false" hidden>Redrawn</button>
+        </div>
+        <figure class="chart" id="chart">
+          <div class="chart-frame" id="chart-frame">
+            <img id="chart-img" alt="" width="1200" height="800" decoding="async">
+            <svg id="overlay" viewBox="0 0 1200 800" aria-hidden="true" focusable="false"></svg>
+            <div class="busy" id="busy" hidden><span>Drawing and checking a new chart…</span></div>
+          </div>
+          <figcaption class="legend">
+            <span class="legend-arrow" aria-hidden="true"><svg width="54" height="14" viewBox="0 0 54 14"><line x1="2" y1="7" x2="40" y2="7" stroke="#14243A" stroke-width="2.5"/><path d="M52 7 L38 1 L38 13 Z" fill="#14243A"/></svg></span>
+            <span>An arrow points from the owner to the company it owns. Its label is that owner's direct stake.</span>
+            <button type="button" class="btn ghost small" id="btn-enlarge">Enlarge</button>
+          </figcaption>
+        </figure>
+        <div class="actions">
+          <button type="button" class="btn" id="btn-move">Move one arrow</button>
+          <button type="button" class="btn" id="btn-redraw">Redraw layout</button>
+          <span id="variant-note" class="note"></span>
+        </div>
+        <details class="edges">
+          <summary>Relationships on this chart (text)</summary>
+          <ul id="edge-list"></ul>
+        </details>
+      </div>
+
+      <aside class="answer-col" aria-label="Answer">
+        <div class="panel">
+          <button type="button" class="btn primary wide" id="btn-reveal">Reveal answer</button>
+          <label class="toggle" id="overlay-toggle-wrap" hidden><input type="checkbox" id="overlay-toggle" checked> Show proof on the chart</label>
+          <div id="proof"></div>
+        </div>
+        <details class="panel" id="try">
+          <summary>Try an answer</summary>
+          <form id="try-form" novalidate>
+            <label class="field">Your answer <span class="hint">(a percentage like 18.00%, a company name, or Yes/No)</span>
+              <input id="try-answer" autocomplete="off" maxlength="64" spellcheck="false">
+            </label>
+            <fieldset class="paths">
+              <legend>Supporting path(s), owner first</legend>
+              <div id="path-rows"></div>
+              <button type="button" class="btn ghost small" id="btn-add-path">Add another path</button>
+            </fieldset>
+            <p class="hint">Use the company names on the chart, separated by → or commas, e.g. Nova → Elm → Target.</p>
+            <button class="btn primary" type="submit">Check answer</button>
+            <div id="try-result" class="try-result"></div>
+          </form>
+        </details>
+        <div class="panel quiet" id="recorded"></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ======================= MODEL RESULTS ======================= -->
+  <section id="view-results" hidden aria-labelledby="results-h">
+    <div class="taskhead">
+      <p class="eyebrow">Measured evidence</p>
+      <h1 id="results-h" tabindex="-1">How real vision models answered</h1>
+      <p class="lede">Each row is one image or text item sent once to a model in a fresh session. Scores come from the same
+        grader as Explore. Judge attempts and scorer fixtures are never counted.</p>
+      <div class="gen">
+        <label class="field">Condition
+          <select id="f-condition">
+            <option value="full_image">Full chart (original + changed)</option>
+            <option value="redraw_image">Redrawn layout</option>
+            <option value="edge_list_text">Same facts as a text list</option>
+            <option value="labels_only_image">Labels only, no arrows (shortcut check)</option>
+          </select>
+        </label>
+        <label class="field">Difficulty
+          <select id="f-level"><option value="">All levels</option><option value="0">Level 0 · clean</option>
+            <option value="1">Level 1 · dense</option><option value="2">Level 2 · scanned</option></select>
+        </label>
+        <label class="field">Family
+          <select id="f-family"><option value="">All families</option></select>
+        </label>
+        <label class="field">Model
+          <select id="f-model"><option value="">All models</option></select>
+        </label>
+      </div>
+    </div>
+    <div id="results-summary"></div>
+    <div id="scale-summary"></div>
+    <div class="results-grid">
+      <div class="table-wrap" role="region" aria-label="Recorded items" tabindex="0">
+        <table class="items" id="items-table">
+          <caption class="sr-only">Recorded model replies</caption>
+          <thead><tr><th scope="col">Model</th><th scope="col">Family</th><th scope="col">Chart</th>
+            <th scope="col">Answer</th><th scope="col">Path</th><th scope="col">Both</th><th scope="col"><span class="sr-only">Open</span></th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="detail panel" id="item-detail" tabindex="-1"><p class="muted">Select a row to inspect the image, the
+        model's original reply and its grades.</p></div>
+    </div>
+  </section>
+</main>
+
+<dialog id="enlarge" aria-labelledby="enlarge-h">
+  <div class="dialog-head">
+    <h2 id="enlarge-h">Chart at full size</h2>
+    <button type="button" class="btn" id="btn-close-enlarge">Close</button>
+  </div>
+  <div class="enlarge-body" tabindex="0" role="region" aria-label="Full-size chart (scrollable)">
+    <div class="chart-frame big"><img id="enlarge-img" alt=""><svg id="enlarge-overlay" viewBox="0 0 1200 800" aria-hidden="true"></svg></div>
+  </div>
+</dialog>
+<div id="announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+<footer class="foot">Fictional companies on synthetic charts. Economic interest only; no voting control or legal thresholds. <span id="versions"></span></footer>
+</body>
+</html>
