@@ -1,0 +1,477 @@
+18
+{'heldout_runs': ['kb1__nvidia-minimaxai-minimax-m3.1-flash', 'kb1__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb1__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb1__nvidia-stepfun-ai-step-5-preview', 'kb1__ollama-gemma3n-e4b', 'kb1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb1__ollama-qwen3.5-9b-think', 'kb2__nvidia-minimaxai-minimax-m3.1-flash', 'kb2__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb2__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb2__nvidia-stepfun-ai-step-5-preview', 'kb2__ollama-gemma3n-e4b', 'kb2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb3__nvidia-minimaxai-minimax-m3.1-flash', 'kb3__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb3__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb3__nvidia-stepfun-ai-step-5-preview', 'kb3__ollama-gemma3n-e4b', 'kb3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb3__ollama-qwen3.5-9b-think', 'kb4__nvidia-minimaxai-minimax-m3.1-flash', 'kb4__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb4__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb4__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb4__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb4__nvidia-stepfun-ai-step-5-preview', 'kb5__nvidia-minimaxai-minimax-m3.1-flash', 'kb5__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb5__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb5__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb5__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb5__nvidia-stepfun-ai-step-5-preview', 'kc1__nvidia-minimaxai-minimax-m3.1-flash', 'kc1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc1__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc1__nvidia-stepfun-ai-step-5-preview', 'kc1__ollama-gemma3n-e4b', 'kc1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc2__nvidia-minimaxai-minimax-m3.1-flash', 'kc2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc2__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc2__nvidia-stepfun-ai-step-5-preview', 'kc2__ollama-gemma3n-e4b', 'kc2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc3__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc3__nvidia-stepfun-ai-step-5-preview', 'kc3__ollama-gemma3n-e4b', 'kc3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc3__ollama-qwen3-vl-8b-instruct-q4_K_M'], 'scale_runs': ['gemma-scale-v1', 'gemma-scale-v2-L1', 'gemma-scale-v2-L2', 'nv-superVL-scale-v1'], 'items': 1152, 'out': '~/projects/innodata/ownership-factory/evidence/report', 'snapshot': '~/projects/innodata/ownership-factory/evidence/report/history/20261129T140923Z'}
+== kb2__ollama-qwen3.5-9b-think Sun Nov 29 14:09:23 UTC 2026
+  kb2__ollama-qwen3.5-9b-think: 01_q-4245c5 done (1)
+  kb2__ollama-qwen3.5-9b-think: 02_q-150b06 done (2)
+  kb2__ollama-qwen3.5-9b-think: 03_q-1998e2 done (3)
+  kb2__ollama-qwen3.5-9b-think: 04_q-1fb595 done (4)
+  kb2__ollama-qwen3.5-9b-think: 05_q-3845be done (5)
+  kb2__ollama-qwen3.5-9b-think: 06_q-9f045b done (6)
+  kb2__ollama-qwen3.5-9b-think: 07_q-59f0fb done (7)
+  kb2__ollama-qwen3.5-9b-think: 08_q-77bcbf done (8)
+  kb2__ollama-qwen3.5-9b-think: 09_q-f60a9e done (9)
+  kb2__ollama-qwen3.5-9b-think: 10_q-60a920 done (10)
+  kb2__ollama-qwen3.5-9b-think: 11_q-5b75f1 done (11)
+  kb2__ollama-qwen3.5-9b-think: 12_q-d377d5 done (12)
+  kb2__ollama-qwen3.5-9b-think: 13_q-2dce36 done (13)
+  kb2__ollama-qwen3.5-9b-think: 14_q-5ea9c6 done (14)
+  kb2__ollama-qwen3.5-9b-think: 15_q-1ae382 done (15)
+  kb2__ollama-qwen3.5-9b-think: 16_q-34d821 done (16)
+  kb2__ollama-qwen3.5-9b-think: 17_q-b23388 done (17)
+  kb2__ollama-qwen3.5-9b-think: 18_q-2d8615 done (18)
+  kb2__ollama-qwen3.5-9b-think: 19_q-676a96 done (19)
+  kb2__ollama-qwen3.5-9b-think: 20_q-52982e done (20)
+  kb2__ollama-qwen3.5-9b-think: 21_q-55e941 done (21)
+  kb2__ollama-qwen3.5-9b-think: 22_q-9538f5 done (22)
+  kb2__ollama-qwen3.5-9b-think: 23_q-4d7515 done (23)
+  kb2__ollama-qwen3.5-9b-think: 24_q-6aad6e done (24)
+  kb2__ollama-qwen3.5-9b-think: 25_q-a228aa done (25)
+  kb2__ollama-qwen3.5-9b-think: 26_q-e48d35 done (26)
+  kb2__ollama-qwen3.5-9b-think: 27_q-69ab81 done (27)
+  kb2__ollama-qwen3.5-9b-think: 28_q-30552e done (28)
+  kb2__ollama-qwen3.5-9b-think: 29_q-68fb52 done (29)
+  kb2__ollama-qwen3.5-9b-think: 30_q-776e80 done (30)
+  kb2__ollama-qwen3.5-9b-think: 31_q-efaa75 done (31)
+  kb2__ollama-qwen3.5-9b-think: 32_q-42c89d done (32)
+  kb2__ollama-qwen3.5-9b-think: 33_q-da2607 done (33)
+  kb2__ollama-qwen3.5-9b-think: 34_q-45931e done (34)
+  kb2__ollama-qwen3.5-9b-think: 35_q-37f453 done (35)
+  kb2__ollama-qwen3.5-9b-think: 36_q-4e294a done (36)
+{'run_id': 'kb2__ollama-qwen3.5-9b-think', 'new_items': 36}
+36
+{'heldout_runs': ['kb1__groq-qwen-qwen3.8-27b', 'kb1__nvidia-minimaxai-minimax-m3.1-flash', 'kb1__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb1__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb1__nvidia-stepfun-ai-step-5-preview', 'kb1__ollama-gemma3n-e4b', 'kb1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb1__ollama-qwen3.5-9b-think', 'kb2__groq-qwen-qwen3.8-27b', 'kb2__nvidia-minimaxai-minimax-m3.1-flash', 'kb2__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb2__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb2__nvidia-stepfun-ai-step-5-preview', 'kb2__ollama-gemma3n-e4b', 'kb2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb2__ollama-qwen3.5-9b-think', 'kb3__nvidia-minimaxai-minimax-m3.1-flash', 'kb3__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb3__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb3__nvidia-stepfun-ai-step-5-preview', 'kb3__ollama-gemma3n-e4b', 'kb3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb3__ollama-qwen3.5-9b-think', 'kb4__nvidia-minimaxai-minimax-m3.1-flash', 'kb4__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb4__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb4__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb4__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb4__nvidia-stepfun-ai-step-5-preview', 'kb5__nvidia-minimaxai-minimax-m3.1-flash', 'kb5__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb5__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb5__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb5__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb5__nvidia-stepfun-ai-step-5-preview', 'kc1__groq-qwen-qwen3.8-27b', 'kc1__nvidia-minimaxai-minimax-m3.1-flash', 'kc1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc1__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc1__nvidia-stepfun-ai-step-5-preview', 'kc1__ollama-gemma3n-e4b', 'kc1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc2__groq-qwen-qwen3.8-27b', 'kc2__nvidia-minimaxai-minimax-m3.1-flash', 'kc2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc2__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc2__nvidia-stepfun-ai-step-5-preview', 'kc2__ollama-gemma3n-e4b', 'kc2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc3__groq-qwen-qwen3.8-27b', 'kc3__nvidia-minimaxai-minimax-m3.1-flash', 'kc3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc3__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc3__nvidia-stepfun-ai-step-5-preview', 'kc3__ollama-gemma3n-e4b', 'kc3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc3__ollama-qwen3-vl-8b-instruct-q4_K_M'], 'scale_runs': ['gemma-scale-v1', 'gemma-scale-v2-L1', 'gemma-scale-v2-L2', 'nv-minimax-scale-v1', 'nv-minimax-scale-v2-L1', 'nv-minimax-scale-v2-L2', 'nv-nanoOmni-scale-v1', 'nv-nanoOmni-scale-v2-L1', 'nv-nanoOmni-scale-v2-L2', 'nv-nanoOmni-scale-v3-L3', 'nv-superVL-scale-v1', 'nv-superVL-scale-v2-L1', 'nv-superVL-scale-v2-L2', 'nv-superVL-scale-v3-L3'], 'items': 1275, 'out': '~/projects/innodata/ownership-factory/evidence/report', 'snapshot': '~/projects/innodata/ownership-factory/evidence/report/history/20261129T210800Z'}
+== kb4__ollama-gemma3n-e4b Sun Nov 29 21:08:00 UTC 2026
+  kb4__ollama-gemma3n-e4b: 01_q-da1342 done (1)
+  kb4__ollama-gemma3n-e4b: 02_q-ba49c2 done (2)
+  kb4__ollama-gemma3n-e4b: 03_q-bc51fe done (3)
+  kb4__ollama-gemma3n-e4b: 04_q-a6b0b1 done (4)
+  kb4__ollama-gemma3n-e4b: 05_q-3108c2 done (5)
+  kb4__ollama-gemma3n-e4b: 06_q-24a128 done (6)
+  kb4__ollama-gemma3n-e4b: 07_q-35b953 done (7)
+  kb4__ollama-gemma3n-e4b: 08_q-2494e8 done (8)
+  kb4__ollama-gemma3n-e4b: 09_q-800731 done (9)
+  kb4__ollama-gemma3n-e4b: 10_q-d74854 done (10)
+  kb4__ollama-gemma3n-e4b: 11_q-a79735 done (11)
+  kb4__ollama-gemma3n-e4b: 12_q-45524e done (12)
+  kb4__ollama-gemma3n-e4b: 13_q-750f05 done (13)
+  kb4__ollama-gemma3n-e4b: 14_q-4fc6de done (14)
+  kb4__ollama-gemma3n-e4b: 15_q-ab924b done (15)
+  kb4__ollama-gemma3n-e4b: 16_q-4de3c2 done (16)
+  kb4__ollama-gemma3n-e4b: 17_q-f26a05 done (17)
+  kb4__ollama-gemma3n-e4b: 18_q-cdb5a5 done (18)
+{'run_id': 'kb4__ollama-gemma3n-e4b', 'new_items': 18}
+18
+== kb5__ollama-gemma3n-e4b Sun Nov 29 21:10:03 UTC 2026
+  kb5__ollama-gemma3n-e4b: 01_q-9b5be7 done (1)
+  kb5__ollama-gemma3n-e4b: 02_q-60747c done (2)
+  kb5__ollama-gemma3n-e4b: 03_q-e82ae1 done (3)
+  kb5__ollama-gemma3n-e4b: 04_q-7d445f done (4)
+  kb5__ollama-gemma3n-e4b: 05_q-922222 done (5)
+  kb5__ollama-gemma3n-e4b: 06_q-3c2950 done (6)
+  kb5__ollama-gemma3n-e4b: 07_q-8d60d6 done (7)
+  kb5__ollama-gemma3n-e4b: 08_q-8adcac done (8)
+  kb5__ollama-gemma3n-e4b: 09_q-eac29b done (9)
+  kb5__ollama-gemma3n-e4b: 10_q-681147 done (10)
+  kb5__ollama-gemma3n-e4b: 11_q-8e5ac1 done (11)
+  kb5__ollama-gemma3n-e4b: 12_q-d50ba7 done (12)
+  kb5__ollama-gemma3n-e4b: 13_q-869ea2 done (13)
+  kb5__ollama-gemma3n-e4b: 14_q-4fc092 done (14)
+  kb5__ollama-gemma3n-e4b: 15_q-97cfb6 done (15)
+  kb5__ollama-gemma3n-e4b: 16_q-e24c9e done (16)
+  kb5__ollama-gemma3n-e4b: 17_q-309fcc done (17)
+  kb5__ollama-gemma3n-e4b: 18_q-b3c92e done (18)
+  kb5__ollama-gemma3n-e4b: 19_q-961d12 done (19)
+  kb5__ollama-gemma3n-e4b: 20_q-08a109 done (20)
+  kb5__ollama-gemma3n-e4b: 21_q-7c4012 done (21)
+  kb5__ollama-gemma3n-e4b: 22_q-2faae0 done (22)
+  kb5__ollama-gemma3n-e4b: 23_q-f25256 done (23)
+  kb5__ollama-gemma3n-e4b: 24_q-a2ad57 done (24)
+{'run_id': 'kb5__ollama-gemma3n-e4b', 'new_items': 24}
+24
+== kb4__ollama-qwen3-vl-4b-instruct-q4_K_M Sun Nov 29 21:12:36 UTC 2026
+  kb4__ollama-qwen3-vl-4b-instruct-q4_K_M: 01_q-da1342 done (1)
+  kb4__ollama-qwen3-vl-4b-instruct-q4_K_M: 02_q-ba49c2 done (2)
+  kb4__ollama-qwen3-vl-4b-instruct-q4_K_M: 03_q-bc51fe done (3)
+  kb4__ollama-qwen3-vl-4b-instruct-q4_K_M: 04_q-a6b0b1 done (4)
+  kb4__ollama-qwen3-vl-4b-instruct-q4_K_M: 05_q-3108c2 done (5)
+  kb4__ollama-qwen3-vl-4b-instruct-q4_K_M: 06_q-24a128 done (6)
+  kb4__ollama-qwen3-vl-4b-instruct-q4_K_M: 07_q-35b953 done (7)
+  kb4__ollama-qwen3-vl-4b-instruct-q4_K_M: 08_q-2494e8 done (8)
+  kb4__ollama-qwen3-vl-4b-instruct-q4_K_M: 09_q-800731 done (9)
+  kb4__ollama-qwen3-vl-4b-instruct-q4_K_M: 10_q-d74854 done (10)
+  kb4__ollama-qwen3-vl-4b-instruct-q4_K_M: 11_q-a79735 done (11)
+  kb4__ollama-qwen3-vl-4b-instruct-q4_K_M: 12_q-45524e done (12)
+  kb4__ollama-qwen3-vl-4b-instruct-q4_K_M: 13_q-750f05 done (13)
+  kb4__ollama-qwen3-vl-4b-instruct-q4_K_M: 14_q-4fc6de done (14)
+  kb4__ollama-qwen3-vl-4b-instruct-q4_K_M: 15_q-ab924b done (15)
+  kb4__ollama-qwen3-vl-4b-instruct-q4_K_M: 16_q-4de3c2 done (16)
+  kb4__ollama-qwen3-vl-4b-instruct-q4_K_M: 17_q-f26a05 done (17)
+  kb4__ollama-qwen3-vl-4b-instruct-q4_K_M: 18_q-cdb5a5 done (18)
+{'run_id': 'kb4__ollama-qwen3-vl-4b-instruct-q4_K_M', 'new_items': 18}
+18
+== kb5__ollama-qwen3-vl-4b-instruct-q4_K_M Sun Nov 29 21:17:33 UTC 2026
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 01_q-9b5be7 done (1)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 02_q-60747c done (2)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 03_q-e82ae1 done (3)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 04_q-7d445f done (4)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 05_q-922222 done (5)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 06_q-3c2950 done (6)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 07_q-8d60d6 done (7)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 08_q-8adcac done (8)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 09_q-eac29b done (9)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 10_q-681147 done (10)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 11_q-8e5ac1 done (11)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 12_q-d50ba7 done (12)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 13_q-869ea2 done (13)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 14_q-4fc092 done (14)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 15_q-97cfb6 done (15)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 16_q-e24c9e done (16)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 17_q-309fcc done (17)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 18_q-b3c92e done (18)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 19_q-961d12 done (19)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 20_q-08a109 done (20)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 21_q-7c4012 done (21)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 22_q-2faae0 done (22)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 23_q-f25256 done (23)
+  kb5__ollama-qwen3-vl-4b-instruct-q4_K_M: 24_q-a2ad57 done (24)
+{'run_id': 'kb5__ollama-qwen3-vl-4b-instruct-q4_K_M', 'new_items': 24}
+24
+== kx1__ollama-qwen3-vl-4b-instruct-q4_K_M Sun Nov 29 21:24:21 UTC 2026
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 01_q-2d29d2 done (1)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 02_q-9e961f done (2)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 03_q-8cc6b6 done (3)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 04_q-36ddc6 done (4)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 05_q-bf8780 done (5)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 06_q-89826f done (6)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 07_q-c28cce done (7)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 08_q-18200c done (8)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 09_q-bc1bff done (9)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 10_q-a4aa6f done (10)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 11_q-1ccd32 done (11)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 12_q-70bb15 done (12)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 13_q-484c10 done (13)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 14_q-4ac536 done (14)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 15_q-ae734d done (15)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 16_q-fa5bc7 done (16)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 17_q-115104 done (17)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 18_q-869902 done (18)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 19_q-c165da done (19)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 20_q-81980b done (20)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 21_q-438853 done (21)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 22_q-ebf8a2 done (22)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 23_q-77718c done (23)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 24_q-c891d4 done (24)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 25_q-c6cf72 done (25)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 26_q-b460ee done (26)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 27_q-d72c6a done (27)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 28_q-88b7a8 done (28)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 29_q-0a7409 done (29)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 30_q-4b9cc9 done (30)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 31_q-f1d082 done (31)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 32_q-5f40d5 done (32)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 33_q-f47e11 done (33)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 34_q-62694c done (34)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 35_q-3f53bf done (35)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 36_q-5b6d00 done (36)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 37_q-c6a3d0 done (37)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 38_q-382725 done (38)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 39_q-d98f59 done (39)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 40_q-6fc36b done (40)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 41_q-f15684 done (41)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 42_q-743d4f done (42)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 43_q-a6502c done (43)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 44_q-4b130c done (44)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 45_q-880935 done (45)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 46_q-c2dca2 done (46)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 47_q-c6e19f done (47)
+  kx1__ollama-qwen3-vl-4b-instruct-q4_K_M: 48_q-7cc1b5 done (48)
+{'run_id': 'kx1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'new_items': 48}
+{'run_id': 'kx1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'model_label': 'ollama/qwen3-vl:4b-instruct-q4_K_M', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 0.677, 'micro_recall': 0.71, 'micro_f1': 0.693, 'exact_graphs': 3, 'reversed_arrows': 0, 'wrong_stakes': 8}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 0.558, 'micro_recall': 0.545, 'micro_f1': 0.552, 'exact_graphs': 3, 'reversed_arrows': 0, 'wrong_stakes': 22}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.609, 'micro_recall': 0.609, 'micro_f1': 0.609, 'exact_graphs': 3, 'reversed_arrows': 0, 'wrong_stakes': 33}}}
+== kb4__ollama-qwen3-vl-8b-instruct-q4_K_M Sun Nov 29 21:39:14 UTC 2026
+  kb4__ollama-qwen3-vl-8b-instruct-q4_K_M: 01_q-da1342 done (1)
+  kb4__ollama-qwen3-vl-8b-instruct-q4_K_M: 02_q-ba49c2 done (2)
+  kb4__ollama-qwen3-vl-8b-instruct-q4_K_M: 03_q-bc51fe done (3)
+  kb4__ollama-qwen3-vl-8b-instruct-q4_K_M: 04_q-a6b0b1 done (4)
+  kb4__ollama-qwen3-vl-8b-instruct-q4_K_M: 05_q-3108c2 done (5)
+  kb4__ollama-qwen3-vl-8b-instruct-q4_K_M: 06_q-24a128 done (6)
+  kb4__ollama-qwen3-vl-8b-instruct-q4_K_M: 07_q-35b953 done (7)
+  kb4__ollama-qwen3-vl-8b-instruct-q4_K_M: 08_q-2494e8 done (8)
+  kb4__ollama-qwen3-vl-8b-instruct-q4_K_M: 09_q-800731 done (9)
+  kb4__ollama-qwen3-vl-8b-instruct-q4_K_M: 10_q-d74854 done (10)
+  kb4__ollama-qwen3-vl-8b-instruct-q4_K_M: 11_q-a79735 done (11)
+  kb4__ollama-qwen3-vl-8b-instruct-q4_K_M: 12_q-45524e done (12)
+  kb4__ollama-qwen3-vl-8b-instruct-q4_K_M: 13_q-750f05 done (13)
+  kb4__ollama-qwen3-vl-8b-instruct-q4_K_M: 14_q-4fc6de done (14)
+  kb4__ollama-qwen3-vl-8b-instruct-q4_K_M: 15_q-ab924b done (15)
+  kb4__ollama-qwen3-vl-8b-instruct-q4_K_M: 16_q-4de3c2 done (16)
+  kb4__ollama-qwen3-vl-8b-instruct-q4_K_M: 17_q-f26a05 done (17)
+  kb4__ollama-qwen3-vl-8b-instruct-q4_K_M: 18_q-cdb5a5 done (18)
+{'run_id': 'kb4__ollama-qwen3-vl-8b-instruct-q4_K_M', 'new_items': 18}
+18
+== kb5__ollama-qwen3-vl-8b-instruct-q4_K_M Sun Nov 29 21:49:04 UTC 2026
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 01_q-9b5be7 done (1)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 02_q-60747c done (2)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 03_q-e82ae1 done (3)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 04_q-7d445f done (4)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 05_q-922222 done (5)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 06_q-3c2950 done (6)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 07_q-8d60d6 done (7)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 08_q-8adcac done (8)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 09_q-eac29b done (9)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 10_q-681147 done (10)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 11_q-8e5ac1 done (11)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 12_q-d50ba7 done (12)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 13_q-869ea2 done (13)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 14_q-4fc092 done (14)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 15_q-97cfb6 done (15)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 16_q-e24c9e done (16)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 17_q-309fcc done (17)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 18_q-b3c92e done (18)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 19_q-961d12 done (19)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 20_q-08a109 done (20)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 21_q-7c4012 done (21)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 22_q-2faae0 done (22)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 23_q-f25256 done (23)
+  kb5__ollama-qwen3-vl-8b-instruct-q4_K_M: 24_q-a2ad57 done (24)
+{'run_id': 'kb5__ollama-qwen3-vl-8b-instruct-q4_K_M', 'new_items': 24}
+24
+== kx1__ollama-qwen3-vl-8b-instruct-q4_K_M Sun Nov 29 22:02:41 UTC 2026
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 01_q-2d29d2 done (1)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 02_q-9e961f done (2)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 03_q-8cc6b6 done (3)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 04_q-36ddc6 done (4)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 05_q-bf8780 done (5)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 06_q-89826f done (6)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 07_q-c28cce done (7)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 08_q-18200c done (8)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 09_q-bc1bff done (9)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 10_q-a4aa6f done (10)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 11_q-1ccd32 done (11)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 12_q-70bb15 done (12)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 13_q-484c10 done (13)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 14_q-4ac536 done (14)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 15_q-ae734d done (15)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 16_q-fa5bc7 done (16)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 17_q-115104 done (17)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 18_q-869902 done (18)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 19_q-c165da done (19)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 20_q-81980b done (20)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 21_q-438853 done (21)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 22_q-ebf8a2 done (22)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 23_q-77718c done (23)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 24_q-c891d4 done (24)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 25_q-c6cf72 done (25)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 26_q-b460ee done (26)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 27_q-d72c6a done (27)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 28_q-88b7a8 done (28)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 29_q-0a7409 done (29)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 30_q-4b9cc9 done (30)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 31_q-f1d082 done (31)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 32_q-5f40d5 done (32)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 33_q-f47e11 done (33)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 34_q-62694c done (34)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 35_q-3f53bf done (35)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 36_q-5b6d00 done (36)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 37_q-c6a3d0 done (37)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 38_q-382725 done (38)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 39_q-d98f59 done (39)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 40_q-6fc36b done (40)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 41_q-f15684 done (41)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 42_q-743d4f done (42)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 43_q-a6502c done (43)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 44_q-4b130c done (44)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 45_q-880935 done (45)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 46_q-c2dca2 done (46)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 47_q-c6e19f done (47)
+  kx1__ollama-qwen3-vl-8b-instruct-q4_K_M: 48_q-7cc1b5 done (48)
+{'run_id': 'kx1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'new_items': 48}
+{'run_id': 'kx1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'model_label': 'ollama/qwen3-vl:8b-instruct-q4_K_M', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 0.721, 'micro_recall': 0.79, 'micro_f1': 0.754, 'exact_graphs': 3, 'reversed_arrows': 0, 'wrong_stakes': 6}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 0.72, 'micro_recall': 0.72, 'micro_f1': 0.72, 'exact_graphs': 3, 'reversed_arrows': 0, 'wrong_stakes': 12}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.689, 'micro_recall': 0.667, 'micro_f1': 0.678, 'exact_graphs': 4, 'reversed_arrows': 0, 'wrong_stakes': 27}}}
+{'heldout_runs': ['kb1__groq-qwen-qwen3.8-27b', 'kb1__nvidia-minimaxai-minimax-m3.1-flash', 'kb1__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb1__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb1__nvidia-stepfun-ai-step-5-preview', 'kb1__ollama-gemma3n-e4b', 'kb1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb1__ollama-qwen3.5-9b-think', 'kb2__groq-qwen-qwen3.8-27b', 'kb2__nvidia-minimaxai-minimax-m3.1-flash', 'kb2__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb2__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb2__nvidia-stepfun-ai-step-5-preview', 'kb2__ollama-gemma3n-e4b', 'kb2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb2__ollama-qwen3.5-9b-think', 'kb3__nvidia-minimaxai-minimax-m3.1-flash', 'kb3__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb3__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb3__nvidia-stepfun-ai-step-5-preview', 'kb3__ollama-gemma3n-e4b', 'kb3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb3__ollama-qwen3.5-9b-think', 'kb4__nvidia-minimaxai-minimax-m3.1-flash', 'kb4__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb4__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb4__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb4__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb4__nvidia-stepfun-ai-step-5-preview', 'kb4__ollama-gemma3n-e4b', 'kb4__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb4__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb5__nvidia-minimaxai-minimax-m3.1-flash', 'kb5__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb5__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb5__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb5__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb5__nvidia-stepfun-ai-step-5-preview', 'kb5__ollama-gemma3n-e4b', 'kb5__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb5__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc1__groq-qwen-qwen3.8-27b', 'kc1__nvidia-minimaxai-minimax-m3.1-flash', 'kc1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc1__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc1__nvidia-stepfun-ai-step-5-preview', 'kc1__ollama-gemma3n-e4b', 'kc1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc2__groq-qwen-qwen3.8-27b', 'kc2__nvidia-minimaxai-minimax-m3.1-flash', 'kc2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc2__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc2__nvidia-stepfun-ai-step-5-preview', 'kc2__ollama-gemma3n-e4b', 'kc2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc3__groq-qwen-qwen3.8-27b', 'kc3__nvidia-minimaxai-minimax-m3.1-flash', 'kc3__nvidia-mistralai-mistral-large-4-1t-a52b', 'kc3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc3__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc3__nvidia-stepfun-ai-step-5-preview', 'kc3__ollama-gemma3n-e4b', 'kc3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc3__ollama-qwen3-vl-8b-instruct-q4_K_M'], 'scale_runs': ['gemma-scale-v1', 'gemma-scale-v2-L1', 'gemma-scale-v2-L2', 'nv-minimax-scale-v1', 'nv-minimax-scale-v2-L1', 'nv-minimax-scale-v2-L2', 'nv-minimax-scale-v3-L3', 'nv-nanoOmni-scale-v1', 'nv-nanoOmni-scale-v2-L1', 'nv-nanoOmni-scale-v2-L2', 'nv-nanoOmni-scale-v3-L3', 'nv-superVL-scale-v1', 'nv-superVL-scale-v2-L1', 'nv-superVL-scale-v2-L2', 'nv-superVL-scale-v3-L3'], 'items': 1407, 'out': '~/projects/innodata/ownership-factory/evidence/report', 'snapshot': '~/projects/innodata/ownership-factory/evidence/report/history/20261129T223334Z'}
+== kc1__ollama-qwen3.5-9b-think Sun Nov 29 22:33:34 UTC 2026
+  kc1__ollama-qwen3.5-9b-think: 01_q-f291db done (1)
+  kc1__ollama-qwen3.5-9b-think: 02_q-2af650 done (2)
+  kc1__ollama-qwen3.5-9b-think: 03_q-d57d20 done (3)
+  kc1__ollama-qwen3.5-9b-think: 04_q-316a4a done (4)
+  kc1__ollama-qwen3.5-9b-think: 05_q-db2ad7 done (5)
+  kc1__ollama-qwen3.5-9b-think: 06_q-92be5e done (6)
+{'run_id': 'kc1__ollama-qwen3.5-9b-think', 'new_items': 6}
+6
+== kc3__ollama-qwen3.5-9b-think Sun Nov 29 22:55:12 UTC 2026
+  kc3__ollama-qwen3.5-9b-think: 01_q-b3abab done (1)
+  kc3__ollama-qwen3.5-9b-think: 02_q-d16676 done (2)
+  kc3__ollama-qwen3.5-9b-think: 03_q-406c00 done (3)
+  kc3__ollama-qwen3.5-9b-think: 04_q-3e85c8 done (4)
+  kc3__ollama-qwen3.5-9b-think: 05_q-1d84dc done (5)
+  kc3__ollama-qwen3.5-9b-think: 06_q-bf1717 done (6)
+{'run_id': 'kc3__ollama-qwen3.5-9b-think', 'new_items': 6}
+6
+== kc2__ollama-qwen3.5-9b-think Mon Nov 30 00:14:59 UTC 2026
+  kc2__ollama-qwen3.5-9b-think: 01_q-0e38ef done (1)
+  kc2__ollama-qwen3.5-9b-think: 02_q-64df14 done (2)
+  kc2__ollama-qwen3.5-9b-think: 03_q-adb434 done (3)
+  kc2__ollama-qwen3.5-9b-think: 04_q-417cce done (4)
+  kc2__ollama-qwen3.5-9b-think: 05_q-f9d43d done (5)
+  kc2__ollama-qwen3.5-9b-think: 06_q-a39689 done (6)
+  kc2__ollama-qwen3.5-9b-think: 07_q-5398e9 done (7)
+  kc2__ollama-qwen3.5-9b-think: 08_q-8f3f9c done (8)
+  kc2__ollama-qwen3.5-9b-think: 09_q-3e4043 done (9)
+  kc2__ollama-qwen3.5-9b-think: 10_q-fef47f done (10)
+  kc2__ollama-qwen3.5-9b-think: 11_q-2e4705 done (11)
+  kc2__ollama-qwen3.5-9b-think: 12_q-5f9e8c done (12)
+{'run_id': 'kc2__ollama-qwen3.5-9b-think', 'new_items': 12}
+12
+== kb4__ollama-qwen3.5-9b-think Mon Nov 30 03:10:14 UTC 2026
+  kb4__ollama-qwen3.5-9b-think: 01_q-da1342 done (1)
+  kb4__ollama-qwen3.5-9b-think: 02_q-ba49c2 done (2)
+  kb4__ollama-qwen3.5-9b-think: 03_q-bc51fe done (3)
+  kb4__ollama-qwen3.5-9b-think: 04_q-a6b0b1 done (4)
+  kb4__ollama-qwen3.5-9b-think: 05_q-3108c2 done (5)
+  kb4__ollama-qwen3.5-9b-think: 06_q-24a128 done (6)
+  kb4__ollama-qwen3.5-9b-think: 07_q-35b953 done (7)
+  kb4__ollama-qwen3.5-9b-think: 08_q-2494e8 done (8)
+  kb4__ollama-qwen3.5-9b-think: 09_q-800731 done (9)
+  kb4__ollama-qwen3.5-9b-think: 10_q-d74854 done (10)
+  kb4__ollama-qwen3.5-9b-think: 11_q-a79735 done (11)
+  kb4__ollama-qwen3.5-9b-think: 12_q-45524e done (12)
+  kb4__ollama-qwen3.5-9b-think: 13_q-750f05 done (13)
+  kb4__ollama-qwen3.5-9b-think: 14_q-4fc6de done (14)
+  kb4__ollama-qwen3.5-9b-think: 15_q-ab924b done (15)
+  kb4__ollama-qwen3.5-9b-think: 16_q-4de3c2 done (16)
+  kb4__ollama-qwen3.5-9b-think: 17_q-f26a05 done (17)
+  kb4__ollama-qwen3.5-9b-think: 18_q-cdb5a5 done (18)
+{'run_id': 'kb4__ollama-qwen3.5-9b-think', 'new_items': 18}
+18
+== kb5__ollama-qwen3.5-9b-think Mon Nov 30 05:49:52 UTC 2026
+{'heldout_runs': ['kb1__groq-qwen-qwen3.8-27b', 'kb1__nvidia-minimaxai-minimax-m3.1-flash', 'kb1__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb1__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb1__nvidia-stepfun-ai-step-5-preview', 'kb1__ollama-gemma3n-e4b', 'kb1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb1__ollama-qwen3.5-9b-think', 'kb2__groq-qwen-qwen3.8-27b', 'kb2__nvidia-minimaxai-minimax-m3.1-flash', 'kb2__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb2__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb2__nvidia-stepfun-ai-step-5-preview', 'kb2__ollama-gemma3n-e4b', 'kb2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb2__ollama-qwen3.5-9b-think', 'kb3__nvidia-minimaxai-minimax-m3.1-flash', 'kb3__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb3__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb3__nvidia-stepfun-ai-step-5-preview', 'kb3__ollama-gemma3n-e4b', 'kb3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb3__ollama-qwen3.5-9b-think', 'kb4__nvidia-minimaxai-minimax-m3.1-flash', 'kb4__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb4__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb4__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb4__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb4__nvidia-stepfun-ai-step-5-preview', 'kb4__ollama-gemma3n-e4b', 'kb4__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb4__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb4__ollama-qwen3.5-9b-think', 'kb5__nvidia-minimaxai-minimax-m3.1-flash', 'kb5__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb5__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb5__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb5__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb5__nvidia-stepfun-ai-step-5-preview', 'kb5__ollama-gemma3n-e4b', 'kb5__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb5__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb5__ollama-qwen3.5-9b-think', 'kc1__groq-qwen-qwen3.8-27b', 'kc1__nvidia-minimaxai-minimax-m3.1-flash', 'kc1__nvidia-mistralai-mistral-large-4-1t-a52b', 'kc1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc1__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc1__nvidia-stepfun-ai-step-5-preview', 'kc1__ollama-gemma3n-e4b', 'kc1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc1__ollama-qwen3.5-9b-think', 'kc2__groq-qwen-qwen3.8-27b', 'kc2__nvidia-minimaxai-minimax-m3.1-flash', 'kc2__nvidia-mistralai-mistral-large-4-1t-a52b', 'kc2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc2__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc2__nvidia-stepfun-ai-step-5-preview', 'kc2__ollama-gemma3n-e4b', 'kc2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc2__ollama-qwen3.5-9b-think', 'kc3__groq-qwen-qwen3.8-27b', 'kc3__nvidia-minimaxai-minimax-m3.1-flash', 'kc3__nvidia-mistralai-mistral-large-4-1t-a52b', 'kc3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc3__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc3__nvidia-stepfun-ai-step-5-preview', 'kc3__ollama-gemma3n-e4b', 'kc3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc3__ollama-qwen3.5-9b-think'], 'scale_runs': ['gemma-scale-v1', 'gemma-scale-v2-L1', 'gemma-scale-v2-L2', 'nv-minimax-scale-v1', 'nv-minimax-scale-v2-L1', 'nv-minimax-scale-v2-L2', 'nv-minimax-scale-v3-L3', 'nv-nanoOmni-scale-v1', 'nv-nanoOmni-scale-v2-L1', 'nv-nanoOmni-scale-v2-L2', 'nv-nanoOmni-scale-v3-L3', 'nv-superVL-scale-v1', 'nv-superVL-scale-v2-L1', 'nv-superVL-scale-v2-L2', 'nv-superVL-scale-v3-L3'], 'items': 1491, 'out': '~/projects/innodata/ownership-factory/evidence/report', 'snapshot': '~/projects/innodata/ownership-factory/evidence/report/history/20261130T083726Z'}
+== scale gemma-scale-v3-L3 scale-v3-L3 to 600 items Mon Nov 30 08:37:26 UTC 2026
+18
+{'heldout_runs': ['kb1__groq-qwen-qwen3.8-27b', 'kb1__nvidia-minimaxai-minimax-m3.1-flash', 'kb1__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb1__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb1__nvidia-stepfun-ai-step-5-preview', 'kb1__ollama-gemma3n-e4b', 'kb1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb1__ollama-qwen3.5-9b-think', 'kb2__groq-qwen-qwen3.8-27b', 'kb2__nvidia-minimaxai-minimax-m3.1-flash', 'kb2__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb2__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb2__nvidia-stepfun-ai-step-5-preview', 'kb2__ollama-gemma3n-e4b', 'kb2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb2__ollama-qwen3.5-9b-think', 'kb3__groq-qwen-qwen3.8-27b', 'kb3__nvidia-minimaxai-minimax-m3.1-flash', 'kb3__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb3__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb3__nvidia-stepfun-ai-step-5-preview', 'kb3__ollama-gemma3n-e4b', 'kb3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb3__ollama-qwen3.5-9b-think', 'kb4__groq-qwen-qwen3.8-27b', 'kb4__nvidia-minimaxai-minimax-m3.1-flash', 'kb4__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb4__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb4__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb4__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb4__nvidia-stepfun-ai-step-5-preview', 'kb4__ollama-gemma3n-e4b', 'kb4__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb4__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb4__ollama-qwen3.5-9b-think', 'kb5__nvidia-minimaxai-minimax-m3.1-flash', 'kb5__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb5__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb5__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb5__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb5__nvidia-stepfun-ai-step-5-preview', 'kb5__ollama-gemma3n-e4b', 'kb5__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb5__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb5__ollama-qwen3.5-9b-think', 'kc1__groq-qwen-qwen3.8-27b', 'kc1__nvidia-minimaxai-minimax-m3.1-flash', 'kc1__nvidia-mistralai-mistral-large-4-1t-a52b', 'kc1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc1__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc1__nvidia-stepfun-ai-step-5-preview', 'kc1__ollama-gemma3n-e4b', 'kc1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc1__ollama-qwen3.5-9b-think', 'kc2__groq-qwen-qwen3.8-27b', 'kc2__nvidia-minimaxai-minimax-m3.1-flash', 'kc2__nvidia-mistralai-mistral-large-4-1t-a52b', 'kc2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc2__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc2__nvidia-stepfun-ai-step-5-preview', 'kc2__ollama-gemma3n-e4b', 'kc2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc2__ollama-qwen3.5-9b-think', 'kc3__groq-qwen-qwen3.8-27b', 'kc3__nvidia-minimaxai-minimax-m3.1-flash', 'kc3__nvidia-mistralai-mistral-large-4-1t-a52b', 'kc3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc3__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc3__nvidia-stepfun-ai-step-5-preview', 'kc3__ollama-gemma3n-e4b', 'kc3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc3__ollama-qwen3.5-9b-think'], 'scale_runs': ['gemma-scale-v1', 'gemma-scale-v2-L1', 'gemma-scale-v2-L2', 'nv-minimax-scale-v1', 'nv-minimax-scale-v2-L1', 'nv-minimax-scale-v2-L2', 'nv-minimax-scale-v3-L3', 'nv-nanoOmni-scale-v1', 'nv-nanoOmni-scale-v2-L1', 'nv-nanoOmni-scale-v2-L2', 'nv-nanoOmni-scale-v3-L3', 'nv-superVL-scale-v1', 'nv-superVL-scale-v2-L1', 'nv-superVL-scale-v2-L2', 'nv-superVL-scale-v3-L3'], 'items': 1527, 'out': '~/projects/innodata/ownership-factory/evidence/report', 'snapshot': '~/projects/innodata/ownership-factory/evidence/report/history/20261130T154605Z'}
+== kb2__ollama-qwen3.5-9b-think Mon Nov 30 15:46:05 UTC 2026
+{'run_id': 'kb2__ollama-qwen3.5-9b-think', 'new_items': 0}
+36
+{'heldout_runs': ['kb1__groq-qwen-qwen3.8-27b', 'kb1__nvidia-minimaxai-minimax-m3.1-flash', 'kb1__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb1__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb1__nvidia-stepfun-ai-step-5-preview', 'kb1__ollama-gemma3n-e4b', 'kb1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb1__ollama-qwen3.5-9b-think', 'kb2__groq-qwen-qwen3.8-27b', 'kb2__nvidia-minimaxai-minimax-m3.1-flash', 'kb2__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb2__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb2__nvidia-stepfun-ai-step-5-preview', 'kb2__ollama-gemma3n-e4b', 'kb2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb2__ollama-qwen3.5-9b-think', 'kb3__groq-qwen-qwen3.8-27b', 'kb3__nvidia-minimaxai-minimax-m3.1-flash', 'kb3__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb3__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb3__nvidia-stepfun-ai-step-5-preview', 'kb3__ollama-gemma3n-e4b', 'kb3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb3__ollama-qwen3.5-9b-think', 'kb4__groq-qwen-qwen3.8-27b', 'kb4__nvidia-minimaxai-minimax-m3.1-flash', 'kb4__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb4__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb4__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb4__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb4__nvidia-stepfun-ai-step-5-preview', 'kb4__ollama-gemma3n-e4b', 'kb4__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb4__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb4__ollama-qwen3.5-9b-think', 'kb5__nvidia-minimaxai-minimax-m3.1-flash', 'kb5__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb5__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb5__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb5__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb5__nvidia-stepfun-ai-step-5-preview', 'kb5__ollama-gemma3n-e4b', 'kb5__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb5__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb5__ollama-qwen3.5-9b-think', 'kc1__groq-qwen-qwen3.8-27b', 'kc1__nvidia-minimaxai-minimax-m3.1-flash', 'kc1__nvidia-mistralai-mistral-large-4-1t-a52b', 'kc1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc1__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc1__nvidia-stepfun-ai-step-5-preview', 'kc1__ollama-gemma3n-e4b', 'kc1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc1__ollama-qwen3.5-9b-think', 'kc2__groq-qwen-qwen3.8-27b', 'kc2__nvidia-minimaxai-minimax-m3.1-flash', 'kc2__nvidia-mistralai-mistral-large-4-1t-a52b', 'kc2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc2__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc2__nvidia-stepfun-ai-step-5-preview', 'kc2__ollama-gemma3n-e4b', 'kc2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc2__ollama-qwen3.5-9b-think', 'kc3__groq-qwen-qwen3.8-27b', 'kc3__nvidia-minimaxai-minimax-m3.1-flash', 'kc3__nvidia-mistralai-mistral-large-4-1t-a52b', 'kc3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc3__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc3__nvidia-stepfun-ai-step-5-preview', 'kc3__ollama-gemma3n-e4b', 'kc3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc3__ollama-qwen3.5-9b-think'], 'scale_runs': ['gemma-scale-v1', 'gemma-scale-v2-L1', 'gemma-scale-v2-L2', 'nv-minimax-scale-v1', 'nv-minimax-scale-v2-L1', 'nv-minimax-scale-v2-L2', 'nv-minimax-scale-v3-L3', 'nv-nanoOmni-scale-v1', 'nv-nanoOmni-scale-v2-L1', 'nv-nanoOmni-scale-v2-L2', 'nv-nanoOmni-scale-v3-L3', 'nv-superVL-scale-v1', 'nv-superVL-scale-v2-L1', 'nv-superVL-scale-v2-L2', 'nv-superVL-scale-v3-L3'], 'items': 1527, 'out': '~/projects/innodata/ownership-factory/evidence/report', 'snapshot': '~/projects/innodata/ownership-factory/evidence/report/history/20261130T154608Z'}
+== kb4__ollama-gemma3n-e4b Mon Nov 30 15:46:08 UTC 2026
+{'run_id': 'kb4__ollama-gemma3n-e4b', 'new_items': 0}
+18
+== kb5__ollama-gemma3n-e4b Mon Nov 30 15:46:08 UTC 2026
+{'run_id': 'kb5__ollama-gemma3n-e4b', 'new_items': 0}
+24
+== kb4__ollama-qwen3-vl-4b-instruct-q4_K_M Mon Nov 30 15:46:08 UTC 2026
+{'run_id': 'kb4__ollama-qwen3-vl-4b-instruct-q4_K_M', 'new_items': 0}
+18
+== kb5__ollama-qwen3-vl-4b-instruct-q4_K_M Mon Nov 30 15:46:09 UTC 2026
+{'run_id': 'kb5__ollama-qwen3-vl-4b-instruct-q4_K_M', 'new_items': 0}
+24
+== kx1__ollama-qwen3-vl-4b-instruct-q4_K_M Mon Nov 30 15:46:09 UTC 2026
+{'run_id': 'kx1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'new_items': 0}
+{'run_id': 'kx1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'model_label': 'ollama/qwen3-vl:4b-instruct-q4_K_M', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 0.677, 'micro_recall': 0.71, 'micro_f1': 0.693, 'exact_graphs': 3, 'reversed_arrows': 0, 'wrong_stakes': 8}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 0.558, 'micro_recall': 0.545, 'micro_f1': 0.552, 'exact_graphs': 3, 'reversed_arrows': 0, 'wrong_stakes': 22}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.609, 'micro_recall': 0.609, 'micro_f1': 0.609, 'exact_graphs': 3, 'reversed_arrows': 0, 'wrong_stakes': 33}}}
+== kb4__ollama-qwen3-vl-8b-instruct-q4_K_M Mon Nov 30 15:46:09 UTC 2026
+{'run_id': 'kb4__ollama-qwen3-vl-8b-instruct-q4_K_M', 'new_items': 0}
+18
+== kb5__ollama-qwen3-vl-8b-instruct-q4_K_M Mon Nov 30 15:46:09 UTC 2026
+{'run_id': 'kb5__ollama-qwen3-vl-8b-instruct-q4_K_M', 'new_items': 0}
+24
+== kx1__ollama-qwen3-vl-8b-instruct-q4_K_M Mon Nov 30 15:46:09 UTC 2026
+{'run_id': 'kx1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'new_items': 0}
+{'run_id': 'kx1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'model_label': 'ollama/qwen3-vl:8b-instruct-q4_K_M', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 0.721, 'micro_recall': 0.79, 'micro_f1': 0.754, 'exact_graphs': 3, 'reversed_arrows': 0, 'wrong_stakes': 6}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 0.72, 'micro_recall': 0.72, 'micro_f1': 0.72, 'exact_graphs': 3, 'reversed_arrows': 0, 'wrong_stakes': 12}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.689, 'micro_recall': 0.667, 'micro_f1': 0.678, 'exact_graphs': 4, 'reversed_arrows': 0, 'wrong_stakes': 27}}}
+{'heldout_runs': ['kb1__groq-qwen-qwen3.8-27b', 'kb1__nvidia-minimaxai-minimax-m3.1-flash', 'kb1__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb1__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb1__nvidia-stepfun-ai-step-5-preview', 'kb1__ollama-gemma3n-e4b', 'kb1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb1__ollama-qwen3.5-9b-think', 'kb2__groq-qwen-qwen3.8-27b', 'kb2__nvidia-minimaxai-minimax-m3.1-flash', 'kb2__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb2__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb2__nvidia-stepfun-ai-step-5-preview', 'kb2__ollama-gemma3n-e4b', 'kb2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb2__ollama-qwen3.5-9b-think', 'kb3__groq-qwen-qwen3.8-27b', 'kb3__nvidia-minimaxai-minimax-m3.1-flash', 'kb3__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb3__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb3__nvidia-stepfun-ai-step-5-preview', 'kb3__ollama-gemma3n-e4b', 'kb3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb3__ollama-qwen3.5-9b-think', 'kb4__groq-qwen-qwen3.8-27b', 'kb4__nvidia-minimaxai-minimax-m3.1-flash', 'kb4__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb4__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb4__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb4__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb4__nvidia-stepfun-ai-step-5-preview', 'kb4__ollama-gemma3n-e4b', 'kb4__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb4__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb4__ollama-qwen3.5-9b-think', 'kb5__nvidia-minimaxai-minimax-m3.1-flash', 'kb5__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb5__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb5__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb5__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb5__nvidia-stepfun-ai-step-5-preview', 'kb5__ollama-gemma3n-e4b', 'kb5__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb5__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb5__ollama-qwen3.5-9b-think', 'kc1__groq-qwen-qwen3.8-27b', 'kc1__nvidia-minimaxai-minimax-m3.1-flash', 'kc1__nvidia-mistralai-mistral-large-4-1t-a52b', 'kc1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc1__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc1__nvidia-stepfun-ai-step-5-preview', 'kc1__ollama-gemma3n-e4b', 'kc1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc1__ollama-qwen3.5-9b-think', 'kc2__groq-qwen-qwen3.8-27b', 'kc2__nvidia-minimaxai-minimax-m3.1-flash', 'kc2__nvidia-mistralai-mistral-large-4-1t-a52b', 'kc2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc2__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc2__nvidia-stepfun-ai-step-5-preview', 'kc2__ollama-gemma3n-e4b', 'kc2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc2__ollama-qwen3.5-9b-think', 'kc3__groq-qwen-qwen3.8-27b', 'kc3__nvidia-minimaxai-minimax-m3.1-flash', 'kc3__nvidia-mistralai-mistral-large-4-1t-a52b', 'kc3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc3__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc3__nvidia-stepfun-ai-step-5-preview', 'kc3__ollama-gemma3n-e4b', 'kc3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc3__ollama-qwen3.5-9b-think'], 'scale_runs': ['gemma-scale-v1', 'gemma-scale-v2-L1', 'gemma-scale-v2-L2', 'nv-minimax-scale-v1', 'nv-minimax-scale-v2-L1', 'nv-minimax-scale-v2-L2', 'nv-minimax-scale-v3-L3', 'nv-nanoOmni-scale-v1', 'nv-nanoOmni-scale-v2-L1', 'nv-nanoOmni-scale-v2-L2', 'nv-nanoOmni-scale-v3-L3', 'nv-superVL-scale-v1', 'nv-superVL-scale-v2-L1', 'nv-superVL-scale-v2-L2', 'nv-superVL-scale-v3-L3'], 'items': 1527, 'out': '~/projects/innodata/ownership-factory/evidence/report', 'snapshot': '~/projects/innodata/ownership-factory/evidence/report/history/20261130T154615Z'}
+== kc1__ollama-qwen3.5-9b-think Mon Nov 30 15:46:15 UTC 2026
+{'run_id': 'kc1__ollama-qwen3.5-9b-think', 'new_items': 0}
+6
+== kc3__ollama-qwen3.5-9b-think Mon Nov 30 15:46:15 UTC 2026
+{'run_id': 'kc3__ollama-qwen3.5-9b-think', 'new_items': 0}
+6
+== kc2__ollama-qwen3.5-9b-think Mon Nov 30 15:46:16 UTC 2026
+{'run_id': 'kc2__ollama-qwen3.5-9b-think', 'new_items': 0}
+12
+== kb4__ollama-qwen3.5-9b-think Mon Nov 30 15:46:16 UTC 2026
+{'run_id': 'kb4__ollama-qwen3.5-9b-think', 'new_items': 0}
+18
+== kb5__ollama-qwen3.5-9b-think Mon Nov 30 15:46:17 UTC 2026
+  kb5__ollama-qwen3.5-9b-think: 13_q-869ea2 done (1)
+  kb5__ollama-qwen3.5-9b-think: 14_q-4fc092 done (2)
+  kb5__ollama-qwen3.5-9b-think: 15_q-97cfb6 done (3)
+  kb5__ollama-qwen3.5-9b-think: 16_q-e24c9e done (4)
+  kb5__ollama-qwen3.5-9b-think: 17_q-309fcc done (5)
+  kb5__ollama-qwen3.5-9b-think: 18_q-b3c92e done (6)
+  kb5__ollama-qwen3.5-9b-think: 19_q-961d12 done (7)
+  kb5__ollama-qwen3.5-9b-think: 20_q-08a109 done (8)
+  kb5__ollama-qwen3.5-9b-think: 21_q-7c4012 done (9)
+  kb5__ollama-qwen3.5-9b-think: 22_q-2faae0 done (10)
+  kb5__ollama-qwen3.5-9b-think: 23_q-f25256 done (11)
+  kb5__ollama-qwen3.5-9b-think: 24_q-a2ad57 done (12)
+{'run_id': 'kb5__ollama-qwen3.5-9b-think', 'new_items': 12}
+24
+{'heldout_runs': ['kb1__groq-qwen-qwen3.8-27b', 'kb1__nvidia-minimaxai-minimax-m3.1-flash', 'kb1__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb1__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb1__nvidia-stepfun-ai-step-5-preview', 'kb1__ollama-gemma3n-e4b', 'kb1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb1__ollama-qwen3.5-9b-think', 'kb2__groq-qwen-qwen3.8-27b', 'kb2__nvidia-minimaxai-minimax-m3.1-flash', 'kb2__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb2__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb2__nvidia-stepfun-ai-step-5-preview', 'kb2__ollama-gemma3n-e4b', 'kb2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb2__ollama-qwen3.5-9b-think', 'kb3__groq-qwen-qwen3.8-27b', 'kb3__nvidia-minimaxai-minimax-m3.1-flash', 'kb3__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb3__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb3__nvidia-stepfun-ai-step-5-preview', 'kb3__ollama-gemma3n-e4b', 'kb3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb3__ollama-qwen3.5-9b-think', 'kb4__groq-qwen-qwen3.8-27b', 'kb4__nvidia-minimaxai-minimax-m3.1-flash', 'kb4__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb4__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb4__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb4__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb4__nvidia-stepfun-ai-step-5-preview', 'kb4__ollama-gemma3n-e4b', 'kb4__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb4__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb4__ollama-qwen3.5-9b-think', 'kb5__groq-qwen-qwen3.8-27b', 'kb5__nvidia-minimaxai-minimax-m3.1-flash', 'kb5__nvidia-mistralai-mistral-large-4-1t-a52b', 'kb5__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kb5__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kb5__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kb5__nvidia-stepfun-ai-step-5-preview', 'kb5__ollama-gemma3n-e4b', 'kb5__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kb5__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kb5__ollama-qwen3.5-9b-think', 'kc1__groq-qwen-qwen3.8-27b', 'kc1__nvidia-minimaxai-minimax-m3.1-flash', 'kc1__nvidia-mistralai-mistral-large-4-1t-a52b', 'kc1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc1__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc1__nvidia-stepfun-ai-step-5-preview', 'kc1__ollama-gemma3n-e4b', 'kc1__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc1__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc1__ollama-qwen3.5-9b-think', 'kc2__groq-qwen-qwen3.8-27b', 'kc2__nvidia-minimaxai-minimax-m3.1-flash', 'kc2__nvidia-mistralai-mistral-large-4-1t-a52b', 'kc2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc2__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc2__nvidia-stepfun-ai-step-5-preview', 'kc2__ollama-gemma3n-e4b', 'kc2__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc2__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc2__ollama-qwen3.5-9b-think', 'kc3__groq-qwen-qwen3.8-27b', 'kc3__nvidia-minimaxai-minimax-m3.1-flash', 'kc3__nvidia-mistralai-mistral-large-4-1t-a52b', 'kc3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'kc3__nvidia-nvidia-nemotron-3.5-bolt-e4b', 'kc3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b', 'kc3__nvidia-stepfun-ai-step-5-preview', 'kc3__ollama-gemma3n-e4b', 'kc3__ollama-qwen3-vl-4b-instruct-q4_K_M', 'kc3__ollama-qwen3-vl-8b-instruct-q4_K_M', 'kc3__ollama-qwen3.5-9b-think'], 'scale_runs': ['gemma-scale-v1', 'gemma-scale-v2-L1', 'gemma-scale-v2-L2', 'nv-minimax-scale-v1', 'nv-minimax-scale-v2-L1', 'nv-minimax-scale-v2-L2', 'nv-minimax-scale-v3-L3', 'nv-nanoOmni-scale-v1', 'nv-nanoOmni-scale-v2-L1', 'nv-nanoOmni-scale-v2-L2', 'nv-nanoOmni-scale-v3-L3', 'nv-superVL-scale-v1', 'nv-superVL-scale-v2-L1', 'nv-superVL-scale-v2-L2', 'nv-superVL-scale-v3-L3'], 'items': 1551, 'out': '~/projects/innodata/ownership-factory/evidence/report', 'snapshot': '~/projects/innodata/ownership-factory/evidence/report/history/20261130T184839Z'}
+== scale gemma-scale-v3-L3 scale-v3-L3 to 600 items Mon Nov 30 18:48:39 UTC 2026
+  gemma-scale-v3-L3: 25/590  10.4s/item effective  ETA 1.6h
+  gemma-scale-v3-L3: 50/590  10.4s/item effective  ETA 1.6h
+  gemma-scale-v3-L3: 75/590  10.5s/item effective  ETA 1.5h
+  gemma-scale-v3-L3: 100/590  10.4s/item effective  ETA 1.4h
+  gemma-scale-v3-L3: 125/590  10.3s/item effective  ETA 1.3h
+  gemma-scale-v3-L3: 150/590  10.5s/item effective  ETA 1.3h
+  gemma-scale-v3-L3: 175/590  10.5s/item effective  ETA 1.2h
+  gemma-scale-v3-L3: 200/590  10.3s/item effective  ETA 1.1h
+  gemma-scale-v3-L3: 225/590  10.1s/item effective  ETA 1.0h
+  gemma-scale-v3-L3: 250/590  9.9s/item effective  ETA 0.9h
+  gemma-scale-v3-L3: 275/590  9.8s/item effective  ETA 0.9h
+  gemma-scale-v3-L3: 300/590  9.8s/item effective  ETA 0.8h
+  gemma-scale-v3-L3: 325/590  9.7s/item effective  ETA 0.7h
+  gemma-scale-v3-L3: 350/590  9.7s/item effective  ETA 0.6h
+  gemma-scale-v3-L3: 375/590  9.7s/item effective  ETA 0.6h
+  gemma-scale-v3-L3: 400/590  9.7s/item effective  ETA 0.5h
+  gemma-scale-v3-L3: 425/590  9.7s/item effective  ETA 0.4h
+  gemma-scale-v3-L3: 450/590  9.9s/item effective  ETA 0.4h
+  gemma-scale-v3-L3: 475/590  9.9s/item effective  ETA 0.3h
+  gemma-scale-v3-L3: 500/590  9.9s/item effective  ETA 0.2h
+  gemma-scale-v3-L3: 525/590  9.9s/item effective  ETA 0.2h
+  gemma-scale-v3-L3: 550/590  9.9s/item effective  ETA 0.1h
+  gemma-scale-v3-L3: 575/590  10.0s/item effective  ETA 0.0h
+{'run_id': 'gemma-scale-v3-L3', 'sent': 590, 'seconds': 5877.6}
+{'scored': 600}
+== scale qvl8-scale-v1 scale-v1 to 300 items Mon Nov 30 20:26:37 UTC 2026
+  qvl8-scale-v1: 25/300  19.8s/item effective  ETA 1.5h
+  qvl8-scale-v1: 50/300  19.9s/item effective  ETA 1.4h
+  qvl8-scale-v1: 75/300  20.3s/item effective  ETA 1.3h
+  qvl8-scale-v1: 100/300  20.6s/item effective  ETA 1.1h
+  qvl8-scale-v1: 125/300  20.8s/item effective  ETA 1.0h
+  qvl8-scale-v1: 150/300  20.7s/item effective  ETA 0.9h
+  qvl8-scale-v1: 175/300  20.7s/item effective  ETA 0.7h
+  qvl8-scale-v1: 200/300  20.6s/item effective  ETA 0.6h
+  qvl8-scale-v1: 225/300  20.6s/item effective  ETA 0.4h
+  qvl8-scale-v1: 250/300  20.5s/item effective  ETA 0.3h
+  qvl8-scale-v1: 275/300  20.4s/item effective  ETA 0.1h
+  qvl8-scale-v1: 300/300  20.4s/item effective  ETA 0.0h
+{'run_id': 'qvl8-scale-v1', 'sent': 300, 'seconds': 6113.2}
+{'scored': 300}
+== scale qvl8-scale-v2-L1 scale-v2-L1 to 300 items Mon Nov 30 22:08:31 UTC 2026
+  qvl8-scale-v2-L1: 25/300  45.9s/item effective  ETA 3.5h
+  qvl8-scale-v2-L1: 50/300  38.8s/item effective  ETA 2.7h
+  qvl8-scale-v2-L1: 75/300  36.6s/item effective  ETA 2.3h
+  qvl8-scale-v2-L1: 100/300  35.6s/item effective  ETA 2.0h
+  qvl8-scale-v2-L1: 125/300  34.9s/item effective  ETA 1.7h
+  qvl8-scale-v2-L1: 150/300  34.5s/item effective  ETA 1.4h
+  qvl8-scale-v2-L1: 175/300  34.2s/item effective  ETA 1.2h
+  qvl8-scale-v2-L1: 200/300  35.7s/item effective  ETA 1.0h
+  qvl8-scale-v2-L1: 225/300  38.4s/item effective  ETA 0.8h
+  qvl8-scale-v2-L1: 250/300  37.8s/item effective  ETA 0.5h
+  qvl8-scale-v2-L1: 275/300  37.2s/item effective  ETA 0.3h
+  qvl8-scale-v2-L1: 300/300  37.8s/item effective  ETA 0.0h
+{'run_id': 'qvl8-scale-v2-L1', 'sent': 300, 'seconds': 11338.1}
+{'scored': 300}
+== scale qvl8-scale-v2-L2 scale-v2-L2 to 300 items Tue Dec  1 01:17:30 UTC 2026
+  qvl8-scale-v2-L2: 25/300  37.6s/item effective  ETA 2.9h
+  qvl8-scale-v2-L2: 50/300  37.9s/item effective  ETA 2.6h
+  qvl8-scale-v2-L2: 75/300  37.7s/item effective  ETA 2.4h
+  qvl8-scale-v2-L2: 100/300  37.8s/item effective  ETA 2.1h
+  qvl8-scale-v2-L2: 125/300  37.6s/item effective  ETA 1.8h
+  qvl8-scale-v2-L2: 150/300  37.4s/item effective  ETA 1.6h
+  qvl8-scale-v2-L2: 175/300  37.1s/item effective  ETA 1.3h
+  qvl8-scale-v2-L2: 200/300  36.9s/item effective  ETA 1.0h
+  qvl8-scale-v2-L2: 225/300  38.3s/item effective  ETA 0.8h
+  qvl8-scale-v2-L2: 250/300  38.2s/item effective  ETA 0.5h
+  qvl8-scale-v2-L2: 275/300  38.0s/item effective  ETA 0.3h
+  qvl8-scale-v2-L2: 300/300  37.8s/item effective  ETA 0.0h
+{'run_id': 'qvl8-scale-v2-L2', 'sent': 300, 'seconds': 11352.8}
+{'scored': 300}
+== scale qvl8-scale-v3-L3 scale-v3-L3 to 300 items Tue Dec  1 04:26:43 UTC 2026

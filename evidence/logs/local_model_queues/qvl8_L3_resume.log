@@ -1,0 +1,6 @@
+== qvl8-scale-v3-L3 resume Tue Dec  1 08:59:50 UTC 2026
+  qvl8-scale-v3-L3: 25/53  119.1s/item effective  ETA 0.9h
+  qvl8-scale-v3-L3: 50/53  98.7s/item effective  ETA 0.1h
+{'run_id': 'qvl8-scale-v3-L3', 'sent': 53, 'seconds': 5182.3}
+{'scored': 300}
+== done Tue Dec  1 10:26:16 UTC 2026
