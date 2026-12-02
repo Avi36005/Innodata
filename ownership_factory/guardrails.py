@@ -22,7 +22,7 @@ from .paths import EVIDENCE, ROOT
 # ---------------------------------------------------------------------------
 # G1 spend
 # ---------------------------------------------------------------------------
-SPEND_CAP_USD = 9.00  # team budget set by the user on 30 Nov 2026 (was 5.00)
+SPEND_CAP_USD = 13.14  # team budget: US$9.00 set by the user on 30 Nov 2026; 2 Dec: OpenRouter budget US$6 (3 + 3) on top of US$7.14 spent
 SPEND_LEDGER = EVIDENCE / "spend_ledger.jsonl"
 
 
