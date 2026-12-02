@@ -1,0 +1,8 @@
+{'run_id': 'kb1__nvidia-z-ai-glm-5.3-flash', 'sent': 10, 'scored': 21}
+2026-12-02T11:07:28Z z-ai/glm-5.3-flash kb1 exit 0
+{'run_id': 'kb2__nvidia-z-ai-glm-5.3-flash', 'sent': 36, 'scored': 36}
+2026-12-02T14:58:24Z z-ai/glm-5.3-flash kb2 exit 0
+{'run_id': 'kb3__nvidia-z-ai-glm-5.3-flash', 'sent': 18, 'scored': 18}
+2026-12-02T17:03:08Z z-ai/glm-5.3-flash kb3 exit 0
+{'run_id': 'kb4__nvidia-z-ai-glm-5.3-flash', 'sent': 18, 'scored': 18}
+2026-12-02T17:48:12Z z-ai/glm-5.3-flash kb4 exit 0

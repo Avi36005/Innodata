@@ -1,0 +1,26 @@
+== 2026-12-02T18:19:17Z probe meta/muse-ember (1 item of kb1) spent=7.2066
+{'run_id': 'kb1__openrouter-meta-muse-ember', 'sent': 1, 'scored': 21}
+probe ok for meta/muse-ember (spent=7.2083)
+{'run_id': 'kb1__openrouter-meta-muse-ember', 'sent': 20, 'scored': 21}
+2026-12-02T18:20:46Z meta/muse-ember kb1 exit 0 spent=7.2302
+{'run_id': 'kb2__openrouter-meta-muse-ember', 'sent': 36, 'scored': 36}
+2026-12-02T18:25:45Z meta/muse-ember kb2 exit 0 spent=7.6711
+{'run_id': 'kb3__openrouter-meta-muse-ember', 'sent': 18, 'scored': 18}
+2026-12-02T18:28:58Z meta/muse-ember kb3 exit 0 spent=8.1003
+{'run_id': 'kb4__openrouter-meta-muse-ember', 'sent': 18, 'scored': 18}
+2026-12-02T18:30:57Z meta/muse-ember kb4 exit 0 spent=8.3487
+{'run_id': 'kb5__openrouter-meta-muse-ember', 'sent': 24, 'scored': 24}
+2026-12-02T18:34:26Z meta/muse-ember kb5 exit 0 spent=8.803
+{'run_id': 'kc1__openrouter-meta-muse-ember', 'sent': 6, 'scored': 6}
+2026-12-02T18:34:43Z meta/muse-ember kc1 exit 0 spent=8.8487
+{'run_id': 'kc2__openrouter-meta-muse-ember', 'sent': 12, 'scored': 12}
+2026-12-02T18:35:33Z meta/muse-ember kc2 exit 0 spent=8.9029
+{'run_id': 'kc3__openrouter-meta-muse-ember', 'sent': 6, 'scored': 6}
+2026-12-02T18:36:27Z meta/muse-ember kc3 exit 0 spent=8.9117
+{'run_id': 'kx1__openrouter-meta-muse-ember', 'sent': 48, 'summary': {'run_id': 'kx1__openrouter-meta-muse-ember', 'model_label': 'meta/muse-ember', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.958, 'micro_recall': 0.92, 'micro_f1': 0.939, 'exact_graphs': 18, 'reversed_arrows': 0, 'wrong_stakes': 11, 'cut_at_token_limit': 1, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.939, 'exact_graphs': 18}}}}}
+2026-12-02T18:43:37Z meta/muse-ember kx1 exit 0 spent=8.9854
+== 2026-12-02T18:43:37Z probe deepseek/deepseek-v4.1-flash-1017 (1 item of kb1) spent=8.9854
+{'run_id': 'kb1__openrouter-deepseek-deepseek-v4.1-flash-1017', 'sent': 1, 'scored': 21}
+probe ok for deepseek/deepseek-v4.1-flash-1017 (spent=8.9885)
+{'run_id': 'kb1__openrouter-deepseek-deepseek-v4.1-flash-1017', 'sent': 20, 'scored': 21}
+2026-12-02T18:52:37Z deepseek/deepseek-v4.1-flash-1017 kb1 exit 0 spent=9.0269

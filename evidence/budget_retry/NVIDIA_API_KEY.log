@@ -1,0 +1,34 @@
+== 2026-12-01T12:25:38Z kb2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b: 7 cut items -> kb2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k
+{'run_id': 'kb2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k', 'sent': 7, 'scored': 36}
+== 2026-12-01T12:41:05Z kb3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b: 3 cut items -> kb3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k
+{'run_id': 'kb3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k', 'sent': 3, 'scored': 18}
+== 2026-12-01T12:49:01Z kc2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b: 2 cut items -> kc2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k
+{'run_id': 'kc2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k', 'sent': 2, 'scored': 12}
+== 2026-12-01T12:52:09Z kc3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b: 1 cut items -> kc3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k
+{'run_id': 'kc3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k', 'sent': 1, 'scored': 6}
+== 2026-12-01T12:53:53Z kb5__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b: 2 cut items -> kb5__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k
+{'run_id': 'kb5__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k', 'sent': 2, 'scored': 24}
+== 2026-12-01T12:57:52Z kx1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b: 12 cut items -> kx1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k
+{'run_id': 'kx1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k', 'sent': 12, 'summary': {'run_id': 'kx1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k', 'model_label': 'nvidia/nemotron-3.5-super-vl-120b-a12b', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 2, 'micro_precision': 0.818, 'micro_recall': 0.818, 'micro_f1': 0.818, 'exact_graphs': 1, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.818, 'exact_graphs': 1}}, '1': {'charts': 12, 'answered': 2, 'micro_precision': 0.385, 'micro_recall': 0.385, 'micro_f1': 0.385, 'exact_graphs': 0, 'reversed_arrows': 0, 'wrong_stakes': 7, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.385, 'exact_graphs': 0}}, '2': {'charts': 24, 'answered': 8, 'micro_precision': 0.636, 'micro_recall': 0.56, 'micro_f1': 0.596, 'exact_graphs': 0, 'reversed_arrows': 0, 'wrong_stakes': 6, 'cut_at_token_limit': 1, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.596, 'exact_graphs': 0}}}}}
+== 2026-12-01T13:21:20Z kb2__nvidia-mistralai-mistral-large-4-1t-a52b: 3 cut items -> kb2__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k
+{'run_id': 'kb2__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k', 'sent': 3, 'scored': 36}
+== 2026-12-01T16:52:47Z kb3__nvidia-mistralai-mistral-large-4-1t-a52b: 6 cut items -> kb3__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k
+{'run_id': 'kb3__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k', 'sent': 6, 'scored': 18}
+== 2026-12-01T23:18:19Z kc3__nvidia-mistralai-mistral-large-4-1t-a52b: 1 cut items -> kc3__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k
+{'run_id': 'kc3__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k', 'sent': 1, 'scored': 6}
+== 2026-12-01T23:57:42Z kx1__nvidia-mistralai-mistral-large-4-1t-a52b: 16 cut items -> kx1__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/projects/innodata/ownership-factory/ownership_factory/remote.py", line 313, in <module>
+    with ExitStack() as stack:
+              ^^^^^^^^^^^^^^^^
+  File "~/projects/innodata/ownership-factory/ownership_factory/remote.py", line 279, in run
+    record_spend(worst, run_id, it["item_id"], model + " (no response; worst-case charge assumed)")
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/innodata/ownership-factory/ownership_factory/extraction.py", line 32, in <module>
+    from .scorer import FENCE_RE, PERCENT_RE, THOUGHT_RE, _alias_map, _no_dups, _norm, _resolve
+ImportError: cannot import name 'THOUGHT_RE' from 'ownership_factory.scorer' (~/projects/innodata/ownership-factory/ownership_factory/scorer.py)
+== 2026-12-02T18:06:56Z kb1__nvidia-minimaxai-minimax-m3.1-flash: 1 cut items -> kb1__nvidia-minimaxai-minimax-m3.1-flash__budget32k
+{'run_id': 'kb1__nvidia-minimaxai-minimax-m3.1-flash__budget32k', 'sent': 0, 'scored': 21}
+== 2026-12-02T18:06:56Z kb2__nvidia-minimaxai-minimax-m3.1-flash: 10 cut items -> kb2__nvidia-minimaxai-minimax-m3.1-flash__budget32k

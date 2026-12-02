@@ -1,0 +1,16 @@
+{'run_id': 'kb1__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 12, 'scored': 21}
+2026-12-02T10:40:47Z moonshotai/kimi-k3.1-pro kb1 exit 0
+{'run_id': 'kb2__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 36, 'scored': 36}
+2026-12-02T13:51:46Z moonshotai/kimi-k3.1-pro kb2 exit 0
+{'run_id': 'kb3__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 18, 'scored': 18}
+2026-12-02T15:15:44Z moonshotai/kimi-k3.1-pro kb3 exit 0
+{'run_id': 'kb4__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 18, 'scored': 18}
+2026-12-02T16:20:46Z moonshotai/kimi-k3.1-pro kb4 exit 0
+{'run_id': 'kb5__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 24, 'scored': 24}
+2026-12-02T17:35:29Z moonshotai/kimi-k3.1-pro kb5 exit 0
+{'run_id': 'kc1__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 6, 'scored': 6}
+2026-12-02T17:45:40Z moonshotai/kimi-k3.1-pro kc1 exit 0
+{'run_id': 'kc2__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 12, 'scored': 12}
+2026-12-02T18:21:28Z moonshotai/kimi-k3.1-pro kc2 exit 0
+{'run_id': 'kc3__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 6, 'scored': 6}
+2026-12-02T18:43:26Z moonshotai/kimi-k3.1-pro kc3 exit 0

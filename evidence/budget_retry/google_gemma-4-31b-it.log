@@ -1,0 +1,21 @@
+{'run_id': 'kb1__google-gemma-4-31b-it', 'sent': 20, 'scored': 21}
+2026-12-02T11:19:39Z gemma-4-31b-it kb1 exit 0
+{'run_id': 'kb2__google-gemma-4-31b-it', 'sent': 36, 'scored': 36}
+2026-12-02T12:37:48Z gemma-4-31b-it kb2 exit 0
+{'run_id': 'kb3__google-gemma-4-31b-it', 'sent': 18, 'scored': 18}
+2026-12-02T13:18:24Z gemma-4-31b-it kb3 exit 0
+{'run_id': 'kb4__google-gemma-4-31b-it', 'sent': 18, 'scored': 18}
+2026-12-02T13:41:42Z gemma-4-31b-it kb4 exit 0
+{'run_id': 'kb5__google-gemma-4-31b-it', 'sent': 24, 'scored': 24}
+2026-12-02T14:17:12Z gemma-4-31b-it kb5 exit 0
+{'run_id': 'kc1__google-gemma-4-31b-it', 'sent': 6, 'scored': 6}
+2026-12-02T14:22:42Z gemma-4-31b-it kc1 exit 0
+{'run_id': 'kc2__google-gemma-4-31b-it', 'sent': 12, 'scored': 12}
+2026-12-02T14:53:24Z gemma-4-31b-it kc2 exit 0
+{'run_id': 'kc3__google-gemma-4-31b-it', 'sent': 6, 'scored': 6}
+2026-12-02T15:01:41Z gemma-4-31b-it kc3 exit 0
+{'run_id': 'kx1__google-gemma-4-31b-it', 'sent': 48, 'summary': {'run_id': 'kx1__google-gemma-4-31b-it', 'model_label': 'gemma-4-31b-it', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 6, 'micro_precision': 0, 'micro_recall': 0.0, 'micro_f1': 0.0, 'exact_graphs': 0, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 6, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 6}}, '1': {'charts': 12, 'answered': 2, 'micro_precision': 0, 'micro_recall': 0.0, 'micro_f1': 0.0, 'exact_graphs': 0, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 2, 'secondary_format_lenient': {'micro_f1': 0.762, 'exact_graphs': 1}}, '2': {'charts': 24, 'answered': 9, 'micro_precision': 0, 'micro_recall': 0.0, 'micro_f1': 0.0, 'exact_graphs': 0, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 1, 'unparsed_strict': 9, 'secondary_format_lenient': {'micro_f1': 0.825, 'exact_graphs': 3}}}}}
+2026-12-02T16:08:10Z gemma-4-31b-it kx1 exit 0
+done 2026-12-02T16:08:10Z
+{'run_id': 'kb1__google-gemma-4-31b-it', 'sent': 11, 'scored': 21}
+2026-12-02T18:08:56Z gemma-4-31b-it kb1 exit 0

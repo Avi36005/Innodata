@@ -1,0 +1,33 @@
+== 2026-12-01T12:25:38Z kb1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning: 2 cut items -> kb1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k
+{'run_id': 'kb1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k', 'sent': 2, 'scored': 21}
+== 2026-12-01T12:32:44Z kb2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning: 12 cut items -> kb2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k
+{'run_id': 'kb2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k', 'sent': 12, 'scored': 36}
+== 2026-12-01T13:19:11Z kb3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning: 9 cut items -> kb3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k
+{'run_id': 'kb3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k', 'sent': 9, 'scored': 18}
+== 2026-12-01T13:59:14Z kc1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning: 1 cut items -> kc1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k
+{'run_id': 'kc1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k', 'sent': 1, 'scored': 6}
+== 2026-12-01T13:59:35Z kc2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning: 5 cut items -> kc2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k
+{'run_id': 'kc2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k', 'sent': 5, 'scored': 12}
+== 2026-12-01T14:15:03Z kb4__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning: 6 cut items -> kb4__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k
+{'run_id': 'kb4__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k', 'sent': 6, 'scored': 18}
+== 2026-12-01T14:24:10Z kb5__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning: 7 cut items -> kb5__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k
+{'run_id': 'kb5__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k', 'sent': 7, 'scored': 24}
+== 2026-12-01T14:57:00Z kx1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning: 26 cut items -> kx1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k
+{'run_id': 'kx1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k', 'sent': 26, 'summary': {'run_id': 'kx1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k', 'model_label': 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 4, 'micro_precision': 0.571, 'micro_recall': 0.6, 'micro_f1': 0.585, 'exact_graphs': 0, 'reversed_arrows': 0, 'wrong_stakes': 3, 'cut_at_token_limit': 1, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.585, 'exact_graphs': 0}}, '1': {'charts': 12, 'answered': 5, 'micro_precision': 0.349, 'micro_recall': 0.234, 'micro_f1': 0.28, 'exact_graphs': 0, 'reversed_arrows': 0, 'wrong_stakes': 14, 'cut_at_token_limit': 2, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.28, 'exact_graphs': 0}}, '2': {'charts': 24, 'answered': 17, 'micro_precision': 0.643, 'micro_recall': 0.045, 'micro_f1': 0.084, 'exact_graphs': 0, 'reversed_arrows': 0, 'wrong_stakes': 1, 'cut_at_token_limit': 16, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.084, 'exact_graphs': 0}}}}}
+== 2026-12-01T17:03:38Z kb1__nvidia-stepfun-ai-step-5-preview: 2 cut items -> kb1__nvidia-stepfun-ai-step-5-preview__budget32k
+{'run_id': 'kb1__nvidia-stepfun-ai-step-5-preview__budget32k', 'sent': 2, 'scored': 21}
+== 2026-12-01T17:12:55Z kb2__nvidia-stepfun-ai-step-5-preview: 10 cut items -> kb2__nvidia-stepfun-ai-step-5-preview__budget32k
+{'run_id': 'kb2__nvidia-stepfun-ai-step-5-preview__budget32k', 'sent': 10, 'scored': 36}
+== 2026-12-01T19:05:09Z kb3__nvidia-stepfun-ai-step-5-preview: 5 cut items -> kb3__nvidia-stepfun-ai-step-5-preview__budget32k
+{'run_id': 'kb3__nvidia-stepfun-ai-step-5-preview__budget32k', 'sent': 5, 'scored': 18}
+== 2026-12-01T19:39:28Z kc2__nvidia-stepfun-ai-step-5-preview: 2 cut items -> kc2__nvidia-stepfun-ai-step-5-preview__budget32k
+{'run_id': 'kc2__nvidia-stepfun-ai-step-5-preview__budget32k', 'sent': 2, 'scored': 12}
+== 2026-12-01T19:52:05Z kc3__nvidia-stepfun-ai-step-5-preview: 1 cut items -> kc3__nvidia-stepfun-ai-step-5-preview__budget32k
+{'run_id': 'kc3__nvidia-stepfun-ai-step-5-preview__budget32k', 'sent': 1, 'scored': 6}
+== 2026-12-01T19:54:09Z kb4__nvidia-stepfun-ai-step-5-preview: 3 cut items -> kb4__nvidia-stepfun-ai-step-5-preview__budget32k
+{'run_id': 'kb4__nvidia-stepfun-ai-step-5-preview__budget32k', 'sent': 3, 'scored': 18}
+== 2026-12-01T20:02:43Z kb5__nvidia-stepfun-ai-step-5-preview: 2 cut items -> kb5__nvidia-stepfun-ai-step-5-preview__budget32k
+{'run_id': 'kb5__nvidia-stepfun-ai-step-5-preview__budget32k', 'sent': 2, 'scored': 24}
+== 2026-12-01T20:09:03Z kx1__nvidia-stepfun-ai-step-5-preview: 22 cut items -> kx1__nvidia-stepfun-ai-step-5-preview__budget32k
+{'run_id': 'kx1__nvidia-stepfun-ai-step-5-preview__budget32k', 'sent': 22, 'summary': {'run_id': 'kx1__nvidia-stepfun-ai-step-5-preview__budget32k', 'model_label': 'stepfun-ai/step-5-preview', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 3, 'micro_precision': 0.684, 'micro_recall': 0.722, 'micro_f1': 0.703, 'exact_graphs': 0, 'reversed_arrows': 0, 'wrong_stakes': 2, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.703, 'exact_graphs': 0}}, '1': {'charts': 12, 'answered': 5, 'micro_precision': 0.514, 'micro_recall': 0.311, 'micro_f1': 0.388, 'exact_graphs': 0, 'reversed_arrows': 0, 'wrong_stakes': 2, 'cut_at_token_limit': 2, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.388, 'exact_graphs': 0}}, '2': {'charts': 24, 'answered': 14, 'micro_precision': 0.53, 'micro_recall': 0.553, 'micro_f1': 0.541, 'exact_graphs': 0, 'reversed_arrows': 0, 'wrong_stakes': 26, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.541, 'exact_graphs': 0}}}}}
+== done 2026-12-01T23:19:26Z
