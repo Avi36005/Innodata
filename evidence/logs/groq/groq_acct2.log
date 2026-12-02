@@ -1,0 +1,13 @@
+== 2026-11-29 22:06:46 kc1 (GROQ_API_KEY_2)
+{'run_id': 'kc1__groq-qwen-qwen3.8-27b', 'sent': 6, 'scored': 6}
+== 2026-11-29 22:07:12 kc2 (GROQ_API_KEY_2)
+{'run_id': 'kc2__groq-qwen-qwen3.8-27b', 'sent': 12, 'scored': 12}
+== 2026-11-29 22:13:05 kc3 (GROQ_API_KEY_2)
+{'run_id': 'kc3__groq-qwen-qwen3.8-27b', 'sent': 6, 'scored': 6}
+== 2026-11-29 22:17:49 kx1 (GROQ_API_KEY_2)
+== 2026-11-30 14:07:22 kx1 (GROQ_API_KEY_2)
+{'run_id': 'kx1__groq-qwen-qwen3.8-27b', 'sent': 8, 'summary': {'run_id': 'kx1__groq-qwen-qwen3.8-27b', 'model_label': 'qwen/qwen3.8-27b', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 0.968, 'micro_recall': 0.968, 'micro_f1': 0.968, 'exact_graphs': 10, 'reversed_arrows': 0, 'wrong_stakes': 0}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 0.672, 'micro_recall': 0.667, 'micro_f1': 0.669, 'exact_graphs': 3, 'reversed_arrows': 0, 'wrong_stakes': 14}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.655, 'micro_recall': 0.674, 'micro_f1': 0.664, 'exact_graphs': 2, 'reversed_arrows': 0, 'wrong_stakes': 28}}}}
+== 2026-11-30 14:09:40 done
+== 2026-11-30 22:37:12 kb5 (GROQ_API_KEY_2)
+{'run_id': 'kb5__groq-qwen-qwen3.8-27b', 'sent': 24, 'scored': 24}
+== 2026-11-30 22:44:01 done

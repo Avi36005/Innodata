@@ -1,0 +1,73 @@
+== scale-v1 Sun Nov 29 13:53:57 UTC 2026
+  nv-minimax-scale-v1: 10/150  12s/item effective  ETA 0.5h
+  nv-minimax-scale-v1: 20/150  13s/item effective  ETA 0.5h
+  nv-minimax-scale-v1: 30/150  15s/item effective  ETA 0.5h
+  nv-minimax-scale-v1: 40/150  15s/item effective  ETA 0.5h
+  nv-minimax-scale-v1: 50/150  15s/item effective  ETA 0.4h
+  nv-minimax-scale-v1: 60/150  16s/item effective  ETA 0.4h
+  nv-minimax-scale-v1: 70/150  16s/item effective  ETA 0.4h
+  nv-minimax-scale-v1: 80/150  15s/item effective  ETA 0.3h
+  nv-minimax-scale-v1: 90/150  15s/item effective  ETA 0.3h
+  nv-minimax-scale-v1: 100/150  16s/item effective  ETA 0.2h
+  nv-minimax-scale-v1: 110/150  16s/item effective  ETA 0.2h
+  nv-minimax-scale-v1: 120/150  16s/item effective  ETA 0.1h
+  nv-minimax-scale-v1: 130/150  17s/item effective  ETA 0.1h
+  nv-minimax-scale-v1: 140/150  17s/item effective  ETA 0.0h
+  nv-minimax-scale-v1: 150/150  17s/item effective  ETA 0.0h
+{'run_id': 'nv-minimax-scale-v1', 'sent': 150, 'seconds': 2619.3}
+{'scored': 150}
+== scale-v2-L1 Sun Nov 29 14:37:38 UTC 2026
+  nv-minimax-scale-v2-L1: 10/150  86s/item effective  ETA 3.3h
+  nv-minimax-scale-v2-L1: 20/150  84s/item effective  ETA 3.0h
+  nv-minimax-scale-v2-L1: 30/150  72s/item effective  ETA 2.4h
+  nv-minimax-scale-v2-L1: 40/150  65s/item effective  ETA 2.0h
+  nv-minimax-scale-v2-L1: 50/150  69s/item effective  ETA 1.9h
+  nv-minimax-scale-v2-L1: 60/150  67s/item effective  ETA 1.7h
+  nv-minimax-scale-v2-L1: 70/150  64s/item effective  ETA 1.4h
+  nv-minimax-scale-v2-L1: 80/150  61s/item effective  ETA 1.2h
+  nv-minimax-scale-v2-L1: 90/150  61s/item effective  ETA 1.0h
+  nv-minimax-scale-v2-L1: 100/150  61s/item effective  ETA 0.8h
+  nv-minimax-scale-v2-L1: 110/150  63s/item effective  ETA 0.7h
+  nv-minimax-scale-v2-L1: 120/150  63s/item effective  ETA 0.5h
+  nv-minimax-scale-v2-L1: 130/150  64s/item effective  ETA 0.4h
+  nv-minimax-scale-v2-L1: 140/150  62s/item effective  ETA 0.2h
+  nv-minimax-scale-v2-L1: 150/150  61s/item effective  ETA 0.0h
+{'run_id': 'nv-minimax-scale-v2-L1', 'sent': 150, 'seconds': 9182.7}
+{'scored': 150}
+== scale-v2-L2 Sun Nov 29 17:10:41 UTC 2026
+  nv-minimax-scale-v2-L2: 10/150  69s/item effective  ETA 2.7h
+  nv-minimax-scale-v2-L2: 20/150  82s/item effective  ETA 3.0h
+  nv-minimax-scale-v2-L2: 30/150  68s/item effective  ETA 2.3h
+  nv-minimax-scale-v2-L2: 40/150  60s/item effective  ETA 1.8h
+  nv-minimax-scale-v2-L2: 50/150  69s/item effective  ETA 1.9h
+  nv-minimax-scale-v2-L2: 60/150  66s/item effective  ETA 1.6h
+  nv-minimax-scale-v2-L2: 70/150  63s/item effective  ETA 1.4h
+  nv-minimax-scale-v2-L2: 80/150  64s/item effective  ETA 1.2h
+  nv-minimax-scale-v2-L2: 90/150  64s/item effective  ETA 1.1h
+  nv-minimax-scale-v2-L2: 100/150  64s/item effective  ETA 0.9h
+  nv-minimax-scale-v2-L2: 110/150  63s/item effective  ETA 0.7h
+  nv-minimax-scale-v2-L2: 120/150  61s/item effective  ETA 0.5h
+  nv-minimax-scale-v2-L2: 130/150  62s/item effective  ETA 0.3h
+  nv-minimax-scale-v2-L2: 140/150  64s/item effective  ETA 0.2h
+  nv-minimax-scale-v2-L2: 150/150  68s/item effective  ETA 0.0h
+{'run_id': 'nv-minimax-scale-v2-L2', 'sent': 150, 'seconds': 10186.0}
+{'scored': 150}
+== scale-v3-L3 Sun Nov 29 20:00:27 UTC 2026
+  nv-minimax-scale-v3-L3: 10/150  75s/item effective  ETA 2.9h
+  nv-minimax-scale-v3-L3: 20/150  63s/item effective  ETA 2.3h
+  nv-minimax-scale-v3-L3: 30/150  60s/item effective  ETA 2.0h
+  nv-minimax-scale-v3-L3: 40/150  60s/item effective  ETA 1.8h
+  nv-minimax-scale-v3-L3: 50/150  57s/item effective  ETA 1.6h
+  nv-minimax-scale-v3-L3: 60/150  55s/item effective  ETA 1.4h
+  nv-minimax-scale-v3-L3: 70/150  53s/item effective  ETA 1.2h
+  nv-minimax-scale-v3-L3: 80/150  51s/item effective  ETA 1.0h
+  nv-minimax-scale-v3-L3: 90/150  51s/item effective  ETA 0.9h
+  nv-minimax-scale-v3-L3: 100/150  50s/item effective  ETA 0.7h
+  nv-minimax-scale-v3-L3: 110/150  51s/item effective  ETA 0.6h
+  nv-minimax-scale-v3-L3: 120/150  53s/item effective  ETA 0.4h
+  nv-minimax-scale-v3-L3: 130/150  53s/item effective  ETA 0.3h
+  nv-minimax-scale-v3-L3: 140/150  54s/item effective  ETA 0.2h
+  nv-minimax-scale-v3-L3: 150/150  55s/item effective  ETA 0.0h
+{'run_id': 'nv-minimax-scale-v3-L3', 'sent': 150, 'seconds': 8209.4}
+{'scored': 150}
+== done Sun Nov 29 22:17:17 UTC 2026

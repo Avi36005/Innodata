@@ -18,6 +18,7 @@ import argparse
 import io
 import json
 import random
+import re
 import time
 from decimal import Decimal, InvalidOperation
 from fractions import Fraction
@@ -28,7 +29,7 @@ from PIL import Image
 from .paths import DATA, EVIDENCE
 from .render import encode_png, pixel_hash, png_chunks
 from .schema import format_stake, round_half_up, sha256_bytes, sha256_json
-from .scorer import FENCE_RE, PERCENT_RE, _alias_map, _no_dups, _norm, _resolve
+from .scorer import FENCE_RE, PERCENT_RE, THOUGHT_RE, _alias_map, _no_dups, _norm, _resolve
 
 EXTRACT_PROMPT_VERSION = "1.0"
 EXTRACT_PROMPT = (
@@ -55,6 +56,11 @@ def parse_extraction(raw):
     if raw is None or not str(raw).strip():
         return "empty", None
     text = str(raw).strip()
+    t = THOUGHT_RE.match(text)  # parser 1.4: same leading-reasoning-block rule as scorer.parse_reply
+    if t:
+        text = text[t.end():].strip()
+        if not text:
+            return "empty", None
     m = FENCE_RE.match(text)
     if m:
         text = m.group(1).strip()
@@ -73,8 +79,30 @@ def parse_extraction(raw):
     return "ok", e
 
 
-def grade_extraction(gold_edges: list, raw, names: list) -> dict:
-    """gold_edges: [(owner_name, owned_name, bp)]."""
+_FENCED_ANY = re.compile(r"```(?:json|JSON)?[ \t]*\n?(.*?)\n?[ \t]*```", re.S)
+
+
+def lenient_text(raw):
+    """Secondary, clearly-labelled diagnostic (never the headline): when a reply is not a bare JSON object (e.g. one
+    sentence and then a fenced JSON block), return the model's OWN LAST fenced block that has an "edges" field.
+    Same rule as scorer.lenient_grade: it never picks edges out of prose."""
+    text = str(raw or "")
+    for block in reversed(_FENCED_ANY.findall(text)):
+        try:
+            obj = json.loads(block.strip())
+        except Exception:
+            continue
+        if isinstance(obj, dict) and "edges" in obj:
+            return block.strip()
+    return None
+
+
+def grade_extraction(gold_edges: list, raw, names: list, lenient: bool = False) -> dict:
+    """gold_edges: [(owner_name, owned_name, bp)]. lenient=True: the secondary format-lenient view."""
+    if lenient and parse_extraction(raw)[0] not in ("ok", "empty", "unreadable"):
+        alt = lenient_text(raw)
+        if alt is not None:
+            raw = alt
     status, sub = parse_extraction(raw)
     gold = {(_norm(o), _norm(w)): round_half_up(Fraction(bp, 100), 2) for o, w, bp in gold_edges}
     out = {"parse_status": status, "gold_edges": len(gold)}
@@ -215,8 +243,10 @@ def score_extraction_run(run_id: str) -> dict:
             rows.append({**base, "coverage": "unrun"})
             continue
         gold, names = _gold(it["dataset"], it["source_item_id"])
-        rows.append({**base, "coverage": "answered", "done_reason": a.get("done_reason"),
-                     **grade_extraction(gold, a["raw_reply"], names)})
+        g = grade_extraction(gold, a["raw_reply"], names)
+        lg = grade_extraction(gold, a["raw_reply"], names, lenient=True)
+        rows.append({**base, "coverage": "answered", "done_reason": a.get("done_reason"), **g,
+                     "lenient": {k: lg[k] for k in ("parse_status", "tp", "fp", "fn", "exact_graph")}})
     with (run_dir(run_id) / "scores.jsonl").open("w") as f:
         for r in rows:
             f.write(json.dumps(r) + "\n")
@@ -232,7 +262,17 @@ def score_extraction_run(run_id: str) -> dict:
                              "micro_f1": round(2 * p * rc / (p + rc), 3) if p + rc else 0.0,
                              "exact_graphs": sum(r["exact_graph"] for r in rr),
                              "reversed_arrows": sum(r["reversed"] for r in rr),
-                             "wrong_stakes": sum(r["wrong_stake"] for r in rr)}
+                             "wrong_stakes": sum(r["wrong_stake"] for r in rr),
+                             "cut_at_token_limit": sum(1 for r in rr if r.get("done_reason") == "length"),
+                             "unparsed_strict": sum(1 for r in rr if r["parse_status"] not in ("ok", "empty", "unreadable"))}
+        ltp = sum(r["lenient"]["tp"] for r in rr)
+        lfp = sum(r["lenient"]["fp"] for r in rr)
+        lfn = sum(r["lenient"]["fn"] for r in rr)
+        lp = ltp / (ltp + lfp) if ltp + lfp else 0
+        lr = ltp / (ltp + lfn) if ltp + lfn else 0
+        by_level[str(lv)]["secondary_format_lenient"] = {
+            "micro_f1": round(2 * lp * lr / (lp + lr), 3) if lp + lr else 0.0,
+            "exact_graphs": sum(r["lenient"]["exact_graph"] for r in rr)}
     summary = {"run_id": run_id, "model_label": meta_run["model_label"], "items": len(rows), "by_level": by_level}
     (run_dir(run_id) / "extraction_summary.json").write_text(json.dumps(summary, indent=1))
     return summary

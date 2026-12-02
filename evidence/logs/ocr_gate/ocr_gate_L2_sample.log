@@ -1,0 +1,26 @@
+{
+ "dataset": "scale-v2-L2",
+ "engine": "PaddleOCR 3.3.2 (PP-OCR, PaddlePaddle 3.2.1)",
+ "images": 300,
+ "passed": 285,
+ "failed": 15,
+ "tokens_expected": 10095,
+ "tokens_matched": 10080,
+ "mean_seconds_per_image": 10.25,
+ "wall_seconds": 4455.6
+}
+L2:two_path_total:2300258 redraw ['label_not_read:7% at Pike Partners LP->Dune Industries GmbH got []']
+L2:two_path_total:2300011 rewire ['label_not_read:43% at Aster Trading Pte Ltd->Maple Investments SA got []']
+L2:intermediary:2100367 base ['label_not_read:5% at Kestrel Finance BV->Alder Resources Ltd got []']
+L2:single_path:2200125 rewire ['label_not_read:7% at Fable Holdings Ltd->Garnet Energy SE got []']
+L2:single_path:2200044 redraw ['label_not_read:9% at Sorrel Capital LLP->Heron Trading Pte Ltd got []']
+L2:single_path:2200311 redraw ["label_not_read:4% at Maple Resources Ltd->Thorn Energy SE got ['4%%']", "unexpected_text:'4%%' at [725, 751, 775, 814]"]
+L2:intermediary:2100207 redraw ['label_not_read:14% at Lumen Industries GmbH->Jasper Holdings Ltd got []']
+L2:intermediary:2100058 rewire ["label_not_read:6% at Iris Holdings Ltd->Ridge Investments SA got ['6%%']", "unexpected_text:'6%%' at [897, 793, 949, 854]"]
+L2:two_path_total:2300175 redraw ['label_not_read:50% at Quartz Capital LLP->Pebble Ventures Inc got []']
+L2:single_path:2200133 rewire ['label_not_read:75% at Vesper Energy SE->Nettle Capital LLP got []']
+L2:single_path:2200313 rewire ['label_not_read:14% at Kestrel Logistics Ltd->Kelp Capital LLP got []']
+L2:single_path:2200313 redraw ['label_not_read:14% at Kestrel Logistics Ltd->Kelp Capital LLP got []']
+L2:intermediary:2100219 base ['label_not_read:9% at Sable Partners LP->Nimbus Investments SA got []']
+L2:single_path:2200169 base ['label_not_read:8% at Vale Industries GmbH->Pebble Partners LP got []']
+L2:single_path:2200169 rewire ['label_not_read:8% at Vale Industries GmbH->Pebble Partners LP got []']

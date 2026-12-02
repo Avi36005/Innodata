@@ -92,10 +92,31 @@ def _inside(pt, r, pad=0):
     return r[0] - pad <= pt[0] <= r[2] + pad and r[1] - pad <= pt[1] <= r[3] + pad
 
 
-def check(ocr: dict, prims: dict, scanned: bool = False) -> dict:
-    """Compare OCR output with the drawn primitives. Returns {"problems": [...], "read": n, "expected": n}."""
-    pad = 12 if scanned else 4
-    items = ocr.get("items", [])
+def _to_page(items: list, photo: dict) -> list:
+    """Level 3: OCR ran on the raw photo. Map each OCR box back to page coordinates with the KNOWN capture geometry
+    (photo -> page perspective), so positions can be compared with the drawn primitives."""
+    from .render2 import _persp_coeffs
+
+    W, H = photo["page"]
+    a, b, c, d, e, f, g, h = _persp_coeffs(photo["quad"], [(0, 0), (W, 0), (W, H), (0, H)])
+    out = []
+    for it in items:
+        x0, y0, x1, y1 = it["box"]
+        pts = []
+        for x, y in ((x0, y0), (x1, y0), (x1, y1), (x0, y1)):
+            w = g * x + h * y + 1
+            pts.append(((a * x + b * y + c) / w, (d * x + e * y + f) / w))
+        xs, ys = [p[0] for p in pts], [p[1] for p in pts]
+        out.append(dict(it, box=[min(xs), min(ys), max(xs), max(ys)]))
+    return out
+
+
+def check(ocr: dict, prims: dict, scanned: bool = False, photo: dict | None = None, hidden: dict | None = None) -> dict:
+    """Compare OCR output with the drawn primitives. Returns {"problems": [...], "read": n, "expected": n}.
+    photo: level-3 capture params (OCR boxes are mapped back to the page). hidden: a stained stake that must NOT be
+    read (hidden-stake probe); it is excluded from the expected labels and reported if OCR recovers it."""
+    pad = 16 if photo else 12 if scanned else 4
+    items = _to_page(ocr.get("items", []), photo) if photo else ocr.get("items", [])
     used = set()
     problems, expected = [], 0
     for bx in prims["boxes"].values():
@@ -125,8 +146,16 @@ def check(ocr: dict, prims: dict, scanned: bool = False) -> dict:
             a, b = m.start() / n, m.end() / n
             words.append((i, m.group(0), (x0 + a * (x1 - x0), y0, x0 + b * (x1 - x0), y1)))
     words_used = set()
+    hidden_read = False
     for e in prims["edges"]:
         if not e.get("plate"):
+            continue
+        if hidden and e["owner_name"] == hidden["owner"] and e["owned_name"] == hidden["owned"]:
+            cands = [k for k, w in enumerate(words) if _inside(_centre(w[2]), e["plate"], pad + 6)]
+            if any(_pct(words[k][1]) == _pct(e["label"]) for k in cands):
+                hidden_read = True
+                problems.append(f"hidden_label_read:{e['label']} at {e['owner_name']}->{e['owned_name']}")
+            words_used.update(cands)  # whatever OCR makes of the stain is not 'unexpected text'
             continue
         expected += 1
         r = e["plate"]
@@ -154,8 +183,19 @@ def check(ocr: dict, prims: dict, scanned: bool = False) -> dict:
         if cy < top_band or cy > H - 90:  # page header / legend lines
             continue
         problems.append(f"unexpected_text:{it['text']!r} at {[round(v) for v in it['box']]}")
-    return {"problems": problems, "expected": expected,
-            "matched": sum(1 for x in used if isinstance(x, int)) + len(words_used)}
+    out = {"problems": problems, "expected": expected,
+           "matched": sum(1 for x in used if isinstance(x, int)) + len([k for k in words_used if not hidden
+                                                                         or not _hidden_word(k, words, prims, hidden, pad)])}
+    if hidden:
+        out["hidden_label_read"] = hidden_read
+    return out
+
+
+def _hidden_word(k, words, prims, hidden, pad):
+    for e in prims["edges"]:
+        if e.get("plate") and e["owner_name"] == hidden["owner"] and e["owned_name"] == hidden["owned"]:
+            return _inside(_centre(words[k][2]), e["plate"], pad + 6)
+    return False
 
 
 def _items_for(ds: str, sample: int | None, seed: str):
@@ -166,14 +206,16 @@ def _items_for(ds: str, sample: int | None, seed: str):
         recs = recs[: (sample or len(recs))]
         for r in recs:
             for v, x in r["variants"].items():
-                yield r["case_id"], v, root / "images" / f"{x['key']['item_id']}.png", None, r.get("level", 0)
+                yield (r["case_id"], v, root / "images" / f"{x['key']['item_id']}.png", None, r.get("level", 0),
+                       (r.get("scan") or {}).get(v), None)
     else:
         root = DATA / ds
         m = json.loads((root / "manifest.json").read_text())
         for c in m["cases"]:
             for v, x in c["variants"].items():
                 iid = x["key"]["item_id"]
-                yield c["case_id"], v, root / "images" / f"{iid}.png", root / "prims" / f"{iid}.json", c.get("level", 0)
+                yield (c["case_id"], v, root / "images" / f"{iid}.png", root / "prims" / f"{iid}.json", c.get("level", 0),
+                       (c.get("scan") or {}).get(v), (c.get("hidden_edge") or {}).get(v))
 
 
 def run_gate(ds: str, sample: int | None = None) -> dict:
@@ -187,7 +229,7 @@ def run_gate(ds: str, sample: int | None = None) -> dict:
     raw_log = (EVIDENCE / "ocr_gate" / f"{ds}_raw_ocr.jsonl").open("w")
     try:
         cache = {}
-        for case_id, v, img, prims_path, level in _items_for(ds, sample, f"ocr|{ds}"):
+        for case_id, v, img, prims_path, level, scan, hidden in _items_for(ds, sample, f"ocr|{ds}"):
             if prims_path is not None:
                 prims = json.loads(prims_path.read_text())
             else:  # scale sets store images only; rebuild the case deterministically to get its geometry
@@ -203,7 +245,8 @@ def run_gate(ds: str, sample: int | None = None) -> dict:
             if "error" in res:
                 rows.append({"case_id": case_id, "variant": v, "level": level, "error": res["error"]})
                 continue
-            chk = check(res, prims, scanned=(level >= 2))
+            photo = scan if isinstance(scan, dict) and "quad" in scan else None
+            chk = check(res, prims, scanned=(level >= 2), photo=photo, hidden=hidden)
             rows.append({"case_id": case_id, "variant": v, "level": level, "image": img.name,
                          "seconds": res["seconds"], **chk})
     finally:

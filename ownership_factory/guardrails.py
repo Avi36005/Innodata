@@ -22,7 +22,7 @@ from .paths import EVIDENCE, ROOT
 # ---------------------------------------------------------------------------
 # G1 spend
 # ---------------------------------------------------------------------------
-SPEND_CAP_USD = 5.00
+SPEND_CAP_USD = 9.00  # team budget set by the user on 30 Nov 2026 (was 5.00)
 SPEND_LEDGER = EVIDENCE / "spend_ledger.jsonl"
 
 
@@ -122,12 +122,19 @@ MAX_CONCURRENCY = 4
 MAX_TRANSPORT_RETRIES = 2
 REQUEST_TIMEOUT_S = 3600
 MAX_PREDICT_TOKENS = 16_000
+MAX_PREDICT_TOKENS_BUDGET_RETRY = 32_768  # only for re-sending replies that were cut at the token limit
+PROMPT_HEADROOM_TOKENS = 3_000  # largest chart + prompt is about 2,300 tokens; the window must hold it AND the budget
 
 
-def check_run_settings(settings: dict, concurrency: int = 1) -> None:
+def check_run_settings(settings: dict, concurrency: int = 1, budget_retry: bool = False) -> None:
+    cap = MAX_PREDICT_TOKENS_BUDGET_RETRY if budget_retry else MAX_PREDICT_TOKENS
     n = settings.get("options", {}).get("num_predict")
-    if n is None or n > MAX_PREDICT_TOKENS:
-        raise GuardrailViolation(f"num_predict must be set and <= {MAX_PREDICT_TOKENS}")
+    if n is None or n > cap:
+        raise GuardrailViolation(f"num_predict must be set and <= {cap}")
+    ctx = settings.get("options", {}).get("num_ctx")
+    if budget_retry and (ctx is None or ctx < n + PROMPT_HEADROOM_TOKENS):
+        # 1 Dec bug: num_ctx 16384 with num_predict 16000 cut replies at the WINDOW (14.2k-15.3k answer tokens)
+        raise GuardrailViolation(f"num_ctx must be >= num_predict + {PROMPT_HEADROOM_TOKENS} so the stated budget is real")
     if concurrency > MAX_CONCURRENCY:
         raise GuardrailViolation(f"concurrency {concurrency} > cap {MAX_CONCURRENCY}")
 
@@ -241,7 +248,7 @@ SECRET_PATTERNS = {
     "key_assignment": re.compile(r"(?i)\b[A-Z0-9_]*(?:API_KEY|SECRET|TOKEN)\s*[=:]\s*['\"]?[A-Za-z0-9_\-]{24,}"),
 }
 PERSONAL_PATH = re.compile(r"/Users/[A-Za-z0-9_.-]+/|C:\\\\Users\\\\", re.I)
-SKIP_DIRS = {".git", ".venv", "node_modules", "__pycache__", ".pytest_cache", "data"}
+SKIP_DIRS = {".git", ".venv", ".venv-ocr", ".ruff_cache", "node_modules", "__pycache__", ".pytest_cache", "data", "research"}
 TEXT_EXT = {".py", ".md", ".txt", ".json", ".jsonl", ".csv", ".toml", ".yml", ".yaml", ".html", ".css", ".js",
             ".sh", ".cfg", ".ini", ""}
 

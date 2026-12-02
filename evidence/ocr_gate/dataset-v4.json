@@ -1,0 +1,65 @@
+{
+ "dataset": "dataset-v4",
+ "engine": "PaddleOCR 3.3.2 (PP-OCR, PaddlePaddle 3.2.1)",
+ "images": 36,
+ "passed": 32,
+ "failed": 4,
+ "tokens_expected": 1170,
+ "tokens_matched": 1167,
+ "mean_seconds_per_image": 10.21,
+ "wall_seconds": 368.3,
+ "failures": [
+  {
+   "case_id": "H:hidden_stake:9100008",
+   "variant": "base",
+   "level": 2,
+   "image": "it-591a5b71cb42.png",
+   "seconds": 8.57,
+   "problems": [
+    "label_not_read:4% at Umber Trading Pte Ltd->Maple Finance BV got ['4%%']",
+    "unexpected_text:'4%%' at [900, 436, 951, 498]"
+   ],
+   "expected": 41,
+   "matched": 40
+  },
+  {
+   "case_id": "H:hidden_stake:9100008",
+   "variant": "hidden_on",
+   "level": 2,
+   "image": "it-a661d3b47e84.png",
+   "seconds": 8.66,
+   "problems": [
+    "label_not_read:4% at Umber Trading Pte Ltd->Maple Finance BV got ['4%%']",
+    "unexpected_text:'4%%' at [902, 438, 955, 499]"
+   ],
+   "expected": 40,
+   "matched": 39,
+   "hidden_label_read": false
+  },
+  {
+   "case_id": "H:hidden_stake:9100011",
+   "variant": "hidden_on",
+   "level": 2,
+   "image": "it-c04859cb242a.png",
+   "seconds": 11.06,
+   "problems": [
+    "label_not_read:6% at Wren Energy SE->Moss Finance BV got []"
+   ],
+   "expected": 38,
+   "matched": 37,
+   "hidden_label_read": false
+  },
+  {
+   "case_id": "H:hidden_stake:9100009",
+   "variant": "base",
+   "level": 2,
+   "image": "it-3c2509b4981a.png",
+   "seconds": 9.24,
+   "problems": [
+    "unexpected_text:'1 1' at [433, 730, 555, 791]"
+   ],
+   "expected": 35,
+   "matched": 35
+  }
+ ]
+}

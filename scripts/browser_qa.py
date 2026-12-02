@@ -43,11 +43,13 @@ async def wait_case(pg):
 async def main():
     SHOTS.mkdir(parents=True, exist_ok=True)
     # contrast of the palette pairs actually used
-    pairs = {"ink on white": ("#14243A", "#FFFFFF"), "slate on white": ("#475569", "#FFFFFF"),
-             "white on blue button": ("#FFFFFF", "#1946A3"), "confirmed": ("#11644D", "#EFF9F4"),
-             "changed": ("#8A4600", "#FFF5E8"), "incorrect": ("#9F2738", "#FDF0F1"),
-             "slate on surface": ("#475569", "#F4F7FB"), "focus ring vs white": ("#1946A3", "#FFFFFF"),
-             "control stroke vs white": ("#66778C", "#FFFFFF")}
+    # (palette of 2 Dec 2026: white, grey and black; red only for incorrect)
+    pairs = {"ink on white": ("#171717", "#FFFFFF"), "grey text on white": ("#555555", "#FFFFFF"),
+             "white on black button": ("#FFFFFF", "#171717"), "confirmed": ("#171717", "#F2F2F2"),
+             "changed": ("#3D3D3D", "#F2F2F2"), "incorrect": ("#A1262F", "#FBF0F0"),
+             "grey text on table": ("#555555", "#F0F0F0"), "grey text on wash": ("#555555", "#F6F6F6"),
+             "header subtitle on black": ("#A3A3A3", "#171717"), "focus ring vs white": ("#171717", "#FFFFFF"),
+             "control stroke vs white": ("#8F8F8F", "#FFFFFF")}
     for name, (a, b) in pairs.items():
         r = contrast(a, b)
         need = 3.0 if name in ("focus ring vs white", "control stroke vs white") else 4.5
@@ -112,23 +114,29 @@ async def main():
         await pg.wait_for_selector('#case-title:has-text("Worked example B")')
         await wait_case(pg)
         await pg.click("#try summary")
-        await pg.fill("#try-answer", "20.00%")
-        await pg.fill("#path-rows input", "Nova → Elm → Target")
+
+        async def tap(*names):  # build a path by tapping company buttons (no typing)
+            for n in names:
+                await pg.click(f'#name-chips .chip[data-name="{n}"]')
+
+        await pg.fill("#try-answer", "20.00")  # the % is shown beside the box
+        await tap("Nova", "Elm", "Target")
         await pg.click("#try-form button[type=submit]")
         await pg.wait_for_selector(".verdicts")
         v = await pg.inner_text("#try-result")
         rec("grading: right total + one path → answer correct, evidence incorrect",
             "Answer correct" in v and "Path evidence incorrect" in v and "missing" in v.lower(), v.replace("\n", " ")[:120])
         await pg.screenshot(path=str(SHOTS / "qa_grading_missing_path.png"), full_page=True)
-        await pg.fill("#try-answer", "20%")
+        await pg.fill("#try-answer", "20")
         await pg.click("#btn-add-path")
-        rows = pg.locator("#path-rows input")
-        await rows.nth(1).fill("Nova > Kite > Target")
+        await tap("Nova", "Kite", "Target")
         await pg.click("#try-form button[type=submit]")
         await pg.wait_for_timeout(400)
         v = await pg.inner_text("#try-result")
         rec("grading: both paths → both correct", v.count("correct") >= 2 and "incorrect" not in v)
-        await rows.nth(0).fill("Target > Elm > Nova")
+        await pg.click('#path-rows button[aria-label="Remove path 1"]')
+        await pg.click("#btn-add-path")
+        await tap("Target", "Elm", "Nova")
         await pg.click("#try-form button[type=submit]")
         await pg.wait_for_timeout(400)
         v = await pg.inner_text("#try-result")
@@ -138,12 +146,12 @@ async def main():
         await pg.wait_for_timeout(400)
         v = await pg.inner_text("#try-result")
         val = await pg.input_value("#try-answer")
-        rec("grading: unitless value rejected and input preserved", "% sign" in v and val == "0.2")
-        await rows.nth(0).fill("Nova > Nobody > Target")
-        await pg.click("#try-form button[type=submit]")
-        await pg.wait_for_timeout(400)
-        v = await pg.inner_text("#try-result")
-        rec("grading: unknown company rejected with a readable message", "not a company on this chart" in v)
+        rec("grading: a bare number is read as a percentage (0.2 → 0.2%, wrong) and the input is kept",
+            "Answer incorrect" in v and val == "0.2")
+        chips = sorted(await pg.locator("#name-chips .chip").all_inner_texts())
+        alt = await pg.get_attribute("#chart-img", "alt")  # "... with N companies: A, B, C. The relationships ..."
+        on_chart = sorted(x.strip() for x in alt.split("companies: ", 1)[1].split(". The relationships")[0].split(","))
+        rec("path buttons list exactly the companies on the chart", chips == on_chart, ", ".join(chips))
         # case identity: same seed twice -> same image hash; new seed clears proof
         await pg.select_option("#level", "0")
         await pg.select_option("#family", "two_path_total")

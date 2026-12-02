@@ -7,6 +7,10 @@ Parser policy (frozen before any model run):
   * Duplicate keys -> duplicate_field. Missing "answer"/"paths" -> missing_field. Extra keys are ignored.
   * "answer" must be a string; "paths" a list of lists of strings.
   * answer == "unreadable" (case-insensitive) -> status unreadable (scored incorrect, counted separately).
+  * Parser 1.4: ONE leading, closed <thought>...</thought> block is removed before parsing. It is the model's
+    reasoning channel (Gemma 4 through Google's OpenAI-compatible endpoint returns it inline, where other
+    providers return reasoning in a separate field that is never graded). Anything else outside the JSON
+    object, including text after the block's close tag other than the object, is still extra_text.
 Names (parser 1.1): case- and whitespace-insensitive; a trailing "(Jurisdiction)" is ignored; a legal-form
   suffix (Ltd, LLP, BV, ...) may be omitted only if the shortened name is unique on the chart.
 Value rule (percent tasks): "<number>%" with optional single space before %, '.' as decimal point.
@@ -30,6 +34,7 @@ from .versions import PARSER_VERSION
 
 FENCE_RE = re.compile(r"^```(?:json|JSON)?[ \t]*\n?(.*?)\n?[ \t]*```$", re.S)
 PERCENT_RE = re.compile(r"^([0-9]+(?:\.[0-9]+)?) ?%$")
+THOUGHT_RE = re.compile(r"^<thought>.*?</thought>", re.S)  # parser 1.4: leading reasoning block only
 REFUSAL_RE = re.compile(r"\b(i can(?:no|')t|i am unable|i'm unable|unable to (?:help|assist)|i won't)\b", re.I)
 
 PARSE_STATUSES = ("ok", "empty", "unreadable", "malformed_json", "extra_text", "not_object", "duplicate_field",
@@ -61,6 +66,11 @@ def parse_reply(raw) -> Parsed:
     if raw is None or not str(raw).strip():
         return Parsed("empty")
     text = str(raw).strip()
+    t = THOUGHT_RE.match(text)
+    if t:
+        text = text[t.end():].strip()
+        if not text:
+            return Parsed("empty", detail="reasoning block only, no answer")
     m = FENCE_RE.match(text)
     if m:
         text = m.group(1).strip()

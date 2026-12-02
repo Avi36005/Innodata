@@ -1,0 +1,19 @@
+{
+ "model_label": "gpt-6.2-sol",
+ "model_version": "gpt-6.2-sol",
+ "interface": "openai-api",
+ "kind": "frontier",
+ "bundle_id": "kb1",
+ "settings": {
+  "max_tokens": 16000,
+  "image_detail": "high"
+ },
+ "operator": "automated (Claude Code session)",
+ "paid": true,
+ "key_variable": "OPENAI_API_KEY",
+ "pricing_usd_per_token": {
+  "prompt": 2e-06,
+  "completion": 1e-05
+ },
+ "created_utc": "2026-12-02T07:19:22Z"
+}

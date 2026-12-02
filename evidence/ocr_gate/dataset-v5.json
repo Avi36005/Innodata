@@ -1,0 +1,38 @@
+{
+ "dataset": "dataset-v5",
+ "engine": "PaddleOCR 3.3.2 (PP-OCR, PaddlePaddle 3.2.1)",
+ "images": 54,
+ "passed": 52,
+ "failed": 2,
+ "tokens_expected": 1746,
+ "tokens_matched": 1744,
+ "mean_seconds_per_image": 10.15,
+ "wall_seconds": 549.0,
+ "failures": [
+  {
+   "case_id": "L3:intermediary:8000003",
+   "variant": "base",
+   "level": 3,
+   "image": "it-ff01e33415e7.png",
+   "seconds": 10.98,
+   "problems": [
+    "label_not_read:7% at Kestrel Partners LP->Orchid Resources Ltd got ['7%%']",
+    "unexpected_text:'7%%' at [1086, 561, 1136, 617]"
+   ],
+   "expected": 42,
+   "matched": 41
+  },
+  {
+   "case_id": "L3:two_path_total:8200004",
+   "variant": "redraw",
+   "level": 3,
+   "image": "it-07c07baa5203.png",
+   "seconds": 11.64,
+   "problems": [
+    "label_not_read:9% at Vesper Investments SA->Delta Energy SE got []"
+   ],
+   "expected": 34,
+   "matched": 33
+  }
+ ]
+}

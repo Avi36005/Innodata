@@ -1,0 +1,37 @@
+{
+ "run_id": "kx1__nvidia-minimaxai-minimax-m3.1-flash",
+ "model_label": "minimaxai/minimax-m3.1-flash",
+ "items": 48,
+ "by_level": {
+  "0": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 1.0,
+   "micro_recall": 1.0,
+   "micro_f1": 1.0,
+   "exact_graphs": 12,
+   "reversed_arrows": 0,
+   "wrong_stakes": 0
+  },
+  "1": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 0.971,
+   "micro_recall": 0.5,
+   "micro_f1": 0.66,
+   "exact_graphs": 6,
+   "reversed_arrows": 0,
+   "wrong_stakes": 2
+  },
+  "2": {
+   "charts": 24,
+   "answered": 24,
+   "micro_precision": 0.869,
+   "micro_recall": 0.482,
+   "micro_f1": 0.62,
+   "exact_graphs": 6,
+   "reversed_arrows": 0,
+   "wrong_stakes": 8
+  }
+ }
+}

@@ -189,6 +189,8 @@ def build() -> dict:
     runs = {}
     base = EVIDENCE / "scale_runs"
     for d in sorted(base.iterdir()) if base.exists() else []:
+        if (d / "run.json").exists() and json.loads((d / "run.json").read_text()).get("budget_retry_of"):
+            continue  # budget retries are reported only in the report's budget check, never as their own run
         r = analyse_run(d.name)
         if r:
             runs[d.name] = r

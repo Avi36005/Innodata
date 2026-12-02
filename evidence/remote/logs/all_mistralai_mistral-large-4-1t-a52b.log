@@ -1,1 +1,19 @@
 == kb1 Sun Nov 29 10:12:53 UTC 2026
+{'run_id': 'kb1__nvidia-mistralai-mistral-large-4-1t-a52b', 'sent': 16, 'scored': 21}
+== kb2 Sun Nov 29 11:32:46 UTC 2026
+{'run_id': 'kb2__nvidia-mistralai-mistral-large-4-1t-a52b', 'sent': 36, 'scored': 36}
+== kb3 Sun Nov 29 19:08:18 UTC 2026
+{'run_id': 'kb3__nvidia-mistralai-mistral-large-4-1t-a52b', 'sent': 17, 'scored': 18}
+== kb4 Sun Nov 29 22:53:26 UTC 2026
+{'run_id': 'kb4__nvidia-mistralai-mistral-large-4-1t-a52b', 'sent': 15, 'scored': 18}
+== kb5 Mon Nov 30 00:09:22 UTC 2026
+{'run_id': 'kb5__nvidia-mistralai-mistral-large-4-1t-a52b', 'sent': 22, 'scored': 24}
+== kc1 Mon Nov 30 03:08:14 UTC 2026
+{'run_id': 'kc1__nvidia-mistralai-mistral-large-4-1t-a52b', 'sent': 0, 'scored': 6}
+== kc2 Mon Nov 30 03:08:14 UTC 2026
+{'run_id': 'kc2__nvidia-mistralai-mistral-large-4-1t-a52b', 'sent': 0, 'scored': 12}
+== kc3 Mon Nov 30 03:08:14 UTC 2026
+{'run_id': 'kc3__nvidia-mistralai-mistral-large-4-1t-a52b', 'sent': 0, 'scored': 6}
+== kx1 Mon Nov 30 03:08:15 UTC 2026
+{'run_id': 'kx1__nvidia-mistralai-mistral-large-4-1t-a52b', 'sent': 0, 'summary': {'run_id': 'kx1__nvidia-mistralai-mistral-large-4-1t-a52b', 'model_label': 'mistralai/mistral-large-4-1t-a52b', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 0.956, 'micro_recall': 0.492, 'micro_f1': 0.65, 'exact_graphs': 6, 'reversed_arrows': 0, 'wrong_stakes': 0}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.887, 'micro_recall': 0.453, 'micro_f1': 0.6, 'exact_graphs': 6, 'reversed_arrows': 0, 'wrong_stakes': 9}}}}
+== model done Mon Nov 30 03:08:15 UTC 2026

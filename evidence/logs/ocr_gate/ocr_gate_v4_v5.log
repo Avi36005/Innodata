@@ -1,0 +1,28 @@
+{
+ "dataset": "dataset-v4",
+ "engine": "PaddleOCR 3.3.2 (PP-OCR, PaddlePaddle 3.2.1)",
+ "images": 36,
+ "passed": 32,
+ "failed": 4,
+ "tokens_expected": 1170,
+ "tokens_matched": 1167,
+ "mean_seconds_per_image": 10.21,
+ "wall_seconds": 368.3
+}
+H:hidden_stake:9100008 base ["label_not_read:4% at Umber Trading Pte Ltd->Maple Finance BV got ['4%%']", "unexpected_text:'4%%' at [900, 436, 951, 498]"]
+H:hidden_stake:9100008 hidden_on ["label_not_read:4% at Umber Trading Pte Ltd->Maple Finance BV got ['4%%']", "unexpected_text:'4%%' at [902, 438, 955, 499]"]
+H:hidden_stake:9100011 hidden_on ['label_not_read:6% at Wren Energy SE->Moss Finance BV got []']
+H:hidden_stake:9100009 base ["unexpected_text:'1 1' at [433, 730, 555, 791]"]
+{
+ "dataset": "dataset-v5",
+ "engine": "PaddleOCR 3.3.2 (PP-OCR, PaddlePaddle 3.2.1)",
+ "images": 54,
+ "passed": 52,
+ "failed": 2,
+ "tokens_expected": 1746,
+ "tokens_matched": 1744,
+ "mean_seconds_per_image": 10.15,
+ "wall_seconds": 549.0
+}
+L3:intermediary:8000003 base ["label_not_read:7% at Kestrel Partners LP->Orchid Resources Ltd got ['7%%']", "unexpected_text:'7%%' at [1086, 561, 1136, 617]"]
+L3:two_path_total:8200004 redraw ['label_not_read:9% at Vesper Investments SA->Delta Energy SE got []']

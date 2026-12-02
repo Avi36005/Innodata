@@ -1,0 +1,55 @@
+{
+ "run_id": "kx1__openai-gpt-6-luna",
+ "model_label": "gpt-6-luna",
+ "items": 48,
+ "by_level": {
+  "0": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 1.0,
+   "micro_recall": 1.0,
+   "micro_f1": 1.0,
+   "exact_graphs": 12,
+   "reversed_arrows": 0,
+   "wrong_stakes": 0,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 1.0,
+    "exact_graphs": 12
+   }
+  },
+  "1": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 0.985,
+   "micro_recall": 0.985,
+   "micro_f1": 0.985,
+   "exact_graphs": 11,
+   "reversed_arrows": 0,
+   "wrong_stakes": 0,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.985,
+    "exact_graphs": 11
+   }
+  },
+  "2": {
+   "charts": 24,
+   "answered": 24,
+   "micro_precision": 1.0,
+   "micro_recall": 1.0,
+   "micro_f1": 1.0,
+   "exact_graphs": 24,
+   "reversed_arrows": 0,
+   "wrong_stakes": 0,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 1.0,
+    "exact_graphs": 24
+   }
+  }
+ }
+}

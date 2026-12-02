@@ -9,12 +9,14 @@ COPY web ./web
 COPY assets ./assets
 COPY tests ./tests
 COPY docs ./docs
-COPY README.md STATUS.md ./
+COPY README.md ./
 RUN pip install --no-deps -e .
 # Frozen datasets and recorded evidence are copied if present in the build context (see .dockerignore).
 COPY data/dataset ./data/dataset
 COPY data/dataset-v2 ./data/dataset-v2
 COPY data/dataset-v3 ./data/dataset-v3
+COPY data/dataset-v4 ./data/dataset-v4
+COPY data/dataset-v5 ./data/dataset-v5
 COPY evidence/bundles ./evidence/bundles
 COPY evidence/runs ./evidence/runs
 COPY evidence/report ./evidence/report

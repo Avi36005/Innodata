@@ -1,0 +1,55 @@
+{
+ "run_id": "kx1__ollama-qwen3.5-9b-nothink",
+ "model_label": "ollama/qwen3.5:9b",
+ "items": 48,
+ "by_level": {
+  "0": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 0,
+   "micro_recall": 0.0,
+   "micro_f1": 0.0,
+   "exact_graphs": 0,
+   "reversed_arrows": 0,
+   "wrong_stakes": 0,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 12,
+   "secondary_format_lenient": {
+    "micro_f1": 0.928,
+    "exact_graphs": 9
+   }
+  },
+  "1": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 1.0,
+   "micro_recall": 0.167,
+   "micro_f1": 0.286,
+   "exact_graphs": 2,
+   "reversed_arrows": 0,
+   "wrong_stakes": 0,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 10,
+   "secondary_format_lenient": {
+    "micro_f1": 0.7,
+    "exact_graphs": 3
+   }
+  },
+  "2": {
+   "charts": 24,
+   "answered": 24,
+   "micro_precision": 0.682,
+   "micro_recall": 0.685,
+   "micro_f1": 0.684,
+   "exact_graphs": 4,
+   "reversed_arrows": 0,
+   "wrong_stakes": 34,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.684,
+    "exact_graphs": 4
+   }
+  }
+ }
+}

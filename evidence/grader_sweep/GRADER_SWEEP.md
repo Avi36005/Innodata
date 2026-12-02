@@ -1,6 +1,6 @@
 # Grader stress test
 
-Parser 1.3. **2,011 generated replies** over **105 task keys** (1,577 faulty, 434 harmless rewrites). **Surprises: 0.**
+Parser 1.4. **2,011 generated replies** over **105 task keys** (1,577 faulty, 434 harmless rewrites). **Surprises: 0.**
 
 A *fault* must be graded wrong on the field it damages (or refused by the strict parser). An *equivalence* (fenced JSON, key order, case, trailing zero, path order) must still be graded right.
 

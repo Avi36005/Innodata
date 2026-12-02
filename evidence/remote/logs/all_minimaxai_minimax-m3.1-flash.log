@@ -1,3 +1,19 @@
 == kb1 Sun Nov 29 10:12:53 UTC 2026
 {'run_id': 'kb1__nvidia-minimaxai-minimax-m3.1-flash', 'sent': 0, 'scored': 21}
 == kb2 Sun Nov 29 10:12:53 UTC 2026
+{'run_id': 'kb2__nvidia-minimaxai-minimax-m3.1-flash', 'sent': 35, 'scored': 36}
+== kb3 Sun Nov 29 11:37:25 UTC 2026
+{'run_id': 'kb3__nvidia-minimaxai-minimax-m3.1-flash', 'sent': 18, 'scored': 18}
+== kb4 Sun Nov 29 12:36:09 UTC 2026
+{'run_id': 'kb4__nvidia-minimaxai-minimax-m3.1-flash', 'sent': 18, 'scored': 18}
+== kb5 Sun Nov 29 13:01:44 UTC 2026
+{'run_id': 'kb5__nvidia-minimaxai-minimax-m3.1-flash', 'sent': 22, 'scored': 24}
+== kc1 Sun Nov 29 13:50:24 UTC 2026
+{'run_id': 'kc1__nvidia-minimaxai-minimax-m3.1-flash', 'sent': 6, 'scored': 6}
+== kc2 Sun Nov 29 13:51:21 UTC 2026
+{'run_id': 'kc2__nvidia-minimaxai-minimax-m3.1-flash', 'sent': 12, 'scored': 12}
+== kc3 Sun Nov 29 14:41:10 UTC 2026
+{'run_id': 'kc3__nvidia-minimaxai-minimax-m3.1-flash', 'sent': 6, 'scored': 6}
+== kx1 Sun Nov 29 14:55:55 UTC 2026
+{'run_id': 'kx1__nvidia-minimaxai-minimax-m3.1-flash', 'sent': 48, 'summary': {'run_id': 'kx1__nvidia-minimaxai-minimax-m3.1-flash', 'model_label': 'minimaxai/minimax-m3.1-flash', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 0.971, 'micro_recall': 0.5, 'micro_f1': 0.66, 'exact_graphs': 6, 'reversed_arrows': 0, 'wrong_stakes': 2}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.869, 'micro_recall': 0.482, 'micro_f1': 0.62, 'exact_graphs': 6, 'reversed_arrows': 0, 'wrong_stakes': 8}}}}
+== model done Sun Nov 29 17:29:58 UTC 2026

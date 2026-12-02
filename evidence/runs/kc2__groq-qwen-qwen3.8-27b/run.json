@@ -1,0 +1,16 @@
+{
+ "model_label": "qwen/qwen3.8-27b",
+ "model_version": "qwen/qwen3.8-27b",
+ "interface": "groq-api",
+ "kind": "remote-free",
+ "bundle_id": "kc2",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "operator": "automated (Claude Code session)",
+ "paid": false,
+ "key_variable": "GROQ_API_KEY_2",
+ "pricing_usd_per_token": {},
+ "created_utc": "2026-11-29T16:37:13Z"
+}

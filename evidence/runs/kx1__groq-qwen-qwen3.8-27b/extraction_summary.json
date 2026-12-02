@@ -1,0 +1,55 @@
+{
+ "run_id": "kx1__groq-qwen-qwen3.8-27b",
+ "model_label": "qwen/qwen3.8-27b",
+ "items": 48,
+ "by_level": {
+  "0": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 0.968,
+   "micro_recall": 0.968,
+   "micro_f1": 0.968,
+   "exact_graphs": 10,
+   "reversed_arrows": 0,
+   "wrong_stakes": 0,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.968,
+    "exact_graphs": 10
+   }
+  },
+  "1": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 0.672,
+   "micro_recall": 0.667,
+   "micro_f1": 0.669,
+   "exact_graphs": 3,
+   "reversed_arrows": 0,
+   "wrong_stakes": 14,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.669,
+    "exact_graphs": 3
+   }
+  },
+  "2": {
+   "charts": 24,
+   "answered": 24,
+   "micro_precision": 0.655,
+   "micro_recall": 0.674,
+   "micro_f1": 0.664,
+   "exact_graphs": 2,
+   "reversed_arrows": 0,
+   "wrong_stakes": 28,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.664,
+    "exact_graphs": 2
+   }
+  }
+ }
+}

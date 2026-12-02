@@ -1,0 +1,72 @@
+== scale-v1 Sun Nov 29 13:53:57 UTC 2026
+  nv-superVL-scale-v1: 10/147  22s/item effective  ETA 0.8h
+  nv-superVL-scale-v1: 20/147  15s/item effective  ETA 0.5h
+  nv-superVL-scale-v1: 30/147  13s/item effective  ETA 0.4h
+  nv-superVL-scale-v1: 40/147  11s/item effective  ETA 0.3h
+  nv-superVL-scale-v1: 50/147  11s/item effective  ETA 0.3h
+  nv-superVL-scale-v1: 60/147  10s/item effective  ETA 0.3h
+  nv-superVL-scale-v1: 70/147  10s/item effective  ETA 0.2h
+  nv-superVL-scale-v1: 80/147  11s/item effective  ETA 0.2h
+  nv-superVL-scale-v1: 90/147  12s/item effective  ETA 0.2h
+  nv-superVL-scale-v1: 100/147  12s/item effective  ETA 0.2h
+  nv-superVL-scale-v1: 110/147  12s/item effective  ETA 0.1h
+  nv-superVL-scale-v1: 120/147  12s/item effective  ETA 0.1h
+  nv-superVL-scale-v1: 130/147  12s/item effective  ETA 0.1h
+  nv-superVL-scale-v1: 140/147  12s/item effective  ETA 0.0h
+{'run_id': 'nv-superVL-scale-v1', 'sent': 147, 'seconds': 1907.8}
+{'scored': 150}
+== scale-v2-L1 Sun Nov 29 14:25:46 UTC 2026
+  nv-superVL-scale-v2-L1: 10/150  18s/item effective  ETA 0.7h
+  nv-superVL-scale-v2-L1: 20/150  25s/item effective  ETA 0.9h
+  nv-superVL-scale-v2-L1: 30/150  26s/item effective  ETA 0.9h
+  nv-superVL-scale-v2-L1: 40/150  25s/item effective  ETA 0.8h
+  nv-superVL-scale-v2-L1: 50/150  24s/item effective  ETA 0.7h
+  nv-superVL-scale-v2-L1: 60/150  26s/item effective  ETA 0.6h
+  nv-superVL-scale-v2-L1: 70/150  25s/item effective  ETA 0.5h
+  nv-superVL-scale-v2-L1: 80/150  24s/item effective  ETA 0.5h
+  nv-superVL-scale-v2-L1: 90/150  25s/item effective  ETA 0.4h
+  nv-superVL-scale-v2-L1: 100/150  26s/item effective  ETA 0.4h
+  nv-superVL-scale-v2-L1: 110/150  26s/item effective  ETA 0.3h
+  nv-superVL-scale-v2-L1: 120/150  26s/item effective  ETA 0.2h
+  nv-superVL-scale-v2-L1: 130/150  26s/item effective  ETA 0.1h
+  nv-superVL-scale-v2-L1: 140/150  26s/item effective  ETA 0.1h
+  nv-superVL-scale-v2-L1: 150/150  25s/item effective  ETA 0.0h
+{'run_id': 'nv-superVL-scale-v2-L1', 'sent': 150, 'seconds': 3816.6}
+{'scored': 150}
+== scale-v2-L2 Sun Nov 29 15:29:23 UTC 2026
+  nv-superVL-scale-v2-L2: 10/150  24s/item effective  ETA 1.0h
+  nv-superVL-scale-v2-L2: 20/150  26s/item effective  ETA 1.0h
+  nv-superVL-scale-v2-L2: 30/150  25s/item effective  ETA 0.8h
+  nv-superVL-scale-v2-L2: 40/150  23s/item effective  ETA 0.7h
+  nv-superVL-scale-v2-L2: 50/150  24s/item effective  ETA 0.7h
+  nv-superVL-scale-v2-L2: 60/150  23s/item effective  ETA 0.6h
+  nv-superVL-scale-v2-L2: 70/150  24s/item effective  ETA 0.5h
+  nv-superVL-scale-v2-L2: 80/150  25s/item effective  ETA 0.5h
+  nv-superVL-scale-v2-L2: 90/150  27s/item effective  ETA 0.4h
+  nv-superVL-scale-v2-L2: 100/150  27s/item effective  ETA 0.4h
+  nv-superVL-scale-v2-L2: 110/150  27s/item effective  ETA 0.3h
+  nv-superVL-scale-v2-L2: 120/150  26s/item effective  ETA 0.2h
+  nv-superVL-scale-v2-L2: 130/150  26s/item effective  ETA 0.1h
+  nv-superVL-scale-v2-L2: 140/150  26s/item effective  ETA 0.1h
+  nv-superVL-scale-v2-L2: 150/150  26s/item effective  ETA 0.0h
+{'run_id': 'nv-superVL-scale-v2-L2', 'sent': 150, 'seconds': 3888.8}
+{'scored': 150}
+== scale-v3-L3 Sun Nov 29 16:34:14 UTC 2026
+  nv-superVL-scale-v3-L3: 10/150  25s/item effective  ETA 1.0h
+  nv-superVL-scale-v3-L3: 20/150  26s/item effective  ETA 0.9h
+  nv-superVL-scale-v3-L3: 30/150  24s/item effective  ETA 0.8h
+  nv-superVL-scale-v3-L3: 40/150  26s/item effective  ETA 0.8h
+  nv-superVL-scale-v3-L3: 50/150  27s/item effective  ETA 0.8h
+  nv-superVL-scale-v3-L3: 60/150  28s/item effective  ETA 0.7h
+  nv-superVL-scale-v3-L3: 70/150  28s/item effective  ETA 0.6h
+  nv-superVL-scale-v3-L3: 80/150  28s/item effective  ETA 0.5h
+  nv-superVL-scale-v3-L3: 90/150  28s/item effective  ETA 0.5h
+  nv-superVL-scale-v3-L3: 100/150  27s/item effective  ETA 0.4h
+  nv-superVL-scale-v3-L3: 110/150  27s/item effective  ETA 0.3h
+  nv-superVL-scale-v3-L3: 120/150  26s/item effective  ETA 0.2h
+  nv-superVL-scale-v3-L3: 130/150  26s/item effective  ETA 0.1h
+  nv-superVL-scale-v3-L3: 140/150  26s/item effective  ETA 0.1h
+  nv-superVL-scale-v3-L3: 150/150  26s/item effective  ETA 0.0h
+{'run_id': 'nv-superVL-scale-v3-L3', 'sent': 150, 'seconds': 3947.2}
+{'scored': 150}
+== done Sun Nov 29 17:40:02 UTC 2026

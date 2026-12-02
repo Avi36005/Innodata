@@ -1,0 +1,73 @@
+== scale-v1 Sun Nov 29 13:53:57 UTC 2026
+  nv-nanoOmni-scale-v1: 10/150  12s/item effective  ETA 0.5h
+  nv-nanoOmni-scale-v1: 20/150  15s/item effective  ETA 0.5h
+  nv-nanoOmni-scale-v1: 30/150  19s/item effective  ETA 0.6h
+  nv-nanoOmni-scale-v1: 40/150  16s/item effective  ETA 0.5h
+  nv-nanoOmni-scale-v1: 50/150  18s/item effective  ETA 0.5h
+  nv-nanoOmni-scale-v1: 60/150  19s/item effective  ETA 0.5h
+  nv-nanoOmni-scale-v1: 70/150  17s/item effective  ETA 0.4h
+  nv-nanoOmni-scale-v1: 80/150  18s/item effective  ETA 0.4h
+  nv-nanoOmni-scale-v1: 90/150  18s/item effective  ETA 0.3h
+  nv-nanoOmni-scale-v1: 100/150  18s/item effective  ETA 0.3h
+  nv-nanoOmni-scale-v1: 110/150  17s/item effective  ETA 0.2h
+  nv-nanoOmni-scale-v1: 120/150  18s/item effective  ETA 0.2h
+  nv-nanoOmni-scale-v1: 130/150  19s/item effective  ETA 0.1h
+  nv-nanoOmni-scale-v1: 140/150  18s/item effective  ETA 0.1h
+  nv-nanoOmni-scale-v1: 150/150  18s/item effective  ETA 0.0h
+{'run_id': 'nv-nanoOmni-scale-v1', 'sent': 150, 'seconds': 2750.4}
+{'scored': 150}
+== scale-v2-L1 Sun Nov 29 14:39:49 UTC 2026
+  nv-nanoOmni-scale-v2-L1: 10/150  32s/item effective  ETA 1.3h
+  nv-nanoOmni-scale-v2-L1: 20/150  42s/item effective  ETA 1.5h
+  nv-nanoOmni-scale-v2-L1: 30/150  37s/item effective  ETA 1.2h
+  nv-nanoOmni-scale-v2-L1: 40/150  38s/item effective  ETA 1.2h
+  nv-nanoOmni-scale-v2-L1: 50/150  36s/item effective  ETA 1.0h
+  nv-nanoOmni-scale-v2-L1: 60/150  35s/item effective  ETA 0.9h
+  nv-nanoOmni-scale-v2-L1: 70/150  37s/item effective  ETA 0.8h
+  nv-nanoOmni-scale-v2-L1: 80/150  38s/item effective  ETA 0.7h
+  nv-nanoOmni-scale-v2-L1: 90/150  37s/item effective  ETA 0.6h
+  nv-nanoOmni-scale-v2-L1: 100/150  38s/item effective  ETA 0.5h
+  nv-nanoOmni-scale-v2-L1: 110/150  38s/item effective  ETA 0.4h
+  nv-nanoOmni-scale-v2-L1: 120/150  37s/item effective  ETA 0.3h
+  nv-nanoOmni-scale-v2-L1: 130/150  37s/item effective  ETA 0.2h
+  nv-nanoOmni-scale-v2-L1: 140/150  37s/item effective  ETA 0.1h
+  nv-nanoOmni-scale-v2-L1: 150/150  37s/item effective  ETA 0.0h
+{'run_id': 'nv-nanoOmni-scale-v2-L1', 'sent': 150, 'seconds': 5564.8}
+{'scored': 150}
+== scale-v2-L2 Sun Nov 29 16:12:34 UTC 2026
+  nv-nanoOmni-scale-v2-L2: 10/150  34s/item effective  ETA 1.3h
+  nv-nanoOmni-scale-v2-L2: 20/150  35s/item effective  ETA 1.3h
+  nv-nanoOmni-scale-v2-L2: 30/150  31s/item effective  ETA 1.0h
+  nv-nanoOmni-scale-v2-L2: 40/150  30s/item effective  ETA 0.9h
+  nv-nanoOmni-scale-v2-L2: 50/150  31s/item effective  ETA 0.9h
+  nv-nanoOmni-scale-v2-L2: 60/150  28s/item effective  ETA 0.7h
+  nv-nanoOmni-scale-v2-L2: 70/150  27s/item effective  ETA 0.6h
+  nv-nanoOmni-scale-v2-L2: 80/150  28s/item effective  ETA 0.5h
+  nv-nanoOmni-scale-v2-L2: 90/150  28s/item effective  ETA 0.5h
+  nv-nanoOmni-scale-v2-L2: 100/150  30s/item effective  ETA 0.4h
+  nv-nanoOmni-scale-v2-L2: 110/150  31s/item effective  ETA 0.3h
+  nv-nanoOmni-scale-v2-L2: 120/150  31s/item effective  ETA 0.3h
+  nv-nanoOmni-scale-v2-L2: 130/150  37s/item effective  ETA 0.2h
+  nv-nanoOmni-scale-v2-L2: 140/150  37s/item effective  ETA 0.1h
+  nv-nanoOmni-scale-v2-L2: 150/150  37s/item effective  ETA 0.0h
+{'run_id': 'nv-nanoOmni-scale-v2-L2', 'sent': 150, 'seconds': 5551.6}
+{'scored': 150}
+== scale-v3-L3 Sun Nov 29 17:45:06 UTC 2026
+  nv-nanoOmni-scale-v3-L3: 10/150  36s/item effective  ETA 1.4h
+  nv-nanoOmni-scale-v3-L3: 20/150  37s/item effective  ETA 1.3h
+  nv-nanoOmni-scale-v3-L3: 30/150  47s/item effective  ETA 1.6h
+  nv-nanoOmni-scale-v3-L3: 40/150  45s/item effective  ETA 1.4h
+  nv-nanoOmni-scale-v3-L3: 50/150  44s/item effective  ETA 1.2h
+  nv-nanoOmni-scale-v3-L3: 60/150  40s/item effective  ETA 1.0h
+  nv-nanoOmni-scale-v3-L3: 70/150  38s/item effective  ETA 0.8h
+  nv-nanoOmni-scale-v3-L3: 80/150  35s/item effective  ETA 0.7h
+  nv-nanoOmni-scale-v3-L3: 90/150  35s/item effective  ETA 0.6h
+  nv-nanoOmni-scale-v3-L3: 100/150  33s/item effective  ETA 0.5h
+  nv-nanoOmni-scale-v3-L3: 110/150  33s/item effective  ETA 0.4h
+  nv-nanoOmni-scale-v3-L3: 120/150  33s/item effective  ETA 0.3h
+  nv-nanoOmni-scale-v3-L3: 130/150  32s/item effective  ETA 0.2h
+  nv-nanoOmni-scale-v3-L3: 140/150  32s/item effective  ETA 0.1h
+  nv-nanoOmni-scale-v3-L3: 150/150  31s/item effective  ETA 0.0h
+{'run_id': 'nv-nanoOmni-scale-v3-L3', 'sent': 150, 'seconds': 4700.8}
+{'scored': 150}
+== done Sun Nov 29 19:03:27 UTC 2026

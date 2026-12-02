@@ -1,0 +1,55 @@
+{
+ "run_id": "kx1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+ "model_label": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+ "items": 48,
+ "by_level": {
+  "0": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 0.822,
+   "micro_recall": 0.597,
+   "micro_f1": 0.692,
+   "exact_graphs": 3,
+   "reversed_arrows": 0,
+   "wrong_stakes": 1,
+   "cut_at_token_limit": 4,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.692,
+    "exact_graphs": 3
+   }
+  },
+  "1": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 0.896,
+   "micro_recall": 0.455,
+   "micro_f1": 0.603,
+   "exact_graphs": 3,
+   "reversed_arrows": 0,
+   "wrong_stakes": 3,
+   "cut_at_token_limit": 5,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.603,
+    "exact_graphs": 3
+   }
+  },
+  "2": {
+   "charts": 24,
+   "answered": 24,
+   "micro_precision": 0.773,
+   "micro_recall": 0.21,
+   "micro_f1": 0.33,
+   "exact_graphs": 2,
+   "reversed_arrows": 0,
+   "wrong_stakes": 4,
+   "cut_at_token_limit": 17,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.33,
+    "exact_graphs": 2
+   }
+  }
+ }
+}

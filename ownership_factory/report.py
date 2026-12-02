@@ -17,9 +17,10 @@ import time
 from collections import Counter, defaultdict
 
 from .guardrails import display_reply
-from .paths import EVIDENCE
+from .paths import DATA, EVIDENCE
 from .schema import FAMILIES, FAMILY_LABELS
-from .versions import VERSIONS
+from .sets import SETS, label as set_label
+from .versions import PARSER_VERSION, VERSIONS
 
 OUT = EVIDENCE / "report"
 
@@ -132,6 +133,43 @@ def _bundle_of(case_id: str) -> str:
     return "kb3" if case_id.startswith("P:") else "kb2" if case_id.startswith("L") else "kb1"
 
 
+def _first_returned(run_id: str, kind_dir: str = "runs", id_key: str = "blind_id") -> dict:
+    first = {}
+    p = EVIDENCE / kind_dir / run_id / "attempts.jsonl"
+    if p.exists():
+        for line in p.open():
+            a = json.loads(line)
+            if a["status"] == "returned" and a[id_key] not in first:
+                first[a[id_key]] = a
+    return first
+
+
+def budget_check(retries: dict, all_runs: dict, kind_dir: str = "runs", id_key: str = "blind_id") -> dict:
+    """Secondary: replies cut at the source run's token limit, re-sent once with a larger budget (a fresh attempt,
+    since provider decoding is not exactly repeatable). Never merged into the headline."""
+    out = {}
+    for rid, r in retries.items():
+        meta = r["meta"]
+        src = meta["budget_retry_of"]
+        ids = meta.get("retried_blind_ids") or meta.get("retried_item_ids") or []
+        att = _first_returned(rid, kind_dir, id_key)
+        new_rows = {x[id_key]: x for x in r["rows"]}
+        src_rows = {x[id_key]: x for x in all_runs.get(src, {}).get("rows", [])}
+        sent = [b for b in ids if b in att]
+        ok = lambda x: bool(x.get("joint_ok")) if "joint_ok" in x else bool(x.get("exact_graph"))
+        out[rid] = {"source_run": src, "model_label": meta["model_label"],
+                    "bundle_id": meta.get("bundle_id") or meta.get("scale_run"),
+                    "max_tokens": meta["settings"]["max_tokens"],
+                    "source_max_tokens": (meta.get("source_settings") or {}).get("max_tokens"),
+                    "cut_items": len(ids), "sent": len(sent),
+                    "finished_with_answer": sum(1 for b in sent if att[b].get("done_reason") != "length"
+                                                and (att[b].get("raw_reply") or "").strip()),
+                    "still_cut": sum(1 for b in sent if att[b].get("done_reason") == "length"),
+                    "right_before": sum(ok(src_rows.get(b, {})) for b in ids),
+                    "right_after": sum(ok(new_rows.get(b, {})) for b in sent)}
+    return out
+
+
 def combined_pairs(held: dict) -> dict:
     """Per model across the three main bundles: pairs completed (both images answered) and pairs fully correct
     (answer AND path right on both images), always out of the 24 scheduled pairs."""
@@ -152,8 +190,10 @@ def combined_pairs(held: dict) -> dict:
                     if all(v.get(k, {}).get("coverage") == "answered" for k in ("base", "rewire"))]
         completed = [c for c in done_all if _bundle_of(c) in MAIN_BUNDLES]
         correct = [c for c in completed if pairs[c]["base"].get("joint_ok") and pairs[c]["rewire"].get("joint_ok")]
+        cut = [c for c in completed if any(pairs[c][k].get("done_reason") == "length" for k in ("base", "rewire"))]
         res[model] = {"scheduled_pairs": 24, "bundles_run": sorted(m["bundles_run"]),
                       "pairs_completed": len(completed), "pairs_fully_correct": len(correct),
+                      "pairs_with_a_reply_cut_at_token_limit": len(cut),
                       "by_bundle": {b: {"completed": sum(1 for c in done_all if _bundle_of(c) == b),
                                         "correct": sum(1 for c in done_all if _bundle_of(c) == b
                                                        and pairs[c]["base"].get("joint_ok")
@@ -196,8 +236,16 @@ def build_report() -> dict:
     OUT.mkdir(parents=True, exist_ok=True)
     rescored = rescore_all()
     held = _load_runs("runs")
+    # budget retries (<source>__budget<N>k) share the model label with their source run: keep them OUT of every
+    # per-model table and the headline, and report them only in their own secondary section.
+    retries = {rid: held.pop(rid) for rid in list(held) if held[rid]["meta"].get("budget_retry_of")}
     scale = _load_runs("scale_runs")
+    scale_retries = {rid: scale.pop(rid) for rid in list(scale) if scale[rid]["meta"].get("budget_retry_of")}
+    versions_by_dataset = {}
+    for mp in sorted(DATA.glob("dataset*/manifest.json")):  # what each frozen set was BUILT with (its own record)
+        versions_by_dataset[mp.parent.name] = json.loads(mp.read_text()).get("versions")
     summary = {"generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "versions": VERSIONS,
+               "grading_parser": PARSER_VERSION, "versions_by_dataset": versions_by_dataset,
                "recompute_command": "ofactory report", "heldout_runs": {}, "scale_runs": {},
                "paired_intersection": None}
     items = []
@@ -228,6 +276,8 @@ def build_report() -> dict:
                 k = v["key"]
                 mistake_map[k["item_id"]] = mistake_answers(Scene.from_dict(v["scene"]), c["family"], k["source_id"],
                                                             k["target_id"])
+    summary["budget_check"] = {**budget_check(retries, dict(held)),
+                               **budget_check(scale_retries, dict(scale), kind_dir="scale_runs", id_key="item_id")}
     extraction = {}
     for run_id in list(held):
         if rescored.get(run_id) == "graph_extraction":
@@ -237,6 +287,15 @@ def build_report() -> dict:
             del held[run_id]
     summary["extraction_runs"] = extraction
     summary["headline_pairs"] = combined_pairs(held)
+    if retries:  # secondary view: cut items replaced by their larger-budget retry (one extra attempt for those only)
+        merged = {k: {"meta": v["meta"], "rows": list(v["rows"])} for k, v in held.items()}
+        for rid, r in retries.items():
+            src = r["meta"]["budget_retry_of"]
+            if src in merged:
+                sent = set(_first_returned(rid))
+                repl = {x["blind_id"]: x for x in r["rows"] if x["blind_id"] in sent}
+                merged[src]["rows"] = [repl.get(x["blind_id"], x) for x in merged[src]["rows"]]
+        summary["secondary_headline_pairs_with_budget_retry"] = combined_pairs(merged)
     summary["abstention"] = abstention_summary(held)
     summary["rescored_from_raw"] = sorted(rescored)
     for run_id, r in held.items():
@@ -387,12 +446,21 @@ def _p(f):
 
 def findings_md(s: dict) -> str:
     L = ["# Findings (recomputed by `ofactory report`)", "",
-         f"Generated {s['generated_utc']} · versions {s['versions']}", "",
+         f"Generated {s['generated_utc']}. Every reply is graded with parser {s.get('grading_parser', '?')}. "
+         "Each frozen set keeps the versions it was built with:", ""]
+    for ds, v in (s.get("versions_by_dataset") or {}).items():
+        v = v or {}
+        L.append(f"- `{ds}`: benchmark {v.get('benchmark')}, generator {v.get('generator')}, renderer "
+                 f"{v.get('renderer')}, prompt {v.get('prompt')}" + (f", photo {v['photo']}" if v.get("photo") else "")
+                 + (f", smudge {v['smudge']}" if v.get("smudge") else ""))
+    L += ["", "**Sets** (the neutral on-disk IDs in brackets are what every run ID and sealed ledger uses):", ""]
+    L += [f"- **{v['name']}** ({k}, {v['items']} items): {v['title']}" for k, v in SETS.items()]
+    L += ["",
          "Every number below is `correct / scheduled` unless labelled otherwise. Unanswered items count as "
          "incorrect end-to-end and are also listed separately. Scorer fixtures and judge attempts are never included.",
          ""]
     if s.get("abstention"):
-        L += ["## Hidden-stake probe (kb4): does the model say \"Cannot determine\" only when it should?", "",
+        L += ["## Set D (kb4), hidden-stake probe: does the model say \"Cannot determine\" only when it should?", "",
               "| Model | Abstained when the chain's stake was hidden | Guessed a number instead | Right when an irrelevant "
               "stake was hidden | Abstained when it could answer | Original right | Cases right on all 3 |",
               "|---|---|---|---|---|---|---|"]
@@ -405,16 +473,48 @@ def findings_md(s: dict) -> str:
               "chain (only right answer: Cannot determine); a stain over a stake OFF the chain (answer unchanged).", ""]
     if s.get("headline_pairs"):
         L += ["## Headline: the 24 one-arrow pairs (answer and path right on BOTH images)", "",
-              "| Model | Pairs completed (both images answered) | Pairs fully correct | kb1 (6) | kb2 (12) | kb3 (6) | "
-              "Photo kb5 (6, not in the 24) |",
-              "|---|---|---|---|---|---|---|"]
+              "| Model | Pairs completed (both images answered) | Pairs fully correct | Pairs with a reply cut at the token "
+              "limit | Set A (kb1, 6) | Set B (kb2, 12) | Set C (kb3, 6) | Set E photos (kb5, 6, not in the 24) |",
+              "|---|---|---|---|---|---|---|---|"]
         for model, h in s["headline_pairs"].items():
             bb = h["by_bundle"]
             L.append(f"| {model} | {h['pairs_completed']}/24 | {h['pairs_fully_correct']}/24 | "
+                     f"{h.get('pairs_with_a_reply_cut_at_token_limit', 0)} | "
                      + " | ".join(f"{bb[b]['correct']} of {bb[b]['completed']} completed"
                                   for b in MAIN_BUNDLES + EXTRA_PAIR_BUNDLES) + " |")
         L += ["", "Recomputed from the raw reply ledgers by `ofactory report`. A pair counts as completed only when both "
-              "images were answered; an unrun pair is never counted as right or wrong.", ""]
+              "images were answered; an unrun pair is never counted as right or wrong. A reply cut at the token limit "
+              "(the model was still thinking) counts as answered and wrong; see the budget check below.", ""]
+    if s.get("extraction_runs"):
+        L += ["## Set X (kx1): graph extraction, chart to edge list", "",
+              "Micro F1 over (owner, owned, stake) triples, by level. *Cut* = replies stopped at the token limit "
+              "(scored as empty). *Unparsed* = not a bare JSON object (strict rule). The format-lenient column reads "
+              "the model's own last fenced JSON block instead; it is secondary and never the headline.", "",
+              "| Run | Level | Charts | F1 (strict) | Exact graphs | Reversed arrows | Wrong stakes | Cut | Unparsed | "
+              "F1 (format-lenient, secondary) |", "|---|---|---|---|---|---|---|---|---|---|"]
+        for run_id, ex in s["extraction_runs"].items():
+            for lv, b in ex.get("by_level", {}).items():
+                sl = b.get("secondary_format_lenient") or {}
+                L.append(f"| {run_id} | {lv} | {b['charts']} | {b['micro_f1']} | {b['exact_graphs']} | "
+                         f"{b['reversed_arrows']} | {b['wrong_stakes']} | {b.get('cut_at_token_limit', '?')} | "
+                         f"{b.get('unparsed_strict', '?')} | {sl.get('micro_f1', '?')} |")
+        L.append("")
+    if s.get("budget_check"):
+        L += ["## Budget check (secondary, never the headline)", "",
+              "Some reasoning models spent the whole 16k-token output budget thinking and returned no answer; those "
+              "count as wrong in every table above. Each such item was re-sent once with a larger budget into a "
+              "separate run (`<run>__budget<N>k`). The retry is a fresh attempt (provider decoding is not exactly "
+              "repeatable) and only cut items get it, so this view is an upper bound, not a fair re-ranking.", "",
+              "| Model | Bundle | Cut at 16k | Re-sent | Answered at larger budget | Still cut | Right before | "
+              "Right after |", "|---|---|---|---|---|---|---|---|"]
+        for rid, b in sorted(s["budget_check"].items(), key=lambda kv: (kv[1]["model_label"], kv[1]["bundle_id"])):
+            L.append(f"| {b['model_label']} | {set_label(b['bundle_id'], short=True)} | {b['cut_items']} | {b['sent']} | "
+                     f"{b['finished_with_answer']} | {b['still_cut']} | {b['right_before']} | {b['right_after']} |")
+        hp, hr = s.get("headline_pairs") or {}, s.get("secondary_headline_pairs_with_budget_retry") or {}
+        changed = [(m, hp[m]["pairs_fully_correct"], hr[m]["pairs_fully_correct"]) for m in hr
+                   if m in hp and hr[m]["pairs_fully_correct"] != hp[m]["pairs_fully_correct"]]
+        L += ["", "Headline pairs fully correct /24, 16k budget → with the retry: "
+              + ("; ".join(f"{m} {a} → {b}" for m, a, b in changed) if changed else "no change") + ".", ""]
     if not s["heldout_runs"]:
         L += ["## Held-out runs", "", "**Pending:** no held-out model run has been scored yet.", ""]
     for run_id, r in s["heldout_runs"].items():

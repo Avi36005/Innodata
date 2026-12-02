@@ -1,0 +1,12 @@
+{'run_id': 'openai-sol-scale-v3-L3', 'sent': 72, 'seconds': 168.6}
+{'scored': 75}
+14:41:48 scale-v3-L3 exit 0 spent 5.2779
+{'run_id': 'openai-sol-scale-v2-L2', 'sent': 75, 'seconds': 161.9}
+{'scored': 75}
+14:44:32 scale-v2-L2 exit 0 spent 5.7189
+{'run_id': 'openai-sol-scale-v2-L1', 'sent': 75, 'seconds': 100.2}
+{'scored': 75}
+14:46:15 scale-v2-L1 exit 0 spent 6.1047
+{'run_id': 'openai-sol-scale-v1', 'sent': 75, 'seconds': 86.9}
+{'scored': 75}
+14:47:46 scale-v1 exit 0 spent 6.3344

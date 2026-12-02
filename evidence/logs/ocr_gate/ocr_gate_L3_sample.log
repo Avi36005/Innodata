@@ -1,0 +1,26 @@
+{
+ "dataset": "scale-v3-L3",
+ "engine": "PaddleOCR 3.3.2 (PP-OCR, PaddlePaddle 3.2.1)",
+ "images": 300,
+ "passed": 283,
+ "failed": 17,
+ "tokens_expected": 9903,
+ "tokens_matched": 9886,
+ "mean_seconds_per_image": 8.15,
+ "wall_seconds": 3029.8
+}
+L3:intermediary:3100029 redraw ["label_not_read:9% at Alder Industries GmbH->Grove Energy SE got ['9%%']", "unexpected_text:'9%%' at [424, 986, 477, 1046]"]
+L3:intermediary:3100135 base ['label_not_read:7% at Wren Ventures Inc->Kelp Logistics Ltd got []']
+L3:intermediary:3100135 rewire ['label_not_read:7% at Wren Ventures Inc->Kelp Logistics Ltd got []']
+L3:single_path:3200116 base ['label_not_read:22% at Kestrel Finance BV->Nettle Ventures Inc got []', "label_not_read:4% at Kestrel Finance BV->Vale Investments SA got ['4%%']", "unexpected_text:'4%%' at [1272, 626, 1322, 683]"]
+L3:single_path:3200116 rewire ['label_not_read:4% at Kestrel Finance BV->Vale Investments SA got []']
+L3:single_path:3200110 base ["label_not_read:3% at Iris Energy SE->Heron Capital LLP got ['3%$']"]
+L3:single_path:3200074 redraw ["label_not_read:9% at Flint Capital LLP->Sorrel Investments SA got ['9%%']", "unexpected_text:'9%%' at [745, 503, 799, 566]"]
+L3:intermediary:3100174 rewire ["label_not_read:7% at Zephyr Logistics Ltd->Juno Logistics Ltd got ['7%%']", "unexpected_text:'7%%' at [427, 427, 484, 494]"]
+L3:two_path_total:3300044 base ["label_not_read:7% at Moss Energy SE->Umber Ventures Inc got ['7%%%']", "unexpected_text:'7%%%' at [804, 489, 856, 553]"]
+L3:intermediary:3100006 redraw ["label_not_read:7% at Quill Trading Pte Ltd->Vesper Industries GmbH got ['7%%']", "unexpected_text:'7%%' at [466, 595, 515, 654]"]
+L3:two_path_total:3300175 rewire ['label_not_read:4% at Vesper Investments SA->Quill Ventures Inc got []']
+L3:intermediary:3100059 rewire ["label_not_read:3% at Umber Group plc->Maple Industries GmbH got ['3%%']", "unexpected_text:'3%%' at [1252, 700, 1307, 762]"]
+L3:two_path_total:3300095 rewire ["label_not_read:7% at Orchid Trading Pte Ltd->Lumen Investments SA got ['7%%%']", "unexpected_text:'7%%%' at [790, 369, 842, 430]"]
+L3:single_path:3200171 rewire ["label_not_read:8% at Ember Industries GmbH->Vesper Finance BV got ['8%%%']", "unexpected_text:'8%%%' at [1251, 1050, 1304, 1112]"]
+L3:intermediary:3100032 base ["label_not_read:11% at Rowan Holdings Ltd->Zephyr Capital LLP got ['11%%']", "unexpected_text:'11%%' at [436, 851, 509, 921]"]

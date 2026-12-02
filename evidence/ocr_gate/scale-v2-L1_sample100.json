@@ -1,0 +1,37 @@
+{
+ "dataset": "scale-v2-L1",
+ "engine": "PaddleOCR 3.3.2 (PP-OCR, PaddlePaddle 3.2.1)",
+ "images": 300,
+ "passed": 298,
+ "failed": 2,
+ "tokens_expected": 6567,
+ "tokens_matched": 6565,
+ "mean_seconds_per_image": 9.23,
+ "wall_seconds": 2882.0,
+ "failures": [
+  {
+   "case_id": "L1:single_path:1200097",
+   "variant": "base",
+   "level": 1,
+   "image": "it-cf31ae777988.png",
+   "seconds": 12.46,
+   "problems": [
+    "label_not_read:7% at Lumen->Fable got []"
+   ],
+   "expected": 26,
+   "matched": 25
+  },
+  {
+   "case_id": "L1:single_path:1200097",
+   "variant": "rewire",
+   "level": 1,
+   "image": "it-f18da7873067.png",
+   "seconds": 11.32,
+   "problems": [
+    "label_not_read:7% at Lumen->Fable got []"
+   ],
+   "expected": 26,
+   "matched": 25
+  }
+ ]
+}

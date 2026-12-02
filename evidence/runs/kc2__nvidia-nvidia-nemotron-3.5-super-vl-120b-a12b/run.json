@@ -1,0 +1,16 @@
+{
+ "model_label": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "model_version": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "interface": "nvidia-api",
+ "kind": "remote-free",
+ "bundle_id": "kc2",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "operator": "automated (Claude Code session)",
+ "paid": false,
+ "key_variable": "NVIDIA_API_KEY",
+ "pricing_usd_per_token": {},
+ "created_utc": "2026-11-29T11:06:00Z"
+}

@@ -1,0 +1,43 @@
+== dataset-v3 Sat Nov 28 17:35:16 UTC 2026
+{
+ "heldout_case_ids": [
+  "P:threshold_screen:7000004",
+  "P:threshold_screen:7000005",
+  "P:largest_owner:7100005",
+  "P:largest_owner:7100002",
+  "P:no_path:7200015",
+  "P:no_path:7200005"
+ ],
+ "diagnostic_case_ids": [
+  "P:threshold_screen:7000004",
+  "P:largest_owner:7100005",
+  "P:no_path:7200015"
+ ],
+ "rejections_by_reason": {
+  "threshold_screen:semantic:incoming_over_100": 15,
+  "threshold_screen:layout:no_valid_layout": 13,
+  "threshold_screen:semantic:not_near_threshold": 24,
+  "threshold_screen:semantic:no_flipping_move": 5,
+  "threshold_screen:layout:rewire_route": 4,
+  "threshold_screen:layout:rewire_would_point_upward": 8,
+  "threshold_screen:seed_exhausted": 1,
+  "threshold_screen:pixel_readback:readback_mismatch": 1,
+  "largest_owner:seed_exhausted": 6,
+  "largest_owner:semantic:incoming_over_100": 98,
+  "largest_owner:semantic:no_flipping_move": 5,
+  "largest_owner:layout:rewire_would_point_upward": 8,
+  "largest_owner:semantic:winner_margin_below_1pp": 1,
+  "largest_owner:layout:no_valid_layout": 8,
+  "largest_owner:layout:rewire_route": 4,
+  "no_path:semantic:incoming_over_100": 231,
+  "no_path:layout:no_valid_layout": 27,
+  "no_path:layout:rewire_would_point_upward": 6,
+  "no_path:layout:rewire_route": 4,
+  "no_path:seed_exhausted": 15
+ },
+ "manifest_hash": "cbc91389a162ab418370505cbbf1cc8424435d19d8409e72dbf7be8cad2afd26",
+ "build_seconds": 811.9
+}
+== kb3 Sat Nov 28 17:48:49 UTC 2026
+18 Counter({'full_image': 12, 'redraw_image': 3, 'edge_list_text': 3}) cbc91389a162ab41 []
+== done Sat Nov 28 17:49:38 UTC 2026

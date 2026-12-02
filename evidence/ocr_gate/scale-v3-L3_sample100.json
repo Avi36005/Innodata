@@ -1,0 +1,228 @@
+{
+ "dataset": "scale-v3-L3",
+ "engine": "PaddleOCR 3.3.2 (PP-OCR, PaddlePaddle 3.2.1)",
+ "images": 300,
+ "passed": 283,
+ "failed": 17,
+ "tokens_expected": 9903,
+ "tokens_matched": 9886,
+ "mean_seconds_per_image": 8.15,
+ "wall_seconds": 3029.8,
+ "failures": [
+  {
+   "case_id": "L3:intermediary:3100029",
+   "variant": "redraw",
+   "level": 3,
+   "image": "it-4a550fc7d0a5.png",
+   "seconds": 10.29,
+   "problems": [
+    "label_not_read:9% at Alder Industries GmbH->Grove Energy SE got ['9%%']",
+    "unexpected_text:'9%%' at [424, 986, 477, 1046]"
+   ],
+   "expected": 30,
+   "matched": 29
+  },
+  {
+   "case_id": "L3:intermediary:3100135",
+   "variant": "base",
+   "level": 3,
+   "image": "it-25be583d9cce.png",
+   "seconds": 10.24,
+   "problems": [
+    "label_not_read:7% at Wren Ventures Inc->Kelp Logistics Ltd got []"
+   ],
+   "expected": 37,
+   "matched": 36
+  },
+  {
+   "case_id": "L3:intermediary:3100135",
+   "variant": "rewire",
+   "level": 3,
+   "image": "it-020f6f3c0017.png",
+   "seconds": 11.08,
+   "problems": [
+    "label_not_read:7% at Wren Ventures Inc->Kelp Logistics Ltd got []"
+   ],
+   "expected": 37,
+   "matched": 36
+  },
+  {
+   "case_id": "L3:single_path:3200116",
+   "variant": "base",
+   "level": 3,
+   "image": "it-f8efadf74ef2.png",
+   "seconds": 10.15,
+   "problems": [
+    "label_not_read:22% at Kestrel Finance BV->Nettle Ventures Inc got []",
+    "label_not_read:4% at Kestrel Finance BV->Vale Investments SA got ['4%%']",
+    "unexpected_text:'4%%' at [1272, 626, 1322, 683]"
+   ],
+   "expected": 30,
+   "matched": 28
+  },
+  {
+   "case_id": "L3:single_path:3200116",
+   "variant": "rewire",
+   "level": 3,
+   "image": "it-86a579b4eb3a.png",
+   "seconds": 10.91,
+   "problems": [
+    "label_not_read:4% at Kestrel Finance BV->Vale Investments SA got []"
+   ],
+   "expected": 30,
+   "matched": 29
+  },
+  {
+   "case_id": "L3:single_path:3200110",
+   "variant": "base",
+   "level": 3,
+   "image": "it-e26a16954d58.png",
+   "seconds": 6.94,
+   "problems": [
+    "label_not_read:3% at Iris Energy SE->Heron Capital LLP got ['3%$']"
+   ],
+   "expected": 33,
+   "matched": 32
+  },
+  {
+   "case_id": "L3:single_path:3200074",
+   "variant": "redraw",
+   "level": 3,
+   "image": "it-f03bccc9c46a.png",
+   "seconds": 7.26,
+   "problems": [
+    "label_not_read:9% at Flint Capital LLP->Sorrel Investments SA got ['9%%']",
+    "unexpected_text:'9%%' at [745, 503, 799, 566]"
+   ],
+   "expected": 36,
+   "matched": 35
+  },
+  {
+   "case_id": "L3:intermediary:3100174",
+   "variant": "rewire",
+   "level": 3,
+   "image": "it-0e50236e0210.png",
+   "seconds": 6.1,
+   "problems": [
+    "label_not_read:7% at Zephyr Logistics Ltd->Juno Logistics Ltd got ['7%%']",
+    "unexpected_text:'7%%' at [427, 427, 484, 494]"
+   ],
+   "expected": 27,
+   "matched": 26
+  },
+  {
+   "case_id": "L3:two_path_total:3300044",
+   "variant": "base",
+   "level": 3,
+   "image": "it-7830b5f93776.png",
+   "seconds": 7.39,
+   "problems": [
+    "label_not_read:7% at Moss Energy SE->Umber Ventures Inc got ['7%%%']",
+    "unexpected_text:'7%%%' at [804, 489, 856, 553]"
+   ],
+   "expected": 37,
+   "matched": 36
+  },
+  {
+   "case_id": "L3:intermediary:3100006",
+   "variant": "redraw",
+   "level": 3,
+   "image": "it-98b629d6ffa3.png",
+   "seconds": 6.46,
+   "problems": [
+    "label_not_read:7% at Quill Trading Pte Ltd->Vesper Industries GmbH got ['7%%']",
+    "unexpected_text:'7%%' at [466, 595, 515, 654]"
+   ],
+   "expected": 33,
+   "matched": 32
+  },
+  {
+   "case_id": "L3:two_path_total:3300175",
+   "variant": "rewire",
+   "level": 3,
+   "image": "it-a5902a3660fc.png",
+   "seconds": 8.07,
+   "problems": [
+    "label_not_read:4% at Vesper Investments SA->Quill Ventures Inc got []"
+   ],
+   "expected": 43,
+   "matched": 42
+  },
+  {
+   "case_id": "L3:intermediary:3100059",
+   "variant": "rewire",
+   "level": 3,
+   "image": "it-4f4c80fbb022.png",
+   "seconds": 7.36,
+   "problems": [
+    "label_not_read:3% at Umber Group plc->Maple Industries GmbH got ['3%%']",
+    "unexpected_text:'3%%' at [1252, 700, 1307, 762]"
+   ],
+   "expected": 42,
+   "matched": 41
+  },
+  {
+   "case_id": "L3:two_path_total:3300095",
+   "variant": "rewire",
+   "level": 3,
+   "image": "it-db3474596502.png",
+   "seconds": 5.26,
+   "problems": [
+    "label_not_read:7% at Orchid Trading Pte Ltd->Lumen Investments SA got ['7%%%']",
+    "unexpected_text:'7%%%' at [790, 369, 842, 430]"
+   ],
+   "expected": 27,
+   "matched": 26
+  },
+  {
+   "case_id": "L3:single_path:3200171",
+   "variant": "rewire",
+   "level": 3,
+   "image": "it-fe766c793bca.png",
+   "seconds": 10.0,
+   "problems": [
+    "label_not_read:8% at Ember Industries GmbH->Vesper Finance BV got ['8%%%']",
+    "unexpected_text:'8%%%' at [1251, 1050, 1304, 1112]"
+   ],
+   "expected": 41,
+   "matched": 40
+  },
+  {
+   "case_id": "L3:intermediary:3100032",
+   "variant": "base",
+   "level": 3,
+   "image": "it-cd192a2ad5bb.png",
+   "seconds": 10.31,
+   "problems": [
+    "label_not_read:11% at Rowan Holdings Ltd->Zephyr Capital LLP got ['11%%']",
+    "unexpected_text:'11%%' at [436, 851, 509, 921]"
+   ],
+   "expected": 36,
+   "matched": 35
+  },
+  {
+   "case_id": "L3:intermediary:3100024",
+   "variant": "rewire",
+   "level": 3,
+   "image": "it-6d23f965a50a.png",
+   "seconds": 7.56,
+   "problems": [
+    "label_not_read:4% at Jasper Energy SE->Juno Trading Pte Ltd got []"
+   ],
+   "expected": 43,
+   "matched": 42
+  },
+  {
+   "case_id": "L3:two_path_total:3300166",
+   "variant": "base",
+   "level": 3,
+   "image": "it-c348472a5248.png",
+   "seconds": 8.65,
+   "problems": [
+    "unexpected_text:'We' at [710, 1090, 727, 1102]"
+   ],
+   "expected": 31,
+   "matched": 31
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "dataset": "scale-v2-L1",
+ "engine": "PaddleOCR 3.3.2 (PP-OCR, PaddlePaddle 3.2.1)",
+ "images": 300,
+ "passed": 298,
+ "failed": 2,
+ "tokens_expected": 6567,
+ "tokens_matched": 6565,
+ "mean_seconds_per_image": 9.23,
+ "wall_seconds": 2882.0
+}
+L1:single_path:1200097 base ['label_not_read:7% at Lumen->Fable got []']
+L1:single_path:1200097 rewire ['label_not_read:7% at Lumen->Fable got []']

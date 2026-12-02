@@ -1,0 +1,195 @@
+{
+ "dataset": "scale-v2-L2",
+ "engine": "PaddleOCR 3.3.2 (PP-OCR, PaddlePaddle 3.2.1)",
+ "images": 300,
+ "passed": 285,
+ "failed": 15,
+ "tokens_expected": 10095,
+ "tokens_matched": 10080,
+ "mean_seconds_per_image": 10.25,
+ "wall_seconds": 4455.6,
+ "failures": [
+  {
+   "case_id": "L2:two_path_total:2300258",
+   "variant": "redraw",
+   "level": 2,
+   "image": "it-9fb8e2416206.png",
+   "seconds": 10.82,
+   "problems": [
+    "label_not_read:7% at Pike Partners LP->Dune Industries GmbH got []"
+   ],
+   "expected": 37,
+   "matched": 36
+  },
+  {
+   "case_id": "L2:two_path_total:2300011",
+   "variant": "rewire",
+   "level": 2,
+   "image": "it-53844274ff43.png",
+   "seconds": 10.87,
+   "problems": [
+    "label_not_read:43% at Aster Trading Pte Ltd->Maple Investments SA got []"
+   ],
+   "expected": 27,
+   "matched": 26
+  },
+  {
+   "case_id": "L2:intermediary:2100367",
+   "variant": "base",
+   "level": 2,
+   "image": "it-6eae172e370b.png",
+   "seconds": 10.26,
+   "problems": [
+    "label_not_read:5% at Kestrel Finance BV->Alder Resources Ltd got []"
+   ],
+   "expected": 36,
+   "matched": 35
+  },
+  {
+   "case_id": "L2:single_path:2200125",
+   "variant": "rewire",
+   "level": 2,
+   "image": "it-8666b2305c4c.png",
+   "seconds": 12.03,
+   "problems": [
+    "label_not_read:7% at Fable Holdings Ltd->Garnet Energy SE got []"
+   ],
+   "expected": 29,
+   "matched": 28
+  },
+  {
+   "case_id": "L2:single_path:2200044",
+   "variant": "redraw",
+   "level": 2,
+   "image": "it-f10deeeeec33.png",
+   "seconds": 10.96,
+   "problems": [
+    "label_not_read:9% at Sorrel Capital LLP->Heron Trading Pte Ltd got []"
+   ],
+   "expected": 41,
+   "matched": 40
+  },
+  {
+   "case_id": "L2:single_path:2200311",
+   "variant": "redraw",
+   "level": 2,
+   "image": "it-e1c49a5cade5.png",
+   "seconds": 9.85,
+   "problems": [
+    "label_not_read:4% at Maple Resources Ltd->Thorn Energy SE got ['4%%']",
+    "unexpected_text:'4%%' at [725, 751, 775, 814]"
+   ],
+   "expected": 29,
+   "matched": 28
+  },
+  {
+   "case_id": "L2:intermediary:2100207",
+   "variant": "redraw",
+   "level": 2,
+   "image": "it-45ca37c8c974.png",
+   "seconds": 7.08,
+   "problems": [
+    "label_not_read:14% at Lumen Industries GmbH->Jasper Holdings Ltd got []"
+   ],
+   "expected": 36,
+   "matched": 35
+  },
+  {
+   "case_id": "L2:intermediary:2100058",
+   "variant": "rewire",
+   "level": 2,
+   "image": "it-55c303a38c17.png",
+   "seconds": 9.12,
+   "problems": [
+    "label_not_read:6% at Iris Holdings Ltd->Ridge Investments SA got ['6%%']",
+    "unexpected_text:'6%%' at [897, 793, 949, 854]"
+   ],
+   "expected": 42,
+   "matched": 41
+  },
+  {
+   "case_id": "L2:two_path_total:2300175",
+   "variant": "redraw",
+   "level": 2,
+   "image": "it-0393b5640716.png",
+   "seconds": 8.71,
+   "problems": [
+    "label_not_read:50% at Quartz Capital LLP->Pebble Ventures Inc got []"
+   ],
+   "expected": 37,
+   "matched": 36
+  },
+  {
+   "case_id": "L2:single_path:2200133",
+   "variant": "rewire",
+   "level": 2,
+   "image": "it-69df2c7e410e.png",
+   "seconds": 13.34,
+   "problems": [
+    "label_not_read:75% at Vesper Energy SE->Nettle Capital LLP got []"
+   ],
+   "expected": 26,
+   "matched": 25
+  },
+  {
+   "case_id": "L2:single_path:2200313",
+   "variant": "rewire",
+   "level": 2,
+   "image": "it-f4933efedf0c.png",
+   "seconds": 9.25,
+   "problems": [
+    "label_not_read:14% at Kestrel Logistics Ltd->Kelp Capital LLP got []"
+   ],
+   "expected": 40,
+   "matched": 39
+  },
+  {
+   "case_id": "L2:single_path:2200313",
+   "variant": "redraw",
+   "level": 2,
+   "image": "it-3bef934288bf.png",
+   "seconds": 8.85,
+   "problems": [
+    "label_not_read:14% at Kestrel Logistics Ltd->Kelp Capital LLP got []"
+   ],
+   "expected": 40,
+   "matched": 39
+  },
+  {
+   "case_id": "L2:intermediary:2100219",
+   "variant": "base",
+   "level": 2,
+   "image": "it-1ee0e81f6863.png",
+   "seconds": 7.7,
+   "problems": [
+    "label_not_read:9% at Sable Partners LP->Nimbus Investments SA got []"
+   ],
+   "expected": 40,
+   "matched": 39
+  },
+  {
+   "case_id": "L2:single_path:2200169",
+   "variant": "base",
+   "level": 2,
+   "image": "it-10df4127e42e.png",
+   "seconds": 10.17,
+   "problems": [
+    "label_not_read:8% at Vale Industries GmbH->Pebble Partners LP got []"
+   ],
+   "expected": 37,
+   "matched": 36
+  },
+  {
+   "case_id": "L2:single_path:2200169",
+   "variant": "rewire",
+   "level": 2,
+   "image": "it-c78651457aa4.png",
+   "seconds": 8.59,
+   "problems": [
+    "label_not_read:8% at Vale Industries GmbH->Pebble Partners LP got []"
+   ],
+   "expected": 37,
+   "matched": 36
+  }
+ ]
+}

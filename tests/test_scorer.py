@@ -237,3 +237,19 @@ def test_hidden_stake_abstention_parser_1_3():
                     "variant": "hidden_off"})
     over = grade(k2, '{"answer": "cannot determine", "paths": [["A", "B", "C"]]}', names)
     assert not over.value_ok and over.value_detail == "abstained_when_answerable"
+
+
+def test_leading_thought_block_parser_1_4():
+    from ownership_factory.extraction import parse_extraction
+    from ownership_factory.scorer import parse_reply
+
+    body = '```json\n{"answer": "18.75%", "paths": [["A", "B"]]}\n```'
+    ok = parse_reply("<thought>A owns 75% of B ... answer 18.75%</thought>" + body)
+    assert ok.status == "ok" and ok.answer == "18.75%"
+    assert parse_reply("<thought>reasoning</thought>").status == "empty"
+    # only ONE leading, closed block is removed; everything else stays strict
+    assert parse_reply("Sure! <thought>x</thought>" + body).status == "extra_text"
+    assert parse_reply("<thought>x</thought>Answer below:\n" + body).status == "extra_text"
+    assert parse_reply("<thought>never closed " + body).status != "ok"
+    assert parse_reply("<thought>a</thought><thought>b</thought>" + body).status != "ok"
+    assert parse_extraction('<thought>edges...</thought>{"edges": []}')[0] != "malformed_json"

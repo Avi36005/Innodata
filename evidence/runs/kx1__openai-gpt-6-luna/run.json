@@ -1,0 +1,20 @@
+{
+ "model_label": "gpt-6-luna",
+ "model_version": "gpt-6-luna",
+ "interface": "openai-api",
+ "kind": "frontier",
+ "bundle_id": "kx1",
+ "settings": {
+  "max_tokens": 16000,
+  "image_detail": "high",
+  "reasoning_effort": "high"
+ },
+ "operator": "automated (Claude Code session)",
+ "paid": true,
+ "key_variable": "OPENAI_API_KEY",
+ "pricing_usd_per_token": {
+  "prompt": 1e-07,
+  "completion": 5e-07
+ },
+ "created_utc": "2026-12-02T07:19:56Z"
+}

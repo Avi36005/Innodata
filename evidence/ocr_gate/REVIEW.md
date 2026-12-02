@@ -21,3 +21,20 @@ Decision:
 - Images are kept.
 - The gate rules are not loosened to hide these misses: they stay visible as reviewed exceptions.
 - Pixel readback passed on all four, and the blind human readback kit covers human legibility separately.
+
+## 29 Nov 2026: new sets (hidden-stake probe v4, photographed pages v5 and a level-3 scale sample)
+
+OCR runs on the raw image the model sees. For photographed pages the OCR boxes are mapped back to page coordinates
+with the known capture geometry; for stained pages the hidden stake is excluded from the expected labels and the
+gate reports `hidden_label_read` if OCR recovers it.
+
+| Set | Images passed | Labels and names matched | Hidden stake read by OCR |
+|---|---|---|---|
+| dataset-v4 (hidden-stake probe, scanned) | 32/36 | 1,167/1,170 | **0 of 24 stained pages** |
+| dataset-v5 (frozen phone photos) | 52/54 | 1,744/1,746 | — |
+| scale-v3-L3 sample (100 cases, 300 photos) | 283/300 | 9,886/9,903 | — |
+
+Review of the flagged images: every miss is a short single-digit stake ("4%", "6%", "7%", "9%") printed just above an
+arrow, read by OCR as "4%%" or not detected. The crops (`flagged_crops_v4_v5.png`) show the labels are legible to a
+person, so these are OCR misses, not rendering faults; the pixel readback (template matching) recovered every one of
+them when the images were built. One v4 image had an extra "1 1" text read inside a route crossing (drawing noise).

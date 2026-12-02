@@ -1,0 +1,37 @@
+{
+ "run_id": "kx1__ollama-qwen3-vl-8b-instruct-q4_K_M",
+ "model_label": "ollama/qwen3-vl:8b-instruct-q4_K_M",
+ "items": 48,
+ "by_level": {
+  "0": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 0.721,
+   "micro_recall": 0.79,
+   "micro_f1": 0.754,
+   "exact_graphs": 3,
+   "reversed_arrows": 0,
+   "wrong_stakes": 6
+  },
+  "1": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 0.72,
+   "micro_recall": 0.72,
+   "micro_f1": 0.72,
+   "exact_graphs": 3,
+   "reversed_arrows": 0,
+   "wrong_stakes": 12
+  },
+  "2": {
+   "charts": 24,
+   "answered": 24,
+   "micro_precision": 0.689,
+   "micro_recall": 0.667,
+   "micro_f1": 0.678,
+   "exact_graphs": 4,
+   "reversed_arrows": 0,
+   "wrong_stakes": 27
+  }
+ }
+}

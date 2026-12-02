@@ -28,3 +28,10 @@ STATUS.md
 # left for teammates (their own commits): submission package, blind human readback results
 submission/
 evidence/human_readback/
+
+# idea-submission deck and other slide/video files: submission material, left for teammates
+/*.pptx
+/*.key
+/*.pdf
+/*.mp4
+/*.mov

@@ -1,0 +1,12 @@
+== 2026-11-29 22:06:46 kb1 (GROQ_API_KEY)
+{'run_id': 'kb1__groq-qwen-qwen3.8-27b', 'sent': 21, 'scored': 21}
+== 2026-11-29 22:17:30 kb2 (GROQ_API_KEY)
+== 2026-11-30 14:07:22 kb2 (GROQ_API_KEY)
+{'run_id': 'kb2__groq-qwen-qwen3.8-27b', 'sent': 35, 'scored': 36}
+== 2026-11-30 14:59:34 kb3 (GROQ_API_KEY)
+{'run_id': 'kb3__groq-qwen-qwen3.8-27b', 'sent': 18, 'scored': 18}
+== 2026-11-30 19:43:42 kb4 (GROQ_API_KEY)
+{'run_id': 'kb4__groq-qwen-qwen3.8-27b', 'sent': 18, 'scored': 18}
+== 2026-12-01 01:03:06 kb5 (GROQ_API_KEY)
+{'run_id': 'kb5__groq-qwen-qwen3.8-27b', 'sent': 0, 'scored': 24}
+== 2026-12-01 01:03:07 done

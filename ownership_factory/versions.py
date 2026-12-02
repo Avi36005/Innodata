@@ -14,7 +14,7 @@ SCHEMA_VERSION = "1.0"
 GENERATOR_VERSION = "1.0"
 RENDERER_VERSION = "1.0"
 PROMPT_VERSION = "1.0"
-PARSER_VERSION = "1.3"  # 1.1: legal-name normalization; 1.2: Yes/No answers, no-path items, Indian legal forms; 1.3: "Cannot determine" for hidden-stake items (no effect on earlier grades)
+PARSER_VERSION = "1.4"  # 1.1: legal-name normalization; 1.2: Yes/No answers, no-path items, Indian legal forms; 1.3: "Cannot determine" for hidden-stake items (no effect on earlier grades); 1.4: one leading <thought> reasoning block removed (changes only Gemma 4 grades)
 BENCHMARK_VERSION = "ps2-ownership-1.0"
 
 VERSIONS = {

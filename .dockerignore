@@ -10,3 +10,9 @@ research
 out
 .env
 *.log
+.venv-ocr
+.ruff_cache
+.git
+STATUS.md
+submission
+**/.DS_Store

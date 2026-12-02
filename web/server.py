@@ -32,6 +32,7 @@ sys.path.insert(0, str(ROOT))
 
 from ownership_factory.factory import WORKED_CASES, build_case, build_worked  # noqa: E402
 from ownership_factory.factory2 import build_case2  # noqa: E402
+from ownership_factory.render2 import PHOTO2_VERSION  # noqa: E402
 from ownership_factory.factory3 import build_case3  # noqa: E402
 from ownership_factory.factory4 import build_case4  # noqa: E402
 from ownership_factory.generator3 import GENERATOR3_VERSION, PACK_FAMILIES, THRESHOLD  # noqa: E402
@@ -47,7 +48,7 @@ STATIC = Path(__file__).resolve().parent / "static"
 PACK_LABELS = {"threshold_screen": "Compliance · 10% threshold (Yes/No)",
                "largest_owner": "Compliance · largest indirect owner", "no_path": "Compliance · no-path probe"}
 LEVEL_LABELS = {0: "Level 0 · clean", 1: "Level 1 · dense group chart", 2: "Level 2 · scanned document",
-                3: "Level 3 · phone photo of the page"}
+                3: "Level 3 · simulated phone photo"}
 PROBE_LABELS = {"hidden_stake": "Probe · a stake is hidden (may the model say Cannot determine?)"}
 _cache: "OrderedDict[str, object]" = OrderedDict()
 _lock = threading.Lock()
@@ -86,7 +87,7 @@ def get_case(key: str):
         elif m:
             c = build_case(m.group(1), int(m.group(2)))
         elif m2:
-            c = build_case2(m2.group(2), int(m2.group(3)), int(m2.group(1)))
+            c = build_case2(m2.group(2), int(m2.group(3)), int(m2.group(1)), photo="2.0")  # frozen sets: photo 1.0
         else:
             raise KeyError(key)
     with _lock:
@@ -135,7 +136,8 @@ def case_payload(c) -> dict:
             "pack": getattr(c, "pack", False), "probe": c.family in PROBE_LABELS,
             "level": lvl, "level_label": LEVEL_LABELS[lvl], "traps": getattr(c, "traps", []),
             "seed": c.seed, "worked": c.worked, "title": title, "variants": variants,
-            "has_rewire": "rewire" in c.variants, "versions": VERSIONS if lvl == 0 else VERSIONS_V2}
+            "has_rewire": "rewire" in c.variants,
+            "versions": VERSIONS if lvl == 0 else (dict(VERSIONS_V2, photo=PHOTO2_VERSION) if lvl == 3 else VERSIONS_V2)}
 
 
 def reveal_payload(c, variant: str) -> dict:

@@ -1,0 +1,53 @@
+{'run_id': 'kb1__openai-gpt-6-luna__rep2', 'sent': 21, 'scored': 21}
+[15:28:58] gpt-6-luna kb1 rep2 exit 0 spent 6.3384
+{'run_id': 'kb2__openai-gpt-6-luna__rep2', 'sent': 36, 'scored': 36}
+[15:32:08] gpt-6-luna kb2 rep2 exit 0 spent 6.3552
+{'run_id': 'kb3__openai-gpt-6-luna__rep2', 'sent': 18, 'scored': 18}
+[15:34:07] gpt-6-luna kb3 rep2 exit 0 spent 6.3644
+{'run_id': 'kb4__openai-gpt-6-luna__rep2', 'sent': 18, 'scored': 18}
+[15:35:41] gpt-6-luna kb4 rep2 exit 0 spent 6.3723
+{'run_id': 'kb5__openai-gpt-6-luna__rep2', 'sent': 24, 'scored': 24}
+[15:38:47] gpt-6-luna kb5 rep2 exit 0 spent 6.3868
+{'run_id': 'kc1__openai-gpt-6-luna__rep2', 'sent': 6, 'scored': 6}
+[15:38:59] gpt-6-luna kc1 rep2 exit 0 spent 6.3876
+{'run_id': 'kc2__openai-gpt-6-luna__rep2', 'sent': 12, 'scored': 12}
+[15:39:42] gpt-6-luna kc2 rep2 exit 0 spent 6.3912
+{'run_id': 'kc3__openai-gpt-6-luna__rep2', 'sent': 6, 'scored': 6}
+[15:40:13] gpt-6-luna kc3 rep2 exit 0 spent 6.3935
+{'run_id': 'kx1__openai-gpt-6-luna__rep2', 'sent': 48, 'summary': {'run_id': 'kx1__openai-gpt-6-luna__rep2', 'model_label': 'gpt-6-luna', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.996, 'micro_recall': 0.996, 'micro_f1': 0.996, 'exact_graphs': 23, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.996, 'exact_graphs': 23}}}}}
+[15:45:16] gpt-6-luna kx1 rep2 exit 0 spent 6.4207
+{'run_id': 'kb1__openai-gpt-6-luna__rep3', 'sent': 21, 'scored': 21}
+[15:46:04] gpt-6-luna kb1 rep3 exit 0 spent 6.4248
+{'run_id': 'kb2__openai-gpt-6-luna__rep3', 'sent': 36, 'scored': 36}
+[15:49:36] gpt-6-luna kb2 rep3 exit 0 spent 6.4434
+{'run_id': 'kb3__openai-gpt-6-luna__rep3', 'sent': 18, 'scored': 18}
+[15:51:33] gpt-6-luna kb3 rep3 exit 0 spent 6.453
+{'run_id': 'kb4__openai-gpt-6-luna__rep3', 'sent': 18, 'scored': 18}
+[15:53:02] gpt-6-luna kb4 rep3 exit 0 spent 6.4603
+{'run_id': 'kb5__openai-gpt-6-luna__rep3', 'sent': 24, 'scored': 24}
+[15:55:33] gpt-6-luna kb5 rep3 exit 0 spent 6.4732
+{'run_id': 'kc1__openai-gpt-6-luna__rep3', 'sent': 6, 'scored': 6}
+[15:55:43] gpt-6-luna kc1 rep3 exit 0 spent 6.474
+{'run_id': 'kc2__openai-gpt-6-luna__rep3', 'sent': 12, 'scored': 12}
+[15:56:28] gpt-6-luna kc2 rep3 exit 0 spent 6.4775
+{'run_id': 'kc3__openai-gpt-6-luna__rep3', 'sent': 6, 'scored': 6}
+[15:56:59] gpt-6-luna kc3 rep3 exit 0 spent 6.4796
+{'run_id': 'kx1__openai-gpt-6-luna__rep3', 'sent': 48, 'summary': {'run_id': 'kx1__openai-gpt-6-luna__rep3', 'model_label': 'gpt-6-luna', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.993, 'micro_recall': 0.993, 'micro_f1': 0.993, 'exact_graphs': 23, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.993, 'exact_graphs': 23}}}}}
+[16:02:11] gpt-6-luna kx1 rep3 exit 0 spent 6.5067
+{'run_id': 'kb1__openai-gpt-6.2-sol__rep2', 'sent': 21, 'scored': 21}
+[16:02:59] gpt-6.2-sol kb1 rep2 exit 0 spent 6.5642
+{'run_id': 'kb2__openai-gpt-6.2-sol__rep2', 'sent': 36, 'scored': 36}
+[16:05:07] gpt-6.2-sol kb2 rep2 exit 0 spent 6.7396
+{'run_id': 'kb3__openai-gpt-6.2-sol__rep2', 'sent': 18, 'scored': 18}
+[16:06:15] gpt-6.2-sol kb3 rep2 exit 0 spent 6.8332
+{'run_id': 'kb4__openai-gpt-6.2-sol__rep2', 'sent': 18, 'scored': 18}
+[16:07:25] gpt-6.2-sol kb4 rep2 exit 0 spent 6.9357
+{'run_id': 'kb5__openai-gpt-6.2-sol__rep2', 'sent': 24, 'scored': 24}
+[16:08:55] gpt-6.2-sol kb5 rep2 exit 0 spent 7.0665
+{'run_id': 'kc1__openai-gpt-6.2-sol__rep2', 'sent': 6, 'scored': 6}
+[16:09:14] gpt-6.2-sol kc1 rep2 exit 0 spent 7.0788
+{'run_id': 'kc2__openai-gpt-6.2-sol__rep2', 'sent': 12, 'scored': 12}
+[16:09:52] gpt-6.2-sol kc2 rep2 exit 0 spent 7.1199
+{'run_id': 'kc3__openai-gpt-6.2-sol__rep2', 'sent': 6, 'scored': 6}
+[16:10:14] gpt-6.2-sol kc3 rep2 exit 0 spent 7.1427
+done. Total spent: 7.1427 USD

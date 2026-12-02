@@ -1,0 +1,72 @@
+  200/3000 cases  40s
+  400/3000 cases  91s
+  600/3000 cases  150s
+  800/3000 cases  246s
+  1000/3000 cases  300s
+  1200/3000 cases  382s
+  1400/3000 cases  475s
+  1600/3000 cases  575s
+  1800/3000 cases  698s
+  2000/3000 cases  830s
+  2200/3000 cases  1018s
+  2400/3000 cases  1196s
+  2600/3000 cases  1389s
+  2800/3000 cases  1614s
+  3000/3000 cases  1841s
+{
+ "cases_ok": 2992,
+ "cases_failed": 8,
+ "cases_by_family": {
+  "intermediary": 1000,
+  "single_path": 1000,
+  "two_path_total": 992
+ },
+ "model_facing_images": 8976,
+ "pixel_readback_passed": 8976,
+ "semantic_attempts": 15137,
+ "mean_attempts_per_case": 5.06,
+ "rejections_by_stage": {
+  "semantic": 9456,
+  "layout": 2689
+ },
+ "rejections_by_reason": {
+  "semantic:incoming_over_100": 9456,
+  "layout:rewire_layout": 2166,
+  "layout:no_valid_layout": 523
+ },
+ "distinct_topology_signatures": {
+  "intermediary": 48,
+  "single_path": 50,
+  "two_path_total": 23
+ },
+ "distinct_templates": {
+  "intermediary": 48,
+  "single_path": 50,
+  "two_path_total": 19
+ },
+ "redraw_transforms": {
+  "reorder": 1002,
+  "transpose": 1032,
+  "mirror": 958
+ },
+ "unexpected_duplicate_scenes": 0,
+ "collisions_with_frozen_dataset": 0,
+ "answer_spread_percent": {
+  "single_path": {
+   "n": 3000,
+   "min": 0.6,
+   "median": 13.86,
+   "max": 78.75,
+   "share_non_integer": 0.775
+  },
+  "two_path_total": {
+   "n": 2976,
+   "min": 3.63,
+   "median": 29.5,
+   "max": 85.43,
+   "share_non_integer": 0.903
+  }
+ },
+ "wall_seconds": 1841.5,
+ "workers": 9
+}

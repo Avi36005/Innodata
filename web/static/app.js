@@ -90,7 +90,7 @@ function setSeedMsg(msg, isError = false, retry = false) {
 
 function renderCase() {
   const c = state.kase;
-  $("#case-badge").textContent = c.worked ? "Worked example" : "Generated chart";
+  $("#case-badge").textContent = c.worked ? "Guided" : "Generated";
   $("#case-title").textContent = c.worked ? c.title : (c.pack ? `${c.family_label} · Indian group-structure page · seed ${c.seed}` : `${c.family_label} · ${c.level_label} · seed ${c.seed}`);
   const sub = state.submitted;
   const untouched = !sub || (["family", "level", "seed"].every(k => $("#" + k).value === sub[k]));
@@ -102,7 +102,8 @@ function renderCase() {
   $("#worked").value = c.worked ? c.case_id : "";
   $(".workspace").classList.toggle("wide", (c.level || 0) > 0);
   const v = c.versions || state.meta.versions;
-  $("#versions").textContent = `Benchmark ${v.benchmark} · generator ${v.generator} · renderer ${v.renderer} · parser ${v.parser}`;
+  $("#versions").textContent = `Benchmark ${v.benchmark} · generator ${v.generator} · renderer ${v.renderer} · parser ${v.parser}` +
+    (v.photo ? ` · simulated photo ${v.photo}` : "");
   $("#btn-move").textContent = c.probe ? "Hide a stake on the chain" : "Move one arrow";
   $("#btn-redraw").textContent = c.probe ? "Hide a stake elsewhere" : "Redraw layout";
   $("#btn-move").disabled = !(c.has_rewire || c.probe);
@@ -281,29 +282,62 @@ function renderRecorded() {
   }
 }
 
-/* ---------------- try an answer ---------------- */
-function addPathRow(value = "") {
-  const rows = $("#path-rows");
-  if (rows.children.length >= 4) return;
-  const i = rows.children.length + 1;
-  const input = el("input", { type: "text", "aria-label": `Path ${i}`, maxlength: "120", autocomplete: "off", spellcheck: "false", placeholder: "Owner → … → Company" });
-  input.value = value;
-  const row = el("div", { class: "path-row" }, input,
-    el("button", { type: "button", class: "btn ghost small", "aria-label": `Remove path ${i}`, text: "Remove",
-      onclick: () => { row.remove(); relabelPaths(); } }));
-  rows.append(row);
-  relabelPaths();
-  return input;
+/* ---------------- try an answer (buttons, almost no typing) ---------------- */
+const ANSWER_KIND = { single_path: "percent", two_path_total: "percent", no_path: "percent", hidden_stake: "percent",
+  intermediary: "name", largest_owner: "name", threshold_screen: "yesno" };
+function tryNames() { const c = state.kase; return c ? [...c.variants[state.variant].names].sort() : []; }
+function choiceButton(label, value, group) {
+  return el("button", { type: "button", class: "chip", "aria-pressed": "false", "data-value": value, text: label,
+    onclick: ev => {
+      $$(".chip", group).forEach(x => x.setAttribute("aria-pressed", "false"));
+      ev.currentTarget.setAttribute("aria-pressed", "true");
+      $("#try-answer").value = value;
+    } });
 }
-function relabelPaths() { $$("#path-rows .path-row").forEach((r, k) => { r.querySelector("input").setAttribute("aria-label", `Path ${k + 1}`); r.querySelector("button").setAttribute("aria-label", `Remove path ${k + 1}`); }); }
-function resetTry() { $("#try-answer").value = ""; $("#path-rows").replaceChildren(); addPathRow(); $("#try-result").replaceChildren(); }
-function parsePath(s) { return s.split(/\s*(?:→|->|>|,|;)\s*/).map(x => x.trim()).filter(Boolean); }
+function buildTry() {
+  const c = state.kase; if (!c) return;
+  const kind = ANSWER_KIND[c.family] || "percent";
+  const choices = $("#answer-choices"); choices.replaceChildren();
+  $("#answer-number").hidden = kind !== "percent";
+  if (kind === "yesno") choices.append(choiceButton("Yes", "Yes", choices), choiceButton("No", "No", choices));
+  if (kind === "name") tryNames().forEach(n => choices.append(choiceButton(n, n, choices)));
+  if (c.family === "hidden_stake") choices.append(choiceButton("Cannot determine", "Cannot determine", choices));
+  if (c.family === "no_path") choices.append(choiceButton("No path (0%)", "0%", choices));
+  choices.hidden = !choices.children.length;
+  const chips = $("#name-chips"); chips.replaceChildren();
+  tryNames().forEach(n => chips.append(el("button", { type: "button", class: "chip name", "data-name": n, text: n,
+    onclick: () => { const cur = state.tryPaths[state.tryPaths.length - 1]; if (cur[cur.length - 1] !== n && cur.length < 12) { cur.push(n); renderPaths(); } } })));
+  renderPaths();
+}
+function renderPaths() {
+  const box = $("#path-rows"); box.replaceChildren();
+  state.tryPaths.forEach((p, k) => {
+    const current = k === state.tryPaths.length - 1;
+    const line = p.length ? p.flatMap((n, i) => i ? [el("span", { class: "arrow", "aria-hidden": "true", text: "→" }), el("span", { text: n })] : [el("span", { text: n })])
+      : [el("span", { class: "placeholder", text: "Tap the owner first" })];
+    const row = el("div", { class: `path-row${current ? " current" : ""}`, "aria-label": `Path ${k + 1}: ${p.join(" to ") || "empty"}`, role: "group" },
+      el("span", { class: "path-no", text: String(k + 1) }), el("span", { class: "path-text" }, ...line));
+    if (p.length || state.tryPaths.length > 1)
+      row.append(el("button", { type: "button", class: "icon-btn", "aria-label": `Remove path ${k + 1}`, text: "×",
+        onclick: () => { state.tryPaths.splice(k, 1); if (!state.tryPaths.length) state.tryPaths.push([]); renderPaths(); } }));
+    box.append(row);
+  });
+  const cur = state.tryPaths[state.tryPaths.length - 1];
+  $("#btn-path-undo").disabled = !cur.length;
+  $("#btn-add-path").disabled = !cur.length || state.tryPaths.length >= 4;
+  $("#btn-add-path").textContent = state.tryPaths.length >= 2 ? "Add another path" : "Add a second path";
+}
+function resetTry() {
+  $("#try-answer").value = ""; state.tryPaths = [[]]; $("#try-result").replaceChildren(); buildTry();
+}
 
 async function checkAnswer(ev) {
   ev.preventDefault();
   const c = state.kase, v = state.variant, key = c.case_key;
-  const answer = $("#try-answer").value;
-  const paths = $$("#path-rows input").map(i => parsePath(i.value)).filter(p => p.length);
+  let answer = $("#try-answer").value.trim();
+  // percentage questions: the % is shown next to the box, so a bare number means a percentage
+  if ((ANSWER_KIND[c.family] || "percent") === "percent" && /^\d+(\.\d+)?$/.test(answer)) answer += "%";
+  const paths = state.tryPaths.filter(p => p.length);
   const out = $("#try-result"); out.replaceChildren();
   try {
     const r = await api("/api/check", { method: "POST", headers: { "Content-Type": "application/json" },
@@ -323,7 +357,7 @@ async function checkAnswer(ev) {
     out.append(el("div", { class: "verdicts" },
       el("div", { class: `verdict ${g.value_ok ? "ok" : "bad"}` }, el("span", { class: "icon", "aria-hidden": "true", text: g.value_ok ? "✓" : "✗" }), vtxt),
       el("div", { class: `verdict ${g.evidence_ok ? "ok" : "bad"}` }, el("span", { class: "icon", "aria-hidden": "true", text: g.evidence_ok ? "✓" : "✗" }), etxt)),
-      el("p", { class: "fine", text: `Graded by the same scorer as the CLI as ${r.submitted_as}. Judge attempts are never counted in model totals.` }));
+      el("p", { class: "fine", text: "Graded by the same scorer used for the models. Your attempts never count in model totals." }));
     announce(`${vtxt}. ${etxt}.`);
   } catch (e) {
     out.append(el("p", { class: "err", role: "alert", text: e.message }));
@@ -370,10 +404,12 @@ function renderResults() {
     if (Object.keys(hp).length) {
       const t = el("table", { class: "items headline-table" },
         el("caption", { class: "sr-only", text: "Headline: the 24 one-arrow pairs" }),
-        el("thead", {}, el("tr", {}, ...["Model", "Pairs fully correct (answer and path right on both images)", "Pairs completed", "Level 0 (kb1)", "Levels 1–2 (kb2)", "Compliance (kb3)"]
+        el("thead", {}, el("tr", {}, ...["Model", "Pairs fully correct", "Pairs completed", "Level 0 (kb1)", "Levels 1–2 (kb2)", "Compliance (kb3)"]
           .map(h => el("th", { scope: "col", text: h })))),
-        el("tbody", {}, ...Object.entries(hp).map(([m, h]) => el("tr", {},
-          el("td", { text: m }), el("td", {}, el("strong", { text: `${h.pairs_fully_correct} / 24` })),
+        el("tbody", {}, ...Object.entries(hp).sort((a, b) => b[1].pairs_fully_correct - a[1].pairs_fully_correct || a[0].localeCompare(b[0])).map(([m, h]) => el("tr", {},
+          el("td", {}, ...modelCell(m)),
+          el("td", {}, el("div", { class: "score" }, el("strong", { text: `${h.pairs_fully_correct} / 24` }),
+            meter(h.pairs_fully_correct / 24))),
           el("td", { text: `${h.pairs_completed} / 24` }),
           ...["kb1", "kb2", "kb3"].map(b => el("td", { text: h.by_bundle[b].completed ? `${h.by_bundle[b].correct} of ${h.by_bundle[b].completed} done` : "not run yet" }))))));
       sum.append(el("h2", { text: "Headline · 24 one-arrow pairs" }),
@@ -449,6 +485,15 @@ function renderResults() {
     tb.append(tr);
     if (state.selectedRow && state.selectedRow.blind_id === it.blind_id && state.selectedRow.run_id === it.run_id) selectRow(it, tr, false);
   });
+}
+function meter(frac) {  /* width set through CSSOM: the CSP forbids inline style attributes */
+  const fill = el("span"); fill.style.width = `${(100 * Math.max(0, Math.min(1, frac))).toFixed(1)}%`;
+  return el("span", { class: "meter", "aria-hidden": "true" }, fill);
+}
+function modelCell(m) {
+  const i = m.indexOf("/");
+  return i < 0 ? [el("span", { class: "model-name", text: m })]
+    : [el("span", { class: "model-name", text: m.slice(i + 1) }), el("span", { class: "model-maker", text: m.slice(0, i) })];
 }
 function metric(k, v) { return el("div", { class: "metric" }, el("span", { text: k }), el("span", { text: v })); }
 function selectRow(it, tr, focus = true) {
@@ -540,7 +585,8 @@ async function boot() {
   $("#btn-move").addEventListener("click", moveArrow);
   $("#btn-redraw").addEventListener("click", redraw);
   $$(".seg").forEach(b => b.addEventListener("click", () => showVariant(b.dataset.variant)));
-  $("#btn-add-path").addEventListener("click", () => { const i = addPathRow(); if (i) i.focus(); });
+  $("#btn-add-path").addEventListener("click", () => { state.tryPaths.push([]); renderPaths(); $("#name-chips .chip")?.focus(); });
+  $("#btn-path-undo").addEventListener("click", () => { state.tryPaths[state.tryPaths.length - 1].pop(); renderPaths(); });
   $("#try-form").addEventListener("submit", checkAnswer);
   $("#btn-enlarge").addEventListener("click", openEnlarge);
   $("#btn-close-enlarge").addEventListener("click", () => { $("#enlarge").close(); });

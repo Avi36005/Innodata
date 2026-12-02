@@ -1,3 +1,19 @@
 == kb1 Sun Nov 29 10:12:53 UTC 2026
 {'run_id': 'kb1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'sent': 0, 'scored': 21}
 == kb2 Sun Nov 29 10:12:53 UTC 2026
+{'run_id': 'kb2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'sent': 16, 'scored': 36}
+== kb3 Sun Nov 29 10:30:15 UTC 2026
+{'run_id': 'kb3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'sent': 18, 'scored': 18}
+== kb4 Sun Nov 29 10:57:52 UTC 2026
+{'run_id': 'kb4__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'sent': 18, 'scored': 18}
+== kb5 Sun Nov 29 11:18:56 UTC 2026
+{'run_id': 'kb5__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'sent': 14, 'scored': 24}
+== kc1 Sun Nov 29 11:36:13 UTC 2026
+{'run_id': 'kc1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'sent': 6, 'scored': 6}
+== kc2 Sun Nov 29 11:39:13 UTC 2026
+{'run_id': 'kc2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'sent': 12, 'scored': 12}
+== kc3 Sun Nov 29 11:54:56 UTC 2026
+{'run_id': 'kc3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'sent': 6, 'scored': 6}
+== kx1 Sun Nov 29 12:01:22 UTC 2026
+{'run_id': 'kx1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'sent': 48, 'summary': {'run_id': 'kx1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning', 'model_label': 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 0.822, 'micro_recall': 0.597, 'micro_f1': 0.692, 'exact_graphs': 3, 'reversed_arrows': 0, 'wrong_stakes': 1}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 0.896, 'micro_recall': 0.455, 'micro_f1': 0.603, 'exact_graphs': 3, 'reversed_arrows': 0, 'wrong_stakes': 3}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.773, 'micro_recall': 0.21, 'micro_f1': 0.33, 'exact_graphs': 2, 'reversed_arrows': 0, 'wrong_stakes': 4}}}}
+== model done Sun Nov 29 13:15:41 UTC 2026

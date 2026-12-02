@@ -24,8 +24,8 @@ def test_paid_calls_blocked_by_default(monkeypatch):
 def test_spend_cap_enforced(monkeypatch, tmp_path):
     monkeypatch.setenv("OFACTORY_ALLOW_PAID", "1")
     monkeypatch.setattr(G, "SPEND_LEDGER", tmp_path / "spend.jsonl")
-    G.authorize_paid_call(4.99, "ok")
-    G.record_spend(4.90, "r", "i")
+    G.authorize_paid_call(G.SPEND_CAP_USD - 0.01, "ok")
+    G.record_spend(G.SPEND_CAP_USD - 0.10, "r", "i")
     with pytest.raises(G.GuardrailViolation):
         G.authorize_paid_call(0.20, "would exceed")
 

@@ -17,7 +17,7 @@ ownership path on *both* charts. Shown beside it: answer stability on the layout
 
 | # | Model (exact ID) | Where | Cost | Command |
 |---|---|---|---|---|
-| 1 | `qwen3.5:9b` (Q4_K_M, thinking) | Mac M4 · Ollama | US$0 | queued in `scripts/gpu_queue2.sh` |
+| 1 | `qwen3.5:9b` (Q4_K_M, thinking) | Mac M4 · Ollama | US$0 | queued in `scripts/archive/gpu_queue2.sh` |
 | 2 | `gemma3n:e4b` | Mac M4 · Ollama | US$0 | queued |
 | 3 | `gemini-3.8-flash` | Google AI Studio (free tier) | US$0 within quota | `OFACTORY_ALLOW_REMOTE=1 .venv/bin/python -m ownership_factory.remote --provider google --model gemini-3.8-flash --free --bundle kb2` |
 | 4 | `nvidia/nemotron-3.5-super-vl-120b-a12b` | NVIDIA NIM (free prototype endpoint, rate-limited) | US$0 | `… --provider nvidia --model nvidia/nemotron-3.5-super-vl-120b-a12b --free --bundle kb2` |

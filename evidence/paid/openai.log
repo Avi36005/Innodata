@@ -1,0 +1,69 @@
+  File "/opt/homebrew/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request
+  File "/opt/homebrew/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request
+{'run_id': 'kb1__openai-gpt-6-luna', 'sent': 1, 'scored': 21}
+{'run_id': 'kb1__openai-gpt-6.2-sol', 'sent': 1, 'scored': 21}
+{'run_id': 'kb1__openai-gpt-6-luna', 'sent': 1, 'scored': 21}
+{'run_id': 'kx1__openai-gpt-6-luna', 'sent': 1, 'summary': {'run_id': 'kx1__openai-gpt-6-luna', 'model_label': 'gpt-6-luna', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 0, 'micro_precision': 0, 'micro_recall': 0, 'micro_f1': 0.0, 'exact_graphs': 0, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.0, 'exact_graphs': 0}}, '1': {'charts': 12, 'answered': 0, 'micro_precision': 0, 'micro_recall': 0, 'micro_f1': 0.0, 'exact_graphs': 0, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.0, 'exact_graphs': 0}}, '2': {'charts': 24, 'answered': 1, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 1, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 1}}}}}
+{'run_id': 'kb1__openai-gpt-6.2-sol', 'sent': 1, 'scored': 21}
+{'run_id': 'kx1__openai-gpt-6.2-sol', 'sent': 1, 'summary': {'run_id': 'kx1__openai-gpt-6.2-sol', 'model_label': 'gpt-6.2-sol', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 0, 'micro_precision': 0, 'micro_recall': 0, 'micro_f1': 0.0, 'exact_graphs': 0, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.0, 'exact_graphs': 0}}, '1': {'charts': 12, 'answered': 0, 'micro_precision': 0, 'micro_recall': 0, 'micro_f1': 0.0, 'exact_graphs': 0, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.0, 'exact_graphs': 0}}, '2': {'charts': 24, 'answered': 1, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 1, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 1}}}}}
+{'run_id': 'kb1__openai-gpt-6.2-astra', 'sent': 1, 'scored': 21}
+{'run_id': 'kx1__openai-gpt-6.2-astra', 'sent': 1, 'summary': {'run_id': 'kx1__openai-gpt-6.2-astra', 'model_label': 'gpt-6.2-astra', 'items': 48, 'by
+{'run_id': 'kb1__openai-gpt-6-luna', 'sent': 20, 'scored': 21}
+[12:51:58] gpt-6-luna kb1 exit 0  spent so far: 0.0645
+{'run_id': 'kb2__openai-gpt-6-luna', 'sent': 36, 'scored': 36}
+[12:55:10] gpt-6-luna kb2 exit 0  spent so far: 0.0816
+{'run_id': 'kb3__openai-gpt-6-luna', 'sent': 18, 'scored': 18}
+[12:57:21] gpt-6-luna kb3 exit 0  spent so far: 0.0923
+{'run_id': 'kb4__openai-gpt-6-luna', 'sent': 18, 'scored': 18}
+[12:58:47] gpt-6-luna kb4 exit 0  spent so far: 0.0997
+{'run_id': 'kb5__openai-gpt-6-luna', 'sent': 24, 'scored': 24}
+[13:01:30] gpt-6-luna kb5 exit 0  spent so far: 0.1132
+{'run_id': 'kc1__openai-gpt-6-luna', 'sent': 6, 'scored': 6}
+[13:01:43] gpt-6-luna kc1 exit 0  spent so far: 0.1139
+{'run_id': 'kc2__openai-gpt-6-luna', 'sent': 12, 'scored': 12}
+[13:02:29] gpt-6-luna kc2 exit 0  spent so far: 0.1175
+{'run_id': 'kc3__openai-gpt-6-luna', 'sent': 6, 'scored': 6}
+[13:03:00] gpt-6-luna kc3 exit 0  spent so far: 0.1197
+{'run_id': 'kx1__openai-gpt-6-luna', 'sent': 47, 'summary': {'run_id': 'kx1__openai-gpt-6-luna', 'model_label': 'gpt-6-luna', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 0.985, 'micro_recall': 0.985, 'micro_f1': 0.985, 'exact_graphs': 11, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.985, 'exact_graphs': 11}}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 24, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 24}}}}}
+[13:08:05] gpt-6-luna kx1 exit 0  spent so far: 0.1467
+{'run_id': 'kb1__openai-gpt-6.2-sol', 'sent': 20, 'scored': 21}
+[13:08:45] gpt-6.2-sol kb1 exit 0  spent so far: 0.201
+{'run_id': 'kb2__openai-gpt-6.2-sol', 'sent': 36, 'scored': 36}
+[13:10:42] gpt-6.2-sol kb2 exit 0  spent so far: 0.3768
+{'run_id': 'kb3__openai-gpt-6.2-sol', 'sent': 18, 'scored': 18}
+[13:11:50] gpt-6.2-sol kb3 exit 0  spent so far: 0.471
+{'run_id': 'kb4__openai-gpt-6.2-sol', 'sent': 18, 'scored': 18}
+[13:12:57] gpt-6.2-sol kb4 exit 0  spent so far: 0.5736
+{'run_id': 'kb5__openai-gpt-6.2-sol', 'sent': 24, 'scored': 24}
+[13:14:25] gpt-6.2-sol kb5 exit 0  spent so far: 0.7048
+{'run_id': 'kc1__openai-gpt-6.2-sol', 'sent': 6, 'scored': 6}
+[13:14:40] gpt-6.2-sol kc1 exit 0  spent so far: 0.7177
+{'run_id': 'kc2__openai-gpt-6.2-sol', 'sent': 12, 'scored': 12}
+[13:15:13] gpt-6.2-sol kc2 exit 0  spent so far: 0.7592
+{'run_id': 'kc3__openai-gpt-6.2-sol', 'sent': 6, 'scored': 6}
+[13:15:34] gpt-6.2-sol kc3 exit 0  spent so far: 0.7818
+{'run_id': 'kx1__openai-gpt-6.2-sol', 'sent': 47, 'summary': {'run_id': 'kx1__openai-gpt-6.2-sol', 'model_label': 'gpt-6.2-sol', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 0.97, 'micro_recall': 0.97, 'micro_f1': 0.97, 'exact_graphs': 11, 'reversed_arrows': 0, 'wrong_stakes': 2, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.97, 'exact_graphs': 11}}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 24, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 24}}}}}
+[13:19:21] gpt-6.2-sol kx1 exit 0  spent so far: 1.0807
+{'run_id': 'kb1__openai-gpt-6.2-astra', 'sent': 20, 'scored': 21}
+[13:20:18] gpt-6.2-astra kb1 exit 0  spent so far: 1.3009
+{'run_id': 'kb2__openai-gpt-6.2-astra', 'sent': 36, 'scored': 36}
+[13:22:45] gpt-6.2-astra kb2 exit 0  spent so far: 1.9999
+{'run_id': 'kb3__openai-gpt-6.2-astra', 'sent': 18, 'scored': 18}
+[13:24:14] gpt-6.2-astra kb3 exit 0  spent so far: 2.3756
+{'run_id': 'kb4__openai-gpt-6.2-astra', 'sent': 18, 'scored': 18}
+[13:25:44] gpt-6.2-astra kb4 exit 0  spent so far: 2.788
+{'run_id': 'kb5__openai-gpt-6.2-astra', 'sent': 24, 'scored': 24}
+[13:27:40] gpt-6.2-astra kb5 exit 0  spent so far: 3.3117
+{'run_id': 'kc1__openai-gpt-6.2-astra', 'sent': 6, 'scored': 6}
+[13:27:56] gpt-6.2-astra kc1 exit 0  spent so far: 3.3606
+{'run_id': 'kc2__openai-gpt-6.2-astra', 'sent': 12, 'scored': 12}
+[13:28:37] gpt-6.2-astra kc2 exit 0  spent so far: 3.5258
+{'run_id': 'kc3__openai-gpt-6.2-astra', 'sent': 6, 'scored': 6}
+[13:29:17] gpt-6.2-astra kc3 exit 0  spent so far: 3.6158
+{'run_id': 'kx1__openai-gpt-6.2-astra', 'sent': 47, 'summary': {'run_id': 'kx1__openai-gpt-6.2-astra', 'model_label': 'gpt-6.2-astra', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 24, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 24}}}}}
+[13:33:33] gpt-6.2-astra kx1 exit 0  spent so far: 4.7602
+done. Total spent: 4.7602 USD

@@ -1,0 +1,16 @@
+{
+ "model_label": "nvidia/cosmos-reason2-8b",
+ "model_version": "nvidia/cosmos-reason2-8b",
+ "interface": "nvidia-api",
+ "kind": "remote-free",
+ "bundle_id": "kb1",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "operator": "automated (Claude Code session)",
+ "paid": false,
+ "key_variable": "NVIDIA_API_KEY_2",
+ "pricing_usd_per_token": {},
+ "created_utc": "2026-12-02T07:34:48Z"
+}

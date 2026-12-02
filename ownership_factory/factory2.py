@@ -17,7 +17,7 @@ from .factory import Case, Variant, item_id_for
 from .generator2 import generate2, build_task_key2
 from .layout_ortho import HEAD_LEN, _segments, build_ortho, ortho_problems
 from .render import encode_png, pixel_hash
-from .render2 import header_for, photo_effect, render_ortho, scan_effect, unphoto, unscan
+from .render2 import header_for, photo_effect, photo_effect2, render_ortho, scan_effect, unphoto, unscan
 from .schema import Scene, sha256_bytes
 from .visual_qa2 import check_rendered2
 
@@ -70,12 +70,13 @@ def _moved_enough(b1, b2):
     return sum(1 for k in b1 if math.hypot(b1[k]["x"] - b2[k]["x"], b1[k]["y"] - b2[k]["y"]) >= 40) >= 3
 
 
-def _variant2(scene, prims, family, s, t, partition, variant, level, seed, header, transform):
+def _variant2(scene, prims, family, s, t, partition, variant, level, seed, header, transform, photo="1.0"):
     clean = render_ortho(prims, header)
     probs = check_rendered2(clean, prims, scene)
     img, scan = clean, None
     if level == 3 and not probs:  # level 3: the level-2 page photographed with a phone
-        img, scan = photo_effect(clean, f"{scene.group_id}|{variant}")
+        fx = photo_effect2 if photo == "2.0" else photo_effect  # frozen sets use photo 1.0; Explore uses 2.0
+        img, scan = fx(clean, f"{scene.group_id}|{variant}")
         probs = [f"photo:{x}" for x in check_rendered2(unphoto(img, scan), prims, scene, label_tol=0.12)]
     elif level >= 2 and not probs:
         img, scan = scan_effect(clean, f"{scene.group_id}|{variant}")
@@ -89,7 +90,8 @@ def _variant2(scene, prims, family, s, t, partition, variant, level, seed, heade
     return v
 
 
-def build_case2(family: str, seed: int, level: int, partition: str = "explore", max_attempts: int = 90) -> Case:
+def build_case2(family: str, seed: int, level: int, partition: str = "explore", max_attempts: int = 90,
+                photo: str = "1.0") -> Case:
     rejections, attempts = [], 0
     cl = min(level, 2)  # content level: level 3 reuses level-2 content (legal names, jurisdictions, dense routing)
     for g in generate2(family, seed, cl, max_attempts=max_attempts):
@@ -119,11 +121,11 @@ def build_case2(family: str, seed: int, level: int, partition: str = "explore", 
         red_prims["meta"]["transform"] = "relayout"
         header = header_for(g.base, g.source, seed) if level >= 2 else None
         vs = {
-            "base": _variant2(g.base, base_prims, family, g.source, g.target, partition, "base", level, seed, header, "base"),
+            "base": _variant2(g.base, base_prims, family, g.source, g.target, partition, "base", level, seed, header, "base", photo),
             "rewire": _variant2(g.rewire, rew_prims, family, g.source, g.target, partition, "rewire", level, seed, header,
-                                "rewire"),
+                                "rewire", photo),
             "redraw": _variant2(red_scene, red_prims, family, g.source, g.target, partition, "redraw", level, seed, header,
-                                "relayout"),
+                                "relayout", photo),
         }
         bad = {k: v.qa_problems for k, v in vs.items() if v.qa_problems}
         if bad:

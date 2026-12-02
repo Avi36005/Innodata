@@ -100,18 +100,34 @@ def ollama_chat(model: str, prompt: str, png: bytes | None, settings: dict, time
 
 
 def run_ollama(run_id: str, model: str, bundle_id: str, settings: dict, limit: int | None = None,
-               log=print) -> dict:
-    check_run_settings(settings)  # G4
+               log=print, retry_truncated_from: str | None = None) -> dict:
+    """retry_truncated_from: budget sensitivity check. Re-send only the items whose scored reply in that source run
+    stopped at the token limit, with the larger budget in `settings`, into the NEW run `run_id`. Source untouched."""
+    check_run_settings(settings, budget_retry=bool(retry_truncated_from))  # G4
     root, meta = bundle_items(bundle_id)
     keys, _ = _keys_and_names()
     info = ollama_model_info(model)
+    only, extra = None, {}
+    if retry_truncated_from:
+        src = json.loads((run_dir(retry_truncated_from) / "run.json").read_text())
+        if src.get("model_label") != f"ollama/{model}" or src.get("bundle_id") != bundle_id:
+            raise GuardrailViolation(f"{retry_truncated_from} is {src.get('model_label')} on {src.get('bundle_id')}")
+        if run_id == retry_truncated_from:
+            raise GuardrailViolation("a budget retry must write to a new run id")
+        first = {}
+        for a in load_attempts(retry_truncated_from):
+            if a["status"] == "returned" and a["blind_id"] not in first:
+                first[a["blind_id"]] = a
+        only = {b for b, a in first.items() if a.get("done_reason") == "length"}
+        extra = {"budget_retry_of": retry_truncated_from, "retried_blind_ids": sorted(only),
+                 "source_settings": src.get("settings")}
     init_run(run_id, model_label=f"ollama/{model}", model_version=info.get("digest") or "unexposed",
              model_details=info, interface="ollama-local-api", kind="local", bundle_id=bundle_id, settings=settings,
-             operator="automated (Claude Code session)", cost_usd=0.0)
+             operator="automated (Claude Code session)", cost_usd=0.0, **extra)
     done = {a["blind_id"] for a in load_attempts(run_id) if a["status"] == "returned"}
     n = 0
     for it in meta["items"]:
-        if it["blind_id"] in done:
+        if it["blind_id"] in done or (only is not None and it["blind_id"] not in only):
             continue
         if limit is not None and n >= limit:
             break
@@ -129,7 +145,9 @@ def run_ollama(run_id: str, model: str, bundle_id: str, settings: dict, limit: i
                    "interface": "ollama-local-api", "request_hash": req_hash, "settings": settings,
                    "attempt_number": attempt, "timestamp_utc": _now(), "source": "live"}
             try:
-                resp = ollama_chat(model, prompt, png, settings, timeout=REQUEST_TIMEOUT_S)
+                # a 32k-token budget retry at ~7-11 tokens/s can take well over an hour on this Mac
+                resp = ollama_chat(model, prompt, png, settings,
+                                   timeout=3 * REQUEST_TIMEOUT_S if retry_truncated_from else REQUEST_TIMEOUT_S)
                 m = resp.get("message", {})
                 rec.update(status="returned", raw_reply=m.get("content", ""), thinking=m.get("thinking"),
                            done_reason=resp.get("done_reason"),

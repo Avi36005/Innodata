@@ -1,0 +1,542 @@
+{
+ "runs/kb1__groq-qwen-qwen3.8-27b": {
+  "attempts_sha256": "6cb3f643f497c07acbe5ef0ad26dc5b748d6ccf56654beb1803b8680843d234f",
+  "attempt_lines": 59,
+  "returned": 21
+ },
+ "runs/kb1__nvidia-minimaxai-minimax-m3.1-flash": {
+  "attempts_sha256": "582c0b8dc6b15462536748a7aa203aae56b205a586f6822695f4ea8d667f9530",
+  "attempt_lines": 23,
+  "returned": 21
+ },
+ "runs/kb1__nvidia-mistralai-mistral-large-4-1t-a52b": {
+  "attempts_sha256": "a03f0f340624cc76fc8af02a44442e79fba5ac3f2e02856ac69e1f1f8b3338a6",
+  "attempt_lines": 24,
+  "returned": 21
+ },
+ "runs/kb1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "attempts_sha256": "0bfb85a5985bd4f5e61b197e100a09822247660bf8489315a4086d5dcd1dafd0",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__nvidia-nvidia-nemotron-3.5-bolt-e4b": {
+  "attempts_sha256": "829e9003e0627c5faa48908ef3e4f3f44dbd31cfbdc244d30a375d76f2ee36fd",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b": {
+  "attempts_sha256": "684703bf97165268a5a6d2232ae14b6f1f53da0be8bb3e68c0ae64bf387c8909",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__nvidia-stepfun-ai-step-5-preview": {
+  "attempts_sha256": "ec6e220204ad2c0e1a562b778eba366ffd0e7a0805c553a7ceebc3e35872f3d8",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__ollama-gemma3n-e4b": {
+  "attempts_sha256": "30584019a6d11facbdb43022dc321766dc6d90aa2cfc8d90ce0c2df882a0ff24",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "5f4a5c6f38d1b0d7a217b0de9cf011ee9957f8a23804e369d0b3dd4d86cf8c00",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "908e83128b23c290e379bd2390b95bbf74aef28551f6d2b46269c45d9635fb18",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__ollama-qwen3.5-9b-think": {
+  "attempts_sha256": "c3c016779e50d8ca96c928ce55ddf6ed1a1b292435c0f022961fa2d15321db95",
+  "attempt_lines": 23,
+  "returned": 21
+ },
+ "runs/kb2__groq-qwen-qwen3.8-27b": {
+  "attempts_sha256": "f6e8867a07c5d011195e3856a8b3db3dbae418d2ac451a6e7c36b5a1ab68d3e4",
+  "attempt_lines": 20,
+  "returned": 1
+ },
+ "runs/kb2__nvidia-minimaxai-minimax-m3.1-flash": {
+  "attempts_sha256": "63abc25d7155dc3aa9a74844af4bdc58945f9d5547ccf1aeab4d66d2bf9128f5",
+  "attempt_lines": 42,
+  "returned": 36
+ },
+ "runs/kb2__nvidia-mistralai-mistral-large-4-1t-a52b": {
+  "attempts_sha256": "4583d432b6d8b28a4026f0dcdd411faf5e34b4dcc37709374f37da6fd561bcd2",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "attempts_sha256": "4fcda5f8ed9d652914c196d0fda31c67ee71fdee0428348c7c0887191222d176",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__nvidia-nvidia-nemotron-3.5-bolt-e4b": {
+  "attempts_sha256": "3a8e42941c40232a9624549ab5a0ca42149d5e012892de8063ef2199720e6dee",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b": {
+  "attempts_sha256": "b37272fb57ae15d319539eb28fad0334b7076cb497562aacefe9da206598e8e2",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__nvidia-stepfun-ai-step-5-preview": {
+  "attempts_sha256": "36b844bfdfe5a78a8a154c96db1f6d224394663d31ae89cc2c0b067f48daf4d1",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__ollama-gemma3n-e4b": {
+  "attempts_sha256": "9521dc1c156283edfb42ae37b9a75c057381e8fb26801627aed82877b4a3ce9f",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "d59ddaae0359136f716737673956a6fce1c7b87423d2e75b28312be40d39b15b",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "7bdd3162646e607eaf517bdfa7756726235c407e94867fae0bd4d0aba4b1dc76",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__ollama-qwen3.5-9b-think": {
+  "attempts_sha256": "d9be23dfdb7052226f8148346705b829c061b63445700a9a09a6d5f1eb6591c9",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb3__nvidia-minimaxai-minimax-m3.1-flash": {
+  "attempts_sha256": "c50ada8935eb162b56b8d5d42e411b942596df8c1a62df570054df7d9b2e7dd1",
+  "attempt_lines": 19,
+  "returned": 18
+ },
+ "runs/kb3__nvidia-mistralai-mistral-large-4-1t-a52b": {
+  "attempts_sha256": "ac562e7742f4ed7e7e5ed796fcdcbff3b71a5347fe29041eb2a05278aad9af2e",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "attempts_sha256": "cb536705ba29168fef52ea82edfe918281f8fd759947775805c93d53d7324a62",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__nvidia-nvidia-nemotron-3.5-bolt-e4b": {
+  "attempts_sha256": "dea9c16753f5ee77015973ece235a77188ed3a4769c7d2dfe6dad5b2dfeea643",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b": {
+  "attempts_sha256": "ea21df5fd22376a1f208bc352254bb01b4a47c89b770fc70ef15073dd0956d85",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__nvidia-stepfun-ai-step-5-preview": {
+  "attempts_sha256": "b073200076b983f45c067d4f20e5f664826328cd757ebe5e7d4fccacbb8b3ed5",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__ollama-gemma3n-e4b": {
+  "attempts_sha256": "0b1b5a175d520111376cbc2ecaa2c2e90b5537616e6c87ce31347b504d5f77d4",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "ea7d2e27da9021f8f7ea96915a0cc5dfdea09d52b08f7211f0e6fcac903fa513",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "43b8e5a0dec497449959c2d93ce57663c39fd3161a5e4ebeca4e8e6b7ffd21aa",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__ollama-qwen3.5-9b-think": {
+  "attempts_sha256": "8ac77aa733ef55395ca19e14c5e98099b1df42d133082988e41d19102381b250",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__nvidia-minimaxai-minimax-m3.1-flash": {
+  "attempts_sha256": "9523a08c2e49bf4a22227e6f5924e062bfc3636aeb3878c32d4bf66213563cbb",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__nvidia-mistralai-mistral-large-4-1t-a52b": {
+  "attempts_sha256": "17b35d74c3dcbb110be5c7d386cb08c620c8559d855854299c4843759827f3b8",
+  "attempt_lines": 20,
+  "returned": 18
+ },
+ "runs/kb4__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "attempts_sha256": "9b6ace0b8476e6e4a9db607b27287e55d408c145459517ef25b230ac1a9abdeb",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__nvidia-nvidia-nemotron-3.5-bolt-e4b": {
+  "attempts_sha256": "fd25418bbe2a0a5631259ad3374033dc489e9a429aec911c1b8b78e5bad3ceb8",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b": {
+  "attempts_sha256": "18bb1a5fc3cb6368a5103a8b033132f9e28ddb63f0b32ee2fbc617c11d6585e7",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__nvidia-stepfun-ai-step-5-preview": {
+  "attempts_sha256": "bdf552b9f0b86037d867abcc59d3aa0bdd8ceb6de988f97f1da270cfd74b4cca",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__ollama-gemma3n-e4b": {
+  "attempts_sha256": "74d636ecc4ecaa4f98f81de265aa007fac9d01d4f0b71e9775b5bcdc2d575a31",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "7e06c0a1142f377515041f69556baadd15bf72ce45ae99998b80d91f6245af13",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "096cca84ce156b4880704cb1c8740d14762a2a7a9f29b0615a81a0b6acce3dc0",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb5__nvidia-minimaxai-minimax-m3.1-flash": {
+  "attempts_sha256": "da7b0735cb2b70decc4a0a5039468ce818a0a327dc232936aa0e14db0f8261ed",
+  "attempt_lines": 26,
+  "returned": 24
+ },
+ "runs/kb5__nvidia-mistralai-mistral-large-4-1t-a52b": {
+  "attempts_sha256": "1830978c87e69f72a3e1939d79475f60a85f64433bc3f5bf81d445a3a359993d",
+  "attempt_lines": 25,
+  "returned": 24
+ },
+ "runs/kb5__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "attempts_sha256": "fa6d78b5fd52258c7b0dd3391a986f45a6c20dc667c4e86aa50e5822017d0d2f",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__nvidia-nvidia-nemotron-3.5-bolt-e4b": {
+  "attempts_sha256": "86e204010a9fd5d5a83131271885e9fa4731daf3aca96a4c7054b4ae2ecc409c",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b": {
+  "attempts_sha256": "eba509db83d9d4b1e770193f12a15d73107bdbf973b027143702bbfee3bafdce",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__nvidia-stepfun-ai-step-5-preview": {
+  "attempts_sha256": "475a336734f7f5bee824ac94b21273674c7b2c161c8bc4566e1a7b84038144c2",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__ollama-gemma3n-e4b": {
+  "attempts_sha256": "2dc54fa5388134aa6449eac777c153c3f265d057cc3d865cdd6216ea810b374d",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "147a049eb7127ef26402f10c9251b8448e96136973210f3a5199f057c2fe3dc5",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "12cbf990cab407cc61a8c1945250911d14ae9d0d2c267807852232bde2533dfd",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kc1__groq-qwen-qwen3.8-27b": {
+  "attempts_sha256": "de1d2bd142beab27ac7308d3a2df599e79dd1ab7fbb71c9acd7d8decefc92d22",
+  "attempt_lines": 8,
+  "returned": 6
+ },
+ "runs/kc1__nvidia-minimaxai-minimax-m3.1-flash": {
+  "attempts_sha256": "b7bdab2f0e0c2529b66fc9040fc7acc6c0bc700d24afe34e49b9217073914036",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__nvidia-mistralai-mistral-large-4-1t-a52b": {
+  "attempts_sha256": "07ddb17d863d5e456fcfffff84a7b94fd3769d0a238db80a69ebfe632dded755",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "attempts_sha256": "0dc5ea6b6c2550384e6060ada363a1b06421b04f4e216135fb47fee31304f2a8",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__nvidia-nvidia-nemotron-3.5-bolt-e4b": {
+  "attempts_sha256": "ba03fd7f3ffd1b45dba076cb5e5deabf6f61dd3f40ef0a86caf68fdc8b2e271d",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b": {
+  "attempts_sha256": "cc3935c4e776fad21063cc8ed62e709069a3630e24a4ff9b78808dc9c73192f9",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__nvidia-stepfun-ai-step-5-preview": {
+  "attempts_sha256": "e997da5b52be6fbcf75ffc6ccc552c19f6440d6557f1ba8c0c8fec6e97aacd14",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__ollama-gemma3n-e4b": {
+  "attempts_sha256": "bb4e8f89b2380d0b41729c3389650f93437ce38baff20219a8b59409dd41a471",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "1cc86170b8e30c3051c6599b90d62c3d21cac514705c5e03a20f2bb14bc80dfb",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "d68e0d9dd9869f8cda4a0b61d7cdd295ba27a71e9f5de95e6882be11320d587e",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__ollama-qwen3.5-9b-think": {
+  "attempts_sha256": "6bcf11026d91c32243222c2350e3a3283d41d6ed4bc56270207869660c3a9382",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc2__groq-qwen-qwen3.8-27b": {
+  "attempts_sha256": "23818f286f713ab86e9ebe2c98e18edc93dc759673921a843497437fdeb86ad7",
+  "attempt_lines": 26,
+  "returned": 12
+ },
+ "runs/kc2__nvidia-minimaxai-minimax-m3.1-flash": {
+  "attempts_sha256": "1bc1faf1a4118c69e5d45dbe4dedce6e98fb6ae68c363299abf918e361b16b02",
+  "attempt_lines": 22,
+  "returned": 12
+ },
+ "runs/kc2__nvidia-mistralai-mistral-large-4-1t-a52b": {
+  "attempts_sha256": "64e59953c9b1ab34235b3f555a78023be4cf89cdbf1cd17bd0baf98faf129863",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "attempts_sha256": "43f8d14f607c357a30c300bf1d85b7c64d0f821f2079b5f1d03ab0481da41d11",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__nvidia-nvidia-nemotron-3.5-bolt-e4b": {
+  "attempts_sha256": "477446dff14c09c85b8596f2735e1ca47c767219b295fc511ed7a111f327d565",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b": {
+  "attempts_sha256": "3da6087a135c9940c45620f2ed53b3260c973586d1e1d51bdc849a4e7cdf77fe",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__nvidia-stepfun-ai-step-5-preview": {
+  "attempts_sha256": "28524ab9d7e1d921b6a7443258bf7bf607f99e12de80c2d70fa7c82606191e95",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__ollama-gemma3n-e4b": {
+  "attempts_sha256": "555e699540a6db9159e1f533b8bef59c7e9eaf8178d7b90060c9b6d57191f641",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "a1967d23788af1e262537428e015c6b8b494e51f1f75eea7ad65f68847cc4c17",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "54b3b0389ab8a319c390e3ed317198c1363ba4f00f9fdfa75999657c08a5cd2b",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__ollama-qwen3.5-9b-think": {
+  "attempts_sha256": "34320b64be3a0146ad1ca6a505203a59ec9de93b2497e911ce943c555307629b",
+  "attempt_lines": 11,
+  "returned": 11
+ },
+ "runs/kc3__groq-qwen-qwen3.8-27b": {
+  "attempts_sha256": "fae5f648cff5e5a709a01e098d3a61e7c21a6b3282ee6739bde1092be051738f",
+  "attempt_lines": 12,
+  "returned": 6
+ },
+ "runs/kc3__nvidia-minimaxai-minimax-m3.1-flash": {
+  "attempts_sha256": "891ace921b75c5c822f69db5459c998e30b83c7e9e17dad11033ca369fb36d1c",
+  "attempt_lines": 8,
+  "returned": 6
+ },
+ "runs/kc3__nvidia-mistralai-mistral-large-4-1t-a52b": {
+  "attempts_sha256": "cb1d31fb2403f479c2f2ae18cbfd22119a3c9c678e592e74213348c31695f064",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "attempts_sha256": "f3b711d79e1b711716ca8194bf7328e1239bc67028d54ec2efa255b46d4a5915",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__nvidia-nvidia-nemotron-3.5-bolt-e4b": {
+  "attempts_sha256": "bb4a0506201593c48427f35d7f5404609e0ecf1e6e096224cbd886ac2646d5b2",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b": {
+  "attempts_sha256": "1163130abd32396cbad3523567edb23cedf359dac8acf74219a642fe251f913f",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__nvidia-stepfun-ai-step-5-preview": {
+  "attempts_sha256": "c654f2d8a4479dd1278b0f15207c122a1329c8d1a8a5b4f4d8af23359dec386a",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__ollama-gemma3n-e4b": {
+  "attempts_sha256": "3a75b6d8306126fd718857a0b14b814265e184d85f680c58c46dc1be0f83ef51",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "89a987be3b2ec6fe9ab50bfd5f1eb7aae7d58efcf360eb0d64d8a84b3ccd3167",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "e6cce4963eaed92064303d5adb0b116d53273aa41cc83338e96e130ecf41ab91",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__ollama-qwen3.5-9b-think": {
+  "attempts_sha256": "8f900b2a59d3f5e48cd950373bda998258cc4b4cbe609af7d468352d083addcc",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kx1__groq-qwen-qwen3.8-27b": {
+  "attempts_sha256": "c4a203f4f062cac43e68ac50034d7ad03434d3cb7230f1810986fdd910d4a950",
+  "attempt_lines": 91,
+  "returned": 40
+ },
+ "runs/kx1__nvidia-minimaxai-minimax-m3.1-flash": {
+  "attempts_sha256": "3dd62eba980a76a9770a3eb05be511897ac4695d0052d6ea10a8df20a6c6b396",
+  "attempt_lines": 52,
+  "returned": 48
+ },
+ "runs/kx1__nvidia-mistralai-mistral-large-4-1t-a52b": {
+  "attempts_sha256": "c0bce592ba405428f926c7bcebe8e5aeedd3a641a6162d838de2e1df0802505a",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "attempts_sha256": "ddb2ddbd8eaf5193cf8f5a12cd456e997e303aead8342e17b78ff785200e07c8",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__nvidia-nvidia-nemotron-3.5-bolt-e4b": {
+  "attempts_sha256": "bbf023ef13735d2615875d0f52164e99f49353a670e2847ce0166e4338b61c50",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b": {
+  "attempts_sha256": "38ae79aade36e6c54ba4187cee36942d3335562b8012f511035b166947ec4c8f",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__nvidia-stepfun-ai-step-5-preview": {
+  "attempts_sha256": "8bf8134dc32de7bb401e2cba936e0d4ce9d1ff3a6f5317905b12357a400334d6",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__ollama-gemma3n-e4b": {
+  "attempts_sha256": "51f6b64f6e90f97b392c89fc5ade9a1b8d79434197981d12b2cef3cae7c31b74",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "10529de5486af382a0e89a4862bbc573fbf776f0c1bd1f92f1bc77e591380f74",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "26204562af3ac5e5f34f0d6d27cc8654b4de551126e531fabeaf0807e6f83035",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "scale_runs/gemma-scale-v1": {
+  "attempts_sha256": "6a1704ab0544e03a04ed33487f84e407f0b051183386480083f2c74ed6e59014",
+  "attempt_lines": 1500,
+  "returned": 1500
+ },
+ "scale_runs/gemma-scale-v2-L1": {
+  "attempts_sha256": "2534f6d9e35fdd54f67b953307d4e1e92a8594f7508f2039afb5c7859220e739",
+  "attempt_lines": 1500,
+  "returned": 1500
+ },
+ "scale_runs/gemma-scale-v2-L2": {
+  "attempts_sha256": "fdeec064b4a301e3c88ecf8e1c31d7b285db2c69f8b73c357de716df61a41259",
+  "attempt_lines": 1090,
+  "returned": 1090
+ },
+ "scale_runs/nv-minimax-scale-v1": {
+  "attempts_sha256": "aec23a31b7e04e2cab4d9b61f681cd8a1bcbfbf1c018d2fb43784a360647721c",
+  "attempt_lines": 224,
+  "returned": 150
+ },
+ "scale_runs/nv-minimax-scale-v2-L1": {
+  "attempts_sha256": "968f04a80b924e70a22130e6006121ced0acf773a46d2f0c59b8ff4c8ae4903e",
+  "attempt_lines": 173,
+  "returned": 150
+ },
+ "scale_runs/nv-minimax-scale-v2-L2": {
+  "attempts_sha256": "c8bba6829d23ac8fa6bde39838307dc8a23de81665894ea0789d975f125802e6",
+  "attempt_lines": 166,
+  "returned": 150
+ },
+ "scale_runs/nv-minimax-scale-v3-L3": {
+  "attempts_sha256": "b334d1d497dbd49264d6a6a273ed9afb63fac4a8b0fec6601fc0e4e116865e66",
+  "attempt_lines": 171,
+  "returned": 150
+ },
+ "scale_runs/nv-nanoOmni-scale-v1": {
+  "attempts_sha256": "1e212bf735857c51054226ec6a8080a215c28cb969f509fcb17880c17693d58a",
+  "attempt_lines": 150,
+  "returned": 150
+ },
+ "scale_runs/nv-nanoOmni-scale-v2-L1": {
+  "attempts_sha256": "930309e507de0dd6f3095b2dbb9bde402d6934b83e5db1711e181414c027847a",
+  "attempt_lines": 150,
+  "returned": 150
+ },
+ "scale_runs/nv-nanoOmni-scale-v2-L2": {
+  "attempts_sha256": "36bbcdd4babf609f4a28d73f9df022af2942015ad009eab69c72fabf2727c824",
+  "attempt_lines": 150,
+  "returned": 150
+ },
+ "scale_runs/nv-nanoOmni-scale-v3-L3": {
+  "attempts_sha256": "4f1bde0a94c888b05cce1e6170c031ea46540d652de2d7ec78ab176ac90832da",
+  "attempt_lines": 153,
+  "returned": 150
+ },
+ "scale_runs/nv-superVL-scale-v1": {
+  "attempts_sha256": "29c5be9ea26c7178a92646cdf98b96e4a7f73125018ed9e6bdb004ef24b784f4",
+  "attempt_lines": 151,
+  "returned": 150
+ },
+ "scale_runs/nv-superVL-scale-v2-L1": {
+  "attempts_sha256": "3e5986e8964b8f7a140e2bcbdad39db1f4992d846dbb46a48743aaa3522196a3",
+  "attempt_lines": 150,
+  "returned": 150
+ },
+ "scale_runs/nv-superVL-scale-v2-L2": {
+  "attempts_sha256": "76151dedc15ef21f751152f7b314cc8486dc82ea7f6a2271ea60919dc27a3a8b",
+  "attempt_lines": 150,
+  "returned": 150
+ },
+ "scale_runs/nv-superVL-scale-v3-L3": {
+  "attempts_sha256": "d6389ffb4b3e66d040595cf2e5eb0fc9ffa22ea41b470afdc734edea71efdf17",
+  "attempt_lines": 150,
+  "returned": 150
+ }
+}
