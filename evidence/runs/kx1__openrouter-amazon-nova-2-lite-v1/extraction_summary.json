@@ -1,0 +1,55 @@
+{
+ "run_id": "kx1__openrouter-amazon-nova-2-lite-v1",
+ "model_label": "amazon/nova-2-lite-v1",
+ "items": 48,
+ "by_level": {
+  "0": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 0.641,
+   "micro_recall": 0.661,
+   "micro_f1": 0.651,
+   "exact_graphs": 1,
+   "reversed_arrows": 0,
+   "wrong_stakes": 5,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.651,
+    "exact_graphs": 1
+   }
+  },
+  "1": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 0.482,
+   "micro_recall": 0.5,
+   "micro_f1": 0.491,
+   "exact_graphs": 2,
+   "reversed_arrows": 1,
+   "wrong_stakes": 20,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.491,
+    "exact_graphs": 2
+   }
+  },
+  "2": {
+   "charts": 24,
+   "answered": 24,
+   "micro_precision": 0.448,
+   "micro_recall": 0.482,
+   "micro_f1": 0.464,
+   "exact_graphs": 0,
+   "reversed_arrows": 0,
+   "wrong_stakes": 35,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.464,
+    "exact_graphs": 0
+   }
+  }
+ }
+}

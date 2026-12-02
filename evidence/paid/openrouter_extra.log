@@ -24,3 +24,91 @@ probe ok for meta/muse-ember (spent=7.2083)
 probe ok for deepseek/deepseek-v4.1-flash-1017 (spent=8.9885)
 {'run_id': 'kb1__openrouter-deepseek-deepseek-v4.1-flash-1017', 'sent': 20, 'scored': 21}
 2026-12-02T18:52:37Z deepseek/deepseek-v4.1-flash-1017 kb1 exit 0 spent=9.0269
+{'run_id': 'kb2__openrouter-deepseek-deepseek-v4.1-flash-1017', 'sent': 36, 'scored': 36}
+2026-12-02T19:22:00Z deepseek/deepseek-v4.1-flash-1017 kb2 exit 0 spent=9.1951
+== 2026-12-02T19:41:53Z probe tencent/hy4-flash (1 item of kb1) spent=9.3212
+== 2026-12-02T19:41:53Z probe google/gemini-4-hydrogen (1 item of kb1) spent=9.3212
+== 2026-12-02T19:41:53Z probe qwen/qwen4-max (1 item of kb1) spent=9.3212
+{'run_id': 'kb1__openrouter-google-gemini-4-hydrogen', 'sent': 1, 'scored': 21}
+{'run_id': 'kb1__openrouter-tencent-hy4-flash', 'sent': 1, 'scored': 21}
+probe ok for google/gemini-4-hydrogen (spent=9.3274)
+probe ok for tencent/hy4-flash (spent=9.3274)
+{'run_id': 'kb1__openrouter-qwen-qwen4-max', 'sent': 1, 'scored': 21}
+probe ok for qwen/qwen4-max (spent=9.3313)
+{'run_id': 'kb1__openrouter-google-gemini-4-hydrogen', 'sent': 20, 'scored': 21}
+2026-12-02T19:43:24Z google/gemini-4-hydrogen kb1 exit 0 spent=9.4871
+{'run_id': 'kb1__openrouter-qwen-qwen4-max', 'sent': 20, 'scored': 21}
+2026-12-02T19:43:35Z qwen/qwen4-max kb1 exit 0 spent=9.5057
+{'run_id': 'kb3__openrouter-deepseek-deepseek-v4.1-flash-1017', 'sent': 18, 'scored': 18}
+{'run_id': 'kb1__openrouter-deepseek-deepseek-v4.1-flash-1017', 'sent': 0, 'scored': 21}
+2026-12-02T19:47:39Z deepseek/deepseek-v4.1-flash-1017 kb1 exit 0 spent=9.9806
+{'run_id': 'kb2__openrouter-deepseek-deepseek-v4.1-flash-1017', 'sent': 0, 'scored': 36}
+2026-12-02T19:47:41Z deepseek/deepseek-v4.1-flash-1017 kb2 exit 0 spent=9.9806
+{'run_id': 'kb3__openrouter-deepseek-deepseek-v4.1-flash-1017', 'sent': 0, 'scored': 18}
+2026-12-02T19:47:43Z deepseek/deepseek-v4.1-flash-1017 kb3 exit 0 spent=9.9884
+{'run_id': 'kb1__openrouter-tencent-hy4-flash', 'sent': 20, 'scored': 21}
+2026-12-02T19:48:04Z tencent/hy4-flash kb1 exit 0 spent=10.0208
+{'run_id': 'kb2__openrouter-qwen-qwen4-max', 'sent': 36, 'scored': 36}
+2026-12-02T19:48:24Z qwen/qwen4-max kb2 exit 0 spent=10.0427
+{'run_id': 'kb2__openrouter-google-gemini-4-hydrogen', 'sent': 36, 'scored': 36}
+2026-12-02T19:48:58Z google/gemini-4-hydrogen kb2 exit 0 spent=10.1455
+{'run_id': 'kb3__openrouter-qwen-qwen4-max', 'sent': 18, 'scored': 18}
+2026-12-02T19:51:08Z qwen/qwen4-max kb3 exit 0 spent=10.3916
+{'run_id': 'kb3__openrouter-google-gemini-4-hydrogen', 'sent': 18, 'scored': 18}
+2026-12-02T19:51:52Z google/gemini-4-hydrogen kb3 exit 0 spent=10.4908
+{'run_id': 'kb4__openrouter-qwen-qwen4-max', 'sent': 18, 'scored': 18}
+2026-12-02T19:52:34Z qwen/qwen4-max kb4 exit 0 spent=10.5925
+{'run_id': 'kb4__openrouter-google-gemini-4-hydrogen', 'sent': 18, 'scored': 18}
+2026-12-02T19:54:02Z google/gemini-4-hydrogen kb4 exit 0 spent=10.7699
+{'run_id': 'kb5__openrouter-qwen-qwen4-max', 'sent': 24, 'scored': 24}
+2026-12-02T19:55:08Z qwen/qwen4-max kb5 exit 0 spent=10.8393
+{'run_id': 'kc1__openrouter-qwen-qwen4-max', 'sent': 6, 'scored': 6}
+2026-12-02T19:55:27Z qwen/qwen4-max kc1 exit 0 spent=10.851
+{'run_id': 'kc2__openrouter-qwen-qwen4-max', 'sent': 12, 'scored': 12}
+2026-12-02T19:56:29Z qwen/qwen4-max kc2 exit 0 spent=11.0735
+{'run_id': 'kb4__openrouter-deepseek-deepseek-v4.1-flash-1017', 'sent': 18, 'scored': 18}
+2026-12-02T19:56:52Z deepseek/deepseek-v4.1-flash-1017 kb4 exit 0 spent=11.1123
+{'run_id': 'kc3__openrouter-qwen-qwen4-max', 'sent': 6, 'scored': 6}
+2026-12-02T19:57:12Z qwen/qwen4-max kc3 exit 0 spent=11.1566
+{'run_id': 'kb5__openrouter-google-gemini-4-hydrogen', 'sent': 24, 'scored': 24}
+2026-12-02T20:00:48Z google/gemini-4-hydrogen kb5 exit 0 spent=11.6083
+{'run_id': 'kc1__openrouter-google-gemini-4-hydrogen', 'sent': 6, 'scored': 6}
+2026-12-02T20:01:20Z google/gemini-4-hydrogen kc1 exit 0 spent=11.6711
+{'run_id': 'kc2__openrouter-google-gemini-4-hydrogen', 'sent': 12, 'scored': 12}
+2026-12-02T20:02:25Z google/gemini-4-hydrogen kc2 exit 0 spent=11.8003
+{'run_id': 'kc3__openrouter-google-gemini-4-hydrogen', 'sent': 6, 'scored': 6}
+2026-12-02T20:03:09Z google/gemini-4-hydrogen kc3 exit 0 spent=11.8932
+{'run_id': 'kx1__openrouter-qwen-qwen4-max', 'sent': 48, 'summary': {'run_id': 'kx1__openrouter-qwen-qwen4-max', 'model_label': 'qwen/qwen4-max', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 0.985, 'micro_recall': 0.985, 'micro_f1': 0.985, 'exact_graphs': 11, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.985, 'exact_graphs': 11}}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 24, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 24}}}}}
+2026-12-02T20:03:42Z qwen/qwen4-max kx1 exit 0 spent=11.9417
+done qwen/qwen4-max 2026-12-02T20:03:42Z spent=11.9417
+{'run_id': 'kb2__openrouter-tencent-hy4-flash', 'sent': 36, 'scored': 36}
+2026-12-02T20:07:19Z tencent/hy4-flash kb2 exit 0 spent=12.2232
+{'run_id': 'kb5__openrouter-deepseek-deepseek-v4.1-flash-1017', 'sent': 24, 'scored': 24}
+2026-12-02T20:11:26Z deepseek/deepseek-v4.1-flash-1017 kb5 exit 0 spent=12.5341
+{'run_id': 'kc1__openrouter-deepseek-deepseek-v4.1-flash-1017', 'sent': 6, 'scored': 6}
+2026-12-02T20:11:43Z deepseek/deepseek-v4.1-flash-1017 kc1 exit 0 spent=12.5531
+{'run_id': 'kx1__openrouter-google-gemini-4-hydrogen', 'sent': 48, 'summary': {'run_id': 'kx1__openrouter-google-gemini-4-hydrogen', 'model_label': 'google/gemini-4-hydrogen', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.986, 'micro_recall': 0.986, 'micro_f1': 0.986, 'exact_graphs': 23, 'reversed_arrows': 0, 'wrong_stakes': 2, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.986, 'exact_graphs': 23}}}}}
+2026-12-02T20:12:11Z google/gemini-4-hydrogen kx1 exit 0 spent=12.589
+done google/gemini-4-hydrogen 2026-12-02T20:12:11Z spent=12.589
+{'run_id': 'kb3__openrouter-tencent-hy4-flash', 'sent': 18, 'scored': 18}
+2026-12-02T20:16:51Z tencent/hy4-flash kb3 exit 0 spent=12.6279
+{'run_id': 'kc2__openrouter-deepseek-deepseek-v4.1-flash-1017', 'sent': 12, 'scored': 12}
+2026-12-02T20:17:47Z deepseek/deepseek-v4.1-flash-1017 kc2 exit 0 spent=12.6429
+{'run_id': 'kc3__openrouter-deepseek-deepseek-v4.1-flash-1017', 'sent': 6, 'scored': 6}
+2026-12-02T20:21:28Z deepseek/deepseek-v4.1-flash-1017 kc3 exit 0 spent=12.6812
+{'run_id': 'kb4__openrouter-tencent-hy4-flash', 'sent': 18, 'scored': 18}
+2026-12-02T20:21:38Z tencent/hy4-flash kb4 exit 0 spent=12.6815
+{'run_id': 'kb5__openrouter-tencent-hy4-flash', 'sent': 24, 'scored': 24}
+2026-12-02T20:31:26Z tencent/hy4-flash kb5 exit 0 spent=12.7464
+{'run_id': 'kc1__openrouter-tencent-hy4-flash', 'sent': 6, 'scored': 6}
+2026-12-02T20:31:51Z tencent/hy4-flash kc1 exit 0 spent=12.7472
+{'run_id': 'kc2__openrouter-tencent-hy4-flash', 'sent': 12, 'scored': 12}
+2026-12-02T20:36:59Z tencent/hy4-flash kc2 exit 0 spent=12.7886
+{'run_id': 'kc3__openrouter-tencent-hy4-flash', 'sent': 6, 'scored': 6}
+2026-12-02T20:39:09Z tencent/hy4-flash kc3 exit 0 spent=12.8074
+{'run_id': 'kx1__openrouter-tencent-hy4-flash', 'sent': 48, 'summary': {'run_id': 'kx1__openrouter-tencent-hy4-flash', 'model_label': 'tencent/hy4-flash', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 0.935, 'micro_recall': 0.765, 'micro_f1': 0.842, 'exact_graphs': 7, 'reversed_arrows': 0, 'wrong_stakes': 4, 'cut_at_token_limit': 2, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.842, 'exact_graphs': 7}}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.942, 'micro_recall': 0.826, 'micro_f1': 0.88, 'exact_graphs': 16, 'reversed_arrows': 0, 'wrong_stakes': 6, 'cut_at_token_limit': 2, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.88, 'exact_graphs': 16}}}}}
+2026-12-02T21:05:55Z tencent/hy4-flash kx1 exit 0 spent=12.9858
+done tencent/hy4-flash 2026-12-02T21:05:55Z spent=12.9858
+{'run_id': 'kx1__openrouter-deepseek-deepseek-v4.1-flash-1017', 'sent': 48, 'summary': {'run_id': 'kx1__openrouter-deepseek-deepseek-v4.1-flash-1017', 'model_label': 'deepseek/deepseek-v4.1-flash-1017', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 0.903, 'micro_f1': 0.949, 'exact_graphs': 11, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 1, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.949, 'exact_graphs': 11}}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 0.983, 'micro_recall': 0.432, 'micro_f1': 0.6, 'exact_graphs': 5, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 6, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.6, 'exact_graphs': 5}}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.895, 'micro_recall': 0.308, 'micro_f1': 0.458, 'exact_graphs': 5, 'reversed_arrows': 0, 'wrong_stakes': 4, 'cut_at_token_limit': 15, 'unparsed_strict': 1, 'secondary_format_lenient': {'micro_f1': 0.458, 'exact_graphs': 5}}}}}
+2026-12-02T21:08:46Z deepseek/deepseek-v4.1-flash-1017 kx1 exit 0 spent=12.996
+done deepseek/deepseek-v4.1-flash-1017 2026-12-02T21:08:46Z spent=12.996

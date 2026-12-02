@@ -1,0 +1,19 @@
+{
+ "model_label": "tencent/hy4-flash",
+ "model_version": "tencent/hy4-flash",
+ "interface": "openrouter-api",
+ "kind": "frontier",
+ "bundle_id": "kb5",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "operator": "automated (Claude Code session)",
+ "paid": true,
+ "key_variable": "OPENROUTER_API_KEY",
+ "pricing_usd_per_token": {
+  "prompt": 7e-08,
+  "completion": 2.81e-07
+ },
+ "created_utc": "2026-12-02T20:21:40Z"
+}

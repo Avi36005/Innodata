@@ -1,0 +1,19 @@
+{
+ "model_label": "qwen/qwen4-max",
+ "model_version": "qwen/qwen4-max",
+ "interface": "openrouter-api",
+ "kind": "frontier",
+ "bundle_id": "kc2",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "operator": "automated (Claude Code session)",
+ "paid": true,
+ "key_variable": "OPENROUTER_API_KEY",
+ "pricing_usd_per_token": {
+  "prompt": 1.425e-06,
+  "completion": 4.275e-06
+ },
+ "created_utc": "2026-12-02T19:55:28Z"
+}

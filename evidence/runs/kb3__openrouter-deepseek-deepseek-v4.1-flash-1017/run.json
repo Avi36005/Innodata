@@ -1,0 +1,19 @@
+{
+ "model_label": "deepseek/deepseek-v4.1-flash-1017",
+ "model_version": "deepseek/deepseek-v4.1-flash-1017",
+ "interface": "openrouter-api",
+ "kind": "frontier",
+ "bundle_id": "kb3",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "operator": "automated (Claude Code session)",
+ "paid": true,
+ "key_variable": "OPENROUTER_API_KEY",
+ "pricing_usd_per_token": {
+  "prompt": 2e-08,
+  "completion": 2e-07
+ },
+ "created_utc": "2026-12-02T19:22:01Z"
+}

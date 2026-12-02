@@ -1,0 +1,19 @@
+{
+ "model_label": "google/gemini-4-hydrogen",
+ "model_version": "google/gemini-4-hydrogen",
+ "interface": "openrouter-api",
+ "kind": "frontier",
+ "bundle_id": "kx1",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "operator": "automated (Claude Code session)",
+ "paid": true,
+ "key_variable": "OPENROUTER_API_KEY",
+ "pricing_usd_per_token": {
+  "prompt": 1.5e-06,
+  "completion": 7.5e-06
+ },
+ "created_utc": "2026-12-02T20:03:10Z"
+}

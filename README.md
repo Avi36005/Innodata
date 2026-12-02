@@ -12,6 +12,49 @@ path(s). Every chart comes with:
 Answers are computed twice by independent methods. Every image is checked from its pixels before
 release.
 
+## Results at a glance
+
+<!--FILL-AT-REPORT: refresh numbers from evidence/report/ after the last runs finish-->
+27 vision models (16 free, 11 paid) answered the same 141 graded questions on held-out charts (plus 48 graph-extraction
+charts). Strict scoring: the answer **and** the supporting path must be right, in the exact JSON format asked for.
+
+| Rank | Model | Maker | Fully correct (strict) | Cost (US$) |
+|---|---|---|---|---|
+| 1 | GPT-6.2 Sol | OpenAI | 138 / 141 | 3.16 |
+| 1 | GPT-6.2 Astra | OpenAI | 138 / 141 | 3.73 |
+| 3 | Gemini 4 Hydrogen | Google | 133 / 141 | 2.04 |
+| 3 | Muse Ember | Meta | 133 / 141 | 0.24 |
+| 5 | Qwen4 Max | Alibaba | 130 / 141 | 0.99 |
+| 6 | GPT-6 Luna | OpenAI | 128 / 141 | 0.26 |
+| 7 | HY4 Flash | Tencent | 119 / 141 | 0.20 |
+| 8 | Mistral Large 4 (best free model) | Mistral AI | 107 / 141 | free |
+
+Full table for all 27 models: [`evidence/models/`](evidence/models/README.md).
+
+**What we found**
+- **Reading the chart is not the hard part; following the instructions is.** Claude Sonnet 5.5 got 136 / 141 right
+  underneath, but explained its working before the JSON every time, so it scored 0 / 141 under the strict rule. We show
+  both numbers and never mix them.
+- **Free models drop off on harder pages; paid models hold up.** Pooled over all models, free models get 50% of
+  plain arrow charts right but only 31–33% of dense group charts, scanned pages and phone photos. Paid models stay at
+  62–69% on every level (per-level tables in `evidence/report/`).
+- **Humans trace well but slip on arithmetic.** In a blind test (9 charts, about 7 minutes), a person traced 8 / 9
+  paths correctly but scored 3 / 9 strict, all misses being rounding or decimal-to-percent slips.
+- **Cost does not decide the ranking.** Meta Muse Ember reached 133 / 141 for US$0.24; GPT-6.2 Astra cost US$3.73
+  for 138 / 141.
+
+## For judges: check any claim in a minute
+
+| Claim | Where to check it |
+|---|---|
+| Every answer key is correct | two independent solvers + path checker: `ownership_factory/solvers.py`, `tests/` |
+| Every image shows what the answer key says | pixel readback + independent OCR (6,208 / 6,211 labels): `docs/VISUAL_QA.md`, `evidence/ocr_gate/` |
+| Model replies were not edited | SHA-256 seals on every reply log; the web app's **Re-check this score** button re-hashes and re-grades live |
+| Scores come from the raw replies | `ofactory report` re-scores every run from its raw log before writing `evidence/report/` |
+| What each model cost | `evidence/spend_ledger.jsonl` (provider-reported cost of every paid call) |
+| No answer leaked to models | blind bundles + leakage check: `ofactory check-bundle --bundle-id kb1` |
+| Grading rule changes | only one after runs began (parser 1.4, Gemma 4's inline reasoning); audit below in *Scoring* |
+
 ## Run the white web app (one command)
 
 ```bash
@@ -31,29 +74,60 @@ Everything works offline after installation. No route can call a model or spend 
 
 ## Models tested: who made them, where they ran, what they cost
 
-Every model below received the same frozen charts and prompts, with temperature 0. Every reply is stored
-verbatim in a sealed, append-only log under `evidence/runs/` (frozen sets) or `evidence/scale_runs/` (scale sets),
-and the log records which provider, interface and key variable (the name only, never the key) were used.
-**Total spend so far: US$0.**
+**27 models from 14 makers: 16 free, 11 paid.**
 
-| Model (exact ID sent) | Maker | Size | Cost | Source / how we accessed it | Where it ran | Sets |
-|---|---|---|---|---|---|---|
-| `gemma3n:e4b` | Google | ~8B raw (4B effective) | Free | Open weights, run with Ollama | Our MacBook (local) | frozen + scale |
-| `qwen3-vl:4b-instruct-q4_K_M` | Alibaba (Qwen) | 4B, 4-bit | Free | Open weights, run with Ollama | Our MacBook (local) | frozen |
-| `qwen3-vl:8b-instruct-q4_K_M` | Alibaba (Qwen) | 8B, 4-bit | Free | Open weights, run with Ollama | Our MacBook (local) | frozen |
-| `qwen3.5:9b` (thinking on; thinking off for Set X) | Alibaba (Qwen) | 9B | Free | Open weights, run with Ollama | Our MacBook (local) | frozen |
-| `nvidia/nemotron-3.5-bolt-e4b` | NVIDIA | ~4B effective | Free | NVIDIA API Catalog free tier (build.nvidia.com), team account 2 | NVIDIA cloud | frozen |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning` | NVIDIA | 30B (3B active) | Free | NVIDIA API Catalog free tier, team account 2 | NVIDIA cloud | frozen + scale |
-| `nvidia/nemotron-3.5-super-vl-120b-a12b` | NVIDIA | 120B (12B active) | Free | NVIDIA API Catalog free tier, team account 1 | NVIDIA cloud | frozen + scale |
-| `minimaxai/minimax-m3.1-flash` | MiniMax | not published | Free | NVIDIA API Catalog free tier, team account 1 | NVIDIA cloud | frozen + scale |
-| `mistralai/mistral-large-4-1t-a52b` | Mistral AI | 1T (52B active) | Free | NVIDIA API Catalog free tier, team account 1 | NVIDIA cloud | frozen |
-| `stepfun-ai/step-5-preview` | StepFun | not published | Free | NVIDIA API Catalog free tier, team account 2 | NVIDIA cloud | frozen |
-| `qwen/qwen3.8-27b` | Alibaba (Qwen) | 27B | Free | Groq free tier (console.groq.com), team accounts 1 and 2 | Groq cloud | frozen |
-| GPT-6 Luna, GPT-6.2 Sol (planned); Claude (planned) | OpenAI, Anthropic | not published | Paid, US$9 hard cap for all paid runs | OpenAI API direct; Claude route to be decided | Provider cloud | **not run yet**: waiting for team approval |
+- Same frozen charts, same prompt, temperature 0 for all (GPT models only accept their default).
+- Every reply is kept word-for-word in a sealed log. Failed probes are in `evidence/probes_failed/`.
+
+### Free models (16)
+
+| # | Model | Maker | Source |
+|---|---|---|---|
+| 1 | Gemma 3n E4B | Google | Local (Ollama) |
+| 2 | Qwen3-VL 4B | Alibaba | Local (Ollama) |
+| 3 | Qwen3-VL 8B | Alibaba | Local (Ollama) |
+| 4 | Qwen3.5 9B | Alibaba | Local (Ollama) |
+| 5 | Nemotron 3.5 Bolt E4B | NVIDIA | NVIDIA API (free) |
+| 6 | Nemotron 3 Nano Omni 30B | NVIDIA | NVIDIA API (free) |
+| 7 | Nemotron 3.5 Super VL 120B | NVIDIA | NVIDIA API (free) |
+| 8 | Ising Calibration 1.5 31B | NVIDIA | NVIDIA API (free) |
+| 9 | MiniMax M3.1 Flash | MiniMax | NVIDIA API (free) |
+| 10 | Mistral Large 4 | Mistral AI | NVIDIA API (free) |
+| 11 | Step-5 Preview | StepFun | NVIDIA API (free) |
+| 12 | Kimi K3.1 Pro | Moonshot AI | NVIDIA API (free) |
+| 13 | GLM-5.3 Flash | Zhipu AI | NVIDIA API (free) |
+| 14 | Qwen3.8 27B | Alibaba | Groq (free) |
+| 15 | Gemma 4 31B | Google | Google AI Studio (free) |
+| 16 | Gemma 4 26B A4B | Google | Google AI Studio (free) |
+
+### Paid models (11)
+
+| # | Model | Maker | Source | Cost (US$) |
+|---|---|---|---|---|
+| 17 | GPT-6 Luna | OpenAI | OpenAI API | 0.26 |
+| 18 | GPT-6.2 Sol | OpenAI | OpenAI API | 3.16 |
+| 19 | GPT-6.2 Astra | OpenAI | OpenAI API | 3.73 |
+| 20 | Claude Haiku 5.5 | Anthropic | OpenRouter | 0.09 |
+| 21 | Claude Sonnet 5.5 | Anthropic | OpenRouter | 1.51 |
+| 22 | Gemini 4 Hydrogen | Google | OpenRouter | 2.04 |
+| 23 | Qwen4 Max | Alibaba | OpenRouter | 0.99 |
+| 24 | Muse Ember | Meta | OpenRouter | 0.24 |
+| 25 | DeepSeek V4.1 Flash | DeepSeek | OpenRouter | 0.70 |
+| 26 | HY4 Flash | Tencent | OpenRouter | 0.20 |
+| 27 | Nova 2 Lite | Amazon | OpenRouter | 0.07 |
+| | **Total** | | | **13.00** (OpenAI 7.14 + OpenRouter 5.85) |
+
+Exact model IDs, accounts, settings, every run and its proofs: [`evidence/models/`](evidence/models/README.md).
+
+\* Both GPT reasoning models reject temperature 0 (that rejected request was free and is kept in
+`evidence/paid/rejected_temperature0/`), so they ran at their default; three repeat runs measure how much that matters.
+Budget: US$7.50 for OpenAI and US$6 for OpenRouter, approved by the team lead; the cap lives in `guardrails.SPEND_CAP_USD`
+and every paid call is written to `evidence/spend_ledger.jsonl` with the provider's own reported cost. All paid replies
+are also stored in `evidence/runs/` like the free ones.
 
 - **Frozen sets** are the nine held-out sets, Set A–E, Controls A–C and Set X (on-disk IDs `kb1`–`kb5`, `kc1`–`kc3`,
-  `kx1`; 189 items per model; names in `docs/PROJECT_LAYOUT.md`). Every model above answered all 189. qwen3.5 ran
-  Set X with thinking off, because thinking took over an hour per chart.
+  `kx1`; 189 items per model; names in `docs/PROJECT_LAYOUT.md`). Coverage per model (questions returned, failed, cut at the limit) is on each model's page in `evidence/models/`.
+  qwen3.5 ran Set X with thinking off, because thinking took over an hour per chart.
 - **Token budget:** remote models had 16,000 output tokens. qwen3.5 (thinking) had a 16,384-token window shared with
   the image and prompt, so its real answer budget was 14.2k–16k. Replies cut at the limit count as wrong; a separate
   budget check re-sends them once with 32,768 tokens (`evidence/runs/*__budget32k`, reported apart, never the headline).
@@ -118,13 +192,13 @@ python3.12 -m venv .venv-ocr && .venv-ocr/bin/pip install paddlepaddle==3.2.1 pa
 Remote models: one entry point, `ownership_factory.remote`, for OpenRouter, NVIDIA NIM, Groq and Google AI Studio.
 - **Keys:** read from a git-ignored `.env` file (template `.env.example`).
 - **Consent:** sending charts anywhere needs `OFACTORY_ALLOW_REMOTE=1`.
-- **Paid models:** also need `OFACTORY_ALLOW_PAID=1` and stay under the US$9 cap. A reply with no reported cost
+- **Paid models:** also need `OFACTORY_ALLOW_PAID=1` and stay under the hard cap in `guardrails.SPEND_CAP_USD`. A reply with no reported cost
   is charged at its worst case, never $0.
 - **Integrity:** the exact outgoing image bytes are checked against the frozen hash before every send.
 
 ```bash
 OFACTORY_ALLOW_REMOTE=1 .venv/bin/python -m ownership_factory.remote --provider google \
-    --model gemini-3.8-flash --free --bundle kb1                      # free tier
+    --model gemma-4-31b-it --free --bundle kb1                        # free tier
 OFACTORY_ALLOW_REMOTE=1 OFACTORY_ALLOW_PAID=1 .venv/bin/python -m ownership_factory.remote \
     --provider openrouter --model anthropic/claude-haiku-5.5 --bundle kb1   # paid, after approval
 ```
@@ -193,7 +267,9 @@ research/            competitor scan (internal; not part of the release)
 
 - **Synthetic, fictional, stylized** charts. No real company is depicted.
 - **Economic interest only:** no voting control, legal thresholds or cross-holdings.
-- **Small local models are baselines,** not frontier systems.
+- **Small local models are baselines;** frontier models (OpenAI, Anthropic, Google, Meta, Alibaba, DeepSeek, Tencent,
+  Amazon) were tested through their APIs.
+- **One human baseline** (a team member, 9 charts), not a population study.
 - **Small held-out samples** (6 base groups per level): family and level differences are
   descriptive, not proof of a general effect.
 

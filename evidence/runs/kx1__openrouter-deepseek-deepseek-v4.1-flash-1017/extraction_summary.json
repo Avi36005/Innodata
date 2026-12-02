@@ -1,0 +1,55 @@
+{
+ "run_id": "kx1__openrouter-deepseek-deepseek-v4.1-flash-1017",
+ "model_label": "deepseek/deepseek-v4.1-flash-1017",
+ "items": 48,
+ "by_level": {
+  "0": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 1.0,
+   "micro_recall": 0.903,
+   "micro_f1": 0.949,
+   "exact_graphs": 11,
+   "reversed_arrows": 0,
+   "wrong_stakes": 0,
+   "cut_at_token_limit": 1,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.949,
+    "exact_graphs": 11
+   }
+  },
+  "1": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 0.983,
+   "micro_recall": 0.432,
+   "micro_f1": 0.6,
+   "exact_graphs": 5,
+   "reversed_arrows": 0,
+   "wrong_stakes": 0,
+   "cut_at_token_limit": 6,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.6,
+    "exact_graphs": 5
+   }
+  },
+  "2": {
+   "charts": 24,
+   "answered": 24,
+   "micro_precision": 0.895,
+   "micro_recall": 0.308,
+   "micro_f1": 0.458,
+   "exact_graphs": 5,
+   "reversed_arrows": 0,
+   "wrong_stakes": 4,
+   "cut_at_token_limit": 15,
+   "unparsed_strict": 1,
+   "secondary_format_lenient": {
+    "micro_f1": 0.458,
+    "exact_graphs": 5
+   }
+  }
+ }
+}
