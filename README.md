@@ -197,6 +197,12 @@ research/            competitor scan (internal; not part of the release)
 - **Small held-out samples** (6 base groups per level): family and level differences are
   descriptive, not proof of a general effect.
 
+## Team
+
+- **Avi** ([@Avi36005](https://github.com/Avi36005)) — project setup, datasets, evaluation harness.
+- **Hardik Hinduja** ([@Hardik182005](https://github.com/Hardik182005)) — guardrails, OpenRouter run tooling, paid-run evidence.
+- **Sahil Deshmukh** ([@2005sahildeshmukh](https://github.com/2005sahildeshmukh)) — model-run and remote-run evidence, probe records.
+
 ## Tool assistance
 
 Built with Claude Code (Anthropic) as the implementation assistant under the team's direction.
