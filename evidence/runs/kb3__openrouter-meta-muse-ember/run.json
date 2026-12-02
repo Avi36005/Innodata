@@ -1,0 +1,19 @@
+{
+ "model_label": "meta/muse-ember",
+ "model_version": "meta/muse-ember",
+ "interface": "openrouter-api",
+ "kind": "frontier",
+ "bundle_id": "kb3",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "operator": "automated (Claude Code session)",
+ "paid": true,
+ "key_variable": "OPENROUTER_API_KEY",
+ "pricing_usd_per_token": {
+  "prompt": 1e-07,
+  "completion": 5e-07
+ },
+ "created_utc": "2026-12-02T18:25:45Z"
+}

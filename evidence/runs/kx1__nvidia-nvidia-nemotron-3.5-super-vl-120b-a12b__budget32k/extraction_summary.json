@@ -1,0 +1,55 @@
+{
+ "run_id": "kx1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k",
+ "model_label": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "items": 48,
+ "by_level": {
+  "0": {
+   "charts": 12,
+   "answered": 2,
+   "micro_precision": 0.818,
+   "micro_recall": 0.818,
+   "micro_f1": 0.818,
+   "exact_graphs": 1,
+   "reversed_arrows": 0,
+   "wrong_stakes": 0,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.818,
+    "exact_graphs": 1
+   }
+  },
+  "1": {
+   "charts": 12,
+   "answered": 2,
+   "micro_precision": 0.385,
+   "micro_recall": 0.385,
+   "micro_f1": 0.385,
+   "exact_graphs": 0,
+   "reversed_arrows": 0,
+   "wrong_stakes": 7,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.385,
+    "exact_graphs": 0
+   }
+  },
+  "2": {
+   "charts": 24,
+   "answered": 8,
+   "micro_precision": 0.636,
+   "micro_recall": 0.56,
+   "micro_f1": 0.596,
+   "exact_graphs": 0,
+   "reversed_arrows": 0,
+   "wrong_stakes": 6,
+   "cut_at_token_limit": 1,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.596,
+    "exact_graphs": 0
+   }
+  }
+ }
+}

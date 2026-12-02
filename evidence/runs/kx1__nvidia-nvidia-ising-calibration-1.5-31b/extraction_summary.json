@@ -1,0 +1,55 @@
+{
+ "run_id": "kx1__nvidia-nvidia-ising-calibration-1.5-31b",
+ "model_label": "nvidia/ising-calibration-1.5-31b",
+ "items": 48,
+ "by_level": {
+  "0": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 0.556,
+   "micro_recall": 0.242,
+   "micro_f1": 0.337,
+   "exact_graphs": 1,
+   "reversed_arrows": 0,
+   "wrong_stakes": 3,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 7,
+   "secondary_format_lenient": {
+    "micro_f1": 0.337,
+    "exact_graphs": 1
+   }
+  },
+  "1": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 0.522,
+   "micro_recall": 0.091,
+   "micro_f1": 0.155,
+   "exact_graphs": 0,
+   "reversed_arrows": 0,
+   "wrong_stakes": 1,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 10,
+   "secondary_format_lenient": {
+    "micro_f1": 0.155,
+    "exact_graphs": 0
+   }
+  },
+  "2": {
+   "charts": 24,
+   "answered": 24,
+   "micro_precision": 0.57,
+   "micro_recall": 0.163,
+   "micro_f1": 0.254,
+   "exact_graphs": 0,
+   "reversed_arrows": 0,
+   "wrong_stakes": 6,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 17,
+   "secondary_format_lenient": {
+    "micro_f1": 0.254,
+    "exact_graphs": 0
+   }
+  }
+ }
+}

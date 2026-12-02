@@ -1,0 +1,28 @@
+{
+ "model_label": "stepfun-ai/step-5-preview",
+ "model_version": "stepfun-ai/step-5-preview",
+ "interface": "nvidia-api",
+ "kind": "remote-free",
+ "bundle_id": "kb3",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 32768
+ },
+ "operator": "automated (Claude Code session)",
+ "paid": false,
+ "key_variable": "NVIDIA_API_KEY_2",
+ "pricing_usd_per_token": {},
+ "budget_retry_of": "kb3__nvidia-stepfun-ai-step-5-preview",
+ "retried_blind_ids": [
+  "q-113ba3",
+  "q-1d4d4d",
+  "q-4b6611",
+  "q-82cf1c",
+  "q-eb141c"
+ ],
+ "source_settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "created_utc": "2026-12-01T19:05:09Z"
+}

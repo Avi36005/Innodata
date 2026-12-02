@@ -1,0 +1,55 @@
+{
+ "run_id": "kx1__nvidia-stepfun-ai-step-5-preview__budget32k",
+ "model_label": "stepfun-ai/step-5-preview",
+ "items": 48,
+ "by_level": {
+  "0": {
+   "charts": 12,
+   "answered": 3,
+   "micro_precision": 0.684,
+   "micro_recall": 0.722,
+   "micro_f1": 0.703,
+   "exact_graphs": 0,
+   "reversed_arrows": 0,
+   "wrong_stakes": 2,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.703,
+    "exact_graphs": 0
+   }
+  },
+  "1": {
+   "charts": 12,
+   "answered": 5,
+   "micro_precision": 0.514,
+   "micro_recall": 0.311,
+   "micro_f1": 0.388,
+   "exact_graphs": 0,
+   "reversed_arrows": 0,
+   "wrong_stakes": 2,
+   "cut_at_token_limit": 2,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.388,
+    "exact_graphs": 0
+   }
+  },
+  "2": {
+   "charts": 24,
+   "answered": 14,
+   "micro_precision": 0.53,
+   "micro_recall": 0.553,
+   "micro_f1": 0.541,
+   "exact_graphs": 0,
+   "reversed_arrows": 0,
+   "wrong_stakes": 26,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.541,
+    "exact_graphs": 0
+   }
+  }
+ }
+}

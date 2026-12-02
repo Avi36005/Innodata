@@ -1,0 +1,55 @@
+{
+ "run_id": "kx1__google-gemma-4-31b-it",
+ "model_label": "gemma-4-31b-it",
+ "items": 48,
+ "by_level": {
+  "0": {
+   "charts": 12,
+   "answered": 6,
+   "micro_precision": 0,
+   "micro_recall": 0.0,
+   "micro_f1": 0.0,
+   "exact_graphs": 0,
+   "reversed_arrows": 0,
+   "wrong_stakes": 0,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 6,
+   "secondary_format_lenient": {
+    "micro_f1": 1.0,
+    "exact_graphs": 6
+   }
+  },
+  "1": {
+   "charts": 12,
+   "answered": 2,
+   "micro_precision": 0,
+   "micro_recall": 0.0,
+   "micro_f1": 0.0,
+   "exact_graphs": 0,
+   "reversed_arrows": 0,
+   "wrong_stakes": 0,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 2,
+   "secondary_format_lenient": {
+    "micro_f1": 0.762,
+    "exact_graphs": 1
+   }
+  },
+  "2": {
+   "charts": 24,
+   "answered": 9,
+   "micro_precision": 0,
+   "micro_recall": 0.0,
+   "micro_f1": 0.0,
+   "exact_graphs": 0,
+   "reversed_arrows": 0,
+   "wrong_stakes": 0,
+   "cut_at_token_limit": 1,
+   "unparsed_strict": 9,
+   "secondary_format_lenient": {
+    "micro_f1": 0.825,
+    "exact_graphs": 3
+   }
+  }
+ }
+}

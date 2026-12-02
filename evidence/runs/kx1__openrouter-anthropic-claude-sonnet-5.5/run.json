@@ -1,0 +1,19 @@
+{
+ "model_label": "anthropic/claude-sonnet-5.5",
+ "model_version": "anthropic/claude-sonnet-5.5",
+ "interface": "openrouter-api",
+ "kind": "frontier",
+ "bundle_id": "kx1",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "operator": "automated (Claude Code session)",
+ "paid": true,
+ "key_variable": "OPENROUTER_API_KEY",
+ "pricing_usd_per_token": {
+  "prompt": 2e-06,
+  "completion": 1e-05
+ },
+ "created_utc": "2026-12-02T18:31:34Z"
+}

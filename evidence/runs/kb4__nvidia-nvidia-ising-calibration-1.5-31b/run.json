@@ -1,0 +1,16 @@
+{
+ "model_label": "nvidia/ising-calibration-1.5-31b",
+ "model_version": "nvidia/ising-calibration-1.5-31b",
+ "interface": "nvidia-api",
+ "kind": "remote-free",
+ "bundle_id": "kb4",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "operator": "automated (Claude Code session)",
+ "paid": false,
+ "key_variable": "NVIDIA_API_KEY_2",
+ "pricing_usd_per_token": {},
+ "created_utc": "2026-12-02T08:05:50Z"
+}

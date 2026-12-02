@@ -1,0 +1,29 @@
+{
+ "model_label": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+ "model_version": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+ "interface": "nvidia-api",
+ "kind": "remote-free",
+ "bundle_id": "kb4",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 32768
+ },
+ "operator": "automated (Claude Code session)",
+ "paid": false,
+ "key_variable": "NVIDIA_API_KEY_2",
+ "pricing_usd_per_token": {},
+ "budget_retry_of": "kb4__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+ "retried_blind_ids": [
+  "q-4fc6de",
+  "q-a6b0b1",
+  "q-a79735",
+  "q-ab924b",
+  "q-bc51fe",
+  "q-d74854"
+ ],
+ "source_settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "created_utc": "2026-12-01T14:15:04Z"
+}

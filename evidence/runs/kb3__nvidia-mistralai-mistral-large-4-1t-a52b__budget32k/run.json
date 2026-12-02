@@ -1,0 +1,29 @@
+{
+ "model_label": "mistralai/mistral-large-4-1t-a52b",
+ "model_version": "mistralai/mistral-large-4-1t-a52b",
+ "interface": "nvidia-api",
+ "kind": "remote-free",
+ "bundle_id": "kb3",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 32768
+ },
+ "operator": "automated (Claude Code session)",
+ "paid": false,
+ "key_variable": "NVIDIA_API_KEY",
+ "pricing_usd_per_token": {},
+ "budget_retry_of": "kb3__nvidia-mistralai-mistral-large-4-1t-a52b",
+ "retried_blind_ids": [
+  "q-113ba3",
+  "q-1d4d4d",
+  "q-33918e",
+  "q-4b6611",
+  "q-7c064f",
+  "q-e7921f"
+ ],
+ "source_settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "created_utc": "2026-12-01T16:52:48Z"
+}

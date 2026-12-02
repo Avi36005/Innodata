@@ -1,0 +1,54 @@
+{
+ "model_label": "ollama/qwen3.5:9b",
+ "model_version": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+ "model_details": {
+  "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+  "quantization": "Q4_K_M",
+  "parameter_size": "9.7B",
+  "family": "qwen35",
+  "capabilities": [
+   "completion",
+   "vision",
+   "tools",
+   "thinking"
+  ]
+ },
+ "interface": "ollama-local-api",
+ "kind": "local",
+ "bundle_id": "kb2",
+ "settings": {
+  "think": true,
+  "options": {
+   "temperature": 0,
+   "seed": 0,
+   "num_ctx": 36864,
+   "num_predict": 32768
+  }
+ },
+ "operator": "automated (Claude Code session)",
+ "cost_usd": 0.0,
+ "budget_retry_of": "kb2__ollama-qwen3.5-9b-think",
+ "retried_blind_ids": [
+  "q-150b06",
+  "q-1998e2",
+  "q-3845be",
+  "q-4245c5",
+  "q-42c89d",
+  "q-55e941",
+  "q-59f0fb",
+  "q-5b75f1",
+  "q-9f045b",
+  "q-b23388",
+  "q-efaa75"
+ ],
+ "source_settings": {
+  "think": true,
+  "options": {
+   "temperature": 0,
+   "seed": 0,
+   "num_ctx": 16384,
+   "num_predict": 16000
+  }
+ },
+ "created_utc": "2026-12-01T17:08:49Z"
+}

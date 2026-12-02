@@ -1,0 +1,55 @@
+{
+ "run_id": "kx1__openrouter-meta-muse-ember",
+ "model_label": "meta/muse-ember",
+ "items": 48,
+ "by_level": {
+  "0": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 1.0,
+   "micro_recall": 1.0,
+   "micro_f1": 1.0,
+   "exact_graphs": 12,
+   "reversed_arrows": 0,
+   "wrong_stakes": 0,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 1.0,
+    "exact_graphs": 12
+   }
+  },
+  "1": {
+   "charts": 12,
+   "answered": 12,
+   "micro_precision": 1.0,
+   "micro_recall": 1.0,
+   "micro_f1": 1.0,
+   "exact_graphs": 12,
+   "reversed_arrows": 0,
+   "wrong_stakes": 0,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 1.0,
+    "exact_graphs": 12
+   }
+  },
+  "2": {
+   "charts": 24,
+   "answered": 24,
+   "micro_precision": 0.958,
+   "micro_recall": 0.92,
+   "micro_f1": 0.939,
+   "exact_graphs": 18,
+   "reversed_arrows": 0,
+   "wrong_stakes": 11,
+   "cut_at_token_limit": 1,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.939,
+    "exact_graphs": 18
+   }
+  }
+ }
+}

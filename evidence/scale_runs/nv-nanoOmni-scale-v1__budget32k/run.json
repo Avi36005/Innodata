@@ -1,0 +1,47 @@
+{
+ "run_id": "nv-nanoOmni-scale-v1__budget32k",
+ "model_label": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+ "model_version": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+ "interface": "nvidia-api",
+ "kind": "remote-free",
+ "scale_run": "scale-v1",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 32768
+ },
+ "concurrency": 2,
+ "key_variable": "NVIDIA_API_KEY_2",
+ "transport": "stream",
+ "prompt_template_hash": "a39520856e52838e12febe115fa30340d453e55e1c303f98132b3c97a48d816f",
+ "parser_version": "1.3",
+ "cost_usd": 0.0,
+ "budget_retry_of": "nv-nanoOmni-scale-v1",
+ "retried_item_ids": [
+  "it-0a7b6ce17ed0",
+  "it-10240087316d",
+  "it-1b240fad0f05",
+  "it-20a2381e925e",
+  "it-2392d801cb42",
+  "it-253814cacbb0",
+  "it-2e1ad7e01277",
+  "it-32df1b3f924f",
+  "it-3865acd9e4b5",
+  "it-390f9a6eadb3",
+  "it-43ff45d6d69b",
+  "it-4fc98b76e5db",
+  "it-68dd2157a092",
+  "it-7a5bd31fd162",
+  "it-7b79eada4a32",
+  "it-7ba4552f0ab3",
+  "it-80de08804bfe",
+  "it-9558fcab5bfd",
+  "it-a1250fc01d33",
+  "it-d438f2744717",
+  "it-ff1418df79fd"
+ ],
+ "source_settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "created_utc": "2026-12-01T23:21:07Z"
+}

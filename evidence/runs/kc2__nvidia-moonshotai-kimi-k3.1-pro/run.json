@@ -1,0 +1,16 @@
+{
+ "model_label": "moonshotai/kimi-k3.1-pro",
+ "model_version": "moonshotai/kimi-k3.1-pro",
+ "interface": "nvidia-api",
+ "kind": "remote-free",
+ "bundle_id": "kc2",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "operator": "automated (Claude Code session)",
+ "paid": false,
+ "key_variable": "NVIDIA_API_KEY_2",
+ "pricing_usd_per_token": {},
+ "created_utc": "2026-12-02T17:45:40Z"
+}
