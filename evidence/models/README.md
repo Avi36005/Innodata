@@ -2,7 +2,7 @@
 
 One page per model. Run folders stay at `evidence/runs/` and `evidence/scale_runs/` (the report, the seal check and the web app look them up there); these pages only point to them. Rebuild with `.venv/bin/python scripts/build_model_index.py`.
 
-## Free models (16)
+## Free models (18)
 
 | Model | Maker | Source | Correct (strict) | Correct (lenient) | Cost US$ |
 |---|---|---|---|---|---|
@@ -20,8 +20,10 @@ One page per model. Run folders stay at `evidence/runs/` and `evidence/scale_run
 | [moonshotai/kimi-k3.1-pro](free/kimi-k3.1-pro/README.md) | Moonshot AI | NVIDIA API Catalog free tier | 97/141 | 97/141 | 0.00 |
 | [z-ai/glm-5.3-flash](free/glm-5.3-flash/README.md) | Zhipu AI (Z.ai) | NVIDIA API Catalog free tier | 90/141 | 101/141 | 0.00 |
 | [qwen/qwen3.8-27b](free/qwen3.8-27b/README.md) | Alibaba (Qwen) | Groq free tier | 38/141 | 50/141 | 0.00 |
-| [gemma-4-31b-it](free/gemma-4-31b/README.md) | Google | Google AI Studio free tier | 68/141 | 69/141 | 0.00 |
-| [gemma-4-26b-a4b-it](free/gemma-4-26b-a4b/README.md) | Google | Google AI Studio free tier | 35/141 | 47/141 | 0.00 |
+| [gemma-4-31b-it](free/gemma-4-31b/README.md) | Google | Google AI Studio free tier | 70/141 | 70/141 | 0.00 |
+| [gemma-4-26b-a4b-it](free/gemma-4-26b-a4b/README.md) | Google | Google AI Studio free tier | 56/141 | 56/141 | 0.00 |
+| [gemini-3.1-flash-lite](free/gemini-3.1-flash-lite/README.md) | Google | Google AI Studio free tier | 45/141 | 45/141 | 0.00 |
+| [gemini-3.5-flash](free/gemini-3.5-flash/README.md) | Google | Google AI Studio free tier | 1/21 | 1/21 | 0.00 |
 
 ## Paid models (11)
 

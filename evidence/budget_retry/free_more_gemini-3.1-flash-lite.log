@@ -1,0 +1,22 @@
+== 2026-12-02T21:43:04Z probe google gemini-3.1-flash-lite
+{'run_id': 'kb1__google-gemini-3.1-flash-lite', 'sent': 1, 'scored': 21}
+probe ok for gemini-3.1-flash-lite
+{'run_id': 'kb1__google-gemini-3.1-flash-lite', 'sent': 20, 'scored': 21}
+2026-12-02T21:44:22Z gemini-3.1-flash-lite kb1 exit 0
+{'run_id': 'kb2__google-gemini-3.1-flash-lite', 'sent': 36, 'scored': 36}
+2026-12-02T21:48:02Z gemini-3.1-flash-lite kb2 exit 0
+{'run_id': 'kb3__google-gemini-3.1-flash-lite', 'sent': 18, 'scored': 18}
+2026-12-02T21:51:52Z gemini-3.1-flash-lite kb3 exit 0
+{'run_id': 'kb4__google-gemini-3.1-flash-lite', 'sent': 18, 'scored': 18}
+2026-12-02T21:53:19Z gemini-3.1-flash-lite kb4 exit 0
+{'run_id': 'kb5__google-gemini-3.1-flash-lite', 'sent': 24, 'scored': 24}
+2026-12-02T21:55:05Z gemini-3.1-flash-lite kb5 exit 0
+{'run_id': 'kc1__google-gemini-3.1-flash-lite', 'sent': 6, 'scored': 6}
+2026-12-02T21:55:40Z gemini-3.1-flash-lite kc1 exit 0
+{'run_id': 'kc2__google-gemini-3.1-flash-lite', 'sent': 12, 'scored': 12}
+2026-12-02T21:57:05Z gemini-3.1-flash-lite kc2 exit 0
+{'run_id': 'kc3__google-gemini-3.1-flash-lite', 'sent': 6, 'scored': 6}
+2026-12-02T21:57:42Z gemini-3.1-flash-lite kc3 exit 0
+{'run_id': 'kx1__google-gemini-3.1-flash-lite', 'sent': 48, 'summary': {'run_id': 'kx1__google-gemini-3.1-flash-lite', 'model_label': 'gemini-3.1-flash-lite', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 0.744, 'micro_recall': 0.75, 'micro_f1': 0.747, 'exact_graphs': 3, 'reversed_arrows': 0, 'wrong_stakes': 12, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.747, 'exact_graphs': 3}}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.679, 'micro_recall': 0.681, 'micro_f1': 0.68, 'exact_graphs': 4, 'reversed_arrows': 0, 'wrong_stakes': 29, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.68, 'exact_graphs': 4}}}}}
+2026-12-02T22:06:27Z gemini-3.1-flash-lite kx1 exit 0
+done 2026-12-02T22:06:27Z

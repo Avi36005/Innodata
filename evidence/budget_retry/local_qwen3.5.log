@@ -40,3 +40,21 @@
 {'run_id': 'kb5__ollama-qwen3.5-9b-think__budget32k', 'new_items': 4}
 {'scored': 24}
 == 2026-12-02T14:16:15Z kb4__ollama-qwen3.5-9b-think -> kb4__ollama-qwen3.5-9b-think__budget32k
+  kb4__ollama-qwen3.5-9b-think__budget32k: 03_q-bc51fe done (1)
+  kb4__ollama-qwen3.5-9b-think__budget32k: 10_q-d74854 done (2)
+  kb4__ollama-qwen3.5-9b-think__budget32k: 11_q-a79735 done (3)
+  kb4__ollama-qwen3.5-9b-think__budget32k: 15_q-ab924b done (4)
+  kb4__ollama-qwen3.5-9b-think__budget32k: 17_q-f26a05 done (5)
+{'run_id': 'kb4__ollama-qwen3.5-9b-think__budget32k', 'new_items': 5}
+{'scored': 18}
+== 2026-12-02T19:10:44Z kc2__ollama-qwen3.5-9b-think -> kc2__ollama-qwen3.5-9b-think__budget32k
+  kc2__ollama-qwen3.5-9b-think__budget32k: 03_q-adb434 done (1)
+  kc2__ollama-qwen3.5-9b-think__budget32k: 11_q-2e4705 done (2)
+{'run_id': 'kc2__ollama-qwen3.5-9b-think__budget32k', 'new_items': 2}
+{'scored': 12}
+== 2026-12-02T21:20:32Z kc3__ollama-qwen3.5-9b-think -> kc3__ollama-qwen3.5-9b-think__budget32k
+  kc3__ollama-qwen3.5-9b-think__budget32k: 05_q-1d84dc done (1)
+  kc3__ollama-qwen3.5-9b-think__budget32k: 06_q-bf1717 done (2)
+{'run_id': 'kc3__ollama-qwen3.5-9b-think__budget32k', 'new_items': 2}
+{'scored': 6}
+== done 2026-12-02T23:02:53Z

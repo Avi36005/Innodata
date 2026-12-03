@@ -35,16 +35,19 @@ Strict and lenient counts cover graded items (Set X extraction is scored separat
 | Set B (kb2) | [`kb2__nvidia-minimaxai-minimax-m3.1-flash__budget32k`](../../../runs/kb2__nvidia-minimaxai-minimax-m3.1-flash__budget32k/) | 36 | 10 | 0 | 3 | 3 | 3 | 0.0000 | yes | `468dc1be6f2f84be` |
 | Set C (kb3) | [`kb3__nvidia-minimaxai-minimax-m3.1-flash__budget32k`](../../../runs/kb3__nvidia-minimaxai-minimax-m3.1-flash__budget32k/) | 18 | 8 | 0 | 6 | 0 | 0 | 0.0000 | yes | `3c65b218b8bf344b` |
 | Set D (kb4) | [`kb4__nvidia-minimaxai-minimax-m3.1-flash__budget32k`](../../../runs/kb4__nvidia-minimaxai-minimax-m3.1-flash__budget32k/) | 18 | 1 | 0 | 1 | 0 | 0 | 0.0000 | yes | `584b586b385d70d2` |
-| Set E (kb5) | [`kb5__nvidia-minimaxai-minimax-m3.1-flash__budget32k`](../../../runs/kb5__nvidia-minimaxai-minimax-m3.1-flash__budget32k/) | 3 | 3 | 0 | 0 | 0 | 0 | 0.0000 | no | `1134e8b8bd249c69` |
+| Set E (kb5) | [`kb5__nvidia-minimaxai-minimax-m3.1-flash__budget32k`](../../../runs/kb5__nvidia-minimaxai-minimax-m3.1-flash__budget32k/) | 24 | 6 | 0 | 1 | 1 | 1 | 0.0000 | yes | `5374be65fda4b863` |
 | Controls B (kc2) | [`kc2__nvidia-minimaxai-minimax-m3.1-flash__budget32k`](../../../runs/kc2__nvidia-minimaxai-minimax-m3.1-flash__budget32k/) | 12 | 2 | 0 | 0 | 1 | 1 | 0.0000 | yes | `6586ed269d652acc` |
 | Controls C (kc3) | [`kc3__nvidia-minimaxai-minimax-m3.1-flash__budget32k`](../../../runs/kc3__nvidia-minimaxai-minimax-m3.1-flash__budget32k/) | 6 | 1 | 0 | 0 | 0 | 0 | 0.0000 | yes | `13059265773d5b44` |
+| Set X (kx1) | [`kx1__nvidia-minimaxai-minimax-m3.1-flash__budget32k`](../../../runs/kx1__nvidia-minimaxai-minimax-m3.1-flash__budget32k/) | 48 | 15 | 0 | 9 | 0 | 0 | 0.0000 | yes | `7586f0dadd680aa2` |
 
 ## Scale runs (development evidence)
 
 | Set | Run folder | Items | Returned | Failed attempts | Cut at limit | Strict correct | Lenient correct | Cost US$ | Sealed | Ledger SHA-256 (first 16) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | v1 | [`nv-minimax-scale-v1`](../../../scale_runs/nv-minimax-scale-v1/) | 150 | 150 | 74 | 0 | 150 | 0 | 0.0000 | yes | `aec23a31b7e04e2c` |
+| v1__budget32k | [`nv-minimax-scale-v1__budget32k`](../../../scale_runs/nv-minimax-scale-v1__budget32k/) | 0 | 0 | 0 | 0 | 0 | 0 | 0.0000 | PROBLEM | `` |
 | v2-L1 | [`nv-minimax-scale-v2-L1`](../../../scale_runs/nv-minimax-scale-v2-L1/) | 150 | 150 | 23 | 35 | 90 | 0 | 0.0000 | yes | `968f04a80b924e70` |
+| v2-L1__budget32k | [`nv-minimax-scale-v2-L1__budget32k`](../../../scale_runs/nv-minimax-scale-v2-L1__budget32k/) | 3 | 3 | 0 | 1 | 0 | 0 | 0.0000 | no | `27882d894ae6eff1` |
 | v2-L2 | [`nv-minimax-scale-v2-L2`](../../../scale_runs/nv-minimax-scale-v2-L2/) | 150 | 150 | 16 | 49 | 72 | 0 | 0.0000 | yes | `c8bba6829d23ac8f` |
 | v3-L3 | [`nv-minimax-scale-v3-L3`](../../../scale_runs/nv-minimax-scale-v3-L3/) | 150 | 150 | 21 | 44 | 66 | 0 | 0.0000 | yes | `b334d1d497dbd492` |
 

@@ -44,3 +44,4 @@ Strict and lenient counts cover graded items (Set X extraction is scored separat
 - [`remote/logs/extra_mistralai_mistral-large-4-1t-a52b.log`](../../../remote/logs/extra_mistralai_mistral-large-4-1t-a52b.log)
 - [`remote/logs/mistral_catchup.log`](../../../remote/logs/mistral_catchup.log)
 - [`remote/logs/mistralai_mistral-large-4-1t-a52b.log`](../../../remote/logs/mistralai_mistral-large-4-1t-a52b.log)
+- [`remote/logs/scale_mistral.log`](../../../remote/logs/scale_mistral.log)

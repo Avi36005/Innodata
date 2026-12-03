@@ -43,9 +43,13 @@ Strict and lenient counts cover graded items (Set X extraction is scored separat
 | Set | Run folder | Items | Returned | Failed attempts | Cut at limit | Strict correct | Lenient correct | Cost US$ | Sealed | Ledger SHA-256 (first 16) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | v1 | [`nv-superVL-scale-v1`](../../../scale_runs/nv-superVL-scale-v1/) | 150 | 150 | 1 | 10 | 117 | 0 | 0.0000 | yes | `29c5be9ea26c7178` |
+| v1__budget32k | [`nv-superVL-scale-v1__budget32k`](../../../scale_runs/nv-superVL-scale-v1__budget32k/) | 10 | 10 | 0 | 0 | 7 | 0 | 0.0000 | yes | `a144a75cb28c90b4` |
 | v2-L1 | [`nv-superVL-scale-v2-L1`](../../../scale_runs/nv-superVL-scale-v2-L1/) | 150 | 150 | 0 | 21 | 66 | 0 | 0.0000 | yes | `3e5986e8964b8f7a` |
+| v2-L1__budget32k | [`nv-superVL-scale-v2-L1__budget32k`](../../../scale_runs/nv-superVL-scale-v2-L1__budget32k/) | 21 | 21 | 0 | 0 | 6 | 0 | 0.0000 | yes | `840db725b7f7375e` |
 | v2-L2 | [`nv-superVL-scale-v2-L2`](../../../scale_runs/nv-superVL-scale-v2-L2/) | 150 | 150 | 0 | 22 | 62 | 0 | 0.0000 | yes | `76151dedc15ef21f` |
+| v2-L2__budget32k | [`nv-superVL-scale-v2-L2__budget32k`](../../../scale_runs/nv-superVL-scale-v2-L2__budget32k/) | 22 | 22 | 0 | 2 | 8 | 0 | 0.0000 | yes | `9064065935da06be` |
 | v3-L3 | [`nv-superVL-scale-v3-L3`](../../../scale_runs/nv-superVL-scale-v3-L3/) | 150 | 150 | 0 | 29 | 52 | 0 | 0.0000 | yes | `d6389ffb4b3e66d0` |
+| v3-L3__budget32k | [`nv-superVL-scale-v3-L3__budget32k`](../../../scale_runs/nv-superVL-scale-v3-L3__budget32k/) | 29 | 29 | 0 | 0 | 7 | 0 | 0.0000 | yes | `0e9c743f885c47bd` |
 
 ## Logs
 

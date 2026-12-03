@@ -1,0 +1,29 @@
+{
+ "model_label": "minimaxai/minimax-m3.1-flash",
+ "model_version": "minimaxai/minimax-m3.1-flash",
+ "interface": "nvidia-api",
+ "kind": "remote-free",
+ "bundle_id": "kb5",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 32768
+ },
+ "operator": "automated (Claude Code session)",
+ "paid": false,
+ "key_variable": "NVIDIA_API_KEY",
+ "pricing_usd_per_token": {},
+ "budget_retry_of": "kb5__nvidia-minimaxai-minimax-m3.1-flash",
+ "retried_blind_ids": [
+  "q-08a109",
+  "q-8d60d6",
+  "q-97cfb6",
+  "q-d50ba7",
+  "q-e24c9e",
+  "q-e82ae1"
+ ],
+ "source_settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "created_utc": "2026-12-02T20:40:16Z"
+}

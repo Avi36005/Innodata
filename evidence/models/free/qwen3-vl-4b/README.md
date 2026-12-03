@@ -35,3 +35,4 @@ Strict and lenient counts cover graded items (Set X extraction is scored separat
 - [`logs/local_model_queues/gpu_queue5.log`](../../../logs/local_model_queues/gpu_queue5.log)
 - [`logs/local_model_queues/gpu_queue6.log`](../../../logs/local_model_queues/gpu_queue6.log)
 - [`logs/local_model_queues/gpu_queue7.log`](../../../logs/local_model_queues/gpu_queue7.log)
+- [`logs/local_model_queues/qvl4_scale.log`](../../../logs/local_model_queues/qvl4_scale.log)

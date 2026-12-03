@@ -17,11 +17,11 @@ Every run folder holds `run.json` (model, interface, settings, key variable name
 | Set B (kb2) | [`kb2__google-gemma-4-26b-a4b-it`](../../../runs/kb2__google-gemma-4-26b-a4b-it/) | 36 | 36 | 74 | 23 | 9 | 9 | 0.0000 | yes | `fb02366560303a83` |
 | Set C (kb3) | [`kb3__google-gemma-4-26b-a4b-it`](../../../runs/kb3__google-gemma-4-26b-a4b-it/) | 18 | 18 | 21 | 11 | 4 | 4 | 0.0000 | yes | `1e46d1d602f52cbb` |
 | Set D (kb4) | [`kb4__google-gemma-4-26b-a4b-it`](../../../runs/kb4__google-gemma-4-26b-a4b-it/) | 18 | 18 | 27 | 8 | 7 | 7 | 0.0000 | yes | `ce18f2ca81023951` |
-| Set E (kb5) | [`kb5__google-gemma-4-26b-a4b-it`](../../../runs/kb5__google-gemma-4-26b-a4b-it/) | 24 | 22 | 35 | 11 | 0 | 8 | 0.0000 | yes | `89946b682a7c1064` |
-| Controls A (kc1) | [`kc1__google-gemma-4-26b-a4b-it`](../../../runs/kc1__google-gemma-4-26b-a4b-it/) | 6 | 4 | 10 | 0 | 0 | 4 | 0.0000 | yes | `44d8e7f3e5bbb0ae` |
-| Controls B (kc2) | [`kc2__google-gemma-4-26b-a4b-it`](../../../runs/kc2__google-gemma-4-26b-a4b-it/) | 12 | 4 | 27 | 3 | 0 | 0 | 0.0000 | yes | `fad47bfd0004ffde` |
-| Controls C (kc3) | [`kc3__google-gemma-4-26b-a4b-it`](../../../runs/kc3__google-gemma-4-26b-a4b-it/) | 6 | 2 | 12 | 2 | 0 | 0 | 0.0000 | yes | `1cd0627c509de762` |
-| Set X (kx1) | [`kx1__google-gemma-4-26b-a4b-it`](../../../runs/kx1__google-gemma-4-26b-a4b-it/) | 48 | 31 | 77 | 13 | 0 | 0 | 0.0000 | yes | `a72987d6c17b01b1` |
+| Set E (kb5) | [`kb5__google-gemma-4-26b-a4b-it`](../../../runs/kb5__google-gemma-4-26b-a4b-it/) | 24 | 24 | 39 | 13 | 10 | 10 | 0.0000 | yes | `d8508422522d35ab` |
+| Controls A (kc1) | [`kc1__google-gemma-4-26b-a4b-it`](../../../runs/kc1__google-gemma-4-26b-a4b-it/) | 6 | 6 | 11 | 1 | 5 | 5 | 0.0000 | yes | `f3fbccba66c71080` |
+| Controls B (kc2) | [`kc2__google-gemma-4-26b-a4b-it`](../../../runs/kc2__google-gemma-4-26b-a4b-it/) | 12 | 12 | 37 | 5 | 4 | 4 | 0.0000 | yes | `6b7e0eb9fc8f60e7` |
+| Controls C (kc3) | [`kc3__google-gemma-4-26b-a4b-it`](../../../runs/kc3__google-gemma-4-26b-a4b-it/) | 6 | 6 | 12 | 4 | 2 | 2 | 0.0000 | yes | `f6e5a127e7c30c09` |
+| Set X (kx1) | [`kx1__google-gemma-4-26b-a4b-it`](../../../runs/kx1__google-gemma-4-26b-a4b-it/) | 48 | 48 | 87 | 21 | 0 | 0 | 0.0000 | yes | `c19658a572c684e2` |
 
 Strict and lenient counts cover graded items (Set X extraction is scored separately as edge F1 in the report).
 

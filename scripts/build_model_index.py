@@ -41,6 +41,9 @@ MODELS = [
     ("groq-qwen-qwen3.8-27b", "qwen3.8-27b", "qwen/qwen3.8-27b", "Alibaba (Qwen)", "free", "Groq free tier (console.groq.com), team accounts 1 and 2", "Groq cloud", None, ["groq"], []),
     ("google-gemma-4-31b-it", "gemma-4-31b", "gemma-4-31b-it", "Google", "free", "Google AI Studio free tier", "Google cloud", None, ["gemma-4-31b"], []),
     ("google-gemma-4-26b-a4b-it", "gemma-4-26b-a4b", "gemma-4-26b-a4b-it", "Google", "free", "Google AI Studio free tier", "Google cloud", None, ["gemma-4-26b"], []),
+    ("google-gemini-3.1-flash-lite", "gemini-3.1-flash-lite", "gemini-3.1-flash-lite", "Google", "free", "Google AI Studio free tier", "Google cloud", None, ["gemini-3.1-flash-lite"], []),
+    ("google-gemini-3.8-flash", "gemini-3.8-flash", "gemini-3.8-flash", "Google", "free", "Google AI Studio free tier", "Google cloud", None, ["gemini-3.8-flash"], []),
+    ("google-gemini-3.5-flash", "gemini-3.5-flash", "gemini-3.5-flash", "Google", "free", "Google AI Studio free tier", "Google cloud", None, ["gemini-3.5-flash"], []),
     ("openai-gpt-6-luna", "gpt-6-luna", "gpt-6-luna", "OpenAI", "paid", OA, "OpenAI cloud", None, [], ["paid/openai.log", "paid/openai_repeat.log"]),
     ("openai-gpt-6.2-sol", "gpt-6.2-sol", "gpt-6.2-sol", "OpenAI", "paid", OA, "OpenAI cloud", "openai-sol", [], ["paid/openai.log", "paid/openai_repeat.log", "paid/openai_scale.log"]),
     ("openai-gpt-6.2-astra", "gpt-6.2-astra", "gpt-6.2-astra", "OpenAI", "paid", OA, "OpenAI cloud", None, [], ["paid/openai.log"]),
@@ -97,6 +100,8 @@ def main():
     all_logs = sorted(p for p in EV.rglob("*.log") if OUT not in p.parents)
     summary = []
     for suffix, slug, shown, maker, tier, source, where, scale, tokens, extra_logs in MODELS:
+        if not any((EV / "runs").glob(f"*__{suffix}")):
+            continue
         page = OUT / tier / slug
         page.mkdir(parents=True)
         up = "../../.."  # evidence/models/<tier>/<slug>/ -> evidence/

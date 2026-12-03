@@ -21,7 +21,7 @@ Every run folder holds `run.json` (model, interface, settings, key variable name
 | Controls A (kc1) | [`kc1__nvidia-z-ai-glm-5.3-flash`](../../../runs/kc1__nvidia-z-ai-glm-5.3-flash/) | 6 | 6 | 0 | 0 | 6 | 6 | 0.0000 | yes | `3808b1cd51890ef9` |
 | Controls B (kc2) | [`kc2__nvidia-z-ai-glm-5.3-flash`](../../../runs/kc2__nvidia-z-ai-glm-5.3-flash/) | 12 | 12 | 0 | 1 | 9 | 10 | 0.0000 | yes | `bdc2633d8f2713d0` |
 | Controls C (kc3) | [`kc3__nvidia-z-ai-glm-5.3-flash`](../../../runs/kc3__nvidia-z-ai-glm-5.3-flash/) | 6 | 6 | 0 | 1 | 5 | 5 | 0.0000 | yes | `89c806068fab985b` |
-| Set X (kx1) | [`kx1__nvidia-z-ai-glm-5.3-flash`](../../../runs/kx1__nvidia-z-ai-glm-5.3-flash/) | 10 | 10 | 0 | 5 | 0 | 0 | 0.0000 | no | `afa9783cfa812ff1` |
+| Set X (kx1) | [`kx1__nvidia-z-ai-glm-5.3-flash`](../../../runs/kx1__nvidia-z-ai-glm-5.3-flash/) | 48 | 48 | 0 | 15 | 0 | 0 | 0.0000 | yes | `0ffce34faeb3503a` |
 
 Strict and lenient counts cover graded items (Set X extraction is scored separately as edge F1 in the report).
 

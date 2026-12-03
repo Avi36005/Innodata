@@ -15,7 +15,7 @@ release.
 ## Results at a glance
 
 <!--FILL-AT-REPORT: refresh numbers from evidence/report/ after the last runs finish-->
-27 vision models (16 free, 11 paid) answered the same 141 graded questions on held-out charts (plus 48 graph-extraction
+28 vision models (17 free, 11 paid) answered the same 141 graded questions on held-out charts (plus 48 graph-extraction
 charts). Strict scoring: the answer **and** the supporting path must be right, in the exact JSON format asked for.
 
 | Rank | Model | Maker | Fully correct (strict) | Cost (US$) |
@@ -29,7 +29,7 @@ charts). Strict scoring: the answer **and** the supporting path must be right, i
 | 7 | HY4 Flash | Tencent | 119 / 141 | 0.20 |
 | 8 | Mistral Large 4 (best free model) | Mistral AI | 107 / 141 | free |
 
-Full table for all 27 models: [`evidence/models/`](evidence/models/README.md).
+Full table for all 28 models: [`evidence/models/`](evidence/models/README.md).
 
 **What we found**
 - **Reading the chart is not the hard part; following the instructions is.** Claude Sonnet 5.5 got 136 / 141 right
@@ -74,12 +74,12 @@ Everything works offline after installation. No route can call a model or spend 
 
 ## Models tested: who made them, where they ran, what they cost
 
-**27 models from 14 makers: 16 free, 11 paid.**
+**28 models from 14 makers: 17 free, 11 paid.**
 
 - Same frozen charts, same prompt, temperature 0 for all (GPT models only accept their default).
 - Every reply is kept word-for-word in a sealed log. Failed probes are in `evidence/probes_failed/`.
 
-### Free models (16)
+### Free models (17)
 
 | # | Model | Maker | Source |
 |---|---|---|---|
@@ -99,22 +99,23 @@ Everything works offline after installation. No route can call a model or spend 
 | 14 | Qwen3.8 27B | Alibaba | Groq (free) |
 | 15 | Gemma 4 31B | Google | Google AI Studio (free) |
 | 16 | Gemma 4 26B A4B | Google | Google AI Studio (free) |
+| 17 | Gemini 3.1 Flash-Lite | Google | Google AI Studio (free) |
 
 ### Paid models (11)
 
 | # | Model | Maker | Source | Cost (US$) |
 |---|---|---|---|---|
-| 17 | GPT-6 Luna | OpenAI | OpenAI API | 0.26 |
-| 18 | GPT-6.2 Sol | OpenAI | OpenAI API | 3.16 |
-| 19 | GPT-6.2 Astra | OpenAI | OpenAI API | 3.73 |
-| 20 | Claude Haiku 5.5 | Anthropic | OpenRouter | 0.09 |
-| 21 | Claude Sonnet 5.5 | Anthropic | OpenRouter | 1.51 |
-| 22 | Gemini 4 Hydrogen | Google | OpenRouter | 2.04 |
-| 23 | Qwen4 Max | Alibaba | OpenRouter | 0.99 |
-| 24 | Muse Ember | Meta | OpenRouter | 0.24 |
-| 25 | DeepSeek V4.1 Flash | DeepSeek | OpenRouter | 0.70 |
-| 26 | HY4 Flash | Tencent | OpenRouter | 0.20 |
-| 27 | Nova 2 Lite | Amazon | OpenRouter | 0.07 |
+| 18 | GPT-6 Luna | OpenAI | OpenAI API | 0.26 |
+| 19 | GPT-6.2 Sol | OpenAI | OpenAI API | 3.16 |
+| 20 | GPT-6.2 Astra | OpenAI | OpenAI API | 3.73 |
+| 21 | Claude Haiku 5.5 | Anthropic | OpenRouter | 0.09 |
+| 22 | Claude Sonnet 5.5 | Anthropic | OpenRouter | 1.51 |
+| 23 | Gemini 4 Hydrogen | Google | OpenRouter | 2.04 |
+| 24 | Qwen4 Max | Alibaba | OpenRouter | 0.99 |
+| 25 | Muse Ember | Meta | OpenRouter | 0.24 |
+| 26 | DeepSeek V4.1 Flash | DeepSeek | OpenRouter | 0.70 |
+| 27 | HY4 Flash | Tencent | OpenRouter | 0.20 |
+| 28 | Nova 2 Lite | Amazon | OpenRouter | 0.07 |
 | | **Total** | | | **13.00** (OpenAI 7.14 + OpenRouter 5.85) |
 
 Exact model IDs, accounts, settings, every run and its proofs: [`evidence/models/`](evidence/models/README.md).

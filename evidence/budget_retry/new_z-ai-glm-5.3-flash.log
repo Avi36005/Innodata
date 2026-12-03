@@ -6,3 +6,14 @@
 2026-12-02T17:03:08Z z-ai/glm-5.3-flash kb3 exit 0
 {'run_id': 'kb4__nvidia-z-ai-glm-5.3-flash', 'sent': 18, 'scored': 18}
 2026-12-02T17:48:12Z z-ai/glm-5.3-flash kb4 exit 0
+{'run_id': 'kb5__nvidia-z-ai-glm-5.3-flash', 'sent': 24, 'scored': 24}
+2026-12-02T19:20:04Z z-ai/glm-5.3-flash kb5 exit 0
+{'run_id': 'kc1__nvidia-z-ai-glm-5.3-flash', 'sent': 6, 'scored': 6}
+2026-12-02T19:25:01Z z-ai/glm-5.3-flash kc1 exit 0
+{'run_id': 'kc2__nvidia-z-ai-glm-5.3-flash', 'sent': 12, 'scored': 12}
+2026-12-02T19:56:33Z z-ai/glm-5.3-flash kc2 exit 0
+{'run_id': 'kc3__nvidia-z-ai-glm-5.3-flash', 'sent': 6, 'scored': 6}
+2026-12-02T20:14:29Z z-ai/glm-5.3-flash kc3 exit 0
+{'run_id': 'kx1__nvidia-z-ai-glm-5.3-flash', 'sent': 48, 'summary': {'run_id': 'kx1__nvidia-z-ai-glm-5.3-flash', 'model_label': 'z-ai/glm-5.3-flash', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 0.515, 'micro_f1': 0.68, 'exact_graphs': 7, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 5, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.68, 'exact_graphs': 7}}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.948, 'micro_recall': 0.529, 'micro_f1': 0.679, 'exact_graphs': 10, 'reversed_arrows': 0, 'wrong_stakes': 6, 'cut_at_token_limit': 10, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.679, 'exact_graphs': 10}}}}}
+2026-12-02T23:27:59Z z-ai/glm-5.3-flash kx1 exit 0
+done 2026-12-02T23:27:59Z

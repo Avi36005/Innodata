@@ -36,7 +36,8 @@ Strict and lenient counts cover graded items (Set X extraction is scored separat
 | Set C (kb3) | [`kb3__ollama-qwen3.5-9b-think__budget32k`](../../../runs/kb3__ollama-qwen3.5-9b-think__budget32k/) | 18 | 9 | 0 | 7 | 0 | 0 | 0.0000 | yes | `d74b86f2f2a3d97d` |
 | Set D (kb4) | [`kb4__ollama-qwen3.5-9b-think__budget32k`](../../../runs/kb4__ollama-qwen3.5-9b-think__budget32k/) | 18 | 5 | 0 | 5 | 0 | 0 | 0.0000 | yes | `6bdc4f30545d11b9` |
 | Set E (kb5) | [`kb5__ollama-qwen3.5-9b-think__budget32k`](../../../runs/kb5__ollama-qwen3.5-9b-think__budget32k/) | 24 | 4 | 0 | 4 | 0 | 0 | 0.0000 | yes | `3952f30833a899de` |
-| Controls B (kc2) | [`kc2__ollama-qwen3.5-9b-think__budget32k`](../../../runs/kc2__ollama-qwen3.5-9b-think__budget32k/) | 1 | 1 | 0 | 1 | 0 | 0 | 0.0000 | no | `8efc99ad9f570246` |
+| Controls B (kc2) | [`kc2__ollama-qwen3.5-9b-think__budget32k`](../../../runs/kc2__ollama-qwen3.5-9b-think__budget32k/) | 12 | 2 | 0 | 2 | 0 | 0 | 0.0000 | yes | `11f043f83647181b` |
+| Controls C (kc3) | [`kc3__ollama-qwen3.5-9b-think__budget32k`](../../../runs/kc3__ollama-qwen3.5-9b-think__budget32k/) | 6 | 2 | 0 | 2 | 0 | 0 | 0.0000 | yes | `453828601efbe918` |
 | Set X (kx1) | [`kx1__ollama-qwen3.5-9b-think`](../../../runs/kx1__ollama-qwen3.5-9b-think/) | 1 | 1 | 1 | 0 | 0 | 0 | 0.0000 | yes | `d051e9d8335dbcc0` |
 
 ## Logs
