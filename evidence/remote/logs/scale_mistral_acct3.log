@@ -1,2 +1,10 @@
 == pass 1 scale-v2-L2 Thu Dec  3 15:54:05 UTC 2026
 == fast pass 1 scale-v2-L2 conc4 Fri Dec  4 09:23:02 UTC 2026
+  nv-mistral-scale-v2-L2: 10/29  351s/item effective  ETA 1.9h
+  nv-mistral-scale-v2-L2: 20/29  312s/item effective  ETA 0.8h
+{'run_id': 'nv-mistral-scale-v2-L2', 'sent': 29, 'seconds': 9562.6}
+{'scored': 150}
+== fast pass 2 scale-v2-L2 conc4 Fri Dec  4 12:02:26 UTC 2026
+{'run_id': 'nv-mistral-scale-v2-L2', 'sent': 0, 'seconds': 0.0}
+{'scored': 150}
+== done (fast) Fri Dec  4 12:02:27 UTC 2026

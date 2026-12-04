@@ -1,6 +1,6 @@
 # Findings (recomputed by `ofactory report`)
 
-Generated 2026-12-03T18:23:06Z. Every reply is graded with parser 1.4. Each frozen set keeps the versions it was built with:
+Generated 2026-12-04T12:02:58Z. Every reply is graded with parser 1.4. Each frozen set keeps the versions it was built with:
 
 - `dataset`: benchmark ps2-ownership-1.0, generator 1.0, renderer 1.0, prompt 1.0
 - `dataset-v2`: benchmark ps2-ownership-2.2, generator 2.0, renderer 2.2, prompt 1.0
@@ -5005,6 +5005,33 @@ A case right in writing but missed on the charts is *consistent with* a visual-t
 - Name the intermediary: joint 33/33 (100.0%), invalid 0.
 - One-chain percentage: joint 34/34 (100.0%), invalid 0.
 - Two-path total: joint 32/32 (100.0%), invalid 0.
+
+### mistralai/mistral-large-4-1t-a52b · run `nv-mistral-scale-v2-L1` · 150 items scored
+
+- Full image (original + changed): value 68/100 (68.0%), evidence 68/100 (68.0%), joint 68/100 (68.0%).
+- Changed pairs both jointly correct: 23/50 (46.0%).
+- Redraw: answer stable 40/43 (93.0%), correct and stable 38/50 (76.0%).
+- Name the intermediary: joint 24/34 (70.6%), invalid 2.
+- One-chain percentage: joint 21/34 (61.8%), invalid 6.
+- Two-path total: joint 23/32 (71.9%), invalid 4.
+
+### mistralai/mistral-large-4-1t-a52b · run `nv-mistral-scale-v2-L2` · 150 items scored
+
+- Full image (original + changed): value 70/100 (70.0%), evidence 70/100 (70.0%), joint 70/100 (70.0%).
+- Changed pairs both jointly correct: 25/50 (50.0%).
+- Redraw: answer stable 35/43 (81.4%), correct and stable 34/50 (68.0%).
+- Name the intermediary: joint 23/34 (67.6%), invalid 1.
+- One-chain percentage: joint 31/34 (91.2%), invalid 1.
+- Two-path total: joint 16/32 (50.0%), invalid 6.
+
+### mistralai/mistral-large-4-1t-a52b · run `nv-mistral-scale-v3-L3` · 150 items scored
+
+- Full image (original + changed): value 68/100 (68.0%), evidence 70/100 (70.0%), joint 68/100 (68.0%).
+- Changed pairs both jointly correct: 22/50 (44.0%).
+- Redraw: answer stable 29/45 (64.4%), correct and stable 29/50 (58.0%).
+- Name the intermediary: joint 25/34 (73.5%), invalid 0.
+- One-chain percentage: joint 25/34 (73.5%), invalid 4.
+- Two-path total: joint 18/32 (56.2%), invalid 2.
 
 ### nvidia/nemotron-3-nano-omni-30b-a3b-reasoning · run `nv-nanoOmni-scale-v1` · 150 items scored
 

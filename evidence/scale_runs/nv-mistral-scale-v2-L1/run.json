@@ -1,0 +1,19 @@
+{
+ "run_id": "nv-mistral-scale-v2-L1",
+ "model_label": "mistralai/mistral-large-4-1t-a52b",
+ "model_version": "mistralai/mistral-large-4-1t-a52b",
+ "interface": "nvidia-api",
+ "kind": "remote-free",
+ "scale_run": "scale-v2-L1",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "concurrency": 2,
+ "key_variable": "NVIDIA_API_KEY",
+ "transport": "stream",
+ "prompt_template_hash": "a39520856e52838e12febe115fa30340d453e55e1c303f98132b3c97a48d816f",
+ "parser_version": "1.4",
+ "cost_usd": 0.0,
+ "created_utc": "2026-12-03T02:25:26Z"
+}

@@ -1,7 +1,7 @@
 {
  "what": "Wrong answers found without any answer key: a redraw must keep the answer, a moved arrow must change it.",
  "models": 28,
- "report_generated_utc": "2026-12-03T18:23:06Z",
+ "report_generated_utc": "2026-12-04T12:02:58Z",
  "cases_with_all_three_versions": 504,
  "caught_without_key": {
   "k": 317,
