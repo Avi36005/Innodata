@@ -9,8 +9,8 @@ Where everything lives, and what is safe to publish.
 | `ownership_factory/` | All code: generators, renderers, solvers, scorer, runners, report | yes |
 | `web/` | The local web app (`ofactory serve`) | yes |
 | `tests/` | Test suite (`pytest`) | yes |
-| `scripts/` | Active job scripts (NVIDIA, Groq, budget retry, OCR, browser QA, log redaction) | yes |
-| `scripts/archive/` | One-off queues that already ran (history only, do not run) | yes |
+| `scripts/` | Active tools: browser QA, model index builder, OCR worker, log redaction, job checks, coverage | yes |
+| `scripts/archive/` | Every one-off job script that produced a run: local GPU queues, NVIDIA/Groq/Google/OpenAI/OpenRouter runners, budget retries, rebuilds (history only, do not run) | yes |
 | `docs/` | Design, dataset card, guardrails, technical explanation, this file | yes |
 | `assets/fonts/` | Bundled fonts so images rebuild byte-identically | yes |
 | `data/dataset*/` | The five frozen datasets: images plus `manifest.json` (**contains the answer keys**) | team decision |
@@ -23,11 +23,13 @@ Where everything lives, and what is safe to publish.
 | `evidence/scale_runs/` | Scale-set runs | yes |
 | `evidence/report/` | `FINDINGS.md`, `summary.json`, history snapshots with log fingerprints | yes |
 | `evidence/remote/` | Remote model lists, vision probe, per-model NVIDIA logs | yes (after `scripts/redact_logs.py`) |
-| `evidence/logs/` | Local queue, Groq, OCR and data-build logs | yes (after `scripts/redact_logs.py`) |
+| `evidence/logs/` | Local queue, Groq, OCR, data-build and report-rebuild logs (`rebuilds/`) | yes (after `scripts/redact_logs.py`) |
 | `evidence/budget_retry/` | Logs of the budget retry jobs | yes (after redaction) |
+| `evidence/models/` | One page per model: maker, source, cost, every run folder and log (built by `scripts/build_model_index.py`) | yes |
+| `evidence/paid/` | Paid-run logs and the spend ledger's supporting records | yes |
 | `evidence/ocr_gate/`, `qa/`, `grader_sweep/`, `scale_analysis/`, `parser_changes/`, `rebuilds/`, `smoke/` | Validation evidence | yes |
 | `evidence/human_readback/` | Blind human readback kit; `private_mapping.json` holds its answers | kit yes; answers team decision |
-| `submission/` | Deck, video script, dashboard text | teammates' commit |
+| `submission/` | Deck (organiser template in `submission/template/`), video script, dashboard text | teammates' commit |
 | `research/`, `STATUS.md` | Internal notes and competitor research | **never** (git-ignored) |
 | `.env` | API keys | **never** (git-ignored) |
 
@@ -53,4 +55,4 @@ runs it, and every run ID and sealed ledger already uses these IDs. People read 
 
 1. `.venv/bin/python scripts/redact_logs.py` (home paths in logs become `~`).
 2. Grep staged files for key patterns (`nvapi-`, `sk-or-`, `sk-`, `AIza`, `gsk_`), home paths and e-mail addresses.
-3. Release scan: `.venv/bin/python -c "from ownership_factory.guardrails import release_scan; print(release_scan())"` must print `[]`.
+3. Release scan: `.venv/bin/python -c "from ownership_factory.guardrails import release_scan; print(release_scan())"` must print `[]` (on a working machine it also lists the git-ignored `.env`, which is expected).

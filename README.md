@@ -262,11 +262,15 @@ append-only ledgers, a strict web security policy, and a release secret scan. Se
 ownership_factory/   generator, solvers, layouts, renderers, pixel QA, blind export, runners, scorer, report
 web/                 local white web app (stdlib server + static HTML/CSS/JS, bundled OFL fonts)
 tests/               pytest suite
-data/                regenerated datasets and scale sets (frozen manifests are hash-checked)
-evidence/            frozen bundles, raw model replies (append-only), scores, report, QA screenshots
-docs/                design, visual QA, guardrails, dataset card, findings, demo script
-research/            competitor scan (internal; not part of the release)
+scripts/             active tools: browser QA, model index, OCR worker, log redaction, job checks
+scripts/archive/     the one-off job scripts that produced every run (history; do not re-run)
+assets/fonts/        bundled fonts, so every image rebuilds byte for byte
+data/                frozen datasets (manifests are hash-checked); scale sets regenerate from seeds
+evidence/            frozen bundles, raw model replies (sealed, append-only), scores, report, QA, logs
+docs/                design, technical explanation, dataset card, guardrails, visual QA, project layout
 ```
+
+Full folder guide, including what is safe to publish: [`docs/PROJECT_LAYOUT.md`](docs/PROJECT_LAYOUT.md).
 
 ## Limits
 

@@ -106,7 +106,7 @@ def test_display_reply_is_plain_and_capped():
 
 def test_release_scan_finds_planted_secret(tmp_path):
     (tmp_path / "notes.md").write_text("key: sk-or-v1-" + "a" * 40)
-    (tmp_path / "x.py").write_text("p = '/Users/someone/projects/x'")
+    (tmp_path / "x.py").write_text("p = '/" + "Users/someone/projects/x'")  # split so this file passes its own scan
     probs = G.release_scan(tmp_path)
     assert any("openrouter_key" in p for p in probs) and any("personal absolute path" in p for p in probs)
 
