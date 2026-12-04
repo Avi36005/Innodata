@@ -267,6 +267,24 @@ def _hide_models(obj):
     return obj
 
 
+_RESULTS_CACHE: dict = {}
+_RESULTS_LOCK = threading.Lock()
+
+
+def _results_payload() -> tuple[bytes, bytes]:
+    """The /api/results body (raw, gzip), rebuilt only when the report files change (4 Dec: was ~0.7 s per request)."""
+    s = EVIDENCE / "report" / "summary.json"
+    it = EVIDENCE / "report" / "items.json"
+    key = tuple((p.stat().st_mtime_ns, p.stat().st_size) if p.exists() else None for p in (s, it))
+    with _RESULTS_LOCK:
+        if _RESULTS_CACHE.get("key") != key:
+            obj = _hide_models({"summary": json.loads(s.read_text()) if s.exists() else None,
+                                "items": json.loads(it.read_text()) if it.exists() else []})
+            raw = json.dumps(obj, ensure_ascii=False).encode()
+            _RESULTS_CACHE.update(key=key, raw=raw, gz=gzip.compress(raw, compresslevel=6))
+        return _RESULTS_CACHE["raw"], _RESULTS_CACHE["gz"]
+
+
 class Handler(BaseHTTPRequestHandler):
     server_version = "ownership-factory"
     sys_version = ""
@@ -375,10 +393,12 @@ class Handler(BaseHTTPRequestHandler):
             if u.path == "/api/verify":
                 return self._json(verify_record(q.get("run_id", ""), q.get("blind_id", "")))
             if u.path == "/api/results":
-                s = EVIDENCE / "report" / "summary.json"
-                it = EVIDENCE / "report" / "items.json"
-                return self._json(_hide_models({"summary": json.loads(s.read_text()) if s.exists() else None,
-                                                "items": json.loads(it.read_text()) if it.exists() else []}))
+                raw, gz = _results_payload()
+                use_gz = "gzip" in (self.headers.get("Accept-Encoding") or "")
+                body = gz if use_gz else raw
+                extra = {"Vary": "Accept-Encoding", **({"Content-Encoding": "gzip"} if use_gz else {})}
+                self._headers(200, length=len(body), extra=extra)
+                return self.wfile.write(body)
             m = re.fullmatch(r"/evidence-img/([a-z0-9-]+)/(\d{2}_q-[0-9a-f]{6})\.png", u.path)
             if m and BUNDLE_RE.match(m.group(1)) and STEM_RE.match(m.group(2)):
                 return self._file(EVIDENCE / "bundles" / m.group(1) / "operator" / "items" / f"{m.group(2)}.png",

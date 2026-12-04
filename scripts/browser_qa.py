@@ -284,7 +284,11 @@ async def main():
         await pg.wait_for_selector("#proof .answer-big")
         ok_gen = (await pg.inner_text("#proof")).strip() != ""
         await pg.click("#nav-results")
-        await pg.wait_for_timeout(800)
+        try:  # wait for the results to render rather than a fixed 0.8 s (flaky under load, 4 Dec)
+            await pg.wait_for_function("""() => { const t = document.querySelector('#view-results')?.innerText || '';
+                return t.includes('Ranking') || t.includes('No runs yet'); }""", timeout=15000)
+        except Exception:
+            pass
         res_txt = await pg.inner_text("#view-results")
         rec("offline: fresh chart generated and revealed with external network blocked", ok_gen and not blocked,
             f"blocked={blocked[:2]}")
