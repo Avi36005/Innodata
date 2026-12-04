@@ -99,17 +99,25 @@ async function loadCase(params, { focus = false } = {}) {
   } catch (e) {
     if (token !== state.reqToken) return;
     const keep = state.lastGood ? ` Still showing ${state.lastGood.title}.` : "";
+    e.message = e.message.replace(/\.?\s*$/, ".");
     setSeedMsg(`${e.message}${keep}`, true, true);
     announce(`Could not generate the chart. ${e.message}`);
   } finally {
     if (token === state.reqToken) { $("#busy").hidden = true; }
   }
 }
+function syncLevel() {  /* compliance and probe tasks are always scanned pages (level 2) */
+  const f = state.meta.families.find(x => x.id === $("#family").value) || {};
+  const fixed = !!(f.pack || f.probe), lv = $("#level");
+  [...lv.options].forEach(o => { o.disabled = fixed && o.value !== "2"; });
+  if (fixed) lv.value = "2";
+  lv.title = fixed ? "This task always uses a scanned group-structure page (level 2)." : "";
+}
 function setSeedMsg(msg, isError = false, retry = false) {
   const m = $("#seed-msg");
   m.textContent = msg;
   m.classList.toggle("error", isError);
-  $("#seed").setAttribute("aria-invalid", isError && /seed/i.test(msg) ? "true" : "false");
+  $("#seed").setAttribute("aria-invalid", isError && $("#seed").value.trim() && /seed/i.test(msg) ? "true" : "false");
   if (retry) m.append(" ", el("button", { type: "button", class: "btn ghost small", text: "Retry", onclick: () => $("#gen-form").requestSubmit() }));
 }
 
@@ -241,6 +249,12 @@ function renderProof() {
       el("div", { class: "kv", text: `Original answer ${data.original_proof.answer} · redrawn answer ${data.proof.answer}` })));
   }
 }
+function nearStart(pts, along, side) {  /* a point `along` px from pts[0] on the first segment, shifted `side` px to its left */
+  const a = pts[0], b = pts[1] || pts[0];
+  const dx = b[0] - a[0], dy = b[1] - a[1], len = Math.hypot(dx, dy) || 1;
+  const t = Math.min(along, len * 0.35) / len;
+  return [a[0] + dx * t + (-dy / len) * side, a[1] + dy * t + (dx / len) * side];
+}
 function drawOverlay() {
   for (const svg of [$("#overlay"), $("#enlarge-overlay")]) {
     svg.replaceChildren();
@@ -259,9 +273,8 @@ function drawOverlay() {
       });
       const s0 = c.steps[0].geom;
       const badge = document.createElementNS(SVGNS, "g"); badge.setAttribute("class", "ov-badge");
-      const pl = (s0.points || [s0.tail, s0.line_end]).map(warp);
-      const mid = pl[Math.floor((pl.length - 1) / 2)], nxt = pl[Math.floor((pl.length - 1) / 2) + 1] || mid;
-      const mx = (mid[0] + nxt[0]) / 2 + 22, my = (mid[1] + nxt[1]) / 2 - 18;
+      /* badge near the start of the first arrow, beside it: the % label sits at the arrow's middle */
+      const [mx, my] = nearStart((s0.points || [s0.tail, s0.line_end]).map(warp), 34, 22);
       const circ = document.createElementNS(SVGNS, "circle"); circ.setAttribute("cx", mx); circ.setAttribute("cy", my); circ.setAttribute("r", 14);
       const t = document.createElementNS(SVGNS, "text"); t.setAttribute("x", mx); t.setAttribute("y", my + 6); t.setAttribute("text-anchor", "middle"); t.textContent = String(i + 1);
       badge.append(circ, t); svg.append(badge);
@@ -274,8 +287,9 @@ function drawOverlay() {
         l.setAttribute("points", cpts.map(p => p.join(",")).join(" "));
         l.setAttribute("class", "ov-change"); svg.append(l);
         const lab = document.createElementNS(SVGNS, "g"); lab.setAttribute("class", "ov-change-label");
-        const a0 = cpts[0], a1 = cpts[1] || cpts[0];
-        const x = Math.min((a0[0] + a1[0]) / 2 + 18, state.kase.variants[state.variant].canvas[0] - 130), y = (a0[1] + a1[1]) / 2 + 30;
+        const [W2, H2] = state.kase.variants[state.variant].canvas;
+        let [x, y] = nearStart(cpts.slice().reverse(), 46, 34);  /* beside the arrow head, away from its % label */
+        x = Math.max(8, Math.min(x - 56, W2 - 130)); y = Math.max(26, Math.min(y + 6, H2 - 10));
         const r = document.createElementNS(SVGNS, "rect"); r.setAttribute("x", x - 6); r.setAttribute("y", y - 20); r.setAttribute("width", 118); r.setAttribute("height", 28); r.setAttribute("rx", 6);
         const tx = document.createElementNS(SVGNS, "text"); tx.setAttribute("x", x); tx.setAttribute("y", y); tx.textContent = "moved arrow";
         lab.append(r, tx); svg.append(lab);
@@ -373,11 +387,15 @@ async function checkAnswer(ev) {
       missing_path: "A contributing path is missing.", extra_path: "An extra path was included.",
       reversed_path: "A path runs in the wrong direction (owner must come first).", duplicate_path: "The same path appears twice.",
       unknown_node: "A name is not on this chart.", wrong_path: "The path does not match the arrows.", no_paths: "No path was given.",
-      wrong_company: "That company is not the intermediary.", missing_percent_sign: "Add the % sign (18% not 0.18).",
-      not_a_percentage: "Enter a percentage such as 18.00%.", unknown_name: "That name is not on this chart.",
+      wrong_company: "That company is not the intermediary.", missing_percent_sign: "Add the % sign (12.5% not 0.125).",
+      wrong_decision: "The Yes/No decision is not right for this threshold.", not_yes_or_no: "Answer Yes or No.",
+      abstained_when_answerable: "This chart can be answered, so Cannot determine is not right here.",
+      not_a_percentage: "Enter a percentage such as 12.50%.", unknown_name: "That name is not on this chart.",
       number_for_name_question: "This question asks for a company name.",
     };
-    const vtxt = g.value_ok ? "Answer correct" : `Answer incorrect. ${reason[g.value_detail] || (g.value_detail || "").replace(/^value /, "Value ")}`;
+    const vd = g.value_detail || "", shown = !!state.revealed[state.variant];
+    const vwhy = reason[vd] || (/^value /.test(vd) ? (shown ? vd.replace(/^value /, "You gave ").replace(" != ", "; the verified answer is ") + "." : "That is not the verified value. Reveal the answer to see it.") : "");
+    const vtxt = g.value_ok ? "Answer correct" : `Answer incorrect. ${vwhy}`;
     const etxt = g.evidence_ok ? "Path evidence correct" : `Path evidence incorrect. ${reason[g.evidence_detail] || ""}`;
     out.append(el("div", { class: "verdicts" },
       el("div", { class: `verdict ${g.value_ok ? "ok" : "bad"}` }, el("span", { class: "icon", "aria-hidden": "true", text: g.value_ok ? "✓" : "✗" }), vtxt),
@@ -396,7 +414,10 @@ function openEnlarge() {
   $("#enlarge-img").src = $("#chart-img").src; $("#enlarge-img").alt = $("#chart-img").alt;
   const [cw, chh] = state.kase.variants[state.variant].canvas;
   const fr = $("#enlarge .chart-frame.big");
-  fr.style.width = `${cw}px`; fr.style.aspectRatio = `${cw} / ${chh}`;
+  /* fit the whole chart on screen; on phones keep it large and let the box scroll (that is the point of enlarging) */
+  const fit = Math.min(cw, window.innerWidth * 0.94 - 34, (window.innerHeight * 0.94 - 66 - 34) * cw / chh);
+  const w = window.innerWidth < 700 ? Math.min(cw, 900) : Math.max(320, fit);
+  fr.style.width = `${Math.round(w)}px`; fr.style.aspectRatio = `${cw} / ${chh}`;
   $("#enlarge-overlay").setAttribute("viewBox", `0 0 ${cw} ${chh}`);
   drawOverlay();
   d.showModal();
@@ -663,7 +684,7 @@ async function boot() {
     if (s) params.seed = s;
     loadCase(params, { focus: true });
   });
-  $("#family").addEventListener("change", () => { $("#seed").value = ""; });
+  $("#family").addEventListener("change", () => { $("#seed").value = ""; syncLevel(); });
   $("#level").addEventListener("change", () => { $("#seed").value = ""; });
   $("#worked").addEventListener("change", ev => { if (ev.target.value) loadCase({ case: ev.target.value }, { focus: true }); });
   $("#btn-reveal").addEventListener("click", reveal);
@@ -677,6 +698,7 @@ async function boot() {
   $("#btn-enlarge").addEventListener("click", openEnlarge);
   $("#btn-close-enlarge").addEventListener("click", () => { $("#enlarge").close(); });
   $("#enlarge").addEventListener("close", () => $("#btn-enlarge").focus());
+  $("#enlarge").addEventListener("click", ev => { if (ev.target === $("#enlarge")) $("#enlarge").close(); });  /* backdrop click */
   ["#f-condition", "#f-family", "#f-model", "#f-level"].forEach(s => $(s).addEventListener("change", () => { state.selectedRow = null; state.itemsLimit = PAGE; renderResults(); }));
   resetTry();
   await loadCase({ case: "worked-A" });

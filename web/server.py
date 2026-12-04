@@ -410,18 +410,25 @@ class Handler(BaseHTTPRequestHandler):
                     seed = validate_seed(q.get("seed"))
                 except ValueError as e:
                     return self._err(400, str(e))
-                if seed is None:
-                    seed = secrets.randbelow(2**31 - 1)
                 lvl = q.get("level", "0")
                 if lvl not in ("0", "1", "2", "3"):
                     return self._err(400, "Unknown level.")
-                if fam in PACK_FAMILIES:  # compliance pack: always a scanned Indian group-structure page
-                    key = f"P:{fam}:{seed}:{GENERATOR3_VERSION}"
-                elif fam in PROBE_LABELS:  # hidden-stake probe: always a scanned level-2 page
-                    key = f"H:{fam}:{seed}:{GENERATOR2_VERSION}"
-                else:
-                    key = f"{fam}:{seed}:{GENERATOR_VERSION}" if lvl == "0" else f"L{lvl}:{fam}:{seed}:{GENERATOR2_VERSION}"
-                return self._json(case_payload(get_case(key)))
+
+                def key_for(sd: int) -> str:
+                    if fam in PACK_FAMILIES:  # compliance pack: always a scanned Indian group-structure page
+                        return f"P:{fam}:{sd}:{GENERATOR3_VERSION}"
+                    if fam in PROBE_LABELS:  # hidden-stake probe: always a scanned level-2 page
+                        return f"H:{fam}:{sd}:{GENERATOR2_VERSION}"
+                    return f"{fam}:{sd}:{GENERATOR_VERSION}" if lvl == "0" else f"L{lvl}:{fam}:{sd}:{GENERATOR2_VERSION}"
+
+                if seed is not None:  # a seed the user typed: exactly that chart, or a clear error
+                    return self._json(case_payload(get_case(key_for(seed))))
+                for attempt in range(4):  # no seed given: some random seeds have no valid case, so draw another
+                    try:
+                        return self._json(case_payload(get_case(key_for(secrets.randbelow(2**31 - 1)))))
+                    except RuntimeError:
+                        if attempt == 3:
+                            raise
             m = re.fullmatch(r"/img/([A-Za-z0-9_:.\-]{1,90})/(base|rewire|redraw|hidden_on|hidden_off)\.png", u.path)
             if m:
                 c = get_case(m.group(1))
@@ -453,7 +460,7 @@ class Handler(BaseHTTPRequestHandler):
         except KeyError:
             return self._err(404, "Unknown chart. Generate it again.")
         except RuntimeError as e:
-            return self._err(422, f"No valid chart for this seed: {e}"[:300])
+            return self._err(422, "No valid chart could be drawn for this seed. Leave the seed blank for a new chart, or try another seed.")
         except BrokenPipeError:
             return None
 
