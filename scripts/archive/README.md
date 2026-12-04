@@ -15,5 +15,6 @@ They were written to run from `scripts/` (`cd "$(dirname "$0")/.."`), so paths i
 | `budget_retry*.sh` | Re-sends of replies cut at the 16k-token limit, at 32k (`__budget32k` runs, secondary only) |
 | `build_pack.sh`, `rebuild_v2.sh` | Frozen dataset and bundle builds |
 | `final_rebuild*.sh` | Report and deck rebuild jobs (3 Dec; the last one was cancelled before it ran) |
+| `mistral_*.sh` | Mistral Large 4 scale runs L2/L3 (3–4 Dec); `*_fast.sh` resumed them at concurrency 4 on the same keys; all 150/150 |
 
 Logs: `evidence/logs/`, `evidence/remote/logs/`, `evidence/budget_retry/`, `evidence/paid/`.
