@@ -20,6 +20,7 @@ import gzip
 import hashlib
 import json
 import mimetypes
+import os
 import re
 import secrets
 import sys
@@ -39,6 +40,7 @@ from ownership_factory.factory3 import build_case3  # noqa: E402
 from ownership_factory.factory4 import build_case4  # noqa: E402
 from ownership_factory.generator3 import GENERATOR3_VERSION, PACK_FAMILIES, THRESHOLD  # noqa: E402
 from ownership_factory.generator2 import GENERATOR2_VERSION  # noqa: E402
+from ownership_factory.sources import SOURCE_NAMES  # noqa: E402  (display names only; no runner)
 from ownership_factory.guardrails import (MAX_BODY_BYTES, SECURITY_HEADERS, validate_attempt,  # noqa: E402
                                           validate_seed)
 from ownership_factory.paths import EVIDENCE  # noqa: E402
@@ -272,20 +274,47 @@ _RESULTS_CACHE: dict = {}
 _RESULTS_LOCK = threading.Lock()
 
 
+def _model_info(summary: dict | None, ledger: Path) -> dict:
+    """Where each model ran (from its held-out runs) and what it cost (summed from the spend ledger, US$)."""
+    if not summary:
+        return {}
+    cost: dict = {}
+    if ledger.exists():
+        for line in ledger.read_text().splitlines():
+            if line.strip():
+                r = json.loads(line)
+                cost[r.get("note")] = cost.get(r.get("note"), 0.0) + float(r.get("cost_usd") or 0)
+    info: dict = {}
+    for run in summary.get("heldout_runs", {}).values():
+        m = run.get("model_label")
+        if m and m not in info:
+            info[m] = {"source": SOURCE_NAMES.get(run.get("interface"), run.get("interface") or ""),
+                       "cost_usd": round(cost.get(m, 0.0), 2)}
+    return info
+
+
 def _results_payload() -> tuple[bytes, bytes]:
     """The /api/results body (raw, gzip), rebuilt only when the report files change (4 Dec: was ~0.7 s per request)."""
     s = EVIDENCE / "report" / "summary.json"
     it = EVIDENCE / "report" / "items.json"
     lf = EVIDENCE / "report" / "label_free.json"  # scripts/label_free_check.py
-    key = tuple((p.stat().st_mtime_ns, p.stat().st_size) if p.exists() else None for p in (s, it, lf))
+    led = EVIDENCE / "spend_ledger.jsonl"
+    key = tuple((p.stat().st_mtime_ns, p.stat().st_size) if p.exists() else None for p in (s, it, lf, led))
     with _RESULTS_LOCK:
         if _RESULTS_CACHE.get("key") != key:
-            obj = _hide_models({"summary": json.loads(s.read_text()) if s.exists() else None,
+            summary = json.loads(s.read_text()) if s.exists() else None
+            obj = _hide_models({"summary": summary, "model_info": _model_info(summary, led),
                                 "items": json.loads(it.read_text()) if it.exists() else [],
                                 "label_free": json.loads(lf.read_text()) if lf.exists() else None})
             raw = json.dumps(obj, ensure_ascii=False).encode()
             _RESULTS_CACHE.update(key=key, raw=raw, gz=gzip.compress(raw, compresslevel=6))
         return _RESULTS_CACHE["raw"], _RESULTS_CACHE["gz"]
+
+
+# Off by default (the page may not be framed). The hosted demo sets OFACTORY_FRAME_ANCESTORS="https://huggingface.co"
+# so its own Space page can show the app; only plain https origins are accepted.
+FRAME_ANCESTORS = " ".join(o for o in os.environ.get("OFACTORY_FRAME_ANCESTORS", "").split()
+                           if re.fullmatch(r"https://[a-z0-9.-]+", o))
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -304,6 +333,10 @@ class Handler(BaseHTTPRequestHandler):
         for k, v in SECURITY_HEADERS.items():
             if k == "Cache-Control" and ctype.startswith(("font/", "text/css", "application/javascript", "image/")):
                 self.send_header(k, "max-age=3600")
+            elif FRAME_ANCESTORS and k == "X-Frame-Options":
+                continue  # superseded by the CSP frame-ancestors list below
+            elif FRAME_ANCESTORS and k == "Content-Security-Policy":
+                self.send_header(k, v.replace("frame-ancestors 'none'", "frame-ancestors " + FRAME_ANCESTORS))
             else:
                 self.send_header(k, v)
         if length is not None:
@@ -338,7 +371,7 @@ class Handler(BaseHTTPRequestHandler):
     def _index(self):
         """index.html with content-hashed CSS/JS links, so a browser never pairs new HTML with a cached old stylesheet."""
         html = (STATIC / "index.html").read_text()
-        for name in ("app.css", "app.js"):
+        for name in ("app.css", "app.js", "rail-init.js"):
             tag = hashlib.sha256((STATIC / name).read_bytes()).hexdigest()[:10]
             html = html.replace(f'"/static/{name}"', f'"/static/{name}?v={tag}"')
         data = html.encode()

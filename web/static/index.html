@@ -7,6 +7,7 @@
 <title>Can AI Follow the Ownership Chain?</title>
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/static/app.css">
+<script src="/static/rail-init.js"></script>
 <script src="/static/app.js" defer></script>
 </head>
 <body>
@@ -53,7 +54,7 @@
     <p class="side-label">Key results</p>
     <dl>
       <div><dt>28</dt><dd>vision models tested</dd></div>
-      <div><dt>138 / 138</dt><dd>best score, two models</dd></div>
+      <div><dt>138 / 138</dt><dd>questions right, best two models</dd></div>
       <div><dt>95%</dt><dd>of wrong answers caught, no key</dd></div>
     </dl>
   </section>
@@ -203,6 +204,7 @@
             <th scope="col">Answer</th><th scope="col">Path</th><th scope="col">Both</th><th scope="col"><span class="sr-only">Open</span></th></tr></thead>
           <tbody></tbody>
         </table>
+        <div id="items-more" class="items-more"></div>
       </div>
       <div class="detail panel" id="item-detail" tabindex="-1"><p class="muted">Select a row to see the exact image the
         model received, its reply word for word, and how it was graded.</p></div>

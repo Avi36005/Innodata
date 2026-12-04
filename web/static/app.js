@@ -55,7 +55,7 @@ function showView(v) {
 
 /* ---------------- sidebar: collapse to an icon rail (wide screens), remembered on this device ---------------- */
 function setRail(collapsed, save = true) {
-  document.body.classList.toggle("rail-collapsed", collapsed);
+  document.documentElement.classList.toggle("rail-collapsed", collapsed);
   const t = $("#rail-toggle");
   t.setAttribute("aria-expanded", String(!collapsed));
   const label = collapsed ? "Expand sidebar" : "Collapse sidebar";
@@ -67,14 +67,14 @@ function initRail() {
   let saved = null;
   try { saved = localStorage.getItem("of-rail"); } catch (e) { /* storage off */ }
   setRail(saved === "collapsed", false);
-  $("#rail-toggle").addEventListener("click", () => setRail(!document.body.classList.contains("rail-collapsed")));
+  $("#rail-toggle").addEventListener("click", () => setRail(!document.documentElement.classList.contains("rail-collapsed")));
   document.addEventListener("keydown", ev => {
-    if (ev.key !== "[" || ev.metaKey || ev.ctrlKey || ev.altKey) return;
+    if (ev.key !== "[" || ev.repeat || ev.metaKey || ev.ctrlKey || ev.altKey) return;
     const tag = (ev.target.tagName || "").toLowerCase();
     if (["input", "textarea", "select"].includes(tag) || ev.target.isContentEditable || $("#enlarge").open) return;
     if (!matchMedia("(min-width: 1181px)").matches) return;
     ev.preventDefault();
-    setRail(!document.body.classList.contains("rail-collapsed"));
+    setRail(!document.documentElement.classList.contains("rail-collapsed"));
   });
 }
 
@@ -404,6 +404,10 @@ function openEnlarge() {
 }
 
 /* ---------------- model results ---------------- */
+const PAGE = 100;  /* replies table renders in pages: 2,000+ rows made every relayout (e.g. the sidebar toggle) take ~250 ms */
+const SET_NAMES = { kb1: ["Set A", "clean charts"], kb2: ["Set B", "dense and scanned"], kb3: ["Set C", "compliance pack"],
+  kb4: ["Set D", "hidden stake"], kb5: ["Set E", "phone photos"], kc1: ["Controls A", "redraw and text for Set A"],
+  kc2: ["Controls B", "redraw and text for Set B"], kc3: ["Controls C", "redraw and text for Set C"], kx1: ["Set X", "graph extraction"] };
 const pct = f => (!f || !f.d) ? "pending" : `${f.n}/${f.d} (${f.pct}%)`;
 function flag(v, label) {
   if (v === true) return el("span", { class: "flag ok" }, el("span", { "aria-hidden": "true", text: "✓" }), el("span", { class: "sr-only", text: `${label} correct` }));
@@ -412,6 +416,7 @@ function flag(v, label) {
 }
 async function loadResults(force = false) {
   if (!state.results || force) {
+    $("#results-summary").replaceChildren(el("p", { class: "muted", text: "Loading the recorded results…" }));
     try { state.results = await api("/api/results"); } catch (e) { $("#results-summary").replaceChildren(el("p", { class: "err", text: e.message })); return; }
     const models = [...new Set(state.results.items.map(i => i.model_label))];
     const fm = $("#f-model"); fm.replaceChildren(el("option", { value: "", text: "All models" }), ...models.map(m => el("option", { value: m, text: m })));
@@ -433,21 +438,21 @@ function renderResults() {
       const stats = el("div", { class: "stats" },
         stat(String(ranked.filter(r => r[1].pairs_completed === 24).length), "vision models, every pair completed"),
         stat("24", "one-arrow chart pairs each"),
-        stat(`${top} / 24`, "best score (" + ranked.filter(r => r[1].pairs_fully_correct === top).length + " models)"),
+        stat(`${top} / 24`, "best pair score (" + ranked.filter(r => r[1].pairs_fully_correct === top).length + " models)"),
         stat(sealed.toLocaleString("en-US"), "raw replies kept and sealed"));
       const t = el("table", { class: "items headline-table" },
         el("caption", { class: "sr-only", text: "Headline: the 24 one-arrow pairs" }),
         el("thead", {}, el("tr", {}, ...["#", "Model", "Pairs fully correct", "Level 0", "Levels 1–2", "Compliance"]
           .map(h => el("th", { scope: "col", text: h })))),
         el("tbody", {}, ...ranked.map(([m, h], k) => el("tr", {},
-          el("td", { class: "rank", text: String(k + 1) }),
-          el("td", {}, ...modelCell(m)),
+          el("td", { class: "rank", text: String(1 + ranked.findIndex(x => x[1].pairs_fully_correct === h.pairs_fully_correct)) }),
+          el("td", {}, ...rankModelCell(m)),
           el("td", {}, el("div", { class: "score" }, el("strong", { text: `${h.pairs_fully_correct} / 24` }),
             meter(h.pairs_fully_correct / 24))),
           ...["kb1", "kb2", "kb3"].map(b => el("td", { class: "num", text: h.by_bundle[b].completed ? `${h.by_bundle[b].correct} / ${h.by_bundle[b].completed}` : "–" }))))));
       sum.append(stats,
         el("h2", { text: "Ranking · 24 one-arrow pairs" }),
-        el("p", { class: "lede short", text: "A pair counts only if the answer and the ownership path are right on both the original chart and its one-arrow twin." }),
+        el("p", { class: "lede short", text: "A pair counts only if the answer and the ownership path are right on both the original chart and its one-arrow twin, in the exact JSON format asked for (strict scoring)." }),
         el("div", { class: "table-wrap flat", role: "region", "aria-label": "Headline table", tabindex: "0" }, t),
         el("p", { class: "kv", text: `Rebuilt from the raw reply logs · ${R.summary.generated_utc}` }));
       const L = R.label_free;
@@ -469,35 +474,45 @@ function renderResults() {
         el("p", { class: "empty slim", text: "Pick a model in the Model filter above to see each of its runs: scores by condition, model version, settings and the SHA-256 of its raw reply log." }));
     } else {
       const cards = el("div", { class: "cards" });
-      for (const [rid, r] of runs) {
+      const famLabel = fam ? ((state.meta.families.find(f => f.id === fam) || {}).label || fam) : "";
+      const has = f => f && f.d;
+      for (const [rid, r] of runs.sort((a, b) => a[1].bundle_id.localeCompare(b[1].bundle_id))) {
         if (r.model_label !== mod) continue;
-        const byLvl = r.full_image_by_level || {};
-        if (lvl && cond === "full_image" && !byLvl[lvl]) continue;
-        const pick = cond === "edge_list_text" ? r.edge_list_text_control
-          : (lvl && cond === "full_image" ? byLvl[lvl] : (fam && cond === "full_image" ? r.full_image_by_family[fam] : r.full_image));
-        const card = el("div", { class: "card" }, el("div", { class: "model", text: rid.split("__")[0].toUpperCase() + " · " + r.bundle_id }),
-          el("div", { class: "meta", text: `${r.kind} · ${r.interface}${lvl ? ` · level ${lvl}` : ""}` }));
+        const [setName, setWhat] = SET_NAMES[r.bundle_id] || [r.bundle_id.toUpperCase(), ""];
+        const metrics = [];
+        let scope = "all items in this set";
         if (cond === "labels_only_image") {
           const lo = r.labels_only_control;
-          card.append(metric("Answered", `${lo.answered}/${lo.scheduled}`), metric("Matched original's answer", String(lo.matched_base_gold)),
+          if (!lo || !lo.scheduled) continue;
+          metrics.push(metric("Answered", `${lo.answered} / ${lo.scheduled}`), metric("Matched original's answer", String(lo.matched_base_gold)),
             metric("Matched changed twin's answer", String(lo.matched_rewire_gold)));
         } else if (cond === "redraw_image") {
           const rc = r.redraw_control;
-          card.append(rc ? metric("Answer stable across redraw", pct(rc.answer_stable)) : el("p", { text: "No runs yet." }),
-            rc ? metric("Correct and stable", pct(rc.correct_and_stable)) : "");
-        } else if (pick) {
-          if (cond === "full_image" && !fam) {
+          if (!rc || !has(rc.answer_stable)) continue;
+          metrics.push(metric("Answer stable across redraw", pct(rc.answer_stable)), metric("Correct and stable", pct(rc.correct_and_stable)));
+        } else if (cond === "edge_list_text") {
+          const t = r.edge_list_text_control;
+          if (!t || !has(t.answer_correct)) continue;
+          metrics.push(metric("Answer correct", pct(t.answer_correct)), metric("Path correct", pct(t.evidence_correct)), metric("Both correct", pct(t.joint_correct)));
+        } else {
+          let pick = r.full_image;
+          if (fam) { pick = (r.full_image_by_family || {})[fam]; scope = `${famLabel}${lvl ? ", every level in this set" : ""}`; }
+          else if (lvl) { pick = (r.full_image_by_level || {})[lvl]; scope = `level ${lvl} only`; }
+          if (!pick || !has(pick.answer_correct)) continue;
+          if (!fam) {
             const cp = lvl && r.changed_pairs_by_level ? r.changed_pairs_by_level[lvl] : r.changed_pairs;
-            card.append(el("div", { class: "metric headline" }, el("span", { text: "Pairs right on both images" }),
-              el("span", { text: pct(cp && cp.both_jointly_correct) })));
+            if (cp && has(cp.both_jointly_correct)) metrics.push(el("div", { class: "metric headline" }, el("span", { text: "Pairs right on both images" }),
+              el("span", { text: pct(cp.both_jointly_correct) })));
           }
-          card.append(metric("Answer correct", pct(pick.answer_correct)), metric("Path correct", pct(pick.evidence_correct)),
-            metric("Both correct", pct(pick.joint_correct)));
-        } else card.append(el("p", { text: "No runs yet for this family." }));
+          metrics.push(metric("Answer correct", pct(pick.answer_correct)), metric("Path correct", pct(pick.evidence_correct)), metric("Both correct", pct(pick.joint_correct)));
+        }
+        const card = el("div", { class: "card" }, el("div", { class: "model", text: `${setName} · ${setWhat}` }),
+          el("div", { class: "meta", text: `${r.bundle_id} · ${scope}` }), ...metrics);
         const pf = (R.summary.proof || {})[`runs/${rid}`];
         if (pf) card.append(el("p", { class: "meta", text: `Log SHA-256 ${pf.attempts_sha256.slice(0, 16)}… · ${pf.returned} replies` }));
         cards.append(card);
       }
+      if (!cards.children.length) cards.append(el("p", { class: "empty slim", text: "This model has no recorded replies that match these filters." }));
       sum.append(el("h2", { text: `Per-run details · ${mod}` }), cards);
     }
   }
@@ -527,12 +542,19 @@ function renderResults() {
   const tb = $("#items-table tbody"); tb.replaceChildren();
   const rows = R.items.filter(i => i.condition === cond && (!fam || i.family === fam) && (!mod || i.model_label === mod)
     && (!lvl || String(i.level || 0) === lvl));
-  if (!rows.length) tb.append(el("tr", {}, el("td", { colspan: "7", class: "muted", text: "No runs yet." })));
-  rows.forEach((it, k) => {
+  if (!rows.length) tb.append(el("tr", {}, el("td", { colspan: "7", class: "muted", text: "No recorded replies match these filters. Try another condition, difficulty or family." })));
+  const shown = rows.slice(0, state.itemsLimit || PAGE);
+  const more = $("#items-more"); more.replaceChildren();
+  if (rows.length > shown.length) {
+    const next = Math.min(PAGE, rows.length - shown.length);
+    more.append(el("span", { class: "muted", text: `Showing ${shown.length.toLocaleString("en-US")} of ${rows.length.toLocaleString("en-US")} replies` }),
+      el("button", { type: "button", class: "btn ghost", text: `Show ${next} more`, onclick: () => { state.itemsLimit = shown.length + PAGE; renderResults(); } }));
+  } else if (rows.length > PAGE) more.append(el("span", { class: "muted", text: `All ${rows.length.toLocaleString("en-US")} replies shown` }));
+  shown.forEach((it, k) => {
     const lbl = it.condition === "full_image" ? (VARIANT_LABEL[it.variant] || "Original") : ({ redraw_image: "Redrawn", labels_only_image: "Labels only", edge_list_text: "Text list" })[it.condition];
     const open = el("button", { type: "button", class: "btn ghost", text: "Inspect", "aria-label": `Inspect ${it.model_label} ${it.family} ${lbl}`, onclick: () => selectRow(it, tr) });
     const tr = el("tr", {},
-      el("td", { text: it.model_label }), el("td", { text: (state.meta.families.find(f => f.id === it.family) || {}).label || it.family }),
+      el("td", { text: it.model_label, title: it.model_label }), el("td", { text: (state.meta.families.find(f => f.id === it.family) || {}).label || it.family }),
       el("td", { text: lbl }),
       el("td", {}, it.coverage !== "answered" ? el("span", { class: "muted", text: it.coverage }) : flag(it.value_ok, "Answer")),
       el("td", {}, it.coverage !== "answered" ? "" : flag(it.evidence_ok, "Path")),
@@ -549,6 +571,12 @@ function modelCell(m) {
   const i = m.indexOf("/");
   return i < 0 ? [el("span", { class: "model-name", text: m })]
     : [el("span", { class: "model-name", text: m.slice(i + 1) }), el("span", { class: "model-maker", text: m.slice(0, i) })];
+}
+function rankModelCell(m) {
+  const k = m.indexOf("/"), name = k < 0 ? m : m.slice(k + 1), maker = k < 0 || m.startsWith("ollama/") ? "" : m.slice(0, k);
+  const i = (state.results && state.results.model_info || {})[m];
+  const parts = [maker, i && i.source, i && `US$${Number(i.cost_usd).toFixed(2)}`].filter(Boolean);
+  return [el("span", { class: "model-name", text: name }), el("span", { class: "model-source", text: parts.join(" · ") })];
 }
 function stat(v, k) { return el("div", { class: "stat" }, el("strong", { text: v }), el("span", { text: k })); }
 function metric(k, v) { return el("div", { class: "metric" }, el("span", { text: k }), el("span", { text: v })); }
@@ -594,8 +622,8 @@ async function verifyRow(it, box) {
       line(v.ledger_matches_report, `Raw reply log fingerprint now ${v.ledger_sha256_now.slice(0, 16)}… ${v.ledger_matches_report ? "matches" : "differs from"} the report`),
       line(v.seal_check === "passed", `Append-only seal: ${v.seal_check}`),
       v.image_matches_frozen !== undefined ? line(v.image_matches_frozen, `Image the model received: SHA-256 ${v.image_sha256_now.slice(0, 16)}… ${v.image_matches_frozen ? "matches" : "differs from"} the frozen bundle`) : "",
-      v.regrade && typeof v.regrade === "object" ? line(same, `Re-graded just now with parser ${v.regrade.parser_version}: answer ${v.regrade.value_ok ? "right" : "wrong"}, path ${v.regrade.evidence_ok ? "right" : "wrong"}: ${same ? "same as the stored grade" : "DIFFERENT from the stored grade"}`) : el("p", { class: "muted", text: "No reply to re-grade for this item." }),
-      el("p", { class: "kv", text: `Model ${v.model} · version ${String(v.model_version).slice(0, 20)} · reply received ${v.regrade && v.regrade.reply_timestamp_utc ? v.regrade.reply_timestamp_utc : "—"}` }));
+      v.regrade && typeof v.regrade === "object" ? line(same, `Re-graded just now with parser ${v.regrade.parser_version}: answer ${v.regrade.value_ok ? "right" : "wrong"}, path ${v.regrade.evidence_ok ? "right" : "wrong"}: ${same ? "same as the stored grade" : "DIFFERENT from the stored grade"}`) : el("p", { class: "muted", text: v.regrade === "not applicable" ? "This image has no single correct answer (labels only, arrows removed), so there is no grade to recompute; the log and image checks above still apply." : "No reply was recorded for this item, so there is nothing to re-grade." }),
+      el("p", { class: "kv", text: `Model ${v.model} · version ${String(v.model_version)} · reply received ${v.regrade && v.regrade.reply_timestamp_utc ? v.regrade.reply_timestamp_utc : "—"}` }));
   } catch (e) { box.replaceChildren(el("p", { class: "err", text: e.message })); }
 }
 function openRecordedFor(hash) {
@@ -606,6 +634,7 @@ function openRecordedFor(hash) {
     $("#f-condition").value = it.condition; $("#f-family").value = ""; $("#f-model").value = "";
     renderResults();
     const idx = state.results.items.filter(i => i.condition === it.condition).indexOf(it);
+    if (idx >= (state.itemsLimit || PAGE)) { state.itemsLimit = idx + 1; renderResults(); }
     const tr = $$("#items-table tbody tr")[idx];
     selectRow(it, tr);
   });
@@ -648,7 +677,7 @@ async function boot() {
   $("#btn-enlarge").addEventListener("click", openEnlarge);
   $("#btn-close-enlarge").addEventListener("click", () => { $("#enlarge").close(); });
   $("#enlarge").addEventListener("close", () => $("#btn-enlarge").focus());
-  ["#f-condition", "#f-family", "#f-model", "#f-level"].forEach(s => $(s).addEventListener("change", () => { state.selectedRow = null; renderResults(); }));
+  ["#f-condition", "#f-family", "#f-model", "#f-level"].forEach(s => $(s).addEventListener("change", () => { state.selectedRow = null; state.itemsLimit = PAGE; renderResults(); }));
   resetTry();
   await loadCase({ case: "worked-A" });
   if (location.hash === "#results") showView("results");

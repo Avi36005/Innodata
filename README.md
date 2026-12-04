@@ -88,7 +88,7 @@ a few seconds. It ends with `ALL MATCH` or lists every difference.
 | No answer leaked to models | blind bundles + leakage check: `ofactory check-bundle --bundle-id kb1` |
 | Grading rule changes | only one after runs began (parser 1.4, Gemma 4's inline reasoning); audit below in *Scoring* |
 
-## Run the white web app (one command)
+## Web app
 
 ```bash
 python3.12 -m venv .venv && .venv/bin/pip install -e .   # once (Pillow, NumPy; fonts are bundled)
@@ -298,7 +298,7 @@ append-only ledgers, a strict web security policy, and a release secret scan. Se
 
 ```
 ownership_factory/   generator, solvers, layouts, renderers, pixel QA, blind export, runners, scorer, report
-web/                 local white web app (stdlib server + static HTML/CSS/JS, bundled OFL fonts)
+web/                 local web app (stdlib server + static HTML/CSS/JS, bundled OFL fonts)
 tests/               pytest suite
 scripts/             active tools: verify_all, label-free check, browser QA, model index, OCR worker, log redaction
 scripts/archive/     the one-off job scripts that produced every run (history; do not re-run)

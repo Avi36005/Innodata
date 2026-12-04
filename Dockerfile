@@ -21,5 +21,6 @@ COPY data/dataset-v5 ./data/dataset-v5
 COPY evidence/bundles ./evidence/bundles
 COPY evidence/runs ./evidence/runs
 COPY evidence/report ./evidence/report
+COPY evidence/spend_ledger.jsonl ./evidence/spend_ledger.jsonl
 EXPOSE 8765
 CMD ["ofactory", "serve", "--host", "0.0.0.0", "--port", "8765"]
