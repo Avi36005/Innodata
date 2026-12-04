@@ -10,6 +10,7 @@ COPY assets ./assets
 COPY tests ./tests
 COPY docs ./docs
 COPY README.md ./
+COPY scripts/verify_all.py scripts/label_free_check.py ./scripts/
 RUN pip install --no-deps -e .
 # Frozen datasets and recorded evidence are copied if present in the build context (see .dockerignore).
 COPY data/dataset ./data/dataset

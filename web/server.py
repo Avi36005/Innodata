@@ -275,11 +275,13 @@ def _results_payload() -> tuple[bytes, bytes]:
     """The /api/results body (raw, gzip), rebuilt only when the report files change (4 Dec: was ~0.7 s per request)."""
     s = EVIDENCE / "report" / "summary.json"
     it = EVIDENCE / "report" / "items.json"
-    key = tuple((p.stat().st_mtime_ns, p.stat().st_size) if p.exists() else None for p in (s, it))
+    lf = EVIDENCE / "report" / "label_free.json"  # scripts/label_free_check.py
+    key = tuple((p.stat().st_mtime_ns, p.stat().st_size) if p.exists() else None for p in (s, it, lf))
     with _RESULTS_LOCK:
         if _RESULTS_CACHE.get("key") != key:
             obj = _hide_models({"summary": json.loads(s.read_text()) if s.exists() else None,
-                                "items": json.loads(it.read_text()) if it.exists() else []})
+                                "items": json.loads(it.read_text()) if it.exists() else [],
+                                "label_free": json.loads(lf.read_text()) if lf.exists() else None})
             raw = json.dumps(obj, ensure_ascii=False).encode()
             _RESULTS_CACHE.update(key=key, raw=raw, gz=gzip.compress(raw, compresslevel=6))
         return _RESULTS_CACHE["raw"], _RESULTS_CACHE["gz"]

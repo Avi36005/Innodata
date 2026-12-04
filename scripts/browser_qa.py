@@ -293,6 +293,9 @@ async def main():
         rec("offline: fresh chart generated and revealed with external network blocked", ok_gen and not blocked,
             f"blocked={blocked[:2]}")
         rec("offline: Model results loads from local evidence", "Ranking" in res_txt or "No runs yet" in res_txt)
+        lf_txt = await pg.inner_text("#label-free") if await pg.locator("#label-free").count() else ""
+        rec("results: label-free section shows the 28-model check with its interval",
+            "Caught without an answer key" in lf_txt and "95% CI" in res_txt and "false alarms" in res_txt)
         await pg.screenshot(path=str(SHOTS / "qa_offline_results.png"), full_page=True)
         # level 3 (phone photo): the proof overlay is warped onto the photographed page
         await pg.click("#nav-explore")

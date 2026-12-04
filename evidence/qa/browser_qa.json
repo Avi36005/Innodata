@@ -1,9 +1,9 @@
 {
- "ran_utc": "2026-12-04T09:24:45Z",
+ "ran_utc": "2026-12-04T10:31:20Z",
  "base": "http://127.0.0.1:8765",
  "chrome": "system Chrome via Playwright 1.55 (headless)",
- "passed": 52,
- "total": 52,
+ "passed": 53,
+ "total": 53,
  "results": [
   {
    "check": "contrast: ink on white",
@@ -289,6 +289,12 @@
   },
   {
    "check": "offline: Model results loads from local evidence",
+   "pass": true,
+   "detail": "",
+   "evidence": ""
+  },
+  {
+   "check": "results: label-free section shows the 28-model check with its interval",
    "pass": true,
    "detail": "",
    "evidence": ""

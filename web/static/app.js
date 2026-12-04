@@ -425,6 +425,19 @@ function renderResults() {
         el("p", { class: "lede short", text: "A pair counts only if the answer and the ownership path are right on both the original chart and its one-arrow twin." }),
         el("div", { class: "table-wrap flat", role: "region", "aria-label": "Headline table", tabindex: "0" }, t),
         el("p", { class: "kv", text: `Rebuilt from the raw reply logs · ${R.summary.generated_utc}` }));
+      const L = R.label_free;
+      if (L && L.caught_without_key && L.caught_without_key.n) {
+        const pc = x => `${Math.round(100 * x.rate)}%`, ci = x => `95% CI ${Math.round(100 * x.low)}–${Math.round(100 * x.high)}%`;
+        const c = L.caught_without_key, f = L.false_alarms_on_fully_right_cases;
+        sum.append(el("h2", { id: "label-free", text: "Caught without an answer key" }),
+          el("p", { class: "lede short", text: "A redrawn chart must keep its answer; a moved arrow must change it. When a model breaks either rule, one of its answers is provably wrong, with no key needed. This is how the factory can audit models on charts nobody has labelled." }),
+          el("div", { class: "stats" },
+            stat(pc(c), `of cases with a wrong answer caught (${c.k} / ${c.n}, ${ci(c)})`),
+            stat(`${f.k} / ${f.n}`, "false alarms on fully right cases"),
+            stat(pc(L.redraw_kept_the_same_answer), "kept the same answer when only the drawing changed"),
+            stat(pc(L.answer_moved_with_the_arrow), "changed the answer when one arrow moved")),
+          el("p", { class: "kv", text: `Pooled over ${L.models} models · Wilson 95% intervals · recompute: ${L.recompute_command}` }));
+      }
     }
     if (!mod) {
       sum.append(el("h2", { text: "Per-run details" }),

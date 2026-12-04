@@ -27,7 +27,7 @@
 ```
 
 **Before recording:**
-1. Run `scripts/browser_qa.py` (52 checks).
+1. Run `scripts/browser_qa.py` (53 checks).
 2. Use a 1280×720 window at 100% zoom.
 3. Turn off notifications.
 4. Use the real Model results rows. If a frontier run is still pending, say so on screen, and show

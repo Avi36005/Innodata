@@ -1,0 +1,175 @@
+{
+ "what": "Wrong answers found without any answer key: a redraw must keep the answer, a moved arrow must change it.",
+ "models": 28,
+ "report_generated_utc": "2026-12-03T18:23:06Z",
+ "cases_with_all_three_versions": 504,
+ "caught_without_key": {
+  "k": 317,
+  "n": 334,
+  "rate": 0.9491,
+  "low": 0.92,
+  "high": 0.968
+ },
+ "false_alarms_on_fully_right_cases": {
+  "k": 0,
+  "n": 170
+ },
+ "redraw_kept_the_same_answer": {
+  "k": 260,
+  "n": 394,
+  "rate": 0.6599,
+  "low": 0.6118,
+  "high": 0.7049
+ },
+ "answer_moved_with_the_arrow": {
+  "k": 475,
+  "n": 646,
+  "rate": 0.7353,
+  "low": 0.7,
+  "high": 0.7679
+ },
+ "intervals": "Wilson 95%",
+ "per_model": {
+  "amazon/nova-2-lite-v1": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 18,
+   "caught_without_key": 17
+  },
+  "anthropic/claude-haiku-5.5": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 14,
+   "caught_without_key": 14
+  },
+  "anthropic/claude-sonnet-5.5": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 18,
+   "caught_without_key": 18
+  },
+  "deepseek/deepseek-v4.1-flash-1017": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 14,
+   "caught_without_key": 13
+  },
+  "gemini-3.1-flash-lite": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 16,
+   "caught_without_key": 16
+  },
+  "gemma-4-26b-a4b-it": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 15,
+   "caught_without_key": 15
+  },
+  "gemma-4-31b-it": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 12,
+   "caught_without_key": 11
+  },
+  "google/gemini-4-hydrogen": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 1,
+   "caught_without_key": 1
+  },
+  "gpt-6-luna": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 4,
+   "caught_without_key": 4
+  },
+  "gpt-6.2-astra": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 0,
+   "caught_without_key": 0
+  },
+  "gpt-6.2-sol": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 0,
+   "caught_without_key": 0
+  },
+  "meta/muse-ember": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 2,
+   "caught_without_key": 2
+  },
+  "minimaxai/minimax-m3.1-flash": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 12,
+   "caught_without_key": 12
+  },
+  "mistralai/mistral-large-4-1t-a52b": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 10,
+   "caught_without_key": 9
+  },
+  "moonshotai/kimi-k3.1-pro": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 2,
+   "caught_without_key": 2
+  },
+  "nvidia/ising-calibration-1.5-31b": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 18,
+   "caught_without_key": 17
+  },
+  "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 17,
+   "caught_without_key": 16
+  },
+  "nvidia/nemotron-3.5-bolt-e4b": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 18,
+   "caught_without_key": 17
+  },
+  "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 16,
+   "caught_without_key": 14
+  },
+  "ollama/gemma3n:e4b": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 18,
+   "caught_without_key": 18
+  },
+  "ollama/qwen3-vl:4b-instruct-q4_K_M": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 17,
+   "caught_without_key": 15
+  },
+  "ollama/qwen3-vl:8b-instruct-q4_K_M": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 17,
+   "caught_without_key": 16
+  },
+  "ollama/qwen3.5:9b": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 17,
+   "caught_without_key": 16
+  },
+  "qwen/qwen3.8-27b": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 15,
+   "caught_without_key": 15
+  },
+  "qwen/qwen4-max": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 3,
+   "caught_without_key": 3
+  },
+  "stepfun-ai/step-5-preview": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 18,
+   "caught_without_key": 16
+  },
+  "tencent/hy4-flash": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 9,
+   "caught_without_key": 8
+  },
+  "z-ai/glm-5.3-flash": {
+   "cases": 18,
+   "cases_with_a_wrong_answer": 13,
+   "caught_without_key": 12
+  }
+ },
+ "recompute_command": ".venv/bin/python scripts/label_free_check.py"
+}

@@ -33,9 +33,12 @@ Sol's cost includes its scale-set runs (US$3.06) and one repeat run.
 Full table for all 28 models: [`evidence/models/`](evidence/models/README.md).
 
 **What we found**
-- **Reading the chart is not the hard part; following the instructions is.** Claude Sonnet 5.5 got 136 / 138 right
-  underneath, but explained its working before the JSON every time, so it scored 0 / 138 under the strict rule. We show
-  both numbers and never mix them.
+- **Wrong answers can be caught without an answer key.** A redrawn chart must keep its answer and a moved arrow must
+  change it; a model that breaks either rule is provably wrong. Pooled over all 28 models this catches **95%** of cases
+  with a wrong answer (317 / 334, Wilson 95% CI 92–97%) with **0 false alarms** on 170 fully right cases, so the factory
+  can audit models on charts nobody has labelled (`scripts/label_free_check.py` → `evidence/report/label_free.json`).
+- **Strict format matters.** Some models reach the right numbers but wrap the JSON in explanation; the strict score
+  counts only replies in the exact format asked for, and the lenient number is reported next to it, never mixed.
 - **Free models drop off on harder pages; paid models hold up better.** Pooled over all first runs (item level,
   strict, 138 questions per model, 3 Dec): free models get 62% of plain arrow charts right but only 37–39% of dense
   group charts, scanned pages and phone photos. Paid models go from 80% to 70% (per-level tables in `evidence/report/`).
@@ -49,11 +52,16 @@ Full table for all 28 models: [`evidence/models/`](evidence/models/README.md).
 
 ## For judges: check any claim in a minute
 
+**One command checks everything:** `.venv/bin/python scripts/verify_all.py` re-hashes all 224 reply logs, checks their
+seals, re-hashes every image a model was sent and re-grades all 3,948 replies against the published table, offline, in
+a few seconds. It ends with `ALL MATCH` or lists every difference.
+
 | Claim | Where to check it |
 |---|---|
 | Every answer key is correct | two independent solvers + path checker: `ownership_factory/solvers.py`, `tests/` |
 | Every image shows what the answer key says | pixel readback + independent OCR (6,208 / 6,211 labels): `docs/VISUAL_QA.md`, `evidence/ocr_gate/` |
 | Model replies were not edited | SHA-256 seals on every reply log; the web app's **Re-check this score** button re-hashes and re-grades live |
+| Label-free check (95% of wrong cases caught, 0 false alarms) | `.venv/bin/python scripts/label_free_check.py` re-derives it from `evidence/report/items.json` |
 | Scores come from the raw replies | `ofactory report` re-scores every run from its raw log before writing `evidence/report/` |
 | What each model cost | `evidence/spend_ledger.jsonl` (provider-reported cost of every paid call) |
 | No answer leaked to models | blind bundles + leakage check: `ofactory check-bundle --bundle-id kb1` |

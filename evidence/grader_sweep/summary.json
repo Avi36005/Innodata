@@ -109,6 +109,6 @@
   "scale/scale-v2-L2": 284,
   "scale/scale-v3-L3": 283
  },
- "seconds": 1.1,
+ "seconds": 0.8,
  "recompute_command": "python -m ownership_factory.grader_sweep"
 }
