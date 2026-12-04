@@ -84,7 +84,7 @@ async function loadCase(params, { focus = false } = {}) {
   // what the form held when this request was made: a late reply must never overwrite newer edits
   state.submitted = { family: $("#family").value, level: $("#level").value, seed: $("#seed").value };
   $("#busy").hidden = false;
-  $("#busy span").textContent = params.level && params.level !== "0" ? "Drawing a dense chart and checking every arrow from its pixels (about 5–20 s)…" : "Drawing and checking a new chart…";
+  $("#busy span").textContent = params.level && params.level !== "0" ? "Drawing a dense chart and checking every arrow from its pixels (can take up to a minute on the hosted demo)…" : "Drawing and checking a new chart…";
   setSeedMsg("");
   try {
     const qs = new URLSearchParams(params).toString();
