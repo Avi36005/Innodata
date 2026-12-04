@@ -14,23 +14,24 @@ release.
 
 ## Results at a glance
 
-28 vision models (17 free, 11 paid) answered the same 138 graded questions on held-out charts (plus 48 graph-extraction
+28 vision models from 14 makers answered the same 138 graded questions on held-out charts (plus 48 graph-extraction
 charts; 3 labels-only diagnostic images per model are reported separately because they have no answer key).
 Strict scoring: the answer **and** the supporting path must be right, in the exact JSON format asked for.
 
-| Rank | Model | Maker | Fully correct (strict) | Cost (US$) |
-|---|---|---|---|---|
-| 1 | GPT-6.2 Sol | OpenAI | 138 / 138 | 4.64 |
-| 1 | GPT-6.2 Astra | OpenAI | 138 / 138 | 3.73 |
-| 3 | Kimi K3.1 Pro (best free model) | Moonshot AI | 136 / 138 | free |
-| 4 | Gemini 4 Hydrogen | Google | 133 / 138 | 2.04 |
-| 4 | Muse Ember | Meta | 133 / 138 | 0.24 |
-| 6 | Qwen4 Max | Alibaba | 130 / 138 | 0.99 |
-| 7 | GPT-6 Luna | OpenAI | 128 / 138 | 0.26 |
-| 8 | HY4 Flash | Tencent | 119 / 138 | 0.20 |
+**Full table for all 28 models, with exact model IDs, settings, every run and its proofs: [`evidence/models/`](evidence/models/README.md).**
 
-Sol's cost includes its scale-set runs (US$3.06) and one repeat run.
-Full table for all 28 models: [`evidence/models/`](evidence/models/README.md).
+**Sources:** [OpenAI API](https://platform.openai.com) · [OpenRouter](https://openrouter.ai) · [NVIDIA API](https://build.nvidia.com) · [Google AI Studio](https://aistudio.google.com) · [Groq](https://console.groq.com) · Local, [Ollama](https://ollama.com).
+
+| Rank | Model | Maker | Source | Fully correct (strict) |
+|---|---|---|---|---|
+| 1 | GPT-6.2 Sol | OpenAI | [OpenAI API](https://platform.openai.com) | 138 / 138 |
+| 1 | GPT-6.2 Astra | OpenAI | [OpenAI API](https://platform.openai.com) | 138 / 138 |
+| 3 | Kimi K3.1 Pro | Moonshot AI | [NVIDIA API](https://build.nvidia.com) | 136 / 138 |
+| 4 | Gemini 4 Hydrogen | Google | [OpenRouter](https://openrouter.ai) | 133 / 138 |
+| 4 | Muse Ember | Meta | [OpenRouter](https://openrouter.ai) | 133 / 138 |
+| 6 | Qwen4 Max | Alibaba | [OpenRouter](https://openrouter.ai) | 130 / 138 |
+| 7 | GPT-6 Luna | OpenAI | [OpenAI API](https://platform.openai.com) | 128 / 138 |
+| 8 | HY4 Flash | Tencent | [OpenRouter](https://openrouter.ai) | 119 / 138 |
 
 **What we found**
 - **Wrong answers can be caught without an answer key.** A redrawn chart must keep its answer and a moved arrow must
@@ -39,16 +40,17 @@ Full table for all 28 models: [`evidence/models/`](evidence/models/README.md).
   can audit models on charts nobody has labelled (`scripts/label_free_check.py` → `evidence/report/label_free.json`).
 - **Strict format matters.** Some models reach the right numbers but wrap the JSON in explanation; the strict score
   counts only replies in the exact format asked for, and the lenient number is reported next to it, never mixed.
-- **Free models drop off on harder pages; paid models hold up better.** Pooled over all first runs (item level,
-  strict, 138 questions per model, 3 Dec): free models get 62% of plain arrow charts right but only 37–39% of dense
-  group charts, scanned pages and phone photos. Paid models go from 80% to 70% (per-level tables in `evidence/report/`).
+- **Harder pages separate models.** Pooled over all first runs (item level, strict, 138 questions per model): the 17
+  models run locally or through NVIDIA, Google AI Studio and Groq get 62% of plain arrow charts right but only 37–39% of
+  dense group charts, scanned pages and phone photos; the 11 models through OpenAI and OpenRouter go from 80% to 70%
+  (per-level tables in `evidence/report/`).
 - **Same questions, text vs image.** Across 28 models, the same 840 questions were answered correctly 68% of the time
   from a text list of the arrows (572 / 840), but 51% of the time from the original chart image (428 / 840) and 48% from
   a redrawn chart of the same facts (403 / 840). The gap shows the benchmark isolates chart reading from the ownership maths.
 - **Humans trace well but slip on arithmetic.** In a blind test (9 charts, about 7 minutes), a person traced 8 / 9
   paths correctly but scored 3 / 9 strict, all misses being rounding or decimal-to-percent slips.
 - **Cost does not decide the ranking.** Meta Muse Ember reached 133 / 138 for US$0.24; GPT-6.2 Astra cost US$3.73
-  for 138 / 138. Kimi K3.1 Pro reached 136 / 138 on a free tier.
+  for 138 / 138. Kimi K3.1 Pro reached 136 / 138 through the NVIDIA API at no cost.
 
 ## For judges: check any claim in a minute
 
@@ -86,57 +88,52 @@ Everything works offline after installation. No route can call a model or spend 
 
 ## Models tested: who made them, where they ran, what they cost
 
-**28 models from 14 makers: 17 free, 11 paid.**
+**28 models from 14 makers, run through six sources:** [OpenAI API](https://platform.openai.com) · [OpenRouter](https://openrouter.ai) · [NVIDIA API](https://build.nvidia.com) · [Google AI Studio](https://aistudio.google.com) · [Groq](https://console.groq.com) · Local, [Ollama](https://ollama.com).
 
 - Same frozen charts, same prompt, temperature 0 for all (GPT models only accept their default).
 - Every reply is kept word-for-word in a sealed log.
-
-### Free models (17)
-
-| # | Model | Maker | Source |
-|---|---|---|---|
-| 1 | Gemma 3n E4B | Google | Local (Ollama) |
-| 2 | Qwen3-VL 4B | Alibaba | Local (Ollama) |
-| 3 | Qwen3-VL 8B | Alibaba | Local (Ollama) |
-| 4 | Qwen3.5 9B | Alibaba | Local (Ollama) |
-| 5 | Nemotron 3.5 Bolt E4B | NVIDIA | NVIDIA API (free) |
-| 6 | Nemotron 3 Nano Omni 30B | NVIDIA | NVIDIA API (free) |
-| 7 | Nemotron 3.5 Super VL 120B | NVIDIA | NVIDIA API (free) |
-| 8 | Ising Calibration 1.5 31B | NVIDIA | NVIDIA API (free) |
-| 9 | MiniMax M3.1 Flash | MiniMax | NVIDIA API (free) |
-| 10 | Mistral Large 4 | Mistral AI | NVIDIA API (free) |
-| 11 | Step-5 Preview | StepFun | NVIDIA API (free) |
-| 12 | Kimi K3.1 Pro | Moonshot AI | NVIDIA API (free) |
-| 13 | GLM-5.3 Flash | Zhipu AI | NVIDIA API (free) |
-| 14 | Qwen3.8 27B | Alibaba | Groq (free) |
-| 15 | Gemma 4 31B | Google | Google AI Studio (free) |
-| 16 | Gemma 4 26B A4B | Google | Google AI Studio (free) |
-| 17 | Gemini 3.1 Flash-Lite | Google | Google AI Studio (free) |
-
-### Paid models (11)
+- Cost is the provider's own reported charge; "–" means the run cost nothing.
 
 | # | Model | Maker | Source | Cost (US$) |
 |---|---|---|---|---|
-| 18 | GPT-6 Luna | OpenAI | OpenAI API | 0.26 |
-| 19 | GPT-6.2 Sol | OpenAI | OpenAI API | 4.64 |
-| 20 | GPT-6.2 Astra | OpenAI | OpenAI API | 3.73 |
-| 21 | Claude Haiku 5.5 | Anthropic | OpenRouter | 0.09 |
-| 22 | Claude Sonnet 5.5 | Anthropic | OpenRouter | 1.51 |
-| 23 | Gemini 4 Hydrogen | Google | OpenRouter | 2.04 |
-| 24 | Qwen4 Max | Alibaba | OpenRouter | 0.99 |
-| 25 | Muse Ember | Meta | OpenRouter | 0.24 |
-| 26 | DeepSeek V4.1 Flash | DeepSeek | OpenRouter | 0.70 |
-| 27 | HY4 Flash | Tencent | OpenRouter | 0.20 |
-| 28 | Nova 2 Lite | Amazon | OpenRouter | 0.07 |
+| 1 | GPT-6 Luna | OpenAI | [OpenAI API](https://platform.openai.com) | 0.26 |
+| 2 | GPT-6.2 Sol | OpenAI | [OpenAI API](https://platform.openai.com) | 4.64 |
+| 3 | GPT-6.2 Astra | OpenAI | [OpenAI API](https://platform.openai.com) | 3.73 |
+| 4 | Claude Haiku 5.5 | Anthropic | [OpenRouter](https://openrouter.ai) | 0.09 |
+| 5 | Claude Sonnet 5.5 | Anthropic | [OpenRouter](https://openrouter.ai) | 1.51 |
+| 6 | Gemini 4 Hydrogen | Google | [OpenRouter](https://openrouter.ai) | 2.04 |
+| 7 | Qwen4 Max | Alibaba | [OpenRouter](https://openrouter.ai) | 0.99 |
+| 8 | Muse Ember | Meta | [OpenRouter](https://openrouter.ai) | 0.24 |
+| 9 | DeepSeek V4.1 Flash | DeepSeek | [OpenRouter](https://openrouter.ai) | 0.70 |
+| 10 | HY4 Flash | Tencent | [OpenRouter](https://openrouter.ai) | 0.20 |
+| 11 | Nova 2 Lite | Amazon | [OpenRouter](https://openrouter.ai) | 0.07 |
+| 12 | Nemotron 3.5 Bolt E4B | NVIDIA | [NVIDIA API](https://build.nvidia.com) | – |
+| 13 | Nemotron 3 Nano Omni 30B | NVIDIA | [NVIDIA API](https://build.nvidia.com) | – |
+| 14 | Nemotron 3.5 Super VL 120B | NVIDIA | [NVIDIA API](https://build.nvidia.com) | – |
+| 15 | Ising Calibration 1.5 31B | NVIDIA | [NVIDIA API](https://build.nvidia.com) | – |
+| 16 | MiniMax M3.1 Flash | MiniMax | [NVIDIA API](https://build.nvidia.com) | – |
+| 17 | Mistral Large 4 | Mistral AI | [NVIDIA API](https://build.nvidia.com) | – |
+| 18 | Step-5 Preview | StepFun | [NVIDIA API](https://build.nvidia.com) | – |
+| 19 | Kimi K3.1 Pro | Moonshot AI | [NVIDIA API](https://build.nvidia.com) | – |
+| 20 | GLM-5.3 Flash | Zhipu AI | [NVIDIA API](https://build.nvidia.com) | – |
+| 21 | Gemma 4 31B | Google | [Google AI Studio](https://aistudio.google.com) | – |
+| 22 | Gemma 4 26B A4B | Google | [Google AI Studio](https://aistudio.google.com) | – |
+| 23 | Gemini 3.1 Flash-Lite | Google | [Google AI Studio](https://aistudio.google.com) | – |
+| 24 | Qwen3.8 27B | Alibaba | [Groq](https://console.groq.com) | – |
+| 25 | Gemma 3n E4B | Google | Local, [Ollama](https://ollama.com) | – |
+| 26 | Qwen3-VL 4B | Alibaba | Local, [Ollama](https://ollama.com) | – |
+| 27 | Qwen3-VL 8B | Alibaba | Local, [Ollama](https://ollama.com) | – |
+| 28 | Qwen3.5 9B | Alibaba | Local, [Ollama](https://ollama.com) | – |
 | | **Total** | | | **14.48** (OpenAI 8.63 + OpenRouter 5.85) |
 
+Sol's cost includes its scale-set runs (US$3.06) and one repeat run.
 Exact model IDs, accounts, settings, every run and its proofs: [`evidence/models/`](evidence/models/README.md).
 
-\* Both GPT reasoning models reject temperature 0 (that rejected request was free and is kept in
+\* Both GPT reasoning models reject temperature 0 (that rejected request was not charged and is kept in
 `evidence/paid/rejected_temperature0/`), so they ran at their default; three repeat runs measure how much that matters.
 Budget: US$7.50 for OpenAI, US$6 for OpenRouter and US$1.50 more for Sol on the scale sets (3 Dec), approved by the team lead (cap US$14.64); the cap lives in `guardrails.SPEND_CAP_USD`
 and every paid call is written to `evidence/spend_ledger.jsonl` with the provider's own reported cost. All paid replies
-are also stored in `evidence/runs/` like the free ones.
+are stored in `evidence/runs/` like every other reply.
 
 - **Frozen sets** are the nine held-out sets, Set A–E, Controls A–C and Set X (on-disk IDs `kb1`–`kb5`, `kc1`–`kc3`,
   `kx1`; 189 items per model; names in `docs/PROJECT_LAYOUT.md`). Coverage per model (questions returned, failed, cut at the limit) is on each model's page in `evidence/models/`.
@@ -146,7 +143,7 @@ are also stored in `evidence/runs/` like the free ones.
   budget check re-sends them once with 32,768 tokens (`evidence/runs/*__budget32k`, reported apart, never the headline).
 - **Scale sets** use one seeded case order per level (levels 0–3, three versions per case), so the first cases are
   identical for every model: 50 per level for the NVIDIA models and GPT-6.2 Sol (Sol's last 5 photo-level cases were stopped by the spend cap), 100 for Qwen3-VL 8B, 200–500 for gemma3n.
-- **Team accounts:** each free account belongs to a different team member. A single run never mixes keys.
+- **Team accounts:** each account belongs to a different team member. A single run never mixes keys.
 - Results and confidence intervals for every row: `evidence/report/` (rebuilt with `ofactory report`).
 
 ## Difficulty ladder
@@ -219,7 +216,7 @@ Remote models: one entry point, `ownership_factory.remote`, for OpenRouter, NVID
 
 ```bash
 OFACTORY_ALLOW_REMOTE=1 .venv/bin/python -m ownership_factory.remote --provider google \
-    --model gemma-4-31b-it --free --bundle kb1                        # free tier
+    --model gemma-4-31b-it --free --bundle kb1                        # no-cost tier
 OFACTORY_ALLOW_REMOTE=1 OFACTORY_ALLOW_PAID=1 .venv/bin/python -m ownership_factory.remote \
     --provider openrouter --model anthropic/claude-haiku-5.5 --bundle kb1   # paid, after approval
 ```
