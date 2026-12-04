@@ -126,7 +126,8 @@ Everything works offline after installation. No route can call a model or spend 
 | 28 | Qwen3.5 9B | Alibaba | Local, [Ollama](https://ollama.com) | – |
 | | **Total** | | | **14.48** (OpenAI 8.63 + OpenRouter 5.85) |
 
-Sol's cost includes its scale-set runs (US$3.06) and one repeat run.
+Sol's cost includes its scale-set runs (US$3.06) and one repeat run. Per-model costs are rounded to the cent; the
+total is the exact sum from `evidence/spend_ledger.jsonl`.
 Exact model IDs, accounts, settings, every run and its proofs: [`evidence/models/`](evidence/models/README.md).
 
 \* Both GPT reasoning models reject temperature 0 (that rejected request was not charged and is kept in
