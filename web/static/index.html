@@ -24,12 +24,43 @@
       <span class="brand-sub">A visual reasoning benchmark for corporate ownership charts</span>
     </div>
   </div>
-  <p class="side-blurb">Move one arrow, keep every label the same, and see whether a vision model changes its answer for the right reason.</p>
+  <button type="button" class="rail-toggle" id="rail-toggle" aria-expanded="true" aria-label="Collapse sidebar" title="Collapse sidebar  [">
+    <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+      <rect x="2" y="3" width="16" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M7.5 3v14" stroke="currentColor" stroke-width="1.6"/>
+      <path class="rt-chev" d="M13.5 7.5L11 10l2.5 2.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+  <p class="side-blurb"><span class="tagline">Move one arrow. See who really follows the chain.</span>
+    Same names, same numbers, a different correct answer.</p>
   <nav aria-label="Views">
-    <button type="button" class="nav" id="nav-explore" aria-current="page">Explore</button>
-    <button type="button" class="nav" id="nav-results">Model results</button>
+    <p class="side-label" aria-hidden="true">Views</p>
+    <button type="button" class="nav" id="nav-explore" aria-current="page" data-tip="Explore">
+      <svg class="nav-ico" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+        <rect x="2" y="3" width="6" height="4.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <rect x="12" y="12.5" width="6" height="4.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M5 7.5v7.2h6.2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      </svg><span class="nav-label">Explore</span><span class="nav-hint">Charts and proofs</span></button>
+    <button type="button" class="nav" id="nav-results" data-tip="Model results">
+      <svg class="nav-ico" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+        <path d="M3 17h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        <rect x="4" y="9" width="3" height="6" rx=".6" fill="currentColor"/>
+        <rect x="8.5" y="4" width="3" height="11" rx=".6" fill="currentColor"/>
+        <rect x="13" y="7" width="3" height="8" rx=".6" fill="currentColor"/>
+      </svg><span class="nav-label">Model results</span><span class="nav-hint">28 vision models</span></button>
   </nav>
-  <p class="side-foot">Team Kryptonite · Innodata AI Hackathon 2026<br>Track 2 · Visual Task Factory</p>
+  <section class="glance" aria-label="Key results">
+    <p class="side-label">Key results</p>
+    <dl>
+      <div><dt>28</dt><dd>vision models tested</dd></div>
+      <div><dt>138 / 138</dt><dd>best score, two models</dd></div>
+      <div><dt>95%</dt><dd>of wrong answers caught, no key</dd></div>
+    </dl>
+  </section>
+  <div class="side-foot">
+    <p class="side-badge"><span class="dot" aria-hidden="true"></span>Offline · this app never calls a model</p>
+    <p>Team Kryptonite · Innodata AI Hackathon 2026<br>Track 2 · Visual Task Factory</p>
+  </div>
 </header>
 
 <main id="main">

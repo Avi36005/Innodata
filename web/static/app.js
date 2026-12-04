@@ -53,6 +53,31 @@ function showView(v) {
   history.replaceState(null, "", v === "results" ? "#results" : "#explore");
 }
 
+/* ---------------- sidebar: collapse to an icon rail (wide screens), remembered on this device ---------------- */
+function setRail(collapsed, save = true) {
+  document.body.classList.toggle("rail-collapsed", collapsed);
+  const t = $("#rail-toggle");
+  t.setAttribute("aria-expanded", String(!collapsed));
+  const label = collapsed ? "Expand sidebar" : "Collapse sidebar";
+  t.setAttribute("aria-label", label);
+  t.title = `${label}  [`;
+  if (save) { try { localStorage.setItem("of-rail", collapsed ? "collapsed" : "open"); } catch (e) { /* storage off: still works */ } }
+}
+function initRail() {
+  let saved = null;
+  try { saved = localStorage.getItem("of-rail"); } catch (e) { /* storage off */ }
+  setRail(saved === "collapsed", false);
+  $("#rail-toggle").addEventListener("click", () => setRail(!document.body.classList.contains("rail-collapsed")));
+  document.addEventListener("keydown", ev => {
+    if (ev.key !== "[" || ev.metaKey || ev.ctrlKey || ev.altKey) return;
+    const tag = (ev.target.tagName || "").toLowerCase();
+    if (["input", "textarea", "select"].includes(tag) || ev.target.isContentEditable || $("#enlarge").open) return;
+    if (!matchMedia("(min-width: 1181px)").matches) return;
+    ev.preventDefault();
+    setRail(!document.body.classList.contains("rail-collapsed"));
+  });
+}
+
 /* ---------------- explore: loading cases ---------------- */
 async function loadCase(params, { focus = false } = {}) {
   const token = ++state.reqToken;
@@ -588,6 +613,7 @@ function openRecordedFor(hash) {
 
 /* ---------------- boot ---------------- */
 async function boot() {
+  initRail();
   state.meta = await api("/api/meta");
   $("#versions").textContent = `Benchmark ${state.meta.versions.benchmark} · generator ${state.meta.versions.generator} · renderer ${state.meta.versions.renderer} · parser ${state.meta.versions.parser}`;
   const lv = $("#level");

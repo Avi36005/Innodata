@@ -1,6 +1,6 @@
 {
- "ran_utc": "2026-12-04T15:58:28Z",
- "base": "http://127.0.0.1:8766",
+ "ran_utc": "2026-12-04T17:57:32Z",
+ "base": "http://127.0.0.1:8765",
  "chrome": "system Chrome via Playwright 1.55 (headless)",
  "passed": 53,
  "total": 53,
@@ -194,7 +194,7 @@
   {
    "check": "same seed reproduces the same image",
    "pass": true,
-   "detail": "c40d2bb4ac89e361",
+   "detail": "e500d3ed2f2ae3c8",
    "evidence": ""
   },
   {
@@ -212,7 +212,7 @@
   {
    "check": "keyboard: Tab reaches Generate, Move one arrow and Reveal",
    "pass": true,
-   "detail": "Skip to content \u2192 nav-explore \u2192 nav-results \u2192 family \u2192 level \u2192 seed \u2192 btn-generate \u2192 worked \u2192 btn-move \u2192 btn-redraw \u2192 btn-enlarge \u2192 Relationships on thi \u2192 btn-reveal \u2192 Try it yourself \u2192 Skip to content\n\n  \n \u2192 Skip to content",
+   "detail": "Skip to content \u2192 rail-toggle \u2192 nav-explore \u2192 nav-results \u2192 family \u2192 level \u2192 seed \u2192 btn-generate \u2192 worked \u2192 btn-move \u2192 btn-redraw \u2192 btn-enlarge \u2192 Relationships on thi \u2192 btn-reveal \u2192 Try it yourself \u2192 Skip to content\n\n  \n",
    "evidence": ""
   },
   {
