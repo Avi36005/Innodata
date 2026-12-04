@@ -94,6 +94,8 @@ a few seconds. It ends with `ALL MATCH` or lists every difference.
 
 ## Web app
 
+Hosted: **https://ownership-chain-229274183876.asia-south1.run.app** (Google Cloud Run). Or run it locally:
+
 ```bash
 python3.12 -m venv .venv && .venv/bin/pip install -e .   # once (Pillow, NumPy; fonts are bundled)
 .venv/bin/ofactory serve                                  # → http://127.0.0.1:8765/
@@ -103,9 +105,13 @@ python3.12 -m venv .venv && .venv/bin/pip install -e .   # once (Pillow, NumPy; 
   - opens on worked example A; *Generate chart* makes a fresh chart (pick task, difficulty, seed);
   - *Move one arrow* and *Redraw layout* show the controlled twins;
   - *Reveal answer* shows the verified path(s) and arithmetic;
-  - *Try an answer* grades your input with the same scorer used for models.
-- **Model results:** recorded model runs with the exact image each model received, its verbatim
-  reply and the grades.
+  - *Try it yourself* grades your answer and path with the same scorer used for models.
+- **Model results:**
+  - the ranking of all 28 models, each with where it ran and what it cost;
+  - the no-answer-key check (95% of wrong cases caught, 0 false alarms) and the harder-pictures table;
+  - every recorded reply: the exact image the model received, its reply word for word and its grades, plus
+    *Re-check this score now*, which re-hashes the log, checks its seal, re-hashes the image and re-grades live.
+- The sidebar collapses to an icon rail (button or the `[` key) to give the chart more room.
 
 Everything works offline after installation. No route can call a model or spend money.
 
@@ -259,7 +265,8 @@ docker run --rm ownership-factory python scripts/verify_all.py      # ALL MATCH
 
 Tested 4 Dec on the image built from this repository: tests pass (the 4 PaddleOCR tests skip, as the image leaves the
 OCR engine out), `verify_all.py` prints ALL MATCH, all 9 bundles pass `check-bundle`, and the 53 browser checks pass
-against the app running in the container.
+against the app running in the container. Re-run 5 Dec on the final code: the same 53 checks pass locally, in Docker
+and against the hosted Cloud Run demo.
 
 ## How truth is established
 
