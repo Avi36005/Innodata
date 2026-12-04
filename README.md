@@ -42,9 +42,9 @@ Full table for all 28 models: [`evidence/models/`](evidence/models/README.md).
 - **Free models drop off on harder pages; paid models hold up better.** Pooled over all first runs (item level,
   strict, 138 questions per model, 3 Dec): free models get 62% of plain arrow charts right but only 37–39% of dense
   group charts, scanned pages and phone photos. Paid models go from 80% to 70% (per-level tables in `evidence/report/`).
-- **Same questions, text vs image.** Across 28 models, the same questions were answered correctly 68% of the time from
-  a text list of the arrows, and 48% of the time from the chart image. The gap shows the benchmark isolates chart reading
-  from the ownership maths.
+- **Same questions, text vs image.** Across 28 models, the same 840 questions were answered correctly 68% of the time
+  from a text list of the arrows (572 / 840), but 51% of the time from the original chart image (428 / 840) and 48% from
+  a redrawn chart of the same facts (403 / 840). The gap shows the benchmark isolates chart reading from the ownership maths.
 - **Humans trace well but slip on arithmetic.** In a blind test (9 charts, about 7 minutes), a person traced 8 / 9
   paths correctly but scored 3 / 9 strict, all misses being rounding or decimal-to-percent slips.
 - **Cost does not decide the ranking.** Meta Muse Ember reached 133 / 138 for US$0.24; GPT-6.2 Astra cost US$3.73
@@ -59,7 +59,7 @@ a few seconds. It ends with `ALL MATCH` or lists every difference.
 | Claim | Where to check it |
 |---|---|
 | Every answer key is correct | two independent solvers + path checker: `ownership_factory/solvers.py`, `tests/` |
-| Every image shows what the answer key says | pixel readback + independent OCR (6,208 / 6,211 labels): `docs/VISUAL_QA.md`, `evidence/ocr_gate/` |
+| Every image shows what the answer key says | pixel readback + independent OCR (9,119 / 9,127 labels across all 5 frozen datasets): `docs/VISUAL_QA.md`, `evidence/ocr_gate/` |
 | Model replies were not edited | SHA-256 seals on every reply log; the web app's **Re-check this score** button re-hashes and re-grades live |
 | Label-free check (95% of wrong cases caught, 0 false alarms) | `.venv/bin/python scripts/label_free_check.py` re-derives it from `evidence/report/items.json` |
 | Scores come from the raw replies | `ofactory report` re-scores every run from its raw log before writing `evidence/report/` |

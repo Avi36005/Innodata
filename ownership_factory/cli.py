@@ -78,7 +78,12 @@ def cmd_check_bundle(args):
     from .blind import check_bundle
     from .paths import EVIDENCE
 
-    p = check_bundle(EVIDENCE / "bundles" / args.bundle_id)
+    root = EVIDENCE / "bundles" / args.bundle_id
+    if json.loads((root / "private" / "mapping.json").read_text()).get("kind") == "graph_extraction":
+        from .extraction import audit  # extraction bundles (kx*) have their own leakage audit
+        p = audit(root)
+    else:
+        p = check_bundle(root)
     print(json.dumps({"problems": p}, indent=1))
     sys.exit(1 if p else 0)
 

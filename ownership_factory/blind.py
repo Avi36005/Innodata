@@ -193,12 +193,27 @@ def export_bundle(bundle_id: str, slots=("MODEL_A", "MODEL_B"), dataset_dir: Pat
     return root
 
 
+def _dataset_for(meta: dict) -> Path:
+    """The frozen dataset a bundle was exported from: matched on manifest_hash, else on its case ids (4 Dec fix:
+    check-bundle used to assume data/dataset and crashed on bundles built from datasets v2-v5)."""
+    dirs = sorted(d for d in DATA.glob("dataset*") if (d / "manifest.json").exists())
+    want = {it["case_id"] for it in meta["items"]}
+    for d in dirs:
+        m = load_manifest(d / "manifest.json")
+        if meta.get("manifest_hash") and m.get("manifest_hash") == meta["manifest_hash"]:
+            return d
+    for d in dirs:
+        if want <= {c["case_id"] for c in load_manifest(d / "manifest.json")["cases"]}:
+            return d
+    return DATA / "dataset"
+
+
 def check_bundle(root: Path, dataset_dir: Path | None = None) -> list:
     """Leakage and integrity audit of the operator folder. Returns a list of problems."""
-    dataset_dir = Path(dataset_dir or DATA / "dataset")
     root = Path(root)
     op = root / "operator"
     meta = json.loads((root / "private" / "mapping.json").read_text())
+    dataset_dir = Path(dataset_dir or _dataset_for(meta))
     manifest = load_manifest(dataset_dir / "manifest.json")
     cases = {c["case_id"]: c for c in manifest["cases"]}
     pv = manifest.get("prompt_version", "1.0")
