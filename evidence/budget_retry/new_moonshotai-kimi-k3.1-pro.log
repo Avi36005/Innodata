@@ -14,3 +14,44 @@
 2026-12-02T18:21:28Z moonshotai/kimi-k3.1-pro kc2 exit 0
 {'run_id': 'kc3__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 6, 'scored': 6}
 2026-12-02T18:43:26Z moonshotai/kimi-k3.1-pro kc3 exit 0
+{'run_id': 'kx1__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 48, 'summary': {'run_id': 'kx1__nvidia-moonshotai-kimi-k3.1-pro', 'model_label': 'moonshotai/kimi-k3.1-pro', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 9, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 9, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 9}}, '1': {'charts': 12, 'answered': 10, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 10, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 10}}, '2': {'charts': 24, 'answered': 22, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 22, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 22}}}}}
+2026-12-02T22:23:34Z moonshotai/kimi-k3.1-pro kx1 exit 0
+done 2026-12-02T22:23:34Z
+{'run_id': 'kb1__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 4, 'scored': 21}
+2026-12-03T01:19:09Z moonshotai/kimi-k3.1-pro kb1 exit 0
+{'run_id': 'kb2__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 14, 'scored': 36}
+2026-12-03T02:30:47Z moonshotai/kimi-k3.1-pro kb2 exit 0
+{'run_id': 'kb3__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 5, 'scored': 18}
+2026-12-03T03:03:26Z moonshotai/kimi-k3.1-pro kb3 exit 0
+{'run_id': 'kb4__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 7, 'scored': 18}
+2026-12-03T03:10:16Z moonshotai/kimi-k3.1-pro kb4 exit 0
+{'run_id': 'kb5__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 9, 'scored': 24}
+2026-12-03T03:51:50Z moonshotai/kimi-k3.1-pro kb5 exit 0
+{'run_id': 'kc1__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 0, 'scored': 6}
+2026-12-03T03:51:50Z moonshotai/kimi-k3.1-pro kc1 exit 0
+{'run_id': 'kc2__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 2, 'scored': 12}
+2026-12-03T03:54:07Z moonshotai/kimi-k3.1-pro kc2 exit 0
+{'run_id': 'kc3__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 0, 'scored': 6}
+2026-12-03T03:54:07Z moonshotai/kimi-k3.1-pro kc3 exit 0
+{'run_id': 'kx1__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 7, 'summary': {'run_id': 'kx1__nvidia-moonshotai-kimi-k3.1-pro', 'model_label': 'moonshotai/kimi-k3.1-pro', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 24, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 24}}}}}
+2026-12-03T04:05:46Z moonshotai/kimi-k3.1-pro kx1 exit 0
+done 2026-12-03T04:05:46Z
+{'run_id': 'kb1__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 0, 'scored': 21}
+2026-12-03T04:05:55Z moonshotai/kimi-k3.1-pro kb1 exit 0
+{'run_id': 'kb2__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 3, 'scored': 36}
+2026-12-03T04:11:27Z moonshotai/kimi-k3.1-pro kb2 exit 0
+{'run_id': 'kb3__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 0, 'scored': 18}
+2026-12-03T04:11:27Z moonshotai/kimi-k3.1-pro kb3 exit 0
+{'run_id': 'kb4__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 0, 'scored': 18}
+2026-12-03T04:11:27Z moonshotai/kimi-k3.1-pro kb4 exit 0
+{'run_id': 'kb5__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 0, 'scored': 24}
+2026-12-03T04:11:27Z moonshotai/kimi-k3.1-pro kb5 exit 0
+{'run_id': 'kc1__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 0, 'scored': 6}
+2026-12-03T04:11:27Z moonshotai/kimi-k3.1-pro kc1 exit 0
+{'run_id': 'kc2__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 0, 'scored': 12}
+2026-12-03T04:11:27Z moonshotai/kimi-k3.1-pro kc2 exit 0
+{'run_id': 'kc3__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 0, 'scored': 6}
+2026-12-03T04:11:27Z moonshotai/kimi-k3.1-pro kc3 exit 0
+{'run_id': 'kx1__nvidia-moonshotai-kimi-k3.1-pro', 'sent': 0, 'summary': {'run_id': 'kx1__nvidia-moonshotai-kimi-k3.1-pro', 'model_label': 'moonshotai/kimi-k3.1-pro', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 24, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 24}}}}}
+2026-12-03T04:11:28Z moonshotai/kimi-k3.1-pro kx1 exit 0
+done 2026-12-03T04:11:28Z

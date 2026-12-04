@@ -197,7 +197,8 @@ details[open] > summary::before { transform: rotate(45deg); }
 .lede { color: var(--ink2); max-width: 72ch; margin: 0 0 6px; }
 #results-summary > h2, #scale-summary > h2, .section-h { margin-top: 28px; }
 #results-summary > .lede { margin-bottom: 14px; }
-.headline-table td:first-child { min-width: 220px; }
+.headline-table td.rank + td { min-width: 220px; }
+.scale-table td:first-child { min-width: 200px; }
 .model-name { font-weight: 600; display: block; }
 .model-maker { color: var(--ink2); font-size: 12px; display: block; }
 .score { display: flex; align-items: center; gap: 10px; min-width: 170px; }
@@ -212,8 +213,8 @@ details[open] > summary::before { transform: rotate(45deg); }
 .metric span:last-child { font-family: var(--mono); font-size: 13px; white-space: nowrap; }
 .metric.headline { font-weight: 600; border-bottom: 1px solid var(--rule); padding: 8px 0; margin-top: 8px; }
 .empty { border: 1px dashed var(--stroke); border-radius: 8px; padding: 22px; color: var(--ink2); margin: 20px 0; }
-.results-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: var(--gutter); align-items: start; }
-.table-wrap { overflow: auto; max-height: 72vh; border: 1px solid var(--rule); border-radius: 8px; background: #fff; }
+.results-grid { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: var(--gutter); align-items: start; }
+.table-wrap { position: relative; overflow: auto; max-height: 72vh; border: 1px solid var(--rule); border-radius: 8px; background: #fff; }
 table.items { width: 100%; border-collapse: collapse; font-size: 14px; }
 .items th { position: sticky; top: 0; background: #fff; text-align: left; font-weight: 600; font-size: 12.5px; color: var(--ink2);
   padding: 10px 12px; border-bottom: 1px solid var(--rule); vertical-align: bottom; }
@@ -248,6 +249,57 @@ dialog::backdrop { background: rgba(0, 0, 0, .55); }
 .ov-change { fill: none; stroke: #171717; stroke-width: 5; stroke-dasharray: 12 8; opacity: .9; }
 .ov-change-label rect { fill: #FFFFFF; stroke: #171717; } .ov-change-label text { fill: #171717; font: 600 17px var(--sans); }
 
+/* ---------- sidebar layout (wide screens): title and navigation on the left, content on the right ---------- */
+.side-blurb, .side-foot { display: none; }
+@media (min-width: 1181px) {
+  :root { --rail: 272px; }
+  body { display: grid; grid-template-columns: var(--rail) minmax(0, 1fr); grid-template-rows: 1fr auto; min-height: 100vh; }
+  .bar { position: fixed; left: 0; top: 0; bottom: 0; width: var(--rail); overflow-y: auto; flex-direction: column;
+    align-items: stretch; justify-content: flex-start; gap: 0; padding: 32px 24px; }
+  .brand { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .mark { width: 36px; height: 36px; }
+  .brand-name { font-size: 22px; line-height: 1.22; letter-spacing: -0.015em; }
+  .brand-sub { font-size: 13.5px; margin-top: 8px; line-height: 1.4; }
+  .side-blurb { display: block; color: #A3A3A3; font-size: 13.5px; line-height: 1.5; margin: 20px 0 0;
+    padding-top: 20px; border-top: 1px solid #333; }
+  nav { flex-direction: column; align-self: stretch; gap: 4px; margin-top: 28px; }
+  .nav { min-height: 46px; text-align: left; padding: 0 14px; border: 0; border-radius: 8px; font-size: 15.5px; }
+  .nav:hover { background: #262626; }
+  .nav[aria-current="page"] { background: #FFFFFF; color: var(--ink); border: 0; }
+  .nav:focus-visible { outline-offset: 2px; }
+  main { grid-column: 2; grid-row: 1; width: 100%; max-width: 1480px; margin: 0; padding: 8px 40px 48px; }
+  .foot { grid-column: 2; grid-row: 2; width: 100%; max-width: 1480px; margin: 0; padding: 16px 40px 28px; }
+  .detail { top: 24px; }
+  .gen-sep { display: none; }
+  .side-foot { display: block; margin-top: auto; padding-top: 20px; border-top: 1px solid #333; color: #8A8A8A; font-size: 12.5px; line-height: 1.5; }
+}
+
+/* ---------- results: stat strip, ranking, scale ---------- */
+.results-head { padding: 32px 0 8px; }
+.results-head h1 { font-size: 32px; }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 20px 0 8px; }
+.stat { background: var(--wash); border-radius: 10px; padding: 18px 20px; display: flex; flex-direction: column; gap: 4px; }
+.stat strong { font-size: 30px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.1; }
+.stat span { color: var(--ink2); font-size: 13.5px; }
+#results-summary > h2, #scale-summary > h2, .section-h { margin-top: 44px; font-size: 20px; }
+.lede.short { margin-bottom: 16px; }
+.table-wrap.flat { max-height: none; }
+.headline-table td { padding: 12px 14px; }
+.headline-table th { padding: 12px 14px; }
+.headline-table td.rank { color: var(--ink2); width: 40px; font-family: var(--mono); font-size: 13px; }
+.headline-table td.num { font-family: var(--mono); font-size: 13.5px; color: var(--ink2); }
+.headline-table .score { min-width: 220px; }
+.scale-table .score { min-width: 0; }
+.scale-table .meter { max-width: 96px; }
+#items-table { font-size: 13.5px; table-layout: fixed; }
+#items-table th:nth-child(1) { width: 27%; } #items-table th:nth-child(2) { width: 22%; } #items-table th:nth-child(3) { width: 14%; }
+#items-table th:nth-child(4), #items-table th:nth-child(5), #items-table th:nth-child(6) { width: 9%; } #items-table th:nth-child(7) { width: 90px; }
+#items-table td:nth-child(4) .muted { font-size: 11.5px; word-break: break-word; }
+#items-table td, #items-table th { padding: 8px 10px; }
+#items-table td:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.empty.slim { padding: 16px 20px; margin: 8px 0 0; }
+.cards { gap: 16px; }
+
 /* ---------- responsive ---------- */
 @media (max-width: 1180px) {
   .workspace, .workspace.wide { grid-template-columns: 1fr; grid-template-areas: "head" "stage" "side"; }
@@ -255,6 +307,7 @@ dialog::backdrop { background: rgba(0, 0, 0, .55); }
   .results-grid { grid-template-columns: 1fr; }
   .detail { position: static; }
   .gen-sep { display: none; }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 700px) {
   :root { --gutter: 16px; }

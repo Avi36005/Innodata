@@ -13,7 +13,8 @@ from pathlib import Path
 
 from playwright.async_api import async_playwright
 
-BASE = "http://127.0.0.1:8765"
+import os
+BASE = os.environ.get("QA_BASE", "http://127.0.0.1:8765")
 OUT = Path(__file__).resolve().parent.parent / "evidence" / "qa"
 SHOTS = OUT / "screens"
 results = []
@@ -250,7 +251,7 @@ async def main():
         await pg.screenshot(path=str(SHOTS / "qa_dark_pref_reduced_motion.png"))
         from PIL import Image
         im = Image.open(SHOTS / "qa_dark_pref_reduced_motion.png").convert("RGB")
-        px = im.getpixel((5, 300))
+        px = im.getpixel((1275, 300))  # page background right of the content (x=5 is the black sidebar on wide screens)
         rec("dark OS preference keeps the white page", px[0] > 245 and px[1] > 245 and px[2] > 245, f"pixel {px}")
         await pg.close()
         pg = await b.new_page(viewport={"width": 1280, "height": 720}, forced_colors="active")
@@ -287,7 +288,7 @@ async def main():
         res_txt = await pg.inner_text("#view-results")
         rec("offline: fresh chart generated and revealed with external network blocked", ok_gen and not blocked,
             f"blocked={blocked[:2]}")
-        rec("offline: Model results loads from local evidence", "Frozen held-out set" in res_txt or "No runs yet" in res_txt)
+        rec("offline: Model results loads from local evidence", "Ranking" in res_txt or "No runs yet" in res_txt)
         await pg.screenshot(path=str(SHOTS / "qa_offline_results.png"), full_page=True)
         # level 3 (phone photo): the proof overlay is warped onto the photographed page
         await pg.click("#nav-explore")

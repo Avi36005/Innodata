@@ -1,0 +1,55 @@
+{
+ "run_id": "kx1__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k",
+ "model_label": "mistralai/mistral-large-4-1t-a52b",
+ "items": 48,
+ "by_level": {
+  "0": {
+   "charts": 12,
+   "answered": 0,
+   "micro_precision": 0,
+   "micro_recall": 0,
+   "micro_f1": 0.0,
+   "exact_graphs": 0,
+   "reversed_arrows": 0,
+   "wrong_stakes": 0,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.0,
+    "exact_graphs": 0
+   }
+  },
+  "1": {
+   "charts": 12,
+   "answered": 4,
+   "micro_precision": 0.725,
+   "micro_recall": 0.725,
+   "micro_f1": 0.725,
+   "exact_graphs": 0,
+   "reversed_arrows": 0,
+   "wrong_stakes": 5,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.725,
+    "exact_graphs": 0
+   }
+  },
+  "2": {
+   "charts": 24,
+   "answered": 10,
+   "micro_precision": 0.869,
+   "micro_recall": 0.869,
+   "micro_f1": 0.869,
+   "exact_graphs": 4,
+   "reversed_arrows": 0,
+   "wrong_stakes": 6,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.869,
+    "exact_graphs": 4
+   }
+  }
+ }
+}

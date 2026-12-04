@@ -47,9 +47,11 @@ Strict and lenient counts cover graded items (Set X extraction is scored separat
 | v1 | [`nv-minimax-scale-v1`](../../../scale_runs/nv-minimax-scale-v1/) | 150 | 150 | 74 | 0 | 150 | 0 | 0.0000 | yes | `aec23a31b7e04e2c` |
 | v1__budget32k | [`nv-minimax-scale-v1__budget32k`](../../../scale_runs/nv-minimax-scale-v1__budget32k/) | 0 | 0 | 0 | 0 | 0 | 0 | 0.0000 | PROBLEM | `` |
 | v2-L1 | [`nv-minimax-scale-v2-L1`](../../../scale_runs/nv-minimax-scale-v2-L1/) | 150 | 150 | 23 | 35 | 90 | 0 | 0.0000 | yes | `968f04a80b924e70` |
-| v2-L1__budget32k | [`nv-minimax-scale-v2-L1__budget32k`](../../../scale_runs/nv-minimax-scale-v2-L1__budget32k/) | 3 | 3 | 0 | 1 | 0 | 0 | 0.0000 | no | `27882d894ae6eff1` |
+| v2-L1__budget32k | [`nv-minimax-scale-v2-L1__budget32k`](../../../scale_runs/nv-minimax-scale-v2-L1__budget32k/) | 35 | 35 | 0 | 9 | 11 | 0 | 0.0000 | yes | `3baed054caaf6c34` |
 | v2-L2 | [`nv-minimax-scale-v2-L2`](../../../scale_runs/nv-minimax-scale-v2-L2/) | 150 | 150 | 16 | 49 | 72 | 0 | 0.0000 | yes | `c8bba6829d23ac8f` |
+| v2-L2__budget32k | [`nv-minimax-scale-v2-L2__budget32k`](../../../scale_runs/nv-minimax-scale-v2-L2__budget32k/) | 49 | 49 | 1 | 25 | 12 | 0 | 0.0000 | yes | `89ca3238d385668f` |
 | v3-L3 | [`nv-minimax-scale-v3-L3`](../../../scale_runs/nv-minimax-scale-v3-L3/) | 150 | 150 | 21 | 44 | 66 | 0 | 0.0000 | yes | `b334d1d497dbd492` |
+| v3-L3__budget32k | [`nv-minimax-scale-v3-L3__budget32k`](../../../scale_runs/nv-minimax-scale-v3-L3__budget32k/) | 44 | 44 | 2 | 19 | 9 | 0 | 0.0000 | yes | `7543b4f0b52ebd4d` |
 
 ## Logs
 

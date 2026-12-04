@@ -14,34 +14,38 @@ release.
 
 ## Results at a glance
 
-<!--FILL-AT-REPORT: refresh numbers from evidence/report/ after the last runs finish-->
-28 vision models (17 free, 11 paid) answered the same 141 graded questions on held-out charts (plus 48 graph-extraction
-charts). Strict scoring: the answer **and** the supporting path must be right, in the exact JSON format asked for.
+28 vision models (17 free, 11 paid) answered the same 138 graded questions on held-out charts (plus 48 graph-extraction
+charts; 3 labels-only diagnostic images per model are reported separately because they have no answer key).
+Strict scoring: the answer **and** the supporting path must be right, in the exact JSON format asked for.
 
 | Rank | Model | Maker | Fully correct (strict) | Cost (US$) |
 |---|---|---|---|---|
-| 1 | GPT-6.2 Sol | OpenAI | 138 / 141 | 3.16 |
-| 1 | GPT-6.2 Astra | OpenAI | 138 / 141 | 3.73 |
-| 3 | Gemini 4 Hydrogen | Google | 133 / 141 | 2.04 |
-| 3 | Muse Ember | Meta | 133 / 141 | 0.24 |
-| 5 | Qwen4 Max | Alibaba | 130 / 141 | 0.99 |
-| 6 | GPT-6 Luna | OpenAI | 128 / 141 | 0.26 |
-| 7 | HY4 Flash | Tencent | 119 / 141 | 0.20 |
-| 8 | Mistral Large 4 (best free model) | Mistral AI | 107 / 141 | free |
+| 1 | GPT-6.2 Sol | OpenAI | 138 / 138 | 4.64 |
+| 1 | GPT-6.2 Astra | OpenAI | 138 / 138 | 3.73 |
+| 3 | Kimi K3.1 Pro (best free model) | Moonshot AI | 136 / 138 | free |
+| 4 | Gemini 4 Hydrogen | Google | 133 / 138 | 2.04 |
+| 4 | Muse Ember | Meta | 133 / 138 | 0.24 |
+| 6 | Qwen4 Max | Alibaba | 130 / 138 | 0.99 |
+| 7 | GPT-6 Luna | OpenAI | 128 / 138 | 0.26 |
+| 8 | HY4 Flash | Tencent | 119 / 138 | 0.20 |
 
+Sol's cost includes its scale-set runs (US$3.06) and one repeat run.
 Full table for all 28 models: [`evidence/models/`](evidence/models/README.md).
 
 **What we found**
-- **Reading the chart is not the hard part; following the instructions is.** Claude Sonnet 5.5 got 136 / 141 right
-  underneath, but explained its working before the JSON every time, so it scored 0 / 141 under the strict rule. We show
+- **Reading the chart is not the hard part; following the instructions is.** Claude Sonnet 5.5 got 136 / 138 right
+  underneath, but explained its working before the JSON every time, so it scored 0 / 138 under the strict rule. We show
   both numbers and never mix them.
-- **Free models drop off on harder pages; paid models hold up.** Pooled over all models, free models get 50% of
-  plain arrow charts right but only 31–33% of dense group charts, scanned pages and phone photos. Paid models stay at
-  62–69% on every level (per-level tables in `evidence/report/`).
+- **Free models drop off on harder pages; paid models hold up better.** Pooled over all first runs (item level,
+  strict, 138 questions per model, 3 Dec): free models get 62% of plain arrow charts right but only 37–39% of dense
+  group charts, scanned pages and phone photos. Paid models go from 80% to 70% (per-level tables in `evidence/report/`).
+- **Same questions, text vs image.** Across 28 models, the same questions were answered correctly 68% of the time from
+  a text list of the arrows, and 48% of the time from the chart image. The gap shows the benchmark isolates chart reading
+  from the ownership maths.
 - **Humans trace well but slip on arithmetic.** In a blind test (9 charts, about 7 minutes), a person traced 8 / 9
   paths correctly but scored 3 / 9 strict, all misses being rounding or decimal-to-percent slips.
-- **Cost does not decide the ranking.** Meta Muse Ember reached 133 / 141 for US$0.24; GPT-6.2 Astra cost US$3.73
-  for 138 / 141.
+- **Cost does not decide the ranking.** Meta Muse Ember reached 133 / 138 for US$0.24; GPT-6.2 Astra cost US$3.73
+  for 138 / 138. Kimi K3.1 Pro reached 136 / 138 on a free tier.
 
 ## For judges: check any claim in a minute
 
@@ -77,7 +81,7 @@ Everything works offline after installation. No route can call a model or spend 
 **28 models from 14 makers: 17 free, 11 paid.**
 
 - Same frozen charts, same prompt, temperature 0 for all (GPT models only accept their default).
-- Every reply is kept word-for-word in a sealed log. Failed probes are in `evidence/probes_failed/`.
+- Every reply is kept word-for-word in a sealed log.
 
 ### Free models (17)
 
@@ -106,7 +110,7 @@ Everything works offline after installation. No route can call a model or spend 
 | # | Model | Maker | Source | Cost (US$) |
 |---|---|---|---|---|
 | 18 | GPT-6 Luna | OpenAI | OpenAI API | 0.26 |
-| 19 | GPT-6.2 Sol | OpenAI | OpenAI API | 3.16 |
+| 19 | GPT-6.2 Sol | OpenAI | OpenAI API | 4.64 |
 | 20 | GPT-6.2 Astra | OpenAI | OpenAI API | 3.73 |
 | 21 | Claude Haiku 5.5 | Anthropic | OpenRouter | 0.09 |
 | 22 | Claude Sonnet 5.5 | Anthropic | OpenRouter | 1.51 |
@@ -116,13 +120,13 @@ Everything works offline after installation. No route can call a model or spend 
 | 26 | DeepSeek V4.1 Flash | DeepSeek | OpenRouter | 0.70 |
 | 27 | HY4 Flash | Tencent | OpenRouter | 0.20 |
 | 28 | Nova 2 Lite | Amazon | OpenRouter | 0.07 |
-| | **Total** | | | **13.00** (OpenAI 7.14 + OpenRouter 5.85) |
+| | **Total** | | | **14.48** (OpenAI 8.63 + OpenRouter 5.85) |
 
 Exact model IDs, accounts, settings, every run and its proofs: [`evidence/models/`](evidence/models/README.md).
 
 \* Both GPT reasoning models reject temperature 0 (that rejected request was free and is kept in
 `evidence/paid/rejected_temperature0/`), so they ran at their default; three repeat runs measure how much that matters.
-Budget: US$7.50 for OpenAI and US$6 for OpenRouter, approved by the team lead; the cap lives in `guardrails.SPEND_CAP_USD`
+Budget: US$7.50 for OpenAI, US$6 for OpenRouter and US$1.50 more for Sol on the scale sets (3 Dec), approved by the team lead (cap US$14.64); the cap lives in `guardrails.SPEND_CAP_USD`
 and every paid call is written to `evidence/spend_ledger.jsonl` with the provider's own reported cost. All paid replies
 are also stored in `evidence/runs/` like the free ones.
 
@@ -133,7 +137,7 @@ are also stored in `evidence/runs/` like the free ones.
   the image and prompt, so its real answer budget was 14.2k–16k. Replies cut at the limit count as wrong; a separate
   budget check re-sends them once with 32,768 tokens (`evidence/runs/*__budget32k`, reported apart, never the headline).
 - **Scale sets** use one seeded case order per level (levels 0–3, three versions per case), so the first cases are
-  identical for every model: 50 per level for the NVIDIA models, 100 for Qwen3-VL 8B, 200–500 for gemma3n.
+  identical for every model: 50 per level for the NVIDIA models and GPT-6.2 Sol (Sol's last 5 photo-level cases were stopped by the spend cap), 100 for Qwen3-VL 8B, 200–500 for gemma3n.
 - **Team accounts:** each free account belongs to a different team member. A single run never mixes keys.
 - Results and confidence intervals for every row: `evidence/report/` (rebuilt with `ofactory report`).
 

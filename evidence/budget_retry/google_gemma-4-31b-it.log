@@ -19,3 +19,58 @@
 done 2026-12-02T16:08:10Z
 {'run_id': 'kb1__google-gemma-4-31b-it', 'sent': 11, 'scored': 21}
 2026-12-02T18:08:56Z gemma-4-31b-it kb1 exit 0
+{'run_id': 'kb2__google-gemma-4-31b-it', 'sent': 16, 'scored': 36}
+2026-12-02T19:11:20Z gemma-4-31b-it kb2 exit 0
+{'run_id': 'kb3__google-gemma-4-31b-it', 'sent': 9, 'scored': 18}
+2026-12-02T20:01:26Z gemma-4-31b-it kb3 exit 0
+{'run_id': 'kb4__google-gemma-4-31b-it', 'sent': 8, 'scored': 18}
+2026-12-02T20:24:25Z gemma-4-31b-it kb4 exit 0
+{'run_id': 'kb5__google-gemma-4-31b-it', 'sent': 8, 'scored': 24}
+2026-12-02T20:52:59Z gemma-4-31b-it kb5 exit 0
+{'run_id': 'kc1__google-gemma-4-31b-it', 'sent': 3, 'scored': 6}
+2026-12-02T20:59:10Z gemma-4-31b-it kc1 exit 0
+{'run_id': 'kc2__google-gemma-4-31b-it', 'sent': 2, 'scored': 12}
+2026-12-02T21:04:08Z gemma-4-31b-it kc2 exit 0
+{'run_id': 'kc3__google-gemma-4-31b-it', 'sent': 4, 'scored': 6}
+2026-12-02T21:20:18Z gemma-4-31b-it kc3 exit 0
+{'run_id': 'kx1__google-gemma-4-31b-it', 'sent': 31, 'summary': {'run_id': 'kx1__google-gemma-4-31b-it', 'model_label': 'gemma-4-31b-it', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 11, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 11, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 11}}, '1': {'charts': 12, 'answered': 9, 'micro_precision': 0.746, 'micro_recall': 0.44, 'micro_f1': 0.553, 'exact_graphs': 2, 'reversed_arrows': 0, 'wrong_stakes': 8, 'cut_at_token_limit': 3, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.553, 'exact_graphs': 2}}, '2': {'charts': 24, 'answered': 20, 'micro_precision': 0.786, 'micro_recall': 0.711, 'micro_f1': 0.747, 'exact_graphs': 5, 'reversed_arrows': 0, 'wrong_stakes': 9, 'cut_at_token_limit': 2, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.747, 'exact_graphs': 5}}}}}
+2026-12-02T23:56:07Z gemma-4-31b-it kx1 exit 0
+done 2026-12-02T23:56:07Z
+{'run_id': 'kb1__google-gemma-4-31b-it', 'sent': 6, 'scored': 21}
+2026-12-03T01:12:38Z gemma-4-31b-it kb1 exit 0
+{'run_id': 'kb2__google-gemma-4-31b-it', 'sent': 4, 'scored': 36}
+2026-12-03T01:21:56Z gemma-4-31b-it kb2 exit 0
+{'run_id': 'kb3__google-gemma-4-31b-it', 'sent': 5, 'scored': 18}
+2026-12-03T01:37:07Z gemma-4-31b-it kb3 exit 0
+{'run_id': 'kb4__google-gemma-4-31b-it', 'sent': 0, 'scored': 18}
+2026-12-03T01:37:07Z gemma-4-31b-it kb4 exit 0
+{'run_id': 'kb5__google-gemma-4-31b-it', 'sent': 3, 'scored': 24}
+2026-12-03T01:43:02Z gemma-4-31b-it kb5 exit 0
+{'run_id': 'kc1__google-gemma-4-31b-it', 'sent': 1, 'scored': 6}
+2026-12-03T01:43:39Z gemma-4-31b-it kc1 exit 0
+{'run_id': 'kc2__google-gemma-4-31b-it', 'sent': 0, 'scored': 12}
+2026-12-03T01:43:39Z gemma-4-31b-it kc2 exit 0
+{'run_id': 'kc3__google-gemma-4-31b-it', 'sent': 1, 'scored': 6}
+2026-12-03T01:44:45Z gemma-4-31b-it kc3 exit 0
+{'run_id': 'kx1__google-gemma-4-31b-it', 'sent': 8, 'summary': {'run_id': 'kx1__google-gemma-4-31b-it', 'model_label': 'gemma-4-31b-it', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '1': {'charts': 12, 'answered': 10, 'micro_precision': 0.786, 'micro_recall': 0.495, 'micro_f1': 0.608, 'exact_graphs': 3, 'reversed_arrows': 0, 'wrong_stakes': 8, 'cut_at_token_limit': 3, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.608, 'exact_graphs': 3}}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.783, 'micro_recall': 0.692, 'micro_f1': 0.735, 'exact_graphs': 6, 'reversed_arrows': 0, 'wrong_stakes': 12, 'cut_at_token_limit': 3, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.735, 'exact_graphs': 6}}}}}
+2026-12-03T02:14:33Z gemma-4-31b-it kx1 exit 0
+done 2026-12-03T02:14:33Z
+{'run_id': 'kb1__google-gemma-4-31b-it', 'sent': 1, 'scored': 21}
+2026-12-03T04:07:17Z gemma-4-31b-it kb1 exit 0
+{'run_id': 'kb2__google-gemma-4-31b-it', 'sent': 1, 'scored': 36}
+2026-12-03T04:11:25Z gemma-4-31b-it kb2 exit 0
+{'run_id': 'kb3__google-gemma-4-31b-it', 'sent': 1, 'scored': 18}
+2026-12-03T04:16:14Z gemma-4-31b-it kb3 exit 0
+{'run_id': 'kb4__google-gemma-4-31b-it', 'sent': 0, 'scored': 18}
+2026-12-03T04:16:15Z gemma-4-31b-it kb4 exit 0
+{'run_id': 'kb5__google-gemma-4-31b-it', 'sent': 0, 'scored': 24}
+2026-12-03T04:16:15Z gemma-4-31b-it kb5 exit 0
+{'run_id': 'kc1__google-gemma-4-31b-it', 'sent': 0, 'scored': 6}
+2026-12-03T04:16:15Z gemma-4-31b-it kc1 exit 0
+{'run_id': 'kc2__google-gemma-4-31b-it', 'sent': 0, 'scored': 12}
+2026-12-03T04:16:16Z gemma-4-31b-it kc2 exit 0
+{'run_id': 'kc3__google-gemma-4-31b-it', 'sent': 0, 'scored': 6}
+2026-12-03T04:16:16Z gemma-4-31b-it kc3 exit 0
+{'run_id': 'kx1__google-gemma-4-31b-it', 'sent': 2, 'summary': {'run_id': 'kx1__google-gemma-4-31b-it', 'model_label': 'gemma-4-31b-it', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 12, 'micro_precision': 1.0, 'micro_recall': 1.0, 'micro_f1': 1.0, 'exact_graphs': 12, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 1.0, 'exact_graphs': 12}}, '1': {'charts': 12, 'answered': 12, 'micro_precision': 0.804, 'micro_recall': 0.561, 'micro_f1': 0.661, 'exact_graphs': 4, 'reversed_arrows': 0, 'wrong_stakes': 9, 'cut_at_token_limit': 3, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.661, 'exact_graphs': 4}}, '2': {'charts': 24, 'answered': 24, 'micro_precision': 0.783, 'micro_recall': 0.692, 'micro_f1': 0.735, 'exact_graphs': 6, 'reversed_arrows': 0, 'wrong_stakes': 12, 'cut_at_token_limit': 3, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.735, 'exact_graphs': 6}}}}}
+2026-12-03T04:22:30Z gemma-4-31b-it kx1 exit 0
+done 2026-12-03T04:22:30Z

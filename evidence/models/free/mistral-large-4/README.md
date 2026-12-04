@@ -34,7 +34,7 @@ Strict and lenient counts cover graded items (Set X extraction is scored separat
 | Set B (kb2) | [`kb2__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k`](../../../runs/kb2__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k/) | 36 | 3 | 2 | 0 | 2 | 2 | 0.0000 | yes | `07535a7874a2440b` |
 | Set C (kb3) | [`kb3__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k`](../../../runs/kb3__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k/) | 18 | 6 | 3 | 0 | 4 | 4 | 0.0000 | yes | `9c7e01d835aec80b` |
 | Controls C (kc3) | [`kc3__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k`](../../../runs/kc3__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k/) | 6 | 1 | 0 | 0 | 1 | 1 | 0.0000 | yes | `1f444d280864181a` |
-| Set X (kx1) | [`kx1__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k`](../../../runs/kx1__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k/) | 16 | 14 | 10 | 0 | 0 | 0 | 0.0000 | yes | `bb18f23aea39c169` |
+| Set X (kx1) | [`kx1__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k`](../../../runs/kx1__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k/) | 48 | 14 | 10 | 0 | 0 | 0 | 0.0000 | yes | `bb18f23aea39c169` |
 
 ## Logs
 
@@ -45,3 +45,5 @@ Strict and lenient counts cover graded items (Set X extraction is scored separat
 - [`remote/logs/mistral_catchup.log`](../../../remote/logs/mistral_catchup.log)
 - [`remote/logs/mistralai_mistral-large-4-1t-a52b.log`](../../../remote/logs/mistralai_mistral-large-4-1t-a52b.log)
 - [`remote/logs/scale_mistral.log`](../../../remote/logs/scale_mistral.log)
+- [`remote/logs/scale_mistral_acct2.log`](../../../remote/logs/scale_mistral_acct2.log)
+- [`remote/logs/scale_mistral_acct3.log`](../../../remote/logs/scale_mistral_acct3.log)

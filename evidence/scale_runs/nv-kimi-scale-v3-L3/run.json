@@ -1,0 +1,19 @@
+{
+ "run_id": "nv-kimi-scale-v3-L3",
+ "model_label": "moonshotai/kimi-k3.1-pro",
+ "model_version": "moonshotai/kimi-k3.1-pro",
+ "interface": "nvidia-api",
+ "kind": "remote-free",
+ "scale_run": "scale-v3-L3",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "concurrency": 2,
+ "key_variable": "NVIDIA_API_KEY_2",
+ "transport": "stream",
+ "prompt_template_hash": "a39520856e52838e12febe115fa30340d453e55e1c303f98132b3c97a48d816f",
+ "parser_version": "1.4",
+ "cost_usd": 0.0,
+ "created_utc": "2026-12-03T05:07:20Z"
+}

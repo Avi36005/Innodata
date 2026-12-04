@@ -1,0 +1,85 @@
+== pass 1 scale-v1 Wed Dec  2 21:36:55 UTC 2026
+  nv-glm-scale-v1: 10/150  16s/item effective  ETA 0.6h
+  nv-glm-scale-v1: 20/150  14s/item effective  ETA 0.5h
+  nv-glm-scale-v1: 30/150  13s/item effective  ETA 0.4h
+  nv-glm-scale-v1: 40/150  14s/item effective  ETA 0.4h
+  nv-glm-scale-v1: 50/150  13s/item effective  ETA 0.4h
+  nv-glm-scale-v1: 60/150  14s/item effective  ETA 0.3h
+  nv-glm-scale-v1: 70/150  13s/item effective  ETA 0.3h
+  nv-glm-scale-v1: 80/150  13s/item effective  ETA 0.3h
+  nv-glm-scale-v1: 90/150  13s/item effective  ETA 0.2h
+  nv-glm-scale-v1: 100/150  13s/item effective  ETA 0.2h
+  nv-glm-scale-v1: 110/150  13s/item effective  ETA 0.1h
+  nv-glm-scale-v1: 120/150  16s/item effective  ETA 0.1h
+  nv-glm-scale-v1: 130/150  18s/item effective  ETA 0.1h
+  nv-glm-scale-v1: 140/150  18s/item effective  ETA 0.0h
+  nv-glm-scale-v1: 150/150  19s/item effective  ETA 0.0h
+{'run_id': 'nv-glm-scale-v1', 'sent': 150, 'seconds': 2900.0}
+{'scored': 150}
+== pass 1 scale-v2-L1 Wed Dec  2 22:25:16 UTC 2026
+  nv-glm-scale-v2-L1: 10/150  138s/item effective  ETA 5.3h
+  nv-glm-scale-v2-L1: 20/150  170s/item effective  ETA 6.1h
+  nv-glm-scale-v2-L1: 30/150  174s/item effective  ETA 5.8h
+  nv-glm-scale-v2-L1: 40/150  188s/item effective  ETA 5.7h
+  nv-glm-scale-v2-L1: 50/150  195s/item effective  ETA 5.4h
+  nv-glm-scale-v2-L1: 60/150  199s/item effective  ETA 5.0h
+  nv-glm-scale-v2-L1: 70/150  176s/item effective  ETA 3.9h
+  nv-glm-scale-v2-L1: 80/150  163s/item effective  ETA 3.2h
+  nv-glm-scale-v2-L1: 90/150  149s/item effective  ETA 2.5h
+  nv-glm-scale-v2-L1: 100/150  140s/item effective  ETA 1.9h
+  nv-glm-scale-v2-L1: 110/150  138s/item effective  ETA 1.5h
+  nv-glm-scale-v2-L1: 120/150  130s/item effective  ETA 1.1h
+  nv-glm-scale-v2-L1: 130/150  125s/item effective  ETA 0.7h
+  nv-glm-scale-v2-L1: 140/150  119s/item effective  ETA 0.3h
+  nv-glm-scale-v2-L1: 150/150  118s/item effective  ETA 0.0h
+{'run_id': 'nv-glm-scale-v2-L1', 'sent': 150, 'seconds': 17736.5}
+{'scored': 147}
+== pass 1 scale-v2-L2 Thu Dec  3 03:20:53 UTC 2026
+  nv-glm-scale-v2-L2: 10/150  138s/item effective  ETA 5.4h
+  nv-glm-scale-v2-L2: 20/150  135s/item effective  ETA 4.9h
+  nv-glm-scale-v2-L2: 30/150  103s/item effective  ETA 3.4h
+  nv-glm-scale-v2-L2: 40/150  95s/item effective  ETA 2.9h
+  nv-glm-scale-v2-L2: 50/150  98s/item effective  ETA 2.7h
+  nv-glm-scale-v2-L2: 60/150  90s/item effective  ETA 2.3h
+  nv-glm-scale-v2-L2: 70/150  90s/item effective  ETA 2.0h
+  nv-glm-scale-v2-L2: 80/150  86s/item effective  ETA 1.7h
+  nv-glm-scale-v2-L2: 90/150  86s/item effective  ETA 1.4h
+  nv-glm-scale-v2-L2: 100/150  90s/item effective  ETA 1.2h
+  nv-glm-scale-v2-L2: 110/150  91s/item effective  ETA 1.0h
+  nv-glm-scale-v2-L2: 120/150  92s/item effective  ETA 0.8h
+  nv-glm-scale-v2-L2: 130/150  93s/item effective  ETA 0.5h
+  nv-glm-scale-v2-L2: 140/150  94s/item effective  ETA 0.3h
+  nv-glm-scale-v2-L2: 150/150  94s/item effective  ETA 0.0h
+{'run_id': 'nv-glm-scale-v2-L2', 'sent': 150, 'seconds': 14079.2}
+{'scored': 150}
+== pass 1 scale-v3-L3 Thu Dec  3 07:15:32 UTC 2026
+  nv-glm-scale-v3-L3: 10/150  99s/item effective  ETA 3.8h
+  nv-glm-scale-v3-L3: 20/150  96s/item effective  ETA 3.5h
+  nv-glm-scale-v3-L3: 30/150  101s/item effective  ETA 3.4h
+  nv-glm-scale-v3-L3: 40/150  132s/item effective  ETA 4.0h
+  nv-glm-scale-v3-L3: 50/150  130s/item effective  ETA 3.6h
+  nv-glm-scale-v3-L3: 60/150  129s/item effective  ETA 3.2h
+  nv-glm-scale-v3-L3: 70/150  127s/item effective  ETA 2.8h
+  nv-glm-scale-v3-L3: 80/150  118s/item effective  ETA 2.3h
+  nv-glm-scale-v3-L3: 90/150  113s/item effective  ETA 1.9h
+  nv-glm-scale-v3-L3: 100/150  114s/item effective  ETA 1.6h
+  nv-glm-scale-v3-L3: 110/150  114s/item effective  ETA 1.3h
+  nv-glm-scale-v3-L3: 120/150  119s/item effective  ETA 1.0h
+  nv-glm-scale-v3-L3: 130/150  115s/item effective  ETA 0.6h
+  nv-glm-scale-v3-L3: 140/150  112s/item effective  ETA 0.3h
+  nv-glm-scale-v3-L3: 150/150  111s/item effective  ETA 0.0h
+{'run_id': 'nv-glm-scale-v3-L3', 'sent': 150, 'seconds': 16697.7}
+{'scored': 150}
+== pass 2 scale-v1 Thu Dec  3 11:53:50 UTC 2026
+{'run_id': 'nv-glm-scale-v1', 'sent': 0, 'seconds': 0.0}
+{'scored': 150}
+== pass 2 scale-v2-L1 Thu Dec  3 11:53:51 UTC 2026
+{'run_id': 'nv-glm-scale-v2-L1', 'sent': 3, 'seconds': 581.6}
+{'scored': 150}
+== pass 2 scale-v2-L2 Thu Dec  3 12:03:33 UTC 2026
+{'run_id': 'nv-glm-scale-v2-L2', 'sent': 0, 'seconds': 0.0}
+{'scored': 150}
+== pass 2 scale-v3-L3 Thu Dec  3 12:03:33 UTC 2026
+{'run_id': 'nv-glm-scale-v3-L3', 'sent': 0, 'seconds': 0.0}
+{'scored': 150}
+== done Thu Dec  3 12:03:33 UTC 2026

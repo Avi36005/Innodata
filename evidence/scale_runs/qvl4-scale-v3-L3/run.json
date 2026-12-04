@@ -1,0 +1,32 @@
+{
+ "run_id": "qvl4-scale-v3-L3",
+ "model_label": "ollama/qwen3-vl:4b-instruct-q4_K_M",
+ "model_version": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+ "model_details": {
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+  "quantization": "Q4_K_M",
+  "parameter_size": "4.0B",
+  "family": "qwen3vl",
+  "capabilities": [
+   "completion",
+   "vision",
+   "tools"
+  ]
+ },
+ "interface": "ollama-local-api",
+ "kind": "local",
+ "scale_run": "scale-v3-L3",
+ "settings": {
+  "options": {
+   "temperature": 0,
+   "seed": 0,
+   "num_ctx": 8192,
+   "num_predict": 4096
+  }
+ },
+ "concurrency": 2,
+ "prompt_template_hash": "a39520856e52838e12febe115fa30340d453e55e1c303f98132b3c97a48d816f",
+ "parser_version": "1.4",
+ "cost_usd": 0.0,
+ "created_utc": "2026-12-03T03:14:56Z"
+}

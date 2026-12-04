@@ -1,0 +1,1877 @@
+{
+ "runs/kb1__google-gemini-3.1-flash-lite": {
+  "attempts_sha256": "98048ac3234ec59147917cb805515021fbc7d6a4d1e22eeac19ff12d174b3510",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__google-gemma-4-26b-a4b-it": {
+  "attempts_sha256": "0ecee0fd4e1f08ea6fb0877af8256fe8c01e8a47bc0af393c5a61e8ac4f41f7a",
+  "attempt_lines": 44,
+  "returned": 21
+ },
+ "runs/kb1__google-gemma-4-31b-it": {
+  "attempts_sha256": "d19f584f857bb0d0235dc8f55effb8c3a643b96fbb8435544b8b1780a90e79a0",
+  "attempt_lines": 100,
+  "returned": 21
+ },
+ "runs/kb1__groq-qwen-qwen3.8-27b": {
+  "attempts_sha256": "6cb3f643f497c07acbe5ef0ad26dc5b748d6ccf56654beb1803b8680843d234f",
+  "attempt_lines": 59,
+  "returned": 21
+ },
+ "runs/kb1__nvidia-minimaxai-minimax-m3.1-flash": {
+  "attempts_sha256": "582c0b8dc6b15462536748a7aa203aae56b205a586f6822695f4ea8d667f9530",
+  "attempt_lines": 23,
+  "returned": 21
+ },
+ "runs/kb1__nvidia-minimaxai-minimax-m3.1-flash__budget32k": {
+  "attempts_sha256": "24409647c5a8beb077d495d8c3dbda9c5ceb5af7f06d0f0db7c97c382352da03",
+  "attempt_lines": 1,
+  "returned": 1
+ },
+ "runs/kb1__nvidia-mistralai-mistral-large-4-1t-a52b": {
+  "attempts_sha256": "a03f0f340624cc76fc8af02a44442e79fba5ac3f2e02856ac69e1f1f8b3338a6",
+  "attempt_lines": 24,
+  "returned": 21
+ },
+ "runs/kb1__nvidia-moonshotai-kimi-k3.1-pro": {
+  "attempts_sha256": "6a48e4fb8b8465d82cae625f187b68e13d7324af335c13e328d1ab952795d12d",
+  "attempt_lines": 51,
+  "returned": 21
+ },
+ "runs/kb1__nvidia-nvidia-ising-calibration-1.5-31b": {
+  "attempts_sha256": "435609d094848e7e922642a7321fba82fbc8afff7ced1aecfdf41486ab99bab7",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "attempts_sha256": "0bfb85a5985bd4f5e61b197e100a09822247660bf8489315a4086d5dcd1dafd0",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k": {
+  "attempts_sha256": "ab9e1f7927f864e455de3a83c9e8ed62c4c48f23841cbe693d6cae8a7d34bd82",
+  "attempt_lines": 2,
+  "returned": 2
+ },
+ "runs/kb1__nvidia-nvidia-nemotron-3.5-bolt-e4b": {
+  "attempts_sha256": "829e9003e0627c5faa48908ef3e4f3f44dbd31cfbdc244d30a375d76f2ee36fd",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b": {
+  "attempts_sha256": "684703bf97165268a5a6d2232ae14b6f1f53da0be8bb3e68c0ae64bf387c8909",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__nvidia-stepfun-ai-step-5-preview": {
+  "attempts_sha256": "ec6e220204ad2c0e1a562b778eba366ffd0e7a0805c553a7ceebc3e35872f3d8",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__nvidia-stepfun-ai-step-5-preview__budget32k": {
+  "attempts_sha256": "38491b04572a93db651031a3f631f9dc1a7801c0ec0f83c773f06df8b0d83073",
+  "attempt_lines": 2,
+  "returned": 2
+ },
+ "runs/kb1__nvidia-z-ai-glm-5.3-flash": {
+  "attempts_sha256": "c219320ff3f74c2d250d6720d9b7ea26890119ec9da032ba41fc8cdc4291e019",
+  "attempt_lines": 28,
+  "returned": 21
+ },
+ "runs/kb1__ollama-gemma3n-e4b": {
+  "attempts_sha256": "30584019a6d11facbdb43022dc321766dc6d90aa2cfc8d90ce0c2df882a0ff24",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "5f4a5c6f38d1b0d7a217b0de9cf011ee9957f8a23804e369d0b3dd4d86cf8c00",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "908e83128b23c290e379bd2390b95bbf74aef28551f6d2b46269c45d9635fb18",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__ollama-qwen3.5-9b-think": {
+  "attempts_sha256": "c3c016779e50d8ca96c928ce55ddf6ed1a1b292435c0f022961fa2d15321db95",
+  "attempt_lines": 23,
+  "returned": 21
+ },
+ "runs/kb1__ollama-qwen3.5-9b-think__budget32k": {
+  "attempts_sha256": "703374fea9c83a13eb014cbe87b3248db4acf8ffeee9485593bc2e85b2d91744",
+  "attempt_lines": 5,
+  "returned": 5
+ },
+ "runs/kb1__openai-gpt-6-luna": {
+  "attempts_sha256": "b7451c4c1f9b77caefa55bb6d7a5545ad4a9caee337fea8f84f4f98041fb611c",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__openai-gpt-6-luna__rep2": {
+  "attempts_sha256": "8f588d55dd4a8114f7ca2c25e2cd32847e5e0c1e16fd6216000c981a82bd6da6",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__openai-gpt-6-luna__rep3": {
+  "attempts_sha256": "ece2c72b3b00ab1602187cb94e55bcd8a3b0d89b598160e7b12188fd46a56589",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__openai-gpt-6.2-astra": {
+  "attempts_sha256": "6e0eed8dc9427805b463ab3bb4d04261b55a2011be31ba82b201938eee485ee6",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__openai-gpt-6.2-sol": {
+  "attempts_sha256": "9348596ae94fc8b35f7f97a941094b8393012382a216471dec86886cd2b7b877",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__openai-gpt-6.2-sol__rep2": {
+  "attempts_sha256": "225116a3793e2f03e25ca53d4f593e380af5e3497f6bbbec1bad06d61ff3d461",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__openrouter-amazon-nova-2-lite-v1": {
+  "attempts_sha256": "f46a0de437131a8ea171dda643f33d328bbef78a4aad90d7990480819ea8de32",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__openrouter-anthropic-claude-haiku-5.5": {
+  "attempts_sha256": "ac76906714fed6df70f1a3db5f8fe2b32d3959c29a7e0a0e80217417e902aa28",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__openrouter-anthropic-claude-sonnet-5.5": {
+  "attempts_sha256": "20ec69c0784111da38b33d5d2052210796843b16d19932eb89b2267c0b3a987c",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__openrouter-deepseek-deepseek-v4.1-flash-1017": {
+  "attempts_sha256": "ae21e0a53b8e26adde55530dae2398d84941ff5448eef3fdd6e3c10ad367e3fd",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__openrouter-google-gemini-4-hydrogen": {
+  "attempts_sha256": "6d5dc1dac09a599be165c7c51524572b02d322e741fbb32f2ad11041c0c5eab1",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__openrouter-meta-muse-ember": {
+  "attempts_sha256": "49b083eda92dc83794844be0a3017add6c30b07d94d8dbcfc1489d9a25e6a764",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__openrouter-qwen-qwen4-max": {
+  "attempts_sha256": "4f9e68061da97e926a2ad396ce54683f98d2adf8781ab4d1cb9b681a92f09b2a",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb1__openrouter-tencent-hy4-flash": {
+  "attempts_sha256": "999a8a22964b4ae497c58dcf8f2fa368eb8d7a7684b9c8cbaca9095764bd00e8",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "runs/kb2__google-gemini-3.1-flash-lite": {
+  "attempts_sha256": "0f005ad4e3f76572f9155ad8dd3adf3822a8ffa2dfd37d7c7bc25d986cbbe992",
+  "attempt_lines": 37,
+  "returned": 36
+ },
+ "runs/kb2__google-gemma-4-26b-a4b-it": {
+  "attempts_sha256": "fb02366560303a83c94f2f1ed976732872670ee66b0e162045901ccd9fb33410",
+  "attempt_lines": 110,
+  "returned": 36
+ },
+ "runs/kb2__google-gemma-4-31b-it": {
+  "attempts_sha256": "a3870835bd484e4d0bca90b4c3c0c774f9f110312a5de1d021950edaf9b468b5",
+  "attempt_lines": 159,
+  "returned": 36
+ },
+ "runs/kb2__groq-qwen-qwen3.8-27b": {
+  "attempts_sha256": "300e5790d00e00c847d89a8e3548eef95c3760856d6cb47593b7a3eb2efc2be8",
+  "attempt_lines": 92,
+  "returned": 36
+ },
+ "runs/kb2__nvidia-minimaxai-minimax-m3.1-flash": {
+  "attempts_sha256": "63abc25d7155dc3aa9a74844af4bdc58945f9d5547ccf1aeab4d66d2bf9128f5",
+  "attempt_lines": 42,
+  "returned": 36
+ },
+ "runs/kb2__nvidia-minimaxai-minimax-m3.1-flash__budget32k": {
+  "attempts_sha256": "468dc1be6f2f84be4f5b06cd4f2bbd91cab01c982a86be69d06cafee688a74f1",
+  "attempt_lines": 10,
+  "returned": 10
+ },
+ "runs/kb2__nvidia-mistralai-mistral-large-4-1t-a52b": {
+  "attempts_sha256": "4583d432b6d8b28a4026f0dcdd411faf5e34b4dcc37709374f37da6fd561bcd2",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k": {
+  "attempts_sha256": "07535a7874a2440b9104fe504c647d0de763c269a4cff57e8acccf303f641ab9",
+  "attempt_lines": 5,
+  "returned": 3
+ },
+ "runs/kb2__nvidia-moonshotai-kimi-k3.1-pro": {
+  "attempts_sha256": "7025a68afa3b837324548f618e03df9d49d7e2a65fe1a905fdfc28c402abe486",
+  "attempt_lines": 130,
+  "returned": 36
+ },
+ "runs/kb2__nvidia-nvidia-ising-calibration-1.5-31b": {
+  "attempts_sha256": "b6079864b379fd5d995ddc6a134f88dbdcaa28ccd95a187a74fa3e75ac17d9b5",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "attempts_sha256": "4fcda5f8ed9d652914c196d0fda31c67ee71fdee0428348c7c0887191222d176",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k": {
+  "attempts_sha256": "517086cab288426e0936daa92da55c63ca7c36973031292d1e9061564e5a33ff",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kb2__nvidia-nvidia-nemotron-3.5-bolt-e4b": {
+  "attempts_sha256": "3a8e42941c40232a9624549ab5a0ca42149d5e012892de8063ef2199720e6dee",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b": {
+  "attempts_sha256": "b37272fb57ae15d319539eb28fad0334b7076cb497562aacefe9da206598e8e2",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k": {
+  "attempts_sha256": "dcfb1fbc85ef5522594983010bdcb9c377bb999e5682f9118453d639a8186d30",
+  "attempt_lines": 7,
+  "returned": 7
+ },
+ "runs/kb2__nvidia-stepfun-ai-step-5-preview": {
+  "attempts_sha256": "36b844bfdfe5a78a8a154c96db1f6d224394663d31ae89cc2c0b067f48daf4d1",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__nvidia-stepfun-ai-step-5-preview__budget32k": {
+  "attempts_sha256": "c53f27c722b45315aec68923644d25d7997d957ff8030d245afb8eb41f73f625",
+  "attempt_lines": 10,
+  "returned": 10
+ },
+ "runs/kb2__nvidia-z-ai-glm-5.3-flash": {
+  "attempts_sha256": "b24a46404e632892db45b7544e5f23e52b19ab7a0a532830ea3a5fae8d26921c",
+  "attempt_lines": 41,
+  "returned": 36
+ },
+ "runs/kb2__ollama-gemma3n-e4b": {
+  "attempts_sha256": "9521dc1c156283edfb42ae37b9a75c057381e8fb26801627aed82877b4a3ce9f",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "d59ddaae0359136f716737673956a6fce1c7b87423d2e75b28312be40d39b15b",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "7bdd3162646e607eaf517bdfa7756726235c407e94867fae0bd4d0aba4b1dc76",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__ollama-qwen3.5-9b-think": {
+  "attempts_sha256": "d9be23dfdb7052226f8148346705b829c061b63445700a9a09a6d5f1eb6591c9",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__ollama-qwen3.5-9b-think__budget32k": {
+  "attempts_sha256": "729f9ef7867182cb74f84761a9ba7c3623e88264b50a907b45a3bf18b94b0553",
+  "attempt_lines": 11,
+  "returned": 11
+ },
+ "runs/kb2__openai-gpt-6-luna": {
+  "attempts_sha256": "9205ea3be1ac9459612f29a021d495f9b9ad886466ea2c6d8ba67a4d1bc6ed5a",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__openai-gpt-6-luna__rep2": {
+  "attempts_sha256": "6300ab4234dca7605a658aca0189647a0799c5f159b826948b68b75e22d8509b",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__openai-gpt-6-luna__rep3": {
+  "attempts_sha256": "79a9fcfa29c6c81a09e9c00a0482c900ee34c9efac7ce47d45af5818def84e1f",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__openai-gpt-6.2-astra": {
+  "attempts_sha256": "f1643300552caad6a7c0fd91522adfc1c4fc6e8ad56069637e982118d70fbe45",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__openai-gpt-6.2-sol": {
+  "attempts_sha256": "8d29e9b734509d7ab055cc10581b9c5866ff78832e98a19c659856f3c70395b9",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__openai-gpt-6.2-sol__rep2": {
+  "attempts_sha256": "5cc533fec2e05a9aa78663feee5e7c9c936e081f05b43a8119f12dda4a6131cc",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__openrouter-amazon-nova-2-lite-v1": {
+  "attempts_sha256": "6fa9adb9ef9da6151fedd8b25fc898429a7cf5ff610961c466ea12a0f6aa08d2",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__openrouter-anthropic-claude-haiku-5.5": {
+  "attempts_sha256": "99e50ca7b74766ac1a2c23bc4b97461ffea87252fc2355c758e5b8886e9eac65",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__openrouter-anthropic-claude-sonnet-5.5": {
+  "attempts_sha256": "421bc5fa56eb67385f800c7a0c8b771a3334ebb5858e0fed2aa4105bc7f7dc61",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__openrouter-deepseek-deepseek-v4.1-flash-1017": {
+  "attempts_sha256": "657ef269f7af12a24cff34c31e4a224110ad8f707a4d7a69cd7911bedf72d8d3",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__openrouter-google-gemini-4-hydrogen": {
+  "attempts_sha256": "f80b302e8f9eedb4dad14c9fb83cf31216bb4063e0f7991fc2ff3736aa248a31",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__openrouter-meta-muse-ember": {
+  "attempts_sha256": "40eea9700ad611d14b4d089c9ad09ed3c68f0e1c01e5cf23b1e898b2f6257337",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__openrouter-qwen-qwen4-max": {
+  "attempts_sha256": "9ba875f4d192f78b51524d8121b8b933a3870f2be27b1f1782fe00c556393711",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb2__openrouter-tencent-hy4-flash": {
+  "attempts_sha256": "ec6f97a462eb0f09610e2b673b5b268a2551b3fbf2fe08b3dda00560fa932299",
+  "attempt_lines": 36,
+  "returned": 36
+ },
+ "runs/kb3__google-gemini-3.1-flash-lite": {
+  "attempts_sha256": "d1f710192632fad6c411204f2922cb28677a29e826f166a54ed729a7e6e0c571",
+  "attempt_lines": 19,
+  "returned": 18
+ },
+ "runs/kb3__google-gemma-4-26b-a4b-it": {
+  "attempts_sha256": "1e46d1d602f52cbb6c9f29828eb80847f8739c5c4bf7bffd9b7bc1b2b2155674",
+  "attempt_lines": 39,
+  "returned": 18
+ },
+ "runs/kb3__google-gemma-4-31b-it": {
+  "attempts_sha256": "d5b53c0357d7971173cd62f6d3e2705c0dbc90c1854afa8e943ec500aa8f5602",
+  "attempt_lines": 95,
+  "returned": 18
+ },
+ "runs/kb3__groq-qwen-qwen3.8-27b": {
+  "attempts_sha256": "bf67d8c14e1632aeae6965e3dad54109bdb0fa00147ff890d2524defdd77bcc5",
+  "attempt_lines": 61,
+  "returned": 18
+ },
+ "runs/kb3__nvidia-minimaxai-minimax-m3.1-flash": {
+  "attempts_sha256": "c50ada8935eb162b56b8d5d42e411b942596df8c1a62df570054df7d9b2e7dd1",
+  "attempt_lines": 19,
+  "returned": 18
+ },
+ "runs/kb3__nvidia-minimaxai-minimax-m3.1-flash__budget32k": {
+  "attempts_sha256": "3c65b218b8bf344b9913ba07147e08316625bee6e1c4eb94642e3c3e9a8c08ba",
+  "attempt_lines": 8,
+  "returned": 8
+ },
+ "runs/kb3__nvidia-mistralai-mistral-large-4-1t-a52b": {
+  "attempts_sha256": "ac562e7742f4ed7e7e5ed796fcdcbff3b71a5347fe29041eb2a05278aad9af2e",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k": {
+  "attempts_sha256": "9c7e01d835aec80bbc8c39bf9b9865592981e34a67d1bdd5f4c35042e0b03fda",
+  "attempt_lines": 9,
+  "returned": 6
+ },
+ "runs/kb3__nvidia-moonshotai-kimi-k3.1-pro": {
+  "attempts_sha256": "a9622d202a78bc9724358b82a205a4ff3b61d3e99f561f47c32fd7fa3c85a6a5",
+  "attempt_lines": 45,
+  "returned": 18
+ },
+ "runs/kb3__nvidia-nvidia-ising-calibration-1.5-31b": {
+  "attempts_sha256": "115b7983cd6363fbe8eede69b7905f707b42d89bf823592e1457bab621679f03",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "attempts_sha256": "cb536705ba29168fef52ea82edfe918281f8fd759947775805c93d53d7324a62",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k": {
+  "attempts_sha256": "61a418a98d037a25266739ef67958b335891e8271d157caf5bb74701aca12dfe",
+  "attempt_lines": 9,
+  "returned": 9
+ },
+ "runs/kb3__nvidia-nvidia-nemotron-3.5-bolt-e4b": {
+  "attempts_sha256": "dea9c16753f5ee77015973ece235a77188ed3a4769c7d2dfe6dad5b2dfeea643",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b": {
+  "attempts_sha256": "ea21df5fd22376a1f208bc352254bb01b4a47c89b770fc70ef15073dd0956d85",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k": {
+  "attempts_sha256": "8a94ed4d9982e89d2b6b666d5b09d8a37de454629810a331d9f5f2679375f765",
+  "attempt_lines": 3,
+  "returned": 3
+ },
+ "runs/kb3__nvidia-stepfun-ai-step-5-preview": {
+  "attempts_sha256": "b073200076b983f45c067d4f20e5f664826328cd757ebe5e7d4fccacbb8b3ed5",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__nvidia-stepfun-ai-step-5-preview__budget32k": {
+  "attempts_sha256": "fabb38cc7a5cb817319f09c85aacebf7a2e533553fc3250bd6f36b59ce2501f7",
+  "attempt_lines": 5,
+  "returned": 5
+ },
+ "runs/kb3__nvidia-z-ai-glm-5.3-flash": {
+  "attempts_sha256": "c9fac364a155ac1cb731fb5ca65ee8d6b62354e5735cc8f30b1519cc248076f6",
+  "attempt_lines": 19,
+  "returned": 18
+ },
+ "runs/kb3__ollama-gemma3n-e4b": {
+  "attempts_sha256": "0b1b5a175d520111376cbc2ecaa2c2e90b5537616e6c87ce31347b504d5f77d4",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "ea7d2e27da9021f8f7ea96915a0cc5dfdea09d52b08f7211f0e6fcac903fa513",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "43b8e5a0dec497449959c2d93ce57663c39fd3161a5e4ebeca4e8e6b7ffd21aa",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__ollama-qwen3.5-9b-think": {
+  "attempts_sha256": "8ac77aa733ef55395ca19e14c5e98099b1df42d133082988e41d19102381b250",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__ollama-qwen3.5-9b-think__budget32k": {
+  "attempts_sha256": "d74b86f2f2a3d97d48f5d1141602c7120da6a47aaa8e48a819d0fcd319ac673c",
+  "attempt_lines": 9,
+  "returned": 9
+ },
+ "runs/kb3__openai-gpt-6-luna": {
+  "attempts_sha256": "d66ba4bc850c5b8c66b624a6d1761472116524dd0b1dd31301ee0f152bd45067",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__openai-gpt-6-luna__rep2": {
+  "attempts_sha256": "74690ca268f8981410cf70c953365f0435e7b3d6a07801b70504fa8426be1fa7",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__openai-gpt-6-luna__rep3": {
+  "attempts_sha256": "33a66e50298f506336ef0e2af389dfa5028fdb678d0220c34f395971f403cbf4",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__openai-gpt-6.2-astra": {
+  "attempts_sha256": "9d18235813bff7178b1bb64a1e8f2f07e6bbad80450e4590a90438d093feac4b",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__openai-gpt-6.2-sol": {
+  "attempts_sha256": "5401c86617b0f3c5700fd72760163410f71c1ee85adbc887c6e7cd63414a5f0d",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__openai-gpt-6.2-sol__rep2": {
+  "attempts_sha256": "60b198bb1708b9eaf3f241b48167512fea82690cc9bd5e73fbf75744c347a986",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__openrouter-amazon-nova-2-lite-v1": {
+  "attempts_sha256": "7d7de041273eacd1f6abbffefa3779175d0c4fab3e59b59e87ecd9cfa987724b",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__openrouter-anthropic-claude-haiku-5.5": {
+  "attempts_sha256": "522a41639413a1acc59a82091076d2b149dfbfb7859ecd9483d499697f16238b",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__openrouter-anthropic-claude-sonnet-5.5": {
+  "attempts_sha256": "32ec2c8a3404e8c9f4ec58185329cfe7f967cd944c92cce07b9d3b399a5c1789",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__openrouter-deepseek-deepseek-v4.1-flash-1017": {
+  "attempts_sha256": "d6fca4476d1e4c71e728b97d1f34c3a1fabda07ab286ff0857a4a9b4e57a094a",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__openrouter-google-gemini-4-hydrogen": {
+  "attempts_sha256": "cdbc6cac71c8ac546b24a0f97982f834d023b7f2054afdf2bff5182ba621dc7b",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__openrouter-meta-muse-ember": {
+  "attempts_sha256": "bbc4c2fa5638e8ae275cd2d6eff33605d2b21f17206e2b62d92be278b92e1190",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__openrouter-qwen-qwen4-max": {
+  "attempts_sha256": "178afd8d493b3d252ccc19f0b03c00cdba5bc7b28beb1f2916d00cc1bc8c589f",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb3__openrouter-tencent-hy4-flash": {
+  "attempts_sha256": "aa019c5073c94689afbb934f848bc92ace6bc7876dc1330236061d7855b69993",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__google-gemini-3.1-flash-lite": {
+  "attempts_sha256": "9dee59943ac92488db3275dfb41b85d9eeabc89eafe3eea4558b2ed0edd36011",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__google-gemma-4-26b-a4b-it": {
+  "attempts_sha256": "ce18f2ca81023951b2c844678dac1448aa9839e5da23939e47a7d4e9d0a688af",
+  "attempt_lines": 45,
+  "returned": 18
+ },
+ "runs/kb4__google-gemma-4-31b-it": {
+  "attempts_sha256": "0aa29a8ec95385f7c6df70da69df19ab25e948c2a08a13e82d41b33e10353d4a",
+  "attempt_lines": 69,
+  "returned": 18
+ },
+ "runs/kb4__groq-qwen-qwen3.8-27b": {
+  "attempts_sha256": "56253c167e9cd318c1f38d947f72c7d9a0b504ef8180c60a91a7802063715258",
+  "attempt_lines": 66,
+  "returned": 18
+ },
+ "runs/kb4__nvidia-minimaxai-minimax-m3.1-flash": {
+  "attempts_sha256": "9523a08c2e49bf4a22227e6f5924e062bfc3636aeb3878c32d4bf66213563cbb",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__nvidia-minimaxai-minimax-m3.1-flash__budget32k": {
+  "attempts_sha256": "584b586b385d70d2c99a49889722c17fc05d16da119090bebb376dac8c9d554e",
+  "attempt_lines": 1,
+  "returned": 1
+ },
+ "runs/kb4__nvidia-mistralai-mistral-large-4-1t-a52b": {
+  "attempts_sha256": "17b35d74c3dcbb110be5c7d386cb08c620c8559d855854299c4843759827f3b8",
+  "attempt_lines": 20,
+  "returned": 18
+ },
+ "runs/kb4__nvidia-moonshotai-kimi-k3.1-pro": {
+  "attempts_sha256": "05b6ee8a3fcf23902b93577457cc0841beac7659249238ed6af3ddd3fcc74464",
+  "attempt_lines": 50,
+  "returned": 18
+ },
+ "runs/kb4__nvidia-nvidia-ising-calibration-1.5-31b": {
+  "attempts_sha256": "e520153afb434c0f6f887bc8c24fe65740d363e88e0d244887ae55f358be1410",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "attempts_sha256": "9b6ace0b8476e6e4a9db607b27287e55d408c145459517ef25b230ac1a9abdeb",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k": {
+  "attempts_sha256": "2f6af0aa63061c7f08f7c6f119826c491bae77441c383b62396c6a7a5da13173",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kb4__nvidia-nvidia-nemotron-3.5-bolt-e4b": {
+  "attempts_sha256": "fd25418bbe2a0a5631259ad3374033dc489e9a429aec911c1b8b78e5bad3ceb8",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b": {
+  "attempts_sha256": "18bb1a5fc3cb6368a5103a8b033132f9e28ddb63f0b32ee2fbc617c11d6585e7",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__nvidia-stepfun-ai-step-5-preview": {
+  "attempts_sha256": "bdf552b9f0b86037d867abcc59d3aa0bdd8ceb6de988f97f1da270cfd74b4cca",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__nvidia-stepfun-ai-step-5-preview__budget32k": {
+  "attempts_sha256": "c040d1c36a5c16cd2d17dda52f61e85b4fd0b11ea98417e2acef4bbf7d2ff26b",
+  "attempt_lines": 3,
+  "returned": 3
+ },
+ "runs/kb4__nvidia-z-ai-glm-5.3-flash": {
+  "attempts_sha256": "76000dc6683f166e0dafa173cb6efe135f274b7ab2dad30a7480efc38350840d",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__ollama-gemma3n-e4b": {
+  "attempts_sha256": "74d636ecc4ecaa4f98f81de265aa007fac9d01d4f0b71e9775b5bcdc2d575a31",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "7e06c0a1142f377515041f69556baadd15bf72ce45ae99998b80d91f6245af13",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "096cca84ce156b4880704cb1c8740d14762a2a7a9f29b0615a81a0b6acce3dc0",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__ollama-qwen3.5-9b-think": {
+  "attempts_sha256": "1b58586e3e76642e4038f6dfa4c98fe07d456f0ef5927ae59772aa5d24c0ddd4",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__ollama-qwen3.5-9b-think__budget32k": {
+  "attempts_sha256": "6bdc4f30545d11b933b455e49c4e9b58e0223f61df8b9126fc2abf39bb4756cb",
+  "attempt_lines": 5,
+  "returned": 5
+ },
+ "runs/kb4__openai-gpt-6-luna": {
+  "attempts_sha256": "529161f161c51ee9c8e8751b6a89a45c18a9efa95f3372a8ec4716d47733240d",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__openai-gpt-6-luna__rep2": {
+  "attempts_sha256": "b35b1fb249694854861cc5e03a2b1319f66b9ad0b09b02dd9a9e3c5bd32728ca",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__openai-gpt-6-luna__rep3": {
+  "attempts_sha256": "8cd704fe0e7f47a4ebea6e768262f20395e14cd0472d885006a86f81cfba7044",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__openai-gpt-6.2-astra": {
+  "attempts_sha256": "218a47f7438b9b7c1b37594ae8cf17b0a4d527d8aba756355a0333c1fe2a4b48",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__openai-gpt-6.2-sol": {
+  "attempts_sha256": "7acf385a72c46a828873cf83952a62115233e2b2b14d2fafa2ca71759272cefc",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__openai-gpt-6.2-sol__rep2": {
+  "attempts_sha256": "2bc6c65ed9b0a01b1e25d2a81fd07e3451b34b3a8ba18026bf8328d0d71a3846",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__openrouter-amazon-nova-2-lite-v1": {
+  "attempts_sha256": "6c80412a8989e2f6ecf4c4e680538cb9665e0563f1f35505236d1593e39ef654",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__openrouter-anthropic-claude-haiku-5.5": {
+  "attempts_sha256": "b12bc42ca9ff88f57b44d502233eb87bd37a573ab060b5cfab0f76030b697dc3",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__openrouter-anthropic-claude-sonnet-5.5": {
+  "attempts_sha256": "fd64cad519b4d6a139f76e78f042b8196730bce099de800d777eefe5797797ac",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__openrouter-deepseek-deepseek-v4.1-flash-1017": {
+  "attempts_sha256": "7ca562f960f23d62f4746e52efcdce6fb3119f2f2f9fc10b97b8003005e8a128",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__openrouter-google-gemini-4-hydrogen": {
+  "attempts_sha256": "49308bf467731cedc7c39307915344b044df7df4f70b83ae0ce8cf0c75bb69d3",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__openrouter-meta-muse-ember": {
+  "attempts_sha256": "68c78bff4bf1b4629aec68087201477650b30b6c46cefbc772f0057b1164e5cd",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__openrouter-qwen-qwen4-max": {
+  "attempts_sha256": "0ef650db90031023f4962e2efd50393c43a13ff883e64ba472f7acf2fceff9a8",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb4__openrouter-tencent-hy4-flash": {
+  "attempts_sha256": "00d6c791c9b7b23995591b8dd051072627476619a9947d3e4891e044ec7232e0",
+  "attempt_lines": 18,
+  "returned": 18
+ },
+ "runs/kb5__google-gemini-3.1-flash-lite": {
+  "attempts_sha256": "06ac95c376d1eaa53ff6d355e405494ad8102eafedf0bd228dafada7c158f04e",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__google-gemma-4-26b-a4b-it": {
+  "attempts_sha256": "d8508422522d35ab259902f5ece5c2f809cd7eb731e542a3fcce082ab353254a",
+  "attempt_lines": 63,
+  "returned": 24
+ },
+ "runs/kb5__google-gemma-4-31b-it": {
+  "attempts_sha256": "7dad8d9494e70d542bead9c069a2f77c82d40751592ffecf732ae4118bb05663",
+  "attempt_lines": 93,
+  "returned": 24
+ },
+ "runs/kb5__groq-qwen-qwen3.8-27b": {
+  "attempts_sha256": "2fd550399aec25c54c30b3d12bac8f156c963322eaf8a5511a37dc4eb22ba26b",
+  "attempt_lines": 47,
+  "returned": 24
+ },
+ "runs/kb5__nvidia-minimaxai-minimax-m3.1-flash": {
+  "attempts_sha256": "da7b0735cb2b70decc4a0a5039468ce818a0a327dc232936aa0e14db0f8261ed",
+  "attempt_lines": 26,
+  "returned": 24
+ },
+ "runs/kb5__nvidia-minimaxai-minimax-m3.1-flash__budget32k": {
+  "attempts_sha256": "5374be65fda4b86331932554cfd4b0ad6b6f87dc561605078f628ece00201e85",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kb5__nvidia-mistralai-mistral-large-4-1t-a52b": {
+  "attempts_sha256": "1830978c87e69f72a3e1939d79475f60a85f64433bc3f5bf81d445a3a359993d",
+  "attempt_lines": 25,
+  "returned": 24
+ },
+ "runs/kb5__nvidia-moonshotai-kimi-k3.1-pro": {
+  "attempts_sha256": "58c6b4a0e4746dd9bd8f3808d53d773cb5548f2df75ba03013ce2ed213b7e33a",
+  "attempt_lines": 71,
+  "returned": 24
+ },
+ "runs/kb5__nvidia-nvidia-ising-calibration-1.5-31b": {
+  "attempts_sha256": "49196d4d0fe09212674fcf2d6a394fef27dd19d1a236bcd1e3184d3429a90efd",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "attempts_sha256": "fa6d78b5fd52258c7b0dd3391a986f45a6c20dc667c4e86aa50e5822017d0d2f",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k": {
+  "attempts_sha256": "11a19ffa6b2fc70d4440085fdb1c7ed7f14979dba7a78bd5d39ec1aa1a431419",
+  "attempt_lines": 7,
+  "returned": 7
+ },
+ "runs/kb5__nvidia-nvidia-nemotron-3.5-bolt-e4b": {
+  "attempts_sha256": "86e204010a9fd5d5a83131271885e9fa4731daf3aca96a4c7054b4ae2ecc409c",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b": {
+  "attempts_sha256": "eba509db83d9d4b1e770193f12a15d73107bdbf973b027143702bbfee3bafdce",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k": {
+  "attempts_sha256": "a1969d6dccb63d5d64c0b1a69bd47ec58ea925a55022c4d6218b102bd3918379",
+  "attempt_lines": 2,
+  "returned": 2
+ },
+ "runs/kb5__nvidia-stepfun-ai-step-5-preview": {
+  "attempts_sha256": "475a336734f7f5bee824ac94b21273674c7b2c161c8bc4566e1a7b84038144c2",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__nvidia-stepfun-ai-step-5-preview__budget32k": {
+  "attempts_sha256": "4bbad5b1fa091b66354a841229977cf26842bb4f34874ccea3471910f4fc7b6d",
+  "attempt_lines": 2,
+  "returned": 2
+ },
+ "runs/kb5__nvidia-z-ai-glm-5.3-flash": {
+  "attempts_sha256": "aaed5a25bdb850ff83ceafdd107292ac6317116d2bc5013612803cc02ca4e051",
+  "attempt_lines": 26,
+  "returned": 24
+ },
+ "runs/kb5__ollama-gemma3n-e4b": {
+  "attempts_sha256": "2dc54fa5388134aa6449eac777c153c3f265d057cc3d865cdd6216ea810b374d",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "147a049eb7127ef26402f10c9251b8448e96136973210f3a5199f057c2fe3dc5",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "12cbf990cab407cc61a8c1945250911d14ae9d0d2c267807852232bde2533dfd",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__ollama-qwen3.5-9b-think": {
+  "attempts_sha256": "b9b9bd50dd4b523e65dbd71ce02113db8de72827fa2744d7b9cfefedffebae39",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__ollama-qwen3.5-9b-think__budget32k": {
+  "attempts_sha256": "3952f30833a899decc89722708795e561b1f227162d3ce661c3b62cd07bb4a9e",
+  "attempt_lines": 4,
+  "returned": 4
+ },
+ "runs/kb5__openai-gpt-6-luna": {
+  "attempts_sha256": "47e2d41d9601a51125db9db36fbcd1a0ca68f17132ce4a201747eea897fb4258",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__openai-gpt-6-luna__rep2": {
+  "attempts_sha256": "387e7becf51ddc140eaade58d1571f17aeabd437abe7ccec4ed7559369cb4baf",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__openai-gpt-6-luna__rep3": {
+  "attempts_sha256": "550ca36766f2633157338d4519d826024e83dcd8d34793f677a6ca7b6172f4e3",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__openai-gpt-6.2-astra": {
+  "attempts_sha256": "b57dcdc34060be609957c0a52ec3e278e5f778f7017c2cf34278c2d37af7a682",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__openai-gpt-6.2-sol": {
+  "attempts_sha256": "d5f68c7cb2f8bd948b36e04cacddafe1a77a34a8ccf326921c9b8dbaabd5942e",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__openai-gpt-6.2-sol__rep2": {
+  "attempts_sha256": "8aaff5f66c94f3eb4f50aa9fac1b010ccfaa08b3fe3afe098e8458353c67e03a",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__openrouter-amazon-nova-2-lite-v1": {
+  "attempts_sha256": "e8968399f5a78127fdb5f5d5b6cc40474e8eef7964cb781215aefd14aa92ae7e",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__openrouter-anthropic-claude-haiku-5.5": {
+  "attempts_sha256": "7b8f75f5cb72b8997afbb03215e0d538586c6325cfff889a464b05b0b57665b4",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__openrouter-anthropic-claude-sonnet-5.5": {
+  "attempts_sha256": "374c06d62d169bdf081680d0b83c2357b44ea747c2d41e93e0dabc18f71d1f38",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__openrouter-deepseek-deepseek-v4.1-flash-1017": {
+  "attempts_sha256": "8a0d94ec6821f1576077c4100e16514498bee655c3e06eeee6192b8de1932f1a",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__openrouter-google-gemini-4-hydrogen": {
+  "attempts_sha256": "17822dcc8d5ff81f18174ae5f18b783bf2e491e834c4ef9952ea1d2edccb2ac8",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__openrouter-meta-muse-ember": {
+  "attempts_sha256": "8dfd9919f31fbda8e47ab13d0e4062bc397ee6dc28753b58fba1acf4ccdf9c70",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__openrouter-qwen-qwen4-max": {
+  "attempts_sha256": "bcc51ed10cc60b98500f0b445301d970694bab19548fdf884addda7dae78045c",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kb5__openrouter-tencent-hy4-flash": {
+  "attempts_sha256": "c83dfa04b2a820c9f50a90cf3feb34f0db74a81cc690a368641e4e5e23997258",
+  "attempt_lines": 24,
+  "returned": 24
+ },
+ "runs/kc1__google-gemini-3.1-flash-lite": {
+  "attempts_sha256": "9999354d2eff11c11a70ae25e9ba86fbc38691379f36d18ad9382e5a2527c388",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__google-gemma-4-26b-a4b-it": {
+  "attempts_sha256": "f3fbccba66c71080ac45eb90aff164ec416f6fbb3c5e23e544b84574f2b1cbcb",
+  "attempt_lines": 17,
+  "returned": 6
+ },
+ "runs/kc1__google-gemma-4-31b-it": {
+  "attempts_sha256": "18ddbed58146b3a8e0b6c83ec4ab5044302dccc956f72c3d56137514ec6c99c1",
+  "attempt_lines": 24,
+  "returned": 6
+ },
+ "runs/kc1__groq-qwen-qwen3.8-27b": {
+  "attempts_sha256": "de1d2bd142beab27ac7308d3a2df599e79dd1ab7fbb71c9acd7d8decefc92d22",
+  "attempt_lines": 8,
+  "returned": 6
+ },
+ "runs/kc1__nvidia-minimaxai-minimax-m3.1-flash": {
+  "attempts_sha256": "b7bdab2f0e0c2529b66fc9040fc7acc6c0bc700d24afe34e49b9217073914036",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__nvidia-mistralai-mistral-large-4-1t-a52b": {
+  "attempts_sha256": "07ddb17d863d5e456fcfffff84a7b94fd3769d0a238db80a69ebfe632dded755",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__nvidia-moonshotai-kimi-k3.1-pro": {
+  "attempts_sha256": "fd6d4d0bd665c46e5f664d989c37fd81865bcdbac8dbf5b3646838b8265878d6",
+  "attempt_lines": 8,
+  "returned": 6
+ },
+ "runs/kc1__nvidia-nvidia-ising-calibration-1.5-31b": {
+  "attempts_sha256": "41f976d2ef3becd1e63782a9311dc4bbe03165f9ef7c85685e4c231aa4386d81",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "attempts_sha256": "0dc5ea6b6c2550384e6060ada363a1b06421b04f4e216135fb47fee31304f2a8",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k": {
+  "attempts_sha256": "4bb421a83c20ce5bfa358e47f3d7882c9e12e9f33bdcc3dd65df0805f6061ef8",
+  "attempt_lines": 1,
+  "returned": 1
+ },
+ "runs/kc1__nvidia-nvidia-nemotron-3.5-bolt-e4b": {
+  "attempts_sha256": "ba03fd7f3ffd1b45dba076cb5e5deabf6f61dd3f40ef0a86caf68fdc8b2e271d",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b": {
+  "attempts_sha256": "cc3935c4e776fad21063cc8ed62e709069a3630e24a4ff9b78808dc9c73192f9",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__nvidia-stepfun-ai-step-5-preview": {
+  "attempts_sha256": "e997da5b52be6fbcf75ffc6ccc552c19f6440d6557f1ba8c0c8fec6e97aacd14",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__nvidia-z-ai-glm-5.3-flash": {
+  "attempts_sha256": "3808b1cd51890ef989e6a12745180a2e0527d38ac00aa6594e3cb0148db4d06d",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__ollama-gemma3n-e4b": {
+  "attempts_sha256": "bb4e8f89b2380d0b41729c3389650f93437ce38baff20219a8b59409dd41a471",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "1cc86170b8e30c3051c6599b90d62c3d21cac514705c5e03a20f2bb14bc80dfb",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "d68e0d9dd9869f8cda4a0b61d7cdd295ba27a71e9f5de95e6882be11320d587e",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__ollama-qwen3.5-9b-think": {
+  "attempts_sha256": "6bcf11026d91c32243222c2350e3a3283d41d6ed4bc56270207869660c3a9382",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__openai-gpt-6-luna": {
+  "attempts_sha256": "2c03a7033d9101cff6d6406384e3296815c19447353ae0b61394293c663bfb00",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__openai-gpt-6-luna__rep2": {
+  "attempts_sha256": "4de8cf322943300d04ca9712f789d6402024539f9d1422948d9b97478ba9c04b",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__openai-gpt-6-luna__rep3": {
+  "attempts_sha256": "9e6ca6cb5ecacdcbe51d8ee0b5bf67cc4eeff33e85afddbe43cb17573d52e9d0",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__openai-gpt-6.2-astra": {
+  "attempts_sha256": "80908d75fd3ef54bab481972ba1a9ac5bacfc58d445c23980037cbd5c03ce6bd",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__openai-gpt-6.2-sol": {
+  "attempts_sha256": "f7e6dcc04b667f25a3a180318853ed5a45c88061478ee79bbc1dc731fd16ac9d",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__openai-gpt-6.2-sol__rep2": {
+  "attempts_sha256": "0155f192a768804788b8ecfc26fe3556a31a60f0b66e09ae617581e8a54418c1",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__openrouter-amazon-nova-2-lite-v1": {
+  "attempts_sha256": "8b3eb31efae25c0699200701a9b642d4953614e5983f7dbd93c216997f525d26",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__openrouter-anthropic-claude-haiku-5.5": {
+  "attempts_sha256": "932a048c81c8f53098a690b93bf6ee5ebd49ab5de4243e5746497143719ca8f3",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__openrouter-anthropic-claude-sonnet-5.5": {
+  "attempts_sha256": "65e9e171017bbbaa19eaa44a41f6f8baa267289371de301ada5bb9f09075a0a2",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__openrouter-deepseek-deepseek-v4.1-flash-1017": {
+  "attempts_sha256": "5338ae928ae569036ec04a570a9d2f69af39006a92d7bb0627bbad3feb78dff1",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__openrouter-google-gemini-4-hydrogen": {
+  "attempts_sha256": "f7f7b5ca3590175766bb4065a31772998bb63b37a374ab3c1ee61f8722db90ae",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__openrouter-meta-muse-ember": {
+  "attempts_sha256": "d688339657bc6a87a95e08ecface20460cc863a22cb951758788f73d52ae0168",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__openrouter-qwen-qwen4-max": {
+  "attempts_sha256": "b01f75b6c66610127ed1a29f12965ca914e3030227456c6e42a2699a10f2a8ba",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc1__openrouter-tencent-hy4-flash": {
+  "attempts_sha256": "0b94bd1de61b8a9f3b906377689a5a48fc59c8baed5a3267e55bad48921f5f2c",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc2__google-gemini-3.1-flash-lite": {
+  "attempts_sha256": "a83b7a402d818d9807d51e055d4c1560e8e509110083bcbac0b3e0940d976edb",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__google-gemma-4-26b-a4b-it": {
+  "attempts_sha256": "6b7e0eb9fc8f60e75f2786528a7ed88b1d8398c8400d1507fbe8759c3735c131",
+  "attempt_lines": 49,
+  "returned": 12
+ },
+ "runs/kc2__google-gemma-4-31b-it": {
+  "attempts_sha256": "b4fa3be2b7f58d688f413d535154a9926187c0ad90fc3f9b71408b4b5b046da7",
+  "attempt_lines": 31,
+  "returned": 12
+ },
+ "runs/kc2__groq-qwen-qwen3.8-27b": {
+  "attempts_sha256": "23818f286f713ab86e9ebe2c98e18edc93dc759673921a843497437fdeb86ad7",
+  "attempt_lines": 26,
+  "returned": 12
+ },
+ "runs/kc2__nvidia-minimaxai-minimax-m3.1-flash": {
+  "attempts_sha256": "1bc1faf1a4118c69e5d45dbe4dedce6e98fb6ae68c363299abf918e361b16b02",
+  "attempt_lines": 22,
+  "returned": 12
+ },
+ "runs/kc2__nvidia-minimaxai-minimax-m3.1-flash__budget32k": {
+  "attempts_sha256": "6586ed269d652acc0def3376e0a01458bb75dcd4ecbba4c6b74e9f60175dcb72",
+  "attempt_lines": 2,
+  "returned": 2
+ },
+ "runs/kc2__nvidia-mistralai-mistral-large-4-1t-a52b": {
+  "attempts_sha256": "64e59953c9b1ab34235b3f555a78023be4cf89cdbf1cd17bd0baf98faf129863",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__nvidia-moonshotai-kimi-k3.1-pro": {
+  "attempts_sha256": "271891ce8a75409e7a5538da3ccb306aca35e59e31f47e4a0ea65a2c1c9500aa",
+  "attempt_lines": 26,
+  "returned": 12
+ },
+ "runs/kc2__nvidia-nvidia-ising-calibration-1.5-31b": {
+  "attempts_sha256": "d655690ba82f138c7d2dcd9edf88c181a8e75bbe01104c494a7f3c6b4c046265",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "attempts_sha256": "43f8d14f607c357a30c300bf1d85b7c64d0f821f2079b5f1d03ab0481da41d11",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k": {
+  "attempts_sha256": "cc4151d4ea2f72543a8683c7cc225a0f05d4f9852dab5971c4e7009204c436e6",
+  "attempt_lines": 5,
+  "returned": 5
+ },
+ "runs/kc2__nvidia-nvidia-nemotron-3.5-bolt-e4b": {
+  "attempts_sha256": "477446dff14c09c85b8596f2735e1ca47c767219b295fc511ed7a111f327d565",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b": {
+  "attempts_sha256": "3da6087a135c9940c45620f2ed53b3260c973586d1e1d51bdc849a4e7cdf77fe",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k": {
+  "attempts_sha256": "1add9489418bb5b06014a7e36f840986e3e4310e19d62436b3353e37fc51cf1f",
+  "attempt_lines": 2,
+  "returned": 2
+ },
+ "runs/kc2__nvidia-stepfun-ai-step-5-preview": {
+  "attempts_sha256": "28524ab9d7e1d921b6a7443258bf7bf607f99e12de80c2d70fa7c82606191e95",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__nvidia-stepfun-ai-step-5-preview__budget32k": {
+  "attempts_sha256": "a27a86481615ceda0ece2e4849bfc612900d55208ab7e15dc531a7d3dc042544",
+  "attempt_lines": 2,
+  "returned": 2
+ },
+ "runs/kc2__nvidia-z-ai-glm-5.3-flash": {
+  "attempts_sha256": "bdc2633d8f2713d0e75c1085fbe1082801a8c25930a76f49b0c2f4e359fc543f",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__ollama-gemma3n-e4b": {
+  "attempts_sha256": "555e699540a6db9159e1f533b8bef59c7e9eaf8178d7b90060c9b6d57191f641",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "a1967d23788af1e262537428e015c6b8b494e51f1f75eea7ad65f68847cc4c17",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "54b3b0389ab8a319c390e3ed317198c1363ba4f00f9fdfa75999657c08a5cd2b",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__ollama-qwen3.5-9b-think": {
+  "attempts_sha256": "da821909f49e0a36d390fc3d14ac884c817f17351e6b87f54c587be3a59a3f98",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__ollama-qwen3.5-9b-think__budget32k": {
+  "attempts_sha256": "11f043f83647181bfdbf1508c48f9282f4d3e3b8f9827198728b5e8a59e50eb1",
+  "attempt_lines": 2,
+  "returned": 2
+ },
+ "runs/kc2__openai-gpt-6-luna": {
+  "attempts_sha256": "d66dbc9405d3d95138f66eae31d3c799d3d460d5d5d2e178ca38f6d13454cce4",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__openai-gpt-6-luna__rep2": {
+  "attempts_sha256": "fff922207e528d86b7accdb733d25346346799d70455c0da3fea24fab6bb12a3",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__openai-gpt-6-luna__rep3": {
+  "attempts_sha256": "4f2af83fdbb6fd3a5060a0f87034817b809b19957445fd6baa20d407c049ec22",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__openai-gpt-6.2-astra": {
+  "attempts_sha256": "79c870597b60d934949b3f491c433ebb9b851cb936d8a2150d8171ddf934af31",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__openai-gpt-6.2-sol": {
+  "attempts_sha256": "a80fc01042b4821bf1b419fb9d5fa21d601558169730cfeb0c47c4590080ab2c",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__openai-gpt-6.2-sol__rep2": {
+  "attempts_sha256": "7df661e130fd44fa7ca7fba727166e6baa891f3789b2cad49b0bc9017fe154e7",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__openrouter-amazon-nova-2-lite-v1": {
+  "attempts_sha256": "a383bc84aa51df9f1470558ab3b90597e4eeb7bdf0e381cab4312369d7cabe62",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__openrouter-anthropic-claude-haiku-5.5": {
+  "attempts_sha256": "1625f79bdd41b5c32dbd50e021e696fbec74aa8af7b8c8725221c4a9181b2022",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__openrouter-anthropic-claude-sonnet-5.5": {
+  "attempts_sha256": "bd13debafcdb7b6353c485fb80a112d9abf163536cdda0fc713bee362ccabd8d",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__openrouter-deepseek-deepseek-v4.1-flash-1017": {
+  "attempts_sha256": "8ae31c061133372b8695c2afa5d0c63e939381112b4596c2eef59da209a4fcd4",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__openrouter-google-gemini-4-hydrogen": {
+  "attempts_sha256": "d355d338696af58d703c3cda9e467298f2d57b3e8db86f186de85496f93e896b",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__openrouter-meta-muse-ember": {
+  "attempts_sha256": "ac236c7983d2f84c4135ce5114c0ed91fd1d3bbce8606d434429fc305c9b230d",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__openrouter-qwen-qwen4-max": {
+  "attempts_sha256": "96fd62e129e0a0a6b957eb513dd737e8418149a257ae2adb9596f57cf74d6aa1",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc2__openrouter-tencent-hy4-flash": {
+  "attempts_sha256": "9586de6e1bc40a47179ef56591768b26cfb978a1005aec0bce100900d3337095",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kc3__google-gemini-3.1-flash-lite": {
+  "attempts_sha256": "00d3e7e39b01916ef91e34fcc49498a155694c0d34773c81aabd8236dfdcc256",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__google-gemma-4-26b-a4b-it": {
+  "attempts_sha256": "f6e5a127e7c30c09e72d3d5e0a110335db4483397805d387d58dfab7e24be2a0",
+  "attempt_lines": 18,
+  "returned": 6
+ },
+ "runs/kc3__google-gemma-4-31b-it": {
+  "attempts_sha256": "18672286f3419abe11f147fe885b439fe14db24c8a5b768a714f05ecc974a0a3",
+  "attempt_lines": 27,
+  "returned": 6
+ },
+ "runs/kc3__groq-qwen-qwen3.8-27b": {
+  "attempts_sha256": "fae5f648cff5e5a709a01e098d3a61e7c21a6b3282ee6739bde1092be051738f",
+  "attempt_lines": 12,
+  "returned": 6
+ },
+ "runs/kc3__nvidia-minimaxai-minimax-m3.1-flash": {
+  "attempts_sha256": "891ace921b75c5c822f69db5459c998e30b83c7e9e17dad11033ca369fb36d1c",
+  "attempt_lines": 8,
+  "returned": 6
+ },
+ "runs/kc3__nvidia-minimaxai-minimax-m3.1-flash__budget32k": {
+  "attempts_sha256": "13059265773d5b4430d59b0b8325a09335c00fd7083c7a50699235692b942c58",
+  "attempt_lines": 1,
+  "returned": 1
+ },
+ "runs/kc3__nvidia-mistralai-mistral-large-4-1t-a52b": {
+  "attempts_sha256": "cb1d31fb2403f479c2f2ae18cbfd22119a3c9c678e592e74213348c31695f064",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k": {
+  "attempts_sha256": "1f444d280864181a101b657e39386d470fead445e3e0135e6e61c91702ca198f",
+  "attempt_lines": 1,
+  "returned": 1
+ },
+ "runs/kc3__nvidia-moonshotai-kimi-k3.1-pro": {
+  "attempts_sha256": "774d2477b09837976993c41cd708690a1496d7d7c6789596e95792e202e23bd1",
+  "attempt_lines": 11,
+  "returned": 6
+ },
+ "runs/kc3__nvidia-nvidia-ising-calibration-1.5-31b": {
+  "attempts_sha256": "089a2f00a86d0e8c589615d2a49561a712c4c1e95f4b102df2cbea652df25de7",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "attempts_sha256": "f3b711d79e1b711716ca8194bf7328e1239bc67028d54ec2efa255b46d4a5915",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__nvidia-nvidia-nemotron-3.5-bolt-e4b": {
+  "attempts_sha256": "bb4a0506201593c48427f35d7f5404609e0ecf1e6e096224cbd886ac2646d5b2",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b": {
+  "attempts_sha256": "1163130abd32396cbad3523567edb23cedf359dac8acf74219a642fe251f913f",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k": {
+  "attempts_sha256": "487d15d4945a21a543903ae061c915bff194c5631c6c28403792911f01885f7b",
+  "attempt_lines": 1,
+  "returned": 1
+ },
+ "runs/kc3__nvidia-stepfun-ai-step-5-preview": {
+  "attempts_sha256": "c654f2d8a4479dd1278b0f15207c122a1329c8d1a8a5b4f4d8af23359dec386a",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__nvidia-stepfun-ai-step-5-preview__budget32k": {
+  "attempts_sha256": "e842c01a82a87102b99a13f6ac83b85a6c2bb2c9c306c69bc5816d40e1f17a01",
+  "attempt_lines": 1,
+  "returned": 1
+ },
+ "runs/kc3__nvidia-z-ai-glm-5.3-flash": {
+  "attempts_sha256": "89c806068fab985bdb0dc431e40e83aab11600b4065981e9192f82a9e65d0a4a",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__ollama-gemma3n-e4b": {
+  "attempts_sha256": "3a75b6d8306126fd718857a0b14b814265e184d85f680c58c46dc1be0f83ef51",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "89a987be3b2ec6fe9ab50bfd5f1eb7aae7d58efcf360eb0d64d8a84b3ccd3167",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "e6cce4963eaed92064303d5adb0b116d53273aa41cc83338e96e130ecf41ab91",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__ollama-qwen3.5-9b-think": {
+  "attempts_sha256": "8f900b2a59d3f5e48cd950373bda998258cc4b4cbe609af7d468352d083addcc",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__ollama-qwen3.5-9b-think__budget32k": {
+  "attempts_sha256": "453828601efbe9186f0657846433985d29e1ffa1555f540efda97d2a1b6e519f",
+  "attempt_lines": 2,
+  "returned": 2
+ },
+ "runs/kc3__openai-gpt-6-luna": {
+  "attempts_sha256": "307164d3038208e1d82ee81450698b2f44ea9374ddfd5fc5298c623b7f846003",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__openai-gpt-6-luna__rep2": {
+  "attempts_sha256": "bafcd3af0c5ea989949fd0398cef032518a6363f620723c5aec9c9dc2d9a3eed",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__openai-gpt-6-luna__rep3": {
+  "attempts_sha256": "a2c423818d9b0bb1c1c905dbe31230f3f897d55d03b146a1be9bf94d7cd92f23",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__openai-gpt-6.2-astra": {
+  "attempts_sha256": "4d67cd9d88a5f199902338b4841a381d97bc0b795a75d1f53aba542bd87f5a4e",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__openai-gpt-6.2-sol": {
+  "attempts_sha256": "327e02a2763c123b97e7baf65ebf6eb8c8c8b3cfdc8268e1e4c96635f36f30e1",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__openai-gpt-6.2-sol__rep2": {
+  "attempts_sha256": "78d04e6e52e8928f9777ab3f819fd4c13155240c9ee719df53a8909dca35494a",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__openrouter-amazon-nova-2-lite-v1": {
+  "attempts_sha256": "130bb67c506b7f4a7f71476f23cce085b7b8dce8fd0704458cc2bc6b327dc1df",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__openrouter-anthropic-claude-haiku-5.5": {
+  "attempts_sha256": "c0c0c92b95c4375a8cc44e3f7942a6d8994b9744a3afb4f8bba055e6f5c4b3bf",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__openrouter-anthropic-claude-sonnet-5.5": {
+  "attempts_sha256": "5c1ffe0dced41b47cade0ee0c62cf96ba472156180d9feeae69014f481036ad7",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__openrouter-deepseek-deepseek-v4.1-flash-1017": {
+  "attempts_sha256": "5016362a0396e2bbeb3311a42c7d89eef656f3eb9d276a9d273e33ee9e703dd0",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__openrouter-google-gemini-4-hydrogen": {
+  "attempts_sha256": "b73df640c2997e198ec90b16cc2f6e0e48211f6204baaf3bb9ad3df574f23598",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__openrouter-meta-muse-ember": {
+  "attempts_sha256": "1170981959bb467ab3e1a3076e9590f76217318120025541b4e01712aceead08",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__openrouter-qwen-qwen4-max": {
+  "attempts_sha256": "9ffd9682c0c0502b8f13030aa153bec4e0c3e2cdd2d75903d0b24a1617e24d3c",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kc3__openrouter-tencent-hy4-flash": {
+  "attempts_sha256": "d101a8823953b9af9b30f64397702259fd9cb6c15bdb88838cf8d78020010129",
+  "attempt_lines": 6,
+  "returned": 6
+ },
+ "runs/kx1__google-gemini-3.1-flash-lite": {
+  "attempts_sha256": "398d26f2bd111450dda290d6285c5307bb601c3f45fc098cab77c7f09e40c660",
+  "attempt_lines": 49,
+  "returned": 48
+ },
+ "runs/kx1__google-gemma-4-26b-a4b-it": {
+  "attempts_sha256": "c19658a572c684e2b7f7130f1419e369be665fdd1b4fed97ae3d668b60582a56",
+  "attempt_lines": 135,
+  "returned": 48
+ },
+ "runs/kx1__google-gemma-4-31b-it": {
+  "attempts_sha256": "599770b589aab869a940e4c54e4ceb8fba4d187f0e41b45e4e76331579eeab81",
+  "attempt_lines": 258,
+  "returned": 48
+ },
+ "runs/kx1__groq-qwen-qwen3.8-27b": {
+  "attempts_sha256": "4b68cb03a732b79329e6514226c456a19d84a942cdff31cf993a7ee0b91a9809",
+  "attempt_lines": 105,
+  "returned": 48
+ },
+ "runs/kx1__nvidia-minimaxai-minimax-m3.1-flash": {
+  "attempts_sha256": "3dd62eba980a76a9770a3eb05be511897ac4695d0052d6ea10a8df20a6c6b396",
+  "attempt_lines": 52,
+  "returned": 48
+ },
+ "runs/kx1__nvidia-minimaxai-minimax-m3.1-flash__budget32k": {
+  "attempts_sha256": "7586f0dadd680aa233678c38d1707d384d69d3387b58653088e1c759d81b9fb2",
+  "attempt_lines": 15,
+  "returned": 15
+ },
+ "runs/kx1__nvidia-mistralai-mistral-large-4-1t-a52b": {
+  "attempts_sha256": "c0bce592ba405428f926c7bcebe8e5aeedd3a641a6162d838de2e1df0802505a",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__nvidia-mistralai-mistral-large-4-1t-a52b__budget32k": {
+  "attempts_sha256": "bb18f23aea39c169320a869218728cbe26337fa8d5d0f4535267deca34f92378",
+  "attempt_lines": 24,
+  "returned": 14
+ },
+ "runs/kx1__nvidia-moonshotai-kimi-k3.1-pro": {
+  "attempts_sha256": "64fb4253e37252a57a74d1f9841159f8887dc5a8edee591ba5c87579433b38e6",
+  "attempt_lines": 187,
+  "returned": 48
+ },
+ "runs/kx1__nvidia-nvidia-ising-calibration-1.5-31b": {
+  "attempts_sha256": "9213e8f7c6af169e666bb7a992758e4f36d2e4fc745fa3cd0b09d467fbe35eab",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning": {
+  "attempts_sha256": "ddb2ddbd8eaf5193cf8f5a12cd456e997e303aead8342e17b78ff785200e07c8",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning__budget32k": {
+  "attempts_sha256": "125a813614530ea522b3e76d3587d1f4fc01c9c23e41558709aaf9c845eb7687",
+  "attempt_lines": 27,
+  "returned": 26
+ },
+ "runs/kx1__nvidia-nvidia-nemotron-3.5-bolt-e4b": {
+  "attempts_sha256": "bbf023ef13735d2615875d0f52164e99f49353a670e2847ce0166e4338b61c50",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b": {
+  "attempts_sha256": "38ae79aade36e6c54ba4187cee36942d3335562b8012f511035b166947ec4c8f",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__nvidia-nvidia-nemotron-3.5-super-vl-120b-a12b__budget32k": {
+  "attempts_sha256": "5f3bc1c3ac3bc28f92fa31375b652b73b120c306514a63b5dd3bb0dabe153d32",
+  "attempt_lines": 12,
+  "returned": 12
+ },
+ "runs/kx1__nvidia-stepfun-ai-step-5-preview": {
+  "attempts_sha256": "8bf8134dc32de7bb401e2cba936e0d4ce9d1ff3a6f5317905b12357a400334d6",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__nvidia-stepfun-ai-step-5-preview__budget32k": {
+  "attempts_sha256": "655ad27a409e753d150316b94fc009f295794f9e7da805d90ca205e92e18c9b4",
+  "attempt_lines": 22,
+  "returned": 22
+ },
+ "runs/kx1__nvidia-z-ai-glm-5.3-flash": {
+  "attempts_sha256": "0ffce34faeb3503af0f90d20ebf1e3e77751691fb28a56538f2bc3fbb1462a3d",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__ollama-gemma3n-e4b": {
+  "attempts_sha256": "51f6b64f6e90f97b392c89fc5ade9a1b8d79434197981d12b2cef3cae7c31b74",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__ollama-qwen3-vl-4b-instruct-q4_K_M": {
+  "attempts_sha256": "10529de5486af382a0e89a4862bbc573fbf776f0c1bd1f92f1bc77e591380f74",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__ollama-qwen3-vl-8b-instruct-q4_K_M": {
+  "attempts_sha256": "26204562af3ac5e5f34f0d6d27cc8654b4de551126e531fabeaf0807e6f83035",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__ollama-qwen3.5-9b-nothink": {
+  "attempts_sha256": "5838e6d74fe0a0b5b1b54fc0d6995a7555ca88a84126df9b4c489c56612f0691",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__ollama-qwen3.5-9b-think": {
+  "attempts_sha256": "d051e9d8335dbcc065ef376fff26227c4523151f1c290544e13661bc8978e364",
+  "attempt_lines": 2,
+  "returned": 1
+ },
+ "runs/kx1__openai-gpt-6-luna": {
+  "attempts_sha256": "637696b1a633497814c0d7dc268a7371cffe0231f7c18413a8f497734889549c",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__openai-gpt-6-luna__rep2": {
+  "attempts_sha256": "6141be10ae1651db3bdc6b4c3f6d3720c1200c7cf584dea76e45178a59299d79",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__openai-gpt-6-luna__rep3": {
+  "attempts_sha256": "7868481bd6333d80464d22b19833105dd03f72eb296da8ea6c762673b337b556",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__openai-gpt-6.2-astra": {
+  "attempts_sha256": "93f5a9fd0f0fcd69a9752d767f21b29d4e7b180aef7eb533f86573e1316d157a",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__openai-gpt-6.2-sol": {
+  "attempts_sha256": "70b6c29f3082dadfb1bccf3a548c7d3129655a1fffa1f9766b9d0f951b39b128",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__openrouter-amazon-nova-2-lite-v1": {
+  "attempts_sha256": "3e6e5755ab723e3993aa0e90bc2c240de531debe4f9de62f3281f58b6f885f82",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__openrouter-anthropic-claude-haiku-5.5": {
+  "attempts_sha256": "1bce085a12e4873c6d0f469f6ef72c2cc75916444f91cb0a5e57ad32ff967a24",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__openrouter-anthropic-claude-sonnet-5.5": {
+  "attempts_sha256": "278f8cc41967d21e0dec47c1d2795970e975cffa694ec0b3176886fd1e435902",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__openrouter-deepseek-deepseek-v4.1-flash-1017": {
+  "attempts_sha256": "dc07ae842fdfbbff9f8625aa97c98d5f1ab167f1d615833e45a50b5eec6189de",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__openrouter-google-gemini-4-hydrogen": {
+  "attempts_sha256": "591be35fb4186ae7c49d98198e6db54019ca534551b9a3d536beff3dc20f76f0",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__openrouter-meta-muse-ember": {
+  "attempts_sha256": "bdb345ded1a12f5174910fb6135e85bf3befe807f53697505ce25966f60b0519",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__openrouter-qwen-qwen4-max": {
+  "attempts_sha256": "e1eea0a24cea7ae134291b159e5c70b628152ca7c10794e85cd2209befd93507",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "runs/kx1__openrouter-tencent-hy4-flash": {
+  "attempts_sha256": "7d234b839a60bfe1c959dbdac5f6a31bcbc3f1ef09a514df85d471dc76fd588b",
+  "attempt_lines": 48,
+  "returned": 48
+ },
+ "scale_runs/gemma-scale-v1": {
+  "attempts_sha256": "6a1704ab0544e03a04ed33487f84e407f0b051183386480083f2c74ed6e59014",
+  "attempt_lines": 1500,
+  "returned": 1500
+ },
+ "scale_runs/gemma-scale-v2-L1": {
+  "attempts_sha256": "2534f6d9e35fdd54f67b953307d4e1e92a8594f7508f2039afb5c7859220e739",
+  "attempt_lines": 1500,
+  "returned": 1500
+ },
+ "scale_runs/gemma-scale-v2-L2": {
+  "attempts_sha256": "fdeec064b4a301e3c88ecf8e1c31d7b285db2c69f8b73c357de716df61a41259",
+  "attempt_lines": 1090,
+  "returned": 1090
+ },
+ "scale_runs/gemma-scale-v3-L3": {
+  "attempts_sha256": "adec6f5d9d370763b2903770e6f43aaff68082a3c7477a676d9d2fa41e650f92",
+  "attempt_lines": 600,
+  "returned": 600
+ },
+ "scale_runs/nv-glm-scale-v1": {
+  "attempts_sha256": "0c47fe5d328a8adce705865d7dc01f3a4f3ef17c417075926c3a6139dac56e27",
+  "attempt_lines": 150,
+  "returned": 150
+ },
+ "scale_runs/nv-glm-scale-v2-L1": {
+  "attempts_sha256": "aeb4f6e1971fe6f90c9922168d253d34f30109095b394fffc11c4fe0e3017370",
+  "attempt_lines": 163,
+  "returned": 150
+ },
+ "scale_runs/nv-glm-scale-v2-L2": {
+  "attempts_sha256": "d4c6c802181ac5a0123e3d23f258a7a30d93a9d678ee953cd9a15920638448ae",
+  "attempt_lines": 153,
+  "returned": 150
+ },
+ "scale_runs/nv-glm-scale-v3-L3": {
+  "attempts_sha256": "11d7d3e0181b3811c63f0681e30e3c89f8a38348741e26cc6b3e187942f2868e",
+  "attempt_lines": 157,
+  "returned": 150
+ },
+ "scale_runs/nv-kimi-scale-v1": {
+  "attempts_sha256": "793f47fe8b87c903f4e0fb62dbe7a4ee30cd98e28c1a57e889ab3a028f444383",
+  "attempt_lines": 507,
+  "returned": 143
+ },
+ "scale_runs/nv-kimi-scale-v2-L1": {
+  "attempts_sha256": "772cbdedf2ce18a7fb7379fcd7f773ea024e04c7a19b971e591eafc2f9b0f80b",
+  "attempt_lines": 495,
+  "returned": 144
+ },
+ "scale_runs/nv-kimi-scale-v2-L2": {
+  "attempts_sha256": "ef3f43fa7191e7628263187be32c54bf45185bb01c85ef6f968428fed5fb79b3",
+  "attempt_lines": 259,
+  "returned": 150
+ },
+ "scale_runs/nv-kimi-scale-v3-L3": {
+  "attempts_sha256": "9c409fab69d9b54a71cb0f33c4a8911963bbdc5d4b8ea4e9d53a9b6da47d482e",
+  "attempt_lines": 306,
+  "returned": 148
+ },
+ "scale_runs/nv-minimax-scale-v1": {
+  "attempts_sha256": "aec23a31b7e04e2cab4d9b61f681cd8a1bcbfbf1c018d2fb43784a360647721c",
+  "attempt_lines": 224,
+  "returned": 150
+ },
+ "scale_runs/nv-minimax-scale-v2-L1": {
+  "attempts_sha256": "968f04a80b924e70a22130e6006121ced0acf773a46d2f0c59b8ff4c8ae4903e",
+  "attempt_lines": 173,
+  "returned": 150
+ },
+ "scale_runs/nv-minimax-scale-v2-L1__budget32k": {
+  "attempts_sha256": "3baed054caaf6c34a8f43a23e14f5a9350f88d17004fabfaebbd1dc8b4d275e1",
+  "attempt_lines": 35,
+  "returned": 35
+ },
+ "scale_runs/nv-minimax-scale-v2-L2": {
+  "attempts_sha256": "c8bba6829d23ac8fa6bde39838307dc8a23de81665894ea0789d975f125802e6",
+  "attempt_lines": 166,
+  "returned": 150
+ },
+ "scale_runs/nv-minimax-scale-v2-L2__budget32k": {
+  "attempts_sha256": "89ca3238d385668f7410149329976ddf276c403d4f1faab821e43c98c9eab6a6",
+  "attempt_lines": 50,
+  "returned": 49
+ },
+ "scale_runs/nv-minimax-scale-v3-L3": {
+  "attempts_sha256": "b334d1d497dbd49264d6a6a273ed9afb63fac4a8b0fec6601fc0e4e116865e66",
+  "attempt_lines": 171,
+  "returned": 150
+ },
+ "scale_runs/nv-minimax-scale-v3-L3__budget32k": {
+  "attempts_sha256": "7543b4f0b52ebd4d3649ce7616fe7675e8508003ceff0e15191fdccfd7c9a046",
+  "attempt_lines": 46,
+  "returned": 44
+ },
+ "scale_runs/nv-mistral-scale-v1": {
+  "attempts_sha256": "7b5f27f528d101c1738cca81969420c018ecb834d5c73b1822bdacf7549c7c4e",
+  "attempt_lines": 157,
+  "returned": 149
+ },
+ "scale_runs/nv-mistral-scale-v2-L1": {
+  "attempts_sha256": "d4093dd26a1b08c50fa5c3348bccf881c83c2afa2f6f2862dccc9a12642f65e2",
+  "attempt_lines": 131,
+  "returned": 124
+ },
+ "scale_runs/nv-mistral-scale-v2-L2": {
+  "attempts_sha256": "cd46867b2062a968d570522dcbe7ca36c3a85c642a6cf12385cf19fb9243718e",
+  "attempt_lines": 14,
+  "returned": 12
+ },
+ "scale_runs/nv-mistral-scale-v3-L3": {
+  "attempts_sha256": "606ed9685abab13fa803fcd37ffb2395543ef24e47e1fe53f48e8527c7dc078a",
+  "attempt_lines": 22,
+  "returned": 20
+ },
+ "scale_runs/nv-nanoOmni-scale-v1": {
+  "attempts_sha256": "1e212bf735857c51054226ec6a8080a215c28cb969f509fcb17880c17693d58a",
+  "attempt_lines": 150,
+  "returned": 150
+ },
+ "scale_runs/nv-nanoOmni-scale-v1__budget32k": {
+  "attempts_sha256": "91dece18699b2a99f25a53f125a07314bce3f17e7b77cb3718537921257053da",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "scale_runs/nv-nanoOmni-scale-v2-L1": {
+  "attempts_sha256": "930309e507de0dd6f3095b2dbb9bde402d6934b83e5db1711e181414c027847a",
+  "attempt_lines": 150,
+  "returned": 150
+ },
+ "scale_runs/nv-nanoOmni-scale-v2-L1__budget32k": {
+  "attempts_sha256": "bf376b19994db08a80e9e5407c3cdfe31c80709083e13cae7dd6580499f38de7",
+  "attempt_lines": 71,
+  "returned": 70
+ },
+ "scale_runs/nv-nanoOmni-scale-v2-L2": {
+  "attempts_sha256": "36bbcdd4babf609f4a28d73f9df022af2942015ad009eab69c72fabf2727c824",
+  "attempt_lines": 150,
+  "returned": 150
+ },
+ "scale_runs/nv-nanoOmni-scale-v2-L2__budget32k": {
+  "attempts_sha256": "19b75c875ed87e1da34d0a08d30872ac57b2c4be670033541e206f33b76d3ed3",
+  "attempt_lines": 62,
+  "returned": 61
+ },
+ "scale_runs/nv-nanoOmni-scale-v3-L3": {
+  "attempts_sha256": "4f1bde0a94c888b05cce1e6170c031ea46540d652de2d7ec78ab176ac90832da",
+  "attempt_lines": 153,
+  "returned": 150
+ },
+ "scale_runs/nv-nanoOmni-scale-v3-L3__budget32k": {
+  "attempts_sha256": "51752522b2b5cac328cdba6885d331b81d3e19e32f6b030f15c1287aeaa7a108",
+  "attempt_lines": 55,
+  "returned": 55
+ },
+ "scale_runs/nv-step5-scale-v1": {
+  "attempts_sha256": "67e87d3f7e521c5ec3bdb1eeace09aa41723f70df3630d1c15e04349155507d9",
+  "attempt_lines": 152,
+  "returned": 150
+ },
+ "scale_runs/nv-step5-scale-v2-L1": {
+  "attempts_sha256": "a75d1981080939c4f3042ba44c97864a50e97cc4e57183877fce3da4b4fc4e59",
+  "attempt_lines": 150,
+  "returned": 150
+ },
+ "scale_runs/nv-step5-scale-v2-L2": {
+  "attempts_sha256": "76dfd139c8dd594fc355d596eedad4d90fcbc577924baa6be1da6c5ef544fde0",
+  "attempt_lines": 150,
+  "returned": 150
+ },
+ "scale_runs/nv-step5-scale-v3-L3": {
+  "attempts_sha256": "aeece1831709a35f816c0b50559b922a2c526bedada1dbc35285e278ed788219",
+  "attempt_lines": 150,
+  "returned": 150
+ },
+ "scale_runs/nv-superVL-scale-v1": {
+  "attempts_sha256": "29c5be9ea26c7178a92646cdf98b96e4a7f73125018ed9e6bdb004ef24b784f4",
+  "attempt_lines": 151,
+  "returned": 150
+ },
+ "scale_runs/nv-superVL-scale-v1__budget32k": {
+  "attempts_sha256": "a144a75cb28c90b4be9734ddaa3f58c849639ea6427e959d9b8da68d62d94141",
+  "attempt_lines": 10,
+  "returned": 10
+ },
+ "scale_runs/nv-superVL-scale-v2-L1": {
+  "attempts_sha256": "3e5986e8964b8f7a140e2bcbdad39db1f4992d846dbb46a48743aaa3522196a3",
+  "attempt_lines": 150,
+  "returned": 150
+ },
+ "scale_runs/nv-superVL-scale-v2-L1__budget32k": {
+  "attempts_sha256": "840db725b7f7375e481b758f04042d003a25648ce31ee0b238c3a4fb461750c3",
+  "attempt_lines": 21,
+  "returned": 21
+ },
+ "scale_runs/nv-superVL-scale-v2-L2": {
+  "attempts_sha256": "76151dedc15ef21f751152f7b314cc8486dc82ea7f6a2271ea60919dc27a3a8b",
+  "attempt_lines": 150,
+  "returned": 150
+ },
+ "scale_runs/nv-superVL-scale-v2-L2__budget32k": {
+  "attempts_sha256": "9064065935da06bea64337df73f9fe0529abda4d0898d723f0503ae1ac9425c9",
+  "attempt_lines": 22,
+  "returned": 22
+ },
+ "scale_runs/nv-superVL-scale-v3-L3": {
+  "attempts_sha256": "d6389ffb4b3e66d040595cf2e5eb0fc9ffa22ea41b470afdc734edea71efdf17",
+  "attempt_lines": 150,
+  "returned": 150
+ },
+ "scale_runs/nv-superVL-scale-v3-L3__budget32k": {
+  "attempts_sha256": "0e9c743f885c47bd50ea95bbdd1afa4e3af47baa425370004d8dc9814d5f918b",
+  "attempt_lines": 29,
+  "returned": 29
+ },
+ "scale_runs/openai-sol-scale-v1": {
+  "attempts_sha256": "e8a5882b43cd460c7c9269b2c598a32726d66877bc6a32cfd2885a8317d107dd",
+  "attempt_lines": 150,
+  "returned": 150
+ },
+ "scale_runs/openai-sol-scale-v2-L1": {
+  "attempts_sha256": "f9dc6761cdd99507e7a7f5e10b310b025dba7b8fb1fb51a482d6fb8fcd694b82",
+  "attempt_lines": 150,
+  "returned": 150
+ },
+ "scale_runs/openai-sol-scale-v2-L2": {
+  "attempts_sha256": "4ea59d1f53dfc8244b7570fc8c84af600af389c7ec5bb91d992a68a5e4777f10",
+  "attempt_lines": 150,
+  "returned": 150
+ },
+ "scale_runs/openai-sol-scale-v3-L3": {
+  "attempts_sha256": "cbd5919e9347846c6027f2ca70f60e76b2bb193b9b4a7cf726f12bd5d5c93d45",
+  "attempt_lines": 136,
+  "returned": 135
+ },
+ "scale_runs/qvl4-scale-v1": {
+  "attempts_sha256": "4412844b6f94f0b1fb6952fc2ac7f408c92eeb60d2b67a86e180a57fe36739e5",
+  "attempt_lines": 300,
+  "returned": 300
+ },
+ "scale_runs/qvl4-scale-v2-L1": {
+  "attempts_sha256": "29e635d049344f42970dab11a74ff4098c17b9d62c5da6c73d1900603bcbb5f3",
+  "attempt_lines": 300,
+  "returned": 300
+ },
+ "scale_runs/qvl4-scale-v2-L2": {
+  "attempts_sha256": "973a72338e272041b9497667acdf57513a02fe5bebf3da3dd80bea1fc96ac9ef",
+  "attempt_lines": 300,
+  "returned": 300
+ },
+ "scale_runs/qvl4-scale-v3-L3": {
+  "attempts_sha256": "48386f964c4da170e469003b527bbbd60fcd1239b382f1c8bb67e44f5f458aff",
+  "attempt_lines": 300,
+  "returned": 300
+ },
+ "scale_runs/qvl8-scale-v1": {
+  "attempts_sha256": "686578569023d6887db8328fa7a7737de8c370e22b43e710739575706eb8f5a4",
+  "attempt_lines": 300,
+  "returned": 300
+ },
+ "scale_runs/qvl8-scale-v2-L1": {
+  "attempts_sha256": "7b76d20b3bb1785b7b5bbe11801cc2dbb8b0bfe064bcd987552629355f0b37d5",
+  "attempt_lines": 300,
+  "returned": 300
+ },
+ "scale_runs/qvl8-scale-v2-L2": {
+  "attempts_sha256": "ea07dcb2f67c16c8e79a5774fb482c328862519d22646ca777c8246c35d364f3",
+  "attempt_lines": 300,
+  "returned": 300
+ },
+ "scale_runs/qvl8-scale-v3-L3": {
+  "attempts_sha256": "a98dd80c33e297c648980dd9b9036d0dedc5efeefc62c1a60a35b02f0ba3bff7",
+  "attempt_lines": 300,
+  "returned": 300
+ }
+}

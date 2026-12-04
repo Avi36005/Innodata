@@ -32,3 +32,17 @@ ImportError: cannot import name 'THOUGHT_RE' from 'ownership_factory.scorer' (~/
 == 2026-12-02T18:06:56Z kb1__nvidia-minimaxai-minimax-m3.1-flash: 1 cut items -> kb1__nvidia-minimaxai-minimax-m3.1-flash__budget32k
 {'run_id': 'kb1__nvidia-minimaxai-minimax-m3.1-flash__budget32k', 'sent': 0, 'scored': 21}
 == 2026-12-02T18:06:56Z kb2__nvidia-minimaxai-minimax-m3.1-flash: 10 cut items -> kb2__nvidia-minimaxai-minimax-m3.1-flash__budget32k
+{'run_id': 'kb2__nvidia-minimaxai-minimax-m3.1-flash__budget32k', 'sent': 10, 'scored': 36}
+== 2026-12-02T19:16:28Z kb3__nvidia-minimaxai-minimax-m3.1-flash: 8 cut items -> kb3__nvidia-minimaxai-minimax-m3.1-flash__budget32k
+{'run_id': 'kb3__nvidia-minimaxai-minimax-m3.1-flash__budget32k', 'sent': 8, 'scored': 18}
+== 2026-12-02T20:25:25Z kc2__nvidia-minimaxai-minimax-m3.1-flash: 2 cut items -> kc2__nvidia-minimaxai-minimax-m3.1-flash__budget32k
+{'run_id': 'kc2__nvidia-minimaxai-minimax-m3.1-flash__budget32k', 'sent': 2, 'scored': 12}
+== 2026-12-02T20:27:58Z kc3__nvidia-minimaxai-minimax-m3.1-flash: 1 cut items -> kc3__nvidia-minimaxai-minimax-m3.1-flash__budget32k
+{'run_id': 'kc3__nvidia-minimaxai-minimax-m3.1-flash__budget32k', 'sent': 1, 'scored': 6}
+== 2026-12-02T20:34:07Z kb4__nvidia-minimaxai-minimax-m3.1-flash: 1 cut items -> kb4__nvidia-minimaxai-minimax-m3.1-flash__budget32k
+{'run_id': 'kb4__nvidia-minimaxai-minimax-m3.1-flash__budget32k', 'sent': 1, 'scored': 18}
+== 2026-12-02T20:40:15Z kb5__nvidia-minimaxai-minimax-m3.1-flash: 6 cut items -> kb5__nvidia-minimaxai-minimax-m3.1-flash__budget32k
+{'run_id': 'kb5__nvidia-minimaxai-minimax-m3.1-flash__budget32k', 'sent': 6, 'scored': 24}
+== 2026-12-02T21:22:54Z kx1__nvidia-minimaxai-minimax-m3.1-flash: 15 cut items -> kx1__nvidia-minimaxai-minimax-m3.1-flash__budget32k
+{'run_id': 'kx1__nvidia-minimaxai-minimax-m3.1-flash__budget32k', 'sent': 15, 'summary': {'run_id': 'kx1__nvidia-minimaxai-minimax-m3.1-flash__budget32k', 'model_label': 'minimaxai/minimax-m3.1-flash', 'items': 48, 'by_level': {'0': {'charts': 12, 'answered': 0, 'micro_precision': 0, 'micro_recall': 0, 'micro_f1': 0.0, 'exact_graphs': 0, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 0, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.0, 'exact_graphs': 0}}, '1': {'charts': 12, 'answered': 5, 'micro_precision': 0, 'micro_recall': 0.0, 'micro_f1': 0.0, 'exact_graphs': 0, 'reversed_arrows': 0, 'wrong_stakes': 0, 'cut_at_token_limit': 5, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.0, 'exact_graphs': 0}}, '2': {'charts': 24, 'answered': 10, 'micro_precision': 0.648, 'micro_recall': 0.38, 'micro_f1': 0.479, 'exact_graphs': 0, 'reversed_arrows': 0, 'wrong_stakes': 10, 'cut_at_token_limit': 4, 'unparsed_strict': 0, 'secondary_format_lenient': {'micro_f1': 0.479, 'exact_graphs': 0}}}}}
+== done 2026-12-02T23:25:31Z

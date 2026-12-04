@@ -16,6 +16,7 @@ Routes
 
 from __future__ import annotations
 
+import gzip
 import json
 import mimetypes
 import re
@@ -246,6 +247,26 @@ def _edge_geom(prims, owner, owned):
     return None
 
 
+# Incomplete runs kept on disk as evidence but not shown in the app (3 Dec, team lead: "dont show gemini since its
+# incomplete"). Gemini 3.5 Flash stopped on Google free-tier quota (HTTP 429) after 14 of 51 items on kb1/kb2.
+HIDDEN_MODELS = ("gemini-3.5-flash",)
+
+
+def _hidden(text: str) -> bool:
+    return any(h in text for h in HIDDEN_MODELS)
+
+
+def _hide_models(obj):
+    """Drop every dict key, and every list record, that belongs to a hidden model."""
+    if isinstance(obj, dict):
+        return {k: _hide_models(v) for k, v in obj.items() if not _hidden(str(k))}
+    if isinstance(obj, list):
+        return [_hide_models(x) for x in obj
+                if not (isinstance(x, dict) and _hidden(str(x.get("run_id", "")) + str(x.get("model_label", ""))))
+                and not (isinstance(x, str) and _hidden(x))]
+    return obj
+
+
 class Handler(BaseHTTPRequestHandler):
     server_version = "ownership-factory"
     sys_version = ""
@@ -254,9 +275,11 @@ class Handler(BaseHTTPRequestHandler):
         if args and str(args[1] if len(args) > 1 else "").startswith(("4", "5")):
             sys.stderr.write("%s %s\n" % (self.address_string(), fmt % args))
 
-    def _headers(self, status=200, ctype="application/json; charset=utf-8", length=None):
+    def _headers(self, status=200, ctype="application/json; charset=utf-8", length=None, extra=None):
         self.send_response(status)
         self.send_header("Content-Type", ctype)
+        for k, v in (extra or {}).items():
+            self.send_header(k, v)
         for k, v in SECURITY_HEADERS.items():
             if k == "Cache-Control" and ctype.startswith(("font/", "text/css", "application/javascript", "image/")):
                 self.send_header(k, "max-age=3600")
@@ -268,7 +291,12 @@ class Handler(BaseHTTPRequestHandler):
 
     def _json(self, obj, status=200):
         b = json.dumps(obj, ensure_ascii=False).encode()
-        self._headers(status, length=len(b))
+        extra = {"Vary": "Accept-Encoding"}
+        # /api/results is ~9.7 MB of JSON; gzip cuts the judges' first load several-fold (3 Dec audit).
+        if len(b) > 1024 and "gzip" in (self.headers.get("Accept-Encoding") or ""):
+            b = gzip.compress(b, compresslevel=6)
+            extra["Content-Encoding"] = "gzip"
+        self._headers(status, length=len(b), extra=extra)
         self.wfile.write(b)
 
     def _err(self, status, msg):
@@ -349,8 +377,8 @@ class Handler(BaseHTTPRequestHandler):
             if u.path == "/api/results":
                 s = EVIDENCE / "report" / "summary.json"
                 it = EVIDENCE / "report" / "items.json"
-                return self._json({"summary": json.loads(s.read_text()) if s.exists() else None,
-                                   "items": json.loads(it.read_text()) if it.exists() else []})
+                return self._json(_hide_models({"summary": json.loads(s.read_text()) if s.exists() else None,
+                                                "items": json.loads(it.read_text()) if it.exists() else []}))
             m = re.fullmatch(r"/evidence-img/([a-z0-9-]+)/(\d{2}_q-[0-9a-f]{6})\.png", u.path)
             if m and BUNDLE_RE.match(m.group(1)) and STEM_RE.match(m.group(2)):
                 return self._file(EVIDENCE / "bundles" / m.group(1) / "operator" / "items" / f"{m.group(2)}.png",

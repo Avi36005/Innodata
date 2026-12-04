@@ -1,0 +1,95 @@
+== pass 1 scale-v1 Wed Dec  2 21:36:55 UTC 2026
+  nv-kimi-scale-v1: 10/150  48s/item effective  ETA 1.9h
+  nv-kimi-scale-v1: 20/150  73s/item effective  ETA 2.6h
+  nv-kimi-scale-v1: 30/150  68s/item effective  ETA 2.3h
+  nv-kimi-scale-v1: 40/150  61s/item effective  ETA 1.9h
+  nv-kimi-scale-v1: 50/150  59s/item effective  ETA 1.6h
+  nv-kimi-scale-v1: 60/150  60s/item effective  ETA 1.5h
+  nv-kimi-scale-v1: 70/150  60s/item effective  ETA 1.3h
+  nv-kimi-scale-v1: 80/150  59s/item effective  ETA 1.1h
+  nv-kimi-scale-v1: 90/150  60s/item effective  ETA 1.0h
+  nv-kimi-scale-v1: 100/150  57s/item effective  ETA 0.8h
+  nv-kimi-scale-v1: 110/150  57s/item effective  ETA 0.6h
+  nv-kimi-scale-v1: 120/150  56s/item effective  ETA 0.5h
+  nv-kimi-scale-v1: 130/150  54s/item effective  ETA 0.3h
+  nv-kimi-scale-v1: 140/150  54s/item effective  ETA 0.2h
+  nv-kimi-scale-v1: 150/150  56s/item effective  ETA 0.0h
+{'run_id': 'nv-kimi-scale-v1', 'sent': 150, 'seconds': 8327.4}
+{'scored': 98}
+== pass 1 scale-v2-L1 Wed Dec  2 23:55:43 UTC 2026
+  nv-kimi-scale-v2-L1: 10/150  64s/item effective  ETA 2.5h
+  nv-kimi-scale-v2-L1: 20/150  65s/item effective  ETA 2.3h
+  nv-kimi-scale-v2-L1: 30/150  70s/item effective  ETA 2.3h
+  nv-kimi-scale-v2-L1: 40/150  65s/item effective  ETA 2.0h
+  nv-kimi-scale-v2-L1: 50/150  65s/item effective  ETA 1.8h
+  nv-kimi-scale-v2-L1: 60/150  66s/item effective  ETA 1.7h
+  nv-kimi-scale-v2-L1: 70/150  67s/item effective  ETA 1.5h
+  nv-kimi-scale-v2-L1: 80/150  67s/item effective  ETA 1.3h
+  nv-kimi-scale-v2-L1: 90/150  70s/item effective  ETA 1.2h
+  nv-kimi-scale-v2-L1: 100/150  69s/item effective  ETA 1.0h
+  nv-kimi-scale-v2-L1: 110/150  70s/item effective  ETA 0.8h
+  nv-kimi-scale-v2-L1: 120/150  70s/item effective  ETA 0.6h
+  nv-kimi-scale-v2-L1: 130/150  71s/item effective  ETA 0.4h
+  nv-kimi-scale-v2-L1: 140/150  71s/item effective  ETA 0.2h
+  nv-kimi-scale-v2-L1: 150/150  71s/item effective  ETA 0.0h
+{'run_id': 'nv-kimi-scale-v2-L1', 'sent': 150, 'seconds': 10663.8}
+{'scored': 102}
+== pass 1 scale-v2-L2 Thu Dec  3 02:53:28 UTC 2026
+  nv-kimi-scale-v2-L2: 10/150  70s/item effective  ETA 2.7h
+  nv-kimi-scale-v2-L2: 20/150  89s/item effective  ETA 3.2h
+  nv-kimi-scale-v2-L2: 30/150  83s/item effective  ETA 2.8h
+  nv-kimi-scale-v2-L2: 40/150  74s/item effective  ETA 2.3h
+  nv-kimi-scale-v2-L2: 50/150  69s/item effective  ETA 1.9h
+  nv-kimi-scale-v2-L2: 60/150  62s/item effective  ETA 1.6h
+  nv-kimi-scale-v2-L2: 70/150  63s/item effective  ETA 1.4h
+  nv-kimi-scale-v2-L2: 80/150  60s/item effective  ETA 1.2h
+  nv-kimi-scale-v2-L2: 90/150  58s/item effective  ETA 1.0h
+  nv-kimi-scale-v2-L2: 100/150  58s/item effective  ETA 0.8h
+  nv-kimi-scale-v2-L2: 110/150  56s/item effective  ETA 0.6h
+  nv-kimi-scale-v2-L2: 120/150  55s/item effective  ETA 0.5h
+  nv-kimi-scale-v2-L2: 130/150  55s/item effective  ETA 0.3h
+  nv-kimi-scale-v2-L2: 140/150  55s/item effective  ETA 0.2h
+  nv-kimi-scale-v2-L2: 150/150  54s/item effective  ETA 0.0h
+{'run_id': 'nv-kimi-scale-v2-L2', 'sent': 150, 'seconds': 8031.0}
+{'scored': 142}
+== pass 1 scale-v3-L3 Thu Dec  3 05:07:19 UTC 2026
+  nv-kimi-scale-v3-L3: 10/150  49s/item effective  ETA 1.9h
+  nv-kimi-scale-v3-L3: 20/150  51s/item effective  ETA 1.8h
+  nv-kimi-scale-v3-L3: 30/150  47s/item effective  ETA 1.6h
+  nv-kimi-scale-v3-L3: 40/150  57s/item effective  ETA 1.7h
+  nv-kimi-scale-v3-L3: 50/150  54s/item effective  ETA 1.5h
+  nv-kimi-scale-v3-L3: 60/150  52s/item effective  ETA 1.3h
+  nv-kimi-scale-v3-L3: 70/150  50s/item effective  ETA 1.1h
+  nv-kimi-scale-v3-L3: 80/150  48s/item effective  ETA 0.9h
+  nv-kimi-scale-v3-L3: 90/150  47s/item effective  ETA 0.8h
+  nv-kimi-scale-v3-L3: 100/150  48s/item effective  ETA 0.7h
+  nv-kimi-scale-v3-L3: 110/150  49s/item effective  ETA 0.5h
+  nv-kimi-scale-v3-L3: 120/150  50s/item effective  ETA 0.4h
+  nv-kimi-scale-v3-L3: 130/150  49s/item effective  ETA 0.3h
+  nv-kimi-scale-v3-L3: 140/150  50s/item effective  ETA 0.1h
+  nv-kimi-scale-v3-L3: 150/150  51s/item effective  ETA 0.0h
+{'run_id': 'nv-kimi-scale-v3-L3', 'sent': 150, 'seconds': 7585.2}
+{'scored': 137}
+== pass 2 scale-v1 Thu Dec  3 07:13:45 UTC 2026
+  nv-kimi-scale-v1: 10/52  49s/item effective  ETA 0.6h
+  nv-kimi-scale-v1: 20/52  41s/item effective  ETA 0.4h
+  nv-kimi-scale-v1: 30/52  46s/item effective  ETA 0.3h
+  nv-kimi-scale-v1: 40/52  46s/item effective  ETA 0.2h
+  nv-kimi-scale-v1: 50/52  45s/item effective  ETA 0.0h
+{'run_id': 'nv-kimi-scale-v1', 'sent': 52, 'seconds': 2358.3}
+{'scored': 143}
+== pass 2 scale-v2-L1 Thu Dec  3 07:53:03 UTC 2026
+  nv-kimi-scale-v2-L1: 10/48  65s/item effective  ETA 0.7h
+  nv-kimi-scale-v2-L1: 20/48  69s/item effective  ETA 0.5h
+  nv-kimi-scale-v2-L1: 30/48  64s/item effective  ETA 0.3h
+  nv-kimi-scale-v2-L1: 40/48  56s/item effective  ETA 0.1h
+{'run_id': 'nv-kimi-scale-v2-L1', 'sent': 48, 'seconds': 2988.1}
+{'scored': 144}
+== pass 2 scale-v2-L2 Thu Dec  3 08:42:52 UTC 2026
+{'run_id': 'nv-kimi-scale-v2-L2', 'sent': 8, 'seconds': 511.4}
+{'scored': 150}
+== pass 2 scale-v3-L3 Thu Dec  3 08:51:24 UTC 2026
+  nv-kimi-scale-v3-L3: 10/13  53s/item effective  ETA 0.0h
+{'run_id': 'nv-kimi-scale-v3-L3', 'sent': 13, 'seconds': 808.2}
+{'scored': 148}
+== done Thu Dec  3 09:04:52 UTC 2026

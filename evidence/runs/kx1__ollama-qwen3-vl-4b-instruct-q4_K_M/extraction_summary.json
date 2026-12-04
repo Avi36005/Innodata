@@ -11,7 +11,13 @@
    "micro_f1": 0.693,
    "exact_graphs": 3,
    "reversed_arrows": 0,
-   "wrong_stakes": 8
+   "wrong_stakes": 8,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.693,
+    "exact_graphs": 3
+   }
   },
   "1": {
    "charts": 12,
@@ -21,7 +27,13 @@
    "micro_f1": 0.552,
    "exact_graphs": 3,
    "reversed_arrows": 0,
-   "wrong_stakes": 22
+   "wrong_stakes": 22,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.552,
+    "exact_graphs": 3
+   }
   },
   "2": {
    "charts": 24,
@@ -31,7 +43,13 @@
    "micro_f1": 0.609,
    "exact_graphs": 3,
    "reversed_arrows": 0,
-   "wrong_stakes": 33
+   "wrong_stakes": 33,
+   "cut_at_token_limit": 0,
+   "unparsed_strict": 0,
+   "secondary_format_lenient": {
+    "micro_f1": 0.609,
+    "exact_graphs": 3
+   }
   }
  }
 }

@@ -13,6 +13,7 @@ scorer fixtures are never part of these tables; labels-only rows never enter mai
 from __future__ import annotations
 
 import json
+import re
 import time
 from collections import Counter, defaultdict
 
@@ -35,6 +36,18 @@ def _load_runs(kind_dir: str) -> dict:
             runs[d.name] = {"meta": json.loads((d / "run.json").read_text()),
                             "rows": [json.loads(x) for x in (d / "scores.jsonl").open()]}
     return runs
+
+
+def ledger_cost_by_run() -> dict:
+    """Actual spend per run from the spend ledger (the only source of truth; run.json holds no running total)."""
+    from .guardrails import SPEND_LEDGER
+    out = {}
+    if SPEND_LEDGER.exists():
+        for line in SPEND_LEDGER.open():
+            if line.strip():
+                r = json.loads(line)
+                out[r["run_id"]] = out.get(r["run_id"], 0.0) + (r.get("cost_usd") or 0.0)
+    return {k: round(v, 4) for k, v in out.items()}
 
 
 def frac(n, d):
@@ -121,6 +134,8 @@ def rescore_all() -> dict:
     return done
 
 
+COSTS: dict = {}
+
 MAIN_BUNDLES = ("kb1", "kb2", "kb3")  # the 24 one-arrow pairs: 6 + 12 + 6
 
 
@@ -159,7 +174,7 @@ def budget_check(retries: dict, all_runs: dict, kind_dir: str = "runs", id_key: 
         ok = lambda x: bool(x.get("joint_ok")) if "joint_ok" in x else bool(x.get("exact_graph"))
         out[rid] = {"source_run": src, "model_label": meta["model_label"],
                     "bundle_id": meta.get("bundle_id") or meta.get("scale_run"),
-                    "max_tokens": meta["settings"]["max_tokens"],
+                    "max_tokens": meta["settings"].get("max_tokens", meta["settings"].get("num_predict")),
                     "source_max_tokens": (meta.get("source_settings") or {}).get("max_tokens"),
                     "cut_items": len(ids), "sent": len(sent),
                     "finished_with_answer": sum(1 for b in sent if att[b].get("done_reason") != "length"
@@ -236,9 +251,14 @@ def build_report() -> dict:
     OUT.mkdir(parents=True, exist_ok=True)
     rescored = rescore_all()
     held = _load_runs("runs")
+    global COSTS
+    COSTS = ledger_cost_by_run()
     # budget retries (<source>__budget<N>k) share the model label with their source run: keep them OUT of every
     # per-model table and the headline, and report them only in their own secondary section.
     retries = {rid: held.pop(rid) for rid in list(held) if held[rid]["meta"].get("budget_retry_of")}
+    # repeat runs (<source>__rep<N>) also share the model label: without this, the LAST repeat silently replaced the
+    # first run in every per-model table (audit 3 Dec). The headline is always the first run; repeats are secondary.
+    repeats = {rid: held.pop(rid) for rid in list(held) if re.search(r"__rep\d+$", rid)}
     scale = _load_runs("scale_runs")
     scale_retries = {rid: scale.pop(rid) for rid in list(scale) if scale[rid]["meta"].get("budget_retry_of")}
     versions_by_dataset = {}
@@ -252,7 +272,6 @@ def build_report() -> dict:
     from .dataset import load_manifest
 
     q_by_case = {}
-    from .paths import DATA
 
     for ds in ("dataset", "dataset-v2", "dataset-v3"):
         try:
@@ -287,6 +306,12 @@ def build_report() -> dict:
             del held[run_id]
     summary["extraction_runs"] = extraction
     summary["headline_pairs"] = combined_pairs(held)
+    rep_by_n = {}
+    for rid, r in repeats.items():
+        if rescored.get(rid) == "graph_extraction":
+            continue
+        rep_by_n.setdefault(re.search(r"__(rep\d+)$", rid).group(1), {})[rid] = r
+    summary["repeatability_pairs"] = {n: combined_pairs(runs) for n, runs in sorted(rep_by_n.items())}
     if retries:  # secondary view: cut items replaced by their larger-budget retry (one extra attempt for those only)
         merged = {k: {"meta": v["meta"], "rows": list(v["rows"])} for k, v in held.items()}
         for rid, r in retries.items():
@@ -322,7 +347,7 @@ def build_report() -> dict:
         summary["heldout_runs"][run_id] = {
             "model_label": meta["model_label"], "kind": meta["kind"], "interface": meta["interface"],
             "model_version": meta.get("model_version"), "settings": meta.get("settings"), "bundle_id": meta["bundle_id"],
-            "created_utc": meta.get("created_utc"), "cost_usd": meta.get("cost_usd"),
+            "created_utc": meta.get("created_utc"), "cost_usd": COSTS.get(run_id, 0.0),
             "coverage_all_conditions": dict(Counter(f"{x['condition']}:{x.get('coverage')}" for x in rows)),
             "full_image": _cohort(full), "full_image_by_family": _by_family(full),
             "full_image_by_level": {str(lv): _cohort([x for x in full if x.get("level", 0) == lv])

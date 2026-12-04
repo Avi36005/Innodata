@@ -1,0 +1,40 @@
+== pass 1 scale-v1 Wed Dec  2 21:36:55 UTC 2026
+  nv-mistral-scale-v1: 10/150  77s/item effective  ETA 3.0h
+  nv-mistral-scale-v1: 20/150  75s/item effective  ETA 2.7h
+  nv-mistral-scale-v1: 30/150  76s/item effective  ETA 2.5h
+  nv-mistral-scale-v1: 40/150  77s/item effective  ETA 2.3h
+  nv-mistral-scale-v1: 50/150  86s/item effective  ETA 2.4h
+  nv-mistral-scale-v1: 60/150  96s/item effective  ETA 2.4h
+  nv-mistral-scale-v1: 70/150  101s/item effective  ETA 2.2h
+  nv-mistral-scale-v1: 80/150  103s/item effective  ETA 2.0h
+  nv-mistral-scale-v1: 90/150  108s/item effective  ETA 1.8h
+  nv-mistral-scale-v1: 100/150  106s/item effective  ETA 1.5h
+  nv-mistral-scale-v1: 110/150  110s/item effective  ETA 1.2h
+  nv-mistral-scale-v1: 120/150  112s/item effective  ETA 0.9h
+  nv-mistral-scale-v1: 130/150  115s/item effective  ETA 0.6h
+  nv-mistral-scale-v1: 140/150  115s/item effective  ETA 0.3h
+  nv-mistral-scale-v1: 150/150  115s/item effective  ETA 0.0h
+{'run_id': 'nv-mistral-scale-v1', 'sent': 150, 'seconds': 17309.5}
+{'scored': 149}
+== pass 1 scale-v2-L1 Thu Dec  3 02:25:25 UTC 2026
+  nv-mistral-scale-v2-L1: 10/150  415s/item effective  ETA 16.1h
+  nv-mistral-scale-v2-L1: 20/150  519s/item effective  ETA 18.8h
+  nv-mistral-scale-v2-L1: 30/150  472s/item effective  ETA 15.7h
+  nv-mistral-scale-v2-L1: 40/150  436s/item effective  ETA 13.3h
+  nv-mistral-scale-v2-L1: 50/150  404s/item effective  ETA 11.2h
+  nv-mistral-scale-v2-L1: 60/150  372s/item effective  ETA 9.3h
+  nv-mistral-scale-v2-L1: 70/150  362s/item effective  ETA 8.0h
+  nv-mistral-scale-v2-L1: 80/150  360s/item effective  ETA 7.0h
+  nv-mistral-scale-v2-L1: 90/150  384s/item effective  ETA 6.4h
+  nv-mistral-scale-v2-L1: 100/150  413s/item effective  ETA 5.7h
+  nv-mistral-scale-v2-L1: 110/150  442s/item effective  ETA 4.9h
+  nv-mistral-scale-v2-L1: 120/150  444s/item effective  ETA 3.7h
+  nv-mistral-scale-v2-L1: 130/150  488s/item effective  ETA 2.7h
+  nv-mistral-scale-v2-L1: 140/150  477s/item effective  ETA 1.3h
+  nv-mistral-scale-v2-L1: 150/150  478s/item effective  ETA 0.0h
+{'run_id': 'nv-mistral-scale-v2-L1', 'sent': 150, 'seconds': 71739.3}
+{'scored': 150}
+== pass 2 scale-v2-L1 (acct1 finish script) Thu Dec  3 22:21:33 UTC 2026
+{'run_id': 'nv-mistral-scale-v2-L1', 'sent': 0, 'seconds': 0.0}
+{'scored': 150}
+== done L1 (acct1 finish script) Thu Dec  3 22:21:36 UTC 2026

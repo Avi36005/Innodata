@@ -5,7 +5,7 @@
 - **Source (where we got it):** OpenAI API direct, paid
 - **Where it ran:** OpenAI cloud
 - **Exact model ID sent:** `gpt-6.2-sol`
-- **Total cost for this model:** US$3.1550
+- **Total cost for this model:** US$4.6386
 
 Every run folder holds `run.json` (model, interface, settings, key variable name: never the key), `attempts.jsonl` (every request and the verbatim reply, append-only), `attempts.jsonl.seals.jsonl` (SHA-256 seals; any edit breaks them) and `scores.jsonl` (grade of every item). Check a seal with `.venv/bin/python -c "from ownership_factory.guardrails import verify_seals; print(verify_seals('evidence/runs/<run>/attempts.jsonl'))"`.
 
@@ -44,10 +44,10 @@ Strict and lenient counts cover graded items (Set X extraction is scored separat
 
 | Set | Run folder | Items | Returned | Failed attempts | Cut at limit | Strict correct | Lenient correct | Cost US$ | Sealed | Ledger SHA-256 (first 16) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| v1 | [`openai-sol-scale-v1`](../../../scale_runs/openai-sol-scale-v1/) | 75 | 75 | 0 | 0 | 75 | 0 | 0.2297 | yes | `2897260d748af533` |
-| v2-L1 | [`openai-sol-scale-v2-L1`](../../../scale_runs/openai-sol-scale-v2-L1/) | 75 | 75 | 0 | 0 | 75 | 0 | 0.3858 | yes | `494d6112e457bf65` |
-| v2-L2 | [`openai-sol-scale-v2-L2`](../../../scale_runs/openai-sol-scale-v2-L2/) | 75 | 75 | 0 | 0 | 75 | 0 | 0.4410 | yes | `e453d2106cceff4e` |
-| v3-L3 | [`openai-sol-scale-v3-L3`](../../../scale_runs/openai-sol-scale-v3-L3/) | 75 | 75 | 1 | 0 | 75 | 0 | 0.5177 | yes | `84e7f5febe893f96` |
+| v1 | [`openai-sol-scale-v1`](../../../scale_runs/openai-sol-scale-v1/) | 150 | 150 | 0 | 0 | 150 | 0 | 0.4591 | yes | `e8a5882b43cd460c` |
+| v2-L1 | [`openai-sol-scale-v2-L1`](../../../scale_runs/openai-sol-scale-v2-L1/) | 150 | 150 | 0 | 0 | 150 | 0 | 0.7777 | yes | `f9dc6761cdd99507` |
+| v2-L2 | [`openai-sol-scale-v2-L2`](../../../scale_runs/openai-sol-scale-v2-L2/) | 150 | 150 | 0 | 0 | 150 | 0 | 0.8852 | yes | `4ea59d1f53dfc824` |
+| v3-L3 | [`openai-sol-scale-v3-L3`](../../../scale_runs/openai-sol-scale-v3-L3/) | 135 | 135 | 1 | 0 | 135 | 0 | 0.9359 | yes | `cbd5919e9347846c` |
 
 ## Probes and rejected requests (not scored)
 

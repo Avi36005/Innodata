@@ -1,0 +1,85 @@
+== pass 1 scale-v1 Wed Dec  2 21:36:55 UTC 2026
+  nv-step5-scale-v1: 10/150  35s/item effective  ETA 1.4h
+  nv-step5-scale-v1: 20/150  25s/item effective  ETA 0.9h
+  nv-step5-scale-v1: 30/150  21s/item effective  ETA 0.7h
+  nv-step5-scale-v1: 40/150  17s/item effective  ETA 0.5h
+  nv-step5-scale-v1: 50/150  18s/item effective  ETA 0.5h
+  nv-step5-scale-v1: 60/150  26s/item effective  ETA 0.7h
+  nv-step5-scale-v1: 70/150  24s/item effective  ETA 0.5h
+  nv-step5-scale-v1: 80/150  23s/item effective  ETA 0.5h
+  nv-step5-scale-v1: 90/150  28s/item effective  ETA 0.5h
+  nv-step5-scale-v1: 100/150  28s/item effective  ETA 0.4h
+  nv-step5-scale-v1: 110/150  27s/item effective  ETA 0.3h
+  nv-step5-scale-v1: 120/150  29s/item effective  ETA 0.2h
+  nv-step5-scale-v1: 130/150  30s/item effective  ETA 0.2h
+  nv-step5-scale-v1: 140/150  31s/item effective  ETA 0.1h
+  nv-step5-scale-v1: 150/150  33s/item effective  ETA 0.0h
+{'run_id': 'nv-step5-scale-v1', 'sent': 150, 'seconds': 5015.8}
+{'scored': 150}
+== pass 1 scale-v2-L1 Wed Dec  2 23:00:31 UTC 2026
+  nv-step5-scale-v2-L1: 10/150  108s/item effective  ETA 4.2h
+  nv-step5-scale-v2-L1: 20/150  104s/item effective  ETA 3.8h
+  nv-step5-scale-v2-L1: 30/150  101s/item effective  ETA 3.4h
+  nv-step5-scale-v2-L1: 40/150  100s/item effective  ETA 3.1h
+  nv-step5-scale-v2-L1: 50/150  98s/item effective  ETA 2.7h
+  nv-step5-scale-v2-L1: 60/150  101s/item effective  ETA 2.5h
+  nv-step5-scale-v2-L1: 70/150  104s/item effective  ETA 2.3h
+  nv-step5-scale-v2-L1: 80/150  105s/item effective  ETA 2.0h
+  nv-step5-scale-v2-L1: 90/150  105s/item effective  ETA 1.7h
+  nv-step5-scale-v2-L1: 100/150  107s/item effective  ETA 1.5h
+  nv-step5-scale-v2-L1: 110/150  107s/item effective  ETA 1.2h
+  nv-step5-scale-v2-L1: 120/150  102s/item effective  ETA 0.9h
+  nv-step5-scale-v2-L1: 130/150  105s/item effective  ETA 0.6h
+  nv-step5-scale-v2-L1: 140/150  103s/item effective  ETA 0.3h
+  nv-step5-scale-v2-L1: 150/150  105s/item effective  ETA 0.0h
+{'run_id': 'nv-step5-scale-v2-L1', 'sent': 150, 'seconds': 15703.4}
+{'scored': 150}
+== pass 1 scale-v2-L2 Thu Dec  3 03:22:16 UTC 2026
+  nv-step5-scale-v2-L2: 10/150  74s/item effective  ETA 2.9h
+  nv-step5-scale-v2-L2: 20/150  106s/item effective  ETA 3.8h
+  nv-step5-scale-v2-L2: 30/150  105s/item effective  ETA 3.5h
+  nv-step5-scale-v2-L2: 40/150  95s/item effective  ETA 2.9h
+  nv-step5-scale-v2-L2: 50/150  97s/item effective  ETA 2.7h
+  nv-step5-scale-v2-L2: 60/150  85s/item effective  ETA 2.1h
+  nv-step5-scale-v2-L2: 70/150  81s/item effective  ETA 1.8h
+  nv-step5-scale-v2-L2: 80/150  85s/item effective  ETA 1.7h
+  nv-step5-scale-v2-L2: 90/150  85s/item effective  ETA 1.4h
+  nv-step5-scale-v2-L2: 100/150  85s/item effective  ETA 1.2h
+  nv-step5-scale-v2-L2: 110/150  88s/item effective  ETA 1.0h
+  nv-step5-scale-v2-L2: 120/150  90s/item effective  ETA 0.7h
+  nv-step5-scale-v2-L2: 130/150  94s/item effective  ETA 0.5h
+  nv-step5-scale-v2-L2: 140/150  96s/item effective  ETA 0.3h
+  nv-step5-scale-v2-L2: 150/150  99s/item effective  ETA 0.0h
+{'run_id': 'nv-step5-scale-v2-L2', 'sent': 150, 'seconds': 14910.9}
+{'scored': 150}
+== pass 1 scale-v3-L3 Thu Dec  3 07:30:47 UTC 2026
+  nv-step5-scale-v3-L3: 10/150  140s/item effective  ETA 5.4h
+  nv-step5-scale-v3-L3: 20/150  141s/item effective  ETA 5.1h
+  nv-step5-scale-v3-L3: 30/150  151s/item effective  ETA 5.0h
+  nv-step5-scale-v3-L3: 40/150  152s/item effective  ETA 4.7h
+  nv-step5-scale-v3-L3: 50/150  147s/item effective  ETA 4.1h
+  nv-step5-scale-v3-L3: 60/150  148s/item effective  ETA 3.7h
+  nv-step5-scale-v3-L3: 70/150  155s/item effective  ETA 3.5h
+  nv-step5-scale-v3-L3: 80/150  150s/item effective  ETA 2.9h
+  nv-step5-scale-v3-L3: 90/150  159s/item effective  ETA 2.6h
+  nv-step5-scale-v3-L3: 100/150  158s/item effective  ETA 2.2h
+  nv-step5-scale-v3-L3: 110/150  154s/item effective  ETA 1.7h
+  nv-step5-scale-v3-L3: 120/150  154s/item effective  ETA 1.3h
+  nv-step5-scale-v3-L3: 130/150  154s/item effective  ETA 0.9h
+  nv-step5-scale-v3-L3: 140/150  154s/item effective  ETA 0.4h
+  nv-step5-scale-v3-L3: 150/150  155s/item effective  ETA 0.0h
+{'run_id': 'nv-step5-scale-v3-L3', 'sent': 150, 'seconds': 23180.9}
+{'scored': 150}
+== pass 2 scale-v1 Thu Dec  3 13:57:08 UTC 2026
+{'run_id': 'nv-step5-scale-v1', 'sent': 0, 'seconds': 0.0}
+{'scored': 150}
+== pass 2 scale-v2-L1 Thu Dec  3 13:57:10 UTC 2026
+{'run_id': 'nv-step5-scale-v2-L1', 'sent': 0, 'seconds': 0.0}
+{'scored': 150}
+== pass 2 scale-v2-L2 Thu Dec  3 13:57:11 UTC 2026
+{'run_id': 'nv-step5-scale-v2-L2', 'sent': 0, 'seconds': 0.0}
+{'scored': 150}
+== pass 2 scale-v3-L3 Thu Dec  3 13:57:12 UTC 2026
+{'run_id': 'nv-step5-scale-v3-L3', 'sent': 0, 'seconds': 0.0}
+{'scored': 150}
+== done Thu Dec  3 13:57:13 UTC 2026

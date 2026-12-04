@@ -1,0 +1,109 @@
+2026-12-03T08:21:27Z start openai-sol-scale-v1
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/projects/innodata/ownership-factory/ownership_factory/scale_eval.py", line 340, in <module>
+    print(run_remote(a.run_id, a.model, a.scale_run, a.cases * 3, a.key_env, a.concurrency, a.max_tokens,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/innodata/ownership-factory/ownership_factory/scale_eval.py", line 182, in run_remote
+    raise GuardrailViolation("sending charts to an external service requires OFACTORY_ALLOW_REMOTE=1")
+ownership_factory.guardrails.GuardrailViolation: sending charts to an external service requires OFACTORY_ALLOW_REMOTE=1
+2026-12-03T08:21:27Z openai-sol-scale-v1 exit 0
+2026-12-03T08:21:27Z start openai-sol-scale-v2-L1
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/projects/innodata/ownership-factory/ownership_factory/scale_eval.py", line 340, in <module>
+    print(run_remote(a.run_id, a.model, a.scale_run, a.cases * 3, a.key_env, a.concurrency, a.max_tokens,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/innodata/ownership-factory/ownership_factory/scale_eval.py", line 182, in run_remote
+    raise GuardrailViolation("sending charts to an external service requires OFACTORY_ALLOW_REMOTE=1")
+ownership_factory.guardrails.GuardrailViolation: sending charts to an external service requires OFACTORY_ALLOW_REMOTE=1
+2026-12-03T08:21:28Z openai-sol-scale-v2-L1 exit 0
+2026-12-03T08:21:28Z start openai-sol-scale-v2-L2
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/projects/innodata/ownership-factory/ownership_factory/scale_eval.py", line 340, in <module>
+    print(run_remote(a.run_id, a.model, a.scale_run, a.cases * 3, a.key_env, a.concurrency, a.max_tokens,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/innodata/ownership-factory/ownership_factory/scale_eval.py", line 182, in run_remote
+    raise GuardrailViolation("sending charts to an external service requires OFACTORY_ALLOW_REMOTE=1")
+ownership_factory.guardrails.GuardrailViolation: sending charts to an external service requires OFACTORY_ALLOW_REMOTE=1
+2026-12-03T08:21:28Z openai-sol-scale-v2-L2 exit 0
+2026-12-03T08:21:28Z start openai-sol-scale-v3-L3
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/projects/innodata/ownership-factory/ownership_factory/scale_eval.py", line 340, in <module>
+    print(run_remote(a.run_id, a.model, a.scale_run, a.cases * 3, a.key_env, a.concurrency, a.max_tokens,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/innodata/ownership-factory/ownership_factory/scale_eval.py", line 182, in run_remote
+    raise GuardrailViolation("sending charts to an external service requires OFACTORY_ALLOW_REMOTE=1")
+ownership_factory.guardrails.GuardrailViolation: sending charts to an external service requires OFACTORY_ALLOW_REMOTE=1
+2026-12-03T08:21:28Z openai-sol-scale-v3-L3 exit 0
+done 2026-12-03T08:21:28Z
+2026-12-03T08:22:26Z start openai-sol-scale-v1
+  openai-sol-scale-v1: 10/75  1s/item effective  ETA 0.0h
+  openai-sol-scale-v1: 20/75  1s/item effective  ETA 0.0h
+  openai-sol-scale-v1: 30/75  1s/item effective  ETA 0.0h
+  openai-sol-scale-v1: 40/75  1s/item effective  ETA 0.0h
+  openai-sol-scale-v1: 50/75  1s/item effective  ETA 0.0h
+  openai-sol-scale-v1: 60/75  1s/item effective  ETA 0.0h
+  openai-sol-scale-v1: 70/75  1s/item effective  ETA 0.0h
+{'run_id': 'openai-sol-scale-v1', 'sent': 75, 'seconds': 86.3}
+{'scored': 150}
+2026-12-03T08:23:54Z openai-sol-scale-v1 exit 0
+2026-12-03T08:23:54Z start openai-sol-scale-v2-L1
+  openai-sol-scale-v2-L1: 10/75  2s/item effective  ETA 0.0h
+  openai-sol-scale-v2-L1: 20/75  1s/item effective  ETA 0.0h
+  openai-sol-scale-v2-L1: 30/75  1s/item effective  ETA 0.0h
+  openai-sol-scale-v2-L1: 40/75  1s/item effective  ETA 0.0h
+  openai-sol-scale-v2-L1: 50/75  1s/item effective  ETA 0.0h
+  openai-sol-scale-v2-L1: 60/75  1s/item effective  ETA 0.0h
+  openai-sol-scale-v2-L1: 70/75  1s/item effective  ETA 0.0h
+{'run_id': 'openai-sol-scale-v2-L1', 'sent': 75, 'seconds': 112.9}
+{'scored': 150}
+2026-12-03T08:25:48Z openai-sol-scale-v2-L1 exit 0
+2026-12-03T08:25:48Z start openai-sol-scale-v2-L2
+  openai-sol-scale-v2-L2: 10/75  2s/item effective  ETA 0.0h
+  openai-sol-scale-v2-L2: 20/75  2s/item effective  ETA 0.0h
+  openai-sol-scale-v2-L2: 30/75  2s/item effective  ETA 0.0h
+  openai-sol-scale-v2-L2: 40/75  2s/item effective  ETA 0.0h
+  openai-sol-scale-v2-L2: 50/75  2s/item effective  ETA 0.0h
+  openai-sol-scale-v2-L2: 60/75  2s/item effective  ETA 0.0h
+  openai-sol-scale-v2-L2: 70/75  2s/item effective  ETA 0.0h
+{'run_id': 'openai-sol-scale-v2-L2', 'sent': 75, 'seconds': 164.1}
+{'scored': 150}
+2026-12-03T08:28:33Z openai-sol-scale-v2-L2 exit 0
+2026-12-03T08:28:33Z start openai-sol-scale-v3-L3
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/projects/innodata/ownership-factory/ownership_factory/scale_eval.py", line 340, in <module>
+    print(run_remote(a.run_id, a.model, a.scale_run, a.cases * 3, a.key_env, a.concurrency, a.max_tokens,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/innodata/ownership-factory/ownership_factory/scale_eval.py", line 318, in run_remote
+    f.result()
+  File "/opt/homebrew/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/opt/homebrew/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/innodata/ownership-factory/ownership_factory/scale_eval.py", line 267, in one
+    authorize_paid_call(worst, f"{run_id}:{it['item_id']}")  # raises before any send past the cap
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/projects/innodata/ownership-factory/ownership_factory/guardrails.py", line 46, in authorize_paid_call
+    raise GuardrailViolation(f"spend cap: spent {spent_usd():.4f} + worst case {estimated_max_usd:.4f} > cap {cap}")
+ownership_factory.guardrails.GuardrailViolation: spend cap: spent 14.4724 + worst case 0.1680 > cap 14.64
+  openai-sol-scale-v3-L3: 10/75  3s/item effective  ETA 0.0h
+  openai-sol-scale-v3-L3: 20/75  3s/item effective  ETA 0.0h
+  openai-sol-scale-v3-L3: 30/75  2s/item effective  ETA 0.0h
+  openai-sol-scale-v3-L3: 40/75  2s/item effective  ETA 0.0h
+  openai-sol-scale-v3-L3: 50/75  2s/item effective  ETA 0.0h
+  openai-sol-scale-v3-L3: 60/75  2s/item effective  ETA 0.0h
+2026-12-03T08:30:56Z openai-sol-scale-v3-L3 exit 0
+done 2026-12-03T08:30:56Z

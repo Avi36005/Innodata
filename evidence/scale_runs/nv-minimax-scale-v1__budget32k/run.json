@@ -1,0 +1,25 @@
+{
+ "run_id": "nv-minimax-scale-v1__budget32k",
+ "model_label": "minimaxai/minimax-m3.1-flash",
+ "model_version": "minimaxai/minimax-m3.1-flash",
+ "interface": "nvidia-api",
+ "kind": "remote-free",
+ "scale_run": "scale-v1",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 32768
+ },
+ "concurrency": 2,
+ "key_variable": "NVIDIA_API_KEY",
+ "transport": "stream",
+ "prompt_template_hash": "a39520856e52838e12febe115fa30340d453e55e1c303f98132b3c97a48d816f",
+ "parser_version": "1.4",
+ "cost_usd": 0.0,
+ "budget_retry_of": "nv-minimax-scale-v1",
+ "retried_item_ids": [],
+ "source_settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "created_utc": "2026-12-03T00:48:16Z"
+}

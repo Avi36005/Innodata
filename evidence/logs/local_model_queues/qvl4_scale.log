@@ -1,0 +1,61 @@
+== qvl4-scale-v1 Wed Dec  2 23:03:03 UTC 2026
+  qvl4-scale-v1: 25/300  10.8s/item effective  ETA 0.8h
+  qvl4-scale-v1: 50/300  10.8s/item effective  ETA 0.7h
+  qvl4-scale-v1: 75/300  10.7s/item effective  ETA 0.7h
+  qvl4-scale-v1: 100/300  10.8s/item effective  ETA 0.6h
+  qvl4-scale-v1: 125/300  10.9s/item effective  ETA 0.5h
+  qvl4-scale-v1: 150/300  10.9s/item effective  ETA 0.5h
+  qvl4-scale-v1: 175/300  10.9s/item effective  ETA 0.4h
+  qvl4-scale-v1: 200/300  10.9s/item effective  ETA 0.3h
+  qvl4-scale-v1: 225/300  10.9s/item effective  ETA 0.2h
+  qvl4-scale-v1: 250/300  10.9s/item effective  ETA 0.2h
+  qvl4-scale-v1: 275/300  10.9s/item effective  ETA 0.1h
+  qvl4-scale-v1: 300/300  10.9s/item effective  ETA 0.0h
+{'run_id': 'qvl4-scale-v1', 'sent': 300, 'seconds': 3261.9}
+{'scored': 300}
+== qvl4-scale-v2-L1 Wed Dec  2 23:57:25 UTC 2026
+  qvl4-scale-v2-L1: 25/300  17.1s/item effective  ETA 1.3h
+  qvl4-scale-v2-L1: 50/300  17.0s/item effective  ETA 1.2h
+  qvl4-scale-v2-L1: 75/300  19.3s/item effective  ETA 1.2h
+  qvl4-scale-v2-L1: 100/300  20.5s/item effective  ETA 1.1h
+  qvl4-scale-v2-L1: 125/300  19.8s/item effective  ETA 1.0h
+  qvl4-scale-v2-L1: 150/300  19.3s/item effective  ETA 0.8h
+  qvl4-scale-v2-L1: 175/300  18.9s/item effective  ETA 0.7h
+  qvl4-scale-v2-L1: 200/300  18.6s/item effective  ETA 0.5h
+  qvl4-scale-v2-L1: 225/300  18.4s/item effective  ETA 0.4h
+  qvl4-scale-v2-L1: 250/300  18.2s/item effective  ETA 0.3h
+  qvl4-scale-v2-L1: 275/300  18.7s/item effective  ETA 0.1h
+  qvl4-scale-v2-L1: 300/300  19.2s/item effective  ETA 0.0h
+{'run_id': 'qvl4-scale-v2-L1', 'sent': 300, 'seconds': 5751.9}
+{'scored': 300}
+== qvl4-scale-v2-L2 Thu Dec  3 01:33:18 UTC 2026
+  qvl4-scale-v2-L2: 25/300  19.3s/item effective  ETA 1.5h
+  qvl4-scale-v2-L2: 50/300  19.7s/item effective  ETA 1.4h
+  qvl4-scale-v2-L2: 75/300  19.7s/item effective  ETA 1.2h
+  qvl4-scale-v2-L2: 100/300  19.7s/item effective  ETA 1.1h
+  qvl4-scale-v2-L2: 125/300  19.8s/item effective  ETA 1.0h
+  qvl4-scale-v2-L2: 150/300  19.8s/item effective  ETA 0.8h
+  qvl4-scale-v2-L2: 175/300  20.8s/item effective  ETA 0.7h
+  qvl4-scale-v2-L2: 200/300  20.6s/item effective  ETA 0.6h
+  qvl4-scale-v2-L2: 225/300  20.6s/item effective  ETA 0.4h
+  qvl4-scale-v2-L2: 250/300  20.5s/item effective  ETA 0.3h
+  qvl4-scale-v2-L2: 275/300  20.4s/item effective  ETA 0.1h
+  qvl4-scale-v2-L2: 300/300  20.3s/item effective  ETA 0.0h
+{'run_id': 'qvl4-scale-v2-L2', 'sent': 300, 'seconds': 6098.1}
+{'scored': 300}
+== qvl4-scale-v3-L3 Thu Dec  3 03:14:56 UTC 2026
+  qvl4-scale-v3-L3: 25/300  25.3s/item effective  ETA 1.9h
+  qvl4-scale-v3-L3: 50/300  25.5s/item effective  ETA 1.8h
+  qvl4-scale-v3-L3: 75/300  25.6s/item effective  ETA 1.6h
+  qvl4-scale-v3-L3: 100/300  25.8s/item effective  ETA 1.4h
+  qvl4-scale-v3-L3: 125/300  26.0s/item effective  ETA 1.3h
+  qvl4-scale-v3-L3: 150/300  26.0s/item effective  ETA 1.1h
+  qvl4-scale-v3-L3: 175/300  26.1s/item effective  ETA 0.9h
+  qvl4-scale-v3-L3: 200/300  26.1s/item effective  ETA 0.7h
+  qvl4-scale-v3-L3: 225/300  26.1s/item effective  ETA 0.5h
+  qvl4-scale-v3-L3: 250/300  26.1s/item effective  ETA 0.4h
+  qvl4-scale-v3-L3: 275/300  26.1s/item effective  ETA 0.2h
+  qvl4-scale-v3-L3: 300/300  26.1s/item effective  ETA 0.0h
+{'run_id': 'qvl4-scale-v3-L3', 'sent': 300, 'seconds': 7827.0}
+{'scored': 300}
+== done Thu Dec  3 05:25:23 UTC 2026

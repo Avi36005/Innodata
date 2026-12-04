@@ -1,68 +1,80 @@
 {
- "ran_utc": "2026-11-29T10:05:58Z",
- "base": "http://127.0.0.1:8765",
+ "ran_utc": "2026-12-03T18:12:16Z",
+ "base": "http://127.0.0.1:8769",
  "chrome": "system Chrome via Playwright 1.55 (headless)",
- "passed": 50,
- "total": 50,
+ "passed": 52,
+ "total": 52,
  "results": [
   {
    "check": "contrast: ink on white",
    "pass": true,
-   "detail": "15.63:1 (need 4.5)",
+   "detail": "17.93:1 (need 4.5)",
    "evidence": ""
   },
   {
-   "check": "contrast: slate on white",
+   "check": "contrast: grey text on white",
    "pass": true,
-   "detail": "7.58:1 (need 4.5)",
+   "detail": "7.46:1 (need 4.5)",
    "evidence": ""
   },
   {
-   "check": "contrast: white on blue button",
+   "check": "contrast: white on black button",
    "pass": true,
-   "detail": "8.58:1 (need 4.5)",
+   "detail": "17.93:1 (need 4.5)",
    "evidence": ""
   },
   {
    "check": "contrast: confirmed",
    "pass": true,
-   "detail": "6.61:1 (need 4.5)",
+   "detail": "16.01:1 (need 4.5)",
    "evidence": ""
   },
   {
    "check": "contrast: changed",
    "pass": true,
-   "detail": "6.59:1 (need 4.5)",
+   "detail": "9.70:1 (need 4.5)",
    "evidence": ""
   },
   {
    "check": "contrast: incorrect",
    "pass": true,
-   "detail": "6.70:1 (need 4.5)",
+   "detail": "6.64:1 (need 4.5)",
    "evidence": ""
   },
   {
-   "check": "contrast: slate on surface",
+   "check": "contrast: grey text on table",
    "pass": true,
-   "detail": "7.05:1 (need 4.5)",
+   "detail": "6.54:1 (need 4.5)",
+   "evidence": ""
+  },
+  {
+   "check": "contrast: grey text on wash",
+   "pass": true,
+   "detail": "6.90:1 (need 4.5)",
+   "evidence": ""
+  },
+  {
+   "check": "contrast: header subtitle on black",
+   "pass": true,
+   "detail": "7.11:1 (need 4.5)",
    "evidence": ""
   },
   {
    "check": "contrast: focus ring vs white",
    "pass": true,
-   "detail": "8.58:1 (need 3.0)",
+   "detail": "17.93:1 (need 3.0)",
    "evidence": ""
   },
   {
    "check": "contrast: control stroke vs white",
    "pass": true,
-   "detail": "4.58:1 (need 3.0)",
+   "detail": "3.23:1 (need 3.0)",
    "evidence": ""
   },
   {
    "check": "starter 1440x900: chart and Reveal both in view",
    "pass": true,
-   "detail": "chart top 451, reveal bottom 511",
+   "detail": "chart top 272, reveal bottom 407",
    "evidence": "qa_starter_1440x900.png"
   },
   {
@@ -86,7 +98,7 @@
   {
    "check": "starter 1280x720: chart and Reveal both in view",
    "pass": true,
-   "detail": "chart top 451, reveal bottom 511",
+   "detail": "chart top 272, reveal bottom 407",
    "evidence": "qa_starter_1280x720.png"
   },
   {
@@ -140,7 +152,7 @@
   {
    "check": "grading: right total + one path \u2192 answer correct, evidence incorrect",
    "pass": true,
-   "detail": "\u2713 Answer correct \u2717 Path evidence incorrect. A contributing path is missing.  Graded by the same scorer as the CLI as {\"a",
+   "detail": "\u2713 Answer correct \u2717 Path evidence incorrect. A contributing path is missing.  Graded by the same scorer used for the mode",
    "evidence": ""
   },
   {
@@ -156,15 +168,15 @@
    "evidence": ""
   },
   {
-   "check": "grading: unitless value rejected and input preserved",
+   "check": "grading: a bare number is read as a percentage (0.2 \u2192 0.2%, wrong) and the input is kept",
    "pass": true,
    "detail": "",
    "evidence": ""
   },
   {
-   "check": "grading: unknown company rejected with a readable message",
+   "check": "path buttons list exactly the companies on the chart",
    "pass": true,
-   "detail": "",
+   "detail": "Elm, Kite, Lark, Nova, Target",
    "evidence": ""
   },
   {
@@ -200,7 +212,7 @@
   {
    "check": "keyboard: Tab reaches Generate, Move one arrow and Reveal",
    "pass": true,
-   "detail": "Skip to content \u2192 nav-explore \u2192 nav-results \u2192 family \u2192 level \u2192 seed \u2192 btn-generate \u2192 worked \u2192 btn-enlarge \u2192 btn-move \u2192 btn-redraw \u2192 Relationships on thi \u2192 btn-reveal \u2192 Try an answer \u2192 Skip to content\n\n  C \u2192 Skip to content",
+   "detail": "Skip to content \u2192 nav-explore \u2192 nav-results \u2192 family \u2192 level \u2192 seed \u2192 btn-generate \u2192 worked \u2192 btn-move \u2192 btn-redraw \u2192 btn-enlarge \u2192 Relationships on thi \u2192 btn-reveal \u2192 Try it yourself \u2192 Skip to content\n\n  \n \u2192 Skip to content",
    "evidence": ""
   },
   {
@@ -224,7 +236,7 @@
   {
    "check": "tablet 768px: content fits the width (no horizontal scroll)",
    "pass": true,
-   "detail": "main 768px, chart 702px",
+   "detail": "main 768px, chart 688px",
    "evidence": ""
   },
   {
@@ -236,7 +248,7 @@
   {
    "check": "phone 390px: content fits the width (no horizontal scroll)",
    "pass": true,
-   "detail": "main 390px, chart 356px",
+   "detail": "main 390px, chart 366px",
    "evidence": ""
   },
   {
@@ -248,7 +260,7 @@
   {
    "check": "320px 320px: content fits the width (no horizontal scroll)",
    "pass": true,
-   "detail": "main 320px, chart 286px",
+   "detail": "main 320px, chart 296px",
    "evidence": ""
   },
   {
@@ -284,7 +296,7 @@
   {
    "check": "level 3: photo canvas and perspective transform drive the overlay",
    "pass": true,
-   "detail": "viewBox=0 0 1792 1433",
+   "detail": "viewBox=0 0 1888 1536",
    "evidence": ""
   },
   {

@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="6280" viewBox="0 0 760 6280" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="15800" viewBox="0 0 760 15800" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14">
 <rect width="100%" height="100%" fill="#fff"/>
 <text x="20" y="30" font-size="18" fill="#14243A">Joint correctness on held-out full images (correct / scheduled)</text>
 <text x="300" y="62" fill="#475569">Name the intermediary</text>
 <text x="450" y="62" fill="#475569">One-chain percentage</text>
 <text x="600" y="62" fill="#475569">Two-path total</text>
-<text x="20" y="118" fill="#14243A">qwen/qwen3.8-27b</text>
+<text x="20" y="118" fill="#14243A">gemini-3.1-flash-lite</text>
 <rect x="300" y="100" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="300" y="100" width="120.0" height="26" fill="#1946A3"/>
 <text x="300" y="144" fill="#14243A">4/4</text>
@@ -12,19 +12,19 @@
 <rect x="450" y="100" width="90.0" height="26" fill="#1946A3"/>
 <text x="450" y="144" fill="#14243A">3/4</text>
 <rect x="600" y="100" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="100" width="0.0" height="26" fill="#1946A3"/>
-<text x="600" y="144" fill="#14243A">0/4</text>
-<text x="20" y="188" fill="#14243A">minimaxai/minimax-m3.1-flash</text>
+<rect x="600" y="100" width="60.0" height="26" fill="#1946A3"/>
+<text x="600" y="144" fill="#14243A">2/4</text>
+<text x="20" y="188" fill="#14243A">gemma-4-26b-a4b-it</text>
 <rect x="300" y="170" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="300" y="170" width="120.0" height="26" fill="#1946A3"/>
 <text x="300" y="214" fill="#14243A">4/4</text>
 <rect x="450" y="170" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="170" width="120.0" height="26" fill="#1946A3"/>
-<text x="450" y="214" fill="#14243A">4/4</text>
+<rect x="450" y="170" width="90.0" height="26" fill="#1946A3"/>
+<text x="450" y="214" fill="#14243A">3/4</text>
 <rect x="600" y="170" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="600" y="170" width="120.0" height="26" fill="#1946A3"/>
 <text x="600" y="214" fill="#14243A">4/4</text>
-<text x="20" y="258" fill="#14243A">mistralai/mistral-large-4-1t-a52b</text>
+<text x="20" y="258" fill="#14243A">gemma-4-31b-it</text>
 <rect x="300" y="240" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="300" y="240" width="120.0" height="26" fill="#1946A3"/>
 <text x="300" y="284" fill="#14243A">4/4</text>
@@ -34,359 +34,954 @@
 <rect x="600" y="240" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="600" y="240" width="120.0" height="26" fill="#1946A3"/>
 <text x="600" y="284" fill="#14243A">4/4</text>
-<text x="20" y="328" fill="#14243A">nvidia/nemotron-3-nano-omni-30b-a3b-reasoning</text>
+<text x="20" y="328" fill="#14243A">qwen/qwen3.8-27b</text>
 <rect x="300" y="310" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="310" width="90.0" height="26" fill="#1946A3"/>
-<text x="300" y="354" fill="#14243A">3/4</text>
+<rect x="300" y="310" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="354" fill="#14243A">4/4</text>
 <rect x="450" y="310" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="310" width="60.0" height="26" fill="#1946A3"/>
-<text x="450" y="354" fill="#14243A">2/4</text>
+<rect x="450" y="310" width="90.0" height="26" fill="#1946A3"/>
+<text x="450" y="354" fill="#14243A">3/4</text>
 <rect x="600" y="310" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="310" width="90.0" height="26" fill="#1946A3"/>
-<text x="600" y="354" fill="#14243A">3/4</text>
-<text x="20" y="398" fill="#14243A">nvidia/nemotron-3.5-bolt-e4b</text>
+<rect x="600" y="310" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="354" fill="#14243A">0/4</text>
+<text x="20" y="398" fill="#14243A">minimaxai/minimax-m3.1-flash</text>
 <rect x="300" y="380" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="380" width="0.0" height="26" fill="#1946A3"/>
-<text x="300" y="424" fill="#14243A">0/4</text>
+<rect x="300" y="380" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="424" fill="#14243A">4/4</text>
 <rect x="450" y="380" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="380" width="0.0" height="26" fill="#1946A3"/>
-<text x="450" y="424" fill="#14243A">0/4</text>
+<rect x="450" y="380" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="424" fill="#14243A">4/4</text>
 <rect x="600" y="380" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="380" width="0.0" height="26" fill="#1946A3"/>
-<text x="600" y="424" fill="#14243A">0/4</text>
-<text x="20" y="468" fill="#14243A">nvidia/nemotron-3.5-super-vl-120b-a12b</text>
+<rect x="600" y="380" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="424" fill="#14243A">4/4</text>
+<text x="20" y="468" fill="#14243A">mistralai/mistral-large-4-1t-a52b</text>
 <rect x="300" y="450" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="450" width="60.0" height="26" fill="#1946A3"/>
-<text x="300" y="494" fill="#14243A">2/4</text>
+<rect x="300" y="450" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="494" fill="#14243A">4/4</text>
 <rect x="450" y="450" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="450" width="90.0" height="26" fill="#1946A3"/>
-<text x="450" y="494" fill="#14243A">3/4</text>
+<rect x="450" y="450" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="494" fill="#14243A">4/4</text>
 <rect x="600" y="450" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="600" y="450" width="120.0" height="26" fill="#1946A3"/>
 <text x="600" y="494" fill="#14243A">4/4</text>
-<text x="20" y="538" fill="#14243A">stepfun-ai/step-5-preview</text>
+<text x="20" y="538" fill="#14243A">moonshotai/kimi-k3.1-pro</text>
 <rect x="300" y="520" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="520" width="60.0" height="26" fill="#1946A3"/>
-<text x="300" y="564" fill="#14243A">2/4</text>
+<rect x="300" y="520" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="564" fill="#14243A">4/4</text>
 <rect x="450" y="520" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="520" width="90.0" height="26" fill="#1946A3"/>
-<text x="450" y="564" fill="#14243A">3/4</text>
+<rect x="450" y="520" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="564" fill="#14243A">4/4</text>
 <rect x="600" y="520" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="520" width="90.0" height="26" fill="#1946A3"/>
-<text x="600" y="564" fill="#14243A">3/4</text>
-<text x="20" y="608" fill="#14243A">ollama/gemma3n:e4b</text>
+<rect x="600" y="520" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="564" fill="#14243A">4/4</text>
+<text x="20" y="608" fill="#14243A">nvidia/ising-calibration-1.5-31b</text>
 <rect x="300" y="590" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="590" width="0.0" height="26" fill="#1946A3"/>
-<text x="300" y="634" fill="#14243A">0/4</text>
+<rect x="300" y="590" width="30.0" height="26" fill="#1946A3"/>
+<text x="300" y="634" fill="#14243A">1/4</text>
 <rect x="450" y="590" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="450" y="590" width="0.0" height="26" fill="#1946A3"/>
 <text x="450" y="634" fill="#14243A">0/4</text>
 <rect x="600" y="590" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="600" y="590" width="0.0" height="26" fill="#1946A3"/>
 <text x="600" y="634" fill="#14243A">0/4</text>
-<text x="20" y="678" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
+<text x="20" y="678" fill="#14243A">nvidia/nemotron-3-nano-omni-30b-a3b-reasoning</text>
 <rect x="300" y="660" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="660" width="0.0" height="26" fill="#1946A3"/>
-<text x="300" y="704" fill="#14243A">0/4</text>
+<rect x="300" y="660" width="90.0" height="26" fill="#1946A3"/>
+<text x="300" y="704" fill="#14243A">3/4</text>
 <rect x="450" y="660" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="660" width="0.0" height="26" fill="#1946A3"/>
-<text x="450" y="704" fill="#14243A">0/4</text>
+<rect x="450" y="660" width="60.0" height="26" fill="#1946A3"/>
+<text x="450" y="704" fill="#14243A">2/4</text>
 <rect x="600" y="660" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="660" width="0.0" height="26" fill="#1946A3"/>
-<text x="600" y="704" fill="#14243A">0/4</text>
-<text x="20" y="748" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
+<rect x="600" y="660" width="90.0" height="26" fill="#1946A3"/>
+<text x="600" y="704" fill="#14243A">3/4</text>
+<text x="20" y="748" fill="#14243A">nvidia/nemotron-3.5-bolt-e4b</text>
 <rect x="300" y="730" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="730" width="120.0" height="26" fill="#1946A3"/>
-<text x="300" y="774" fill="#14243A">4/4</text>
+<rect x="300" y="730" width="0.0" height="26" fill="#1946A3"/>
+<text x="300" y="774" fill="#14243A">0/4</text>
 <rect x="450" y="730" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="450" y="730" width="0.0" height="26" fill="#1946A3"/>
 <text x="450" y="774" fill="#14243A">0/4</text>
 <rect x="600" y="730" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="600" y="730" width="0.0" height="26" fill="#1946A3"/>
 <text x="600" y="774" fill="#14243A">0/4</text>
-<text x="20" y="818" fill="#14243A">ollama/qwen3.5:9b</text>
+<text x="20" y="818" fill="#14243A">nvidia/nemotron-3.5-super-vl-120b-a12b</text>
 <rect x="300" y="800" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="800" width="30.0" height="26" fill="#1946A3"/>
-<text x="300" y="844" fill="#14243A">1/4</text>
+<rect x="300" y="800" width="60.0" height="26" fill="#1946A3"/>
+<text x="300" y="844" fill="#14243A">2/4</text>
 <rect x="450" y="800" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="450" y="800" width="90.0" height="26" fill="#1946A3"/>
 <text x="450" y="844" fill="#14243A">3/4</text>
 <rect x="600" y="800" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="800" width="60.0" height="26" fill="#1946A3"/>
-<text x="600" y="844" fill="#14243A">2/4</text>
-<text x="20" y="888" fill="#14243A">qwen/qwen3.8-27b</text>
+<rect x="600" y="800" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="844" fill="#14243A">4/4</text>
+<text x="20" y="888" fill="#14243A">stepfun-ai/step-5-preview</text>
 <rect x="300" y="870" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="870" width="75.0" height="26" fill="#1946A3"/>
-<text x="300" y="914" fill="#14243A">5/8</text>
+<rect x="300" y="870" width="60.0" height="26" fill="#1946A3"/>
+<text x="300" y="914" fill="#14243A">2/4</text>
 <rect x="450" y="870" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="870" width="0.0" height="26" fill="#1946A3"/>
-<text x="450" y="914" fill="#14243A">0/8</text>
+<rect x="450" y="870" width="90.0" height="26" fill="#1946A3"/>
+<text x="450" y="914" fill="#14243A">3/4</text>
 <rect x="600" y="870" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="870" width="0.0" height="26" fill="#1946A3"/>
-<text x="600" y="914" fill="#14243A">0/8</text>
-<text x="20" y="958" fill="#14243A">minimaxai/minimax-m3.1-flash</text>
+<rect x="600" y="870" width="90.0" height="26" fill="#1946A3"/>
+<text x="600" y="914" fill="#14243A">3/4</text>
+<text x="20" y="958" fill="#14243A">z-ai/glm-5.3-flash</text>
 <rect x="300" y="940" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="940" width="45.0" height="26" fill="#1946A3"/>
-<text x="300" y="984" fill="#14243A">3/8</text>
+<rect x="300" y="940" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="984" fill="#14243A">4/4</text>
 <rect x="450" y="940" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="940" width="105.0" height="26" fill="#1946A3"/>
-<text x="450" y="984" fill="#14243A">7/8</text>
+<rect x="450" y="940" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="984" fill="#14243A">4/4</text>
 <rect x="600" y="940" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="940" width="60.0" height="26" fill="#1946A3"/>
-<text x="600" y="984" fill="#14243A">4/8</text>
-<text x="20" y="1028" fill="#14243A">mistralai/mistral-large-4-1t-a52b</text>
+<rect x="600" y="940" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="984" fill="#14243A">4/4</text>
+<text x="20" y="1028" fill="#14243A">ollama/gemma3n:e4b</text>
 <rect x="300" y="1010" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="1010" width="60.0" height="26" fill="#1946A3"/>
-<text x="300" y="1054" fill="#14243A">4/8</text>
+<rect x="300" y="1010" width="0.0" height="26" fill="#1946A3"/>
+<text x="300" y="1054" fill="#14243A">0/4</text>
 <rect x="450" y="1010" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="1010" width="90.0" height="26" fill="#1946A3"/>
-<text x="450" y="1054" fill="#14243A">6/8</text>
+<rect x="450" y="1010" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="1054" fill="#14243A">0/4</text>
 <rect x="600" y="1010" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="1010" width="75.0" height="26" fill="#1946A3"/>
-<text x="600" y="1054" fill="#14243A">5/8</text>
-<text x="20" y="1098" fill="#14243A">nvidia/nemotron-3-nano-omni-30b-a3b-reasoning</text>
+<rect x="600" y="1010" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="1054" fill="#14243A">0/4</text>
+<text x="20" y="1098" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
 <rect x="300" y="1080" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="1080" width="30.0" height="26" fill="#1946A3"/>
-<text x="300" y="1124" fill="#14243A">2/8</text>
+<rect x="300" y="1080" width="0.0" height="26" fill="#1946A3"/>
+<text x="300" y="1124" fill="#14243A">0/4</text>
 <rect x="450" y="1080" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="1080" width="45.0" height="26" fill="#1946A3"/>
-<text x="450" y="1124" fill="#14243A">3/8</text>
+<rect x="450" y="1080" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="1124" fill="#14243A">0/4</text>
 <rect x="600" y="1080" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="1080" width="45.0" height="26" fill="#1946A3"/>
-<text x="600" y="1124" fill="#14243A">3/8</text>
-<text x="20" y="1168" fill="#14243A">nvidia/nemotron-3.5-bolt-e4b</text>
+<rect x="600" y="1080" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="1124" fill="#14243A">0/4</text>
+<text x="20" y="1168" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
 <rect x="300" y="1150" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="1150" width="0.0" height="26" fill="#1946A3"/>
-<text x="300" y="1194" fill="#14243A">0/8</text>
+<rect x="300" y="1150" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="1194" fill="#14243A">4/4</text>
 <rect x="450" y="1150" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="450" y="1150" width="0.0" height="26" fill="#1946A3"/>
-<text x="450" y="1194" fill="#14243A">0/8</text>
+<text x="450" y="1194" fill="#14243A">0/4</text>
 <rect x="600" y="1150" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="600" y="1150" width="0.0" height="26" fill="#1946A3"/>
-<text x="600" y="1194" fill="#14243A">0/8</text>
-<text x="20" y="1238" fill="#14243A">nvidia/nemotron-3.5-super-vl-120b-a12b</text>
+<text x="600" y="1194" fill="#14243A">0/4</text>
+<text x="20" y="1238" fill="#14243A">ollama/qwen3.5:9b</text>
 <rect x="300" y="1220" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="1220" width="45.0" height="26" fill="#1946A3"/>
-<text x="300" y="1264" fill="#14243A">3/8</text>
+<rect x="300" y="1220" width="30.0" height="26" fill="#1946A3"/>
+<text x="300" y="1264" fill="#14243A">1/4</text>
 <rect x="450" y="1220" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="1220" width="60.0" height="26" fill="#1946A3"/>
-<text x="450" y="1264" fill="#14243A">4/8</text>
+<rect x="450" y="1220" width="90.0" height="26" fill="#1946A3"/>
+<text x="450" y="1264" fill="#14243A">3/4</text>
 <rect x="600" y="1220" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="1220" width="30.0" height="26" fill="#1946A3"/>
-<text x="600" y="1264" fill="#14243A">2/8</text>
-<text x="20" y="1308" fill="#14243A">stepfun-ai/step-5-preview</text>
+<rect x="600" y="1220" width="60.0" height="26" fill="#1946A3"/>
+<text x="600" y="1264" fill="#14243A">2/4</text>
+<text x="20" y="1308" fill="#14243A">gpt-6-luna</text>
 <rect x="300" y="1290" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="1290" width="30.0" height="26" fill="#1946A3"/>
-<text x="300" y="1334" fill="#14243A">2/8</text>
+<rect x="300" y="1290" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="1334" fill="#14243A">4/4</text>
 <rect x="450" y="1290" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="1290" width="15.0" height="26" fill="#1946A3"/>
-<text x="450" y="1334" fill="#14243A">1/8</text>
+<rect x="450" y="1290" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="1334" fill="#14243A">4/4</text>
 <rect x="600" y="1290" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="1290" width="15.0" height="26" fill="#1946A3"/>
-<text x="600" y="1334" fill="#14243A">1/8</text>
-<text x="20" y="1378" fill="#14243A">ollama/gemma3n:e4b</text>
+<rect x="600" y="1290" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="1334" fill="#14243A">4/4</text>
+<text x="20" y="1378" fill="#14243A">gpt-6.2-astra</text>
 <rect x="300" y="1360" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="1360" width="0.0" height="26" fill="#1946A3"/>
-<text x="300" y="1404" fill="#14243A">0/8</text>
+<rect x="300" y="1360" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="1404" fill="#14243A">4/4</text>
 <rect x="450" y="1360" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="1360" width="0.0" height="26" fill="#1946A3"/>
-<text x="450" y="1404" fill="#14243A">0/8</text>
+<rect x="450" y="1360" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="1404" fill="#14243A">4/4</text>
 <rect x="600" y="1360" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="1360" width="0.0" height="26" fill="#1946A3"/>
-<text x="600" y="1404" fill="#14243A">0/8</text>
-<text x="20" y="1448" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
+<rect x="600" y="1360" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="1404" fill="#14243A">4/4</text>
+<text x="20" y="1448" fill="#14243A">gpt-6.2-sol</text>
 <rect x="300" y="1430" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="1430" width="0.0" height="26" fill="#1946A3"/>
-<text x="300" y="1474" fill="#14243A">0/8</text>
+<rect x="300" y="1430" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="1474" fill="#14243A">4/4</text>
 <rect x="450" y="1430" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="1430" width="0.0" height="26" fill="#1946A3"/>
-<text x="450" y="1474" fill="#14243A">0/8</text>
+<rect x="450" y="1430" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="1474" fill="#14243A">4/4</text>
 <rect x="600" y="1430" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="1430" width="0.0" height="26" fill="#1946A3"/>
-<text x="600" y="1474" fill="#14243A">0/8</text>
-<text x="20" y="1518" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
+<rect x="600" y="1430" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="1474" fill="#14243A">4/4</text>
+<text x="20" y="1518" fill="#14243A">amazon/nova-2-lite-v1</text>
 <rect x="300" y="1500" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="1500" width="45.0" height="26" fill="#1946A3"/>
-<text x="300" y="1544" fill="#14243A">3/8</text>
+<rect x="300" y="1500" width="90.0" height="26" fill="#1946A3"/>
+<text x="300" y="1544" fill="#14243A">3/4</text>
 <rect x="450" y="1500" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="450" y="1500" width="0.0" height="26" fill="#1946A3"/>
-<text x="450" y="1544" fill="#14243A">0/8</text>
+<text x="450" y="1544" fill="#14243A">0/4</text>
 <rect x="600" y="1500" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="600" y="1500" width="0.0" height="26" fill="#1946A3"/>
-<text x="600" y="1544" fill="#14243A">0/8</text>
-<text x="20" y="1588" fill="#14243A">ollama/qwen3.5:9b</text>
+<text x="600" y="1544" fill="#14243A">0/4</text>
+<text x="20" y="1588" fill="#14243A">anthropic/claude-haiku-5.5</text>
 <rect x="300" y="1570" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="1570" width="30.0" height="26" fill="#1946A3"/>
-<text x="300" y="1614" fill="#14243A">2/8</text>
+<rect x="300" y="1570" width="90.0" height="26" fill="#1946A3"/>
+<text x="300" y="1614" fill="#14243A">3/4</text>
 <rect x="450" y="1570" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="1570" width="60.0" height="26" fill="#1946A3"/>
-<text x="450" y="1614" fill="#14243A">4/8</text>
+<rect x="450" y="1570" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="1614" fill="#14243A">4/4</text>
 <rect x="600" y="1570" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="1570" width="60.0" height="26" fill="#1946A3"/>
-<text x="600" y="1614" fill="#14243A">4/8</text>
-<text x="20" y="1658" fill="#14243A">qwen/qwen3.8-27b</text>
-<text x="20" y="1728" fill="#14243A">minimaxai/minimax-m3.1-flash</text>
-<text x="20" y="1798" fill="#14243A">mistralai/mistral-large-4-1t-a52b</text>
-<text x="20" y="1868" fill="#14243A">nvidia/nemotron-3-nano-omni-30b-a3b-reasoning</text>
-<text x="20" y="1938" fill="#14243A">nvidia/nemotron-3.5-bolt-e4b</text>
-<text x="20" y="2008" fill="#14243A">nvidia/nemotron-3.5-super-vl-120b-a12b</text>
-<text x="20" y="2078" fill="#14243A">stepfun-ai/step-5-preview</text>
-<text x="20" y="2148" fill="#14243A">ollama/gemma3n:e4b</text>
-<text x="20" y="2218" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
-<text x="20" y="2288" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
-<text x="20" y="2358" fill="#14243A">ollama/qwen3.5:9b</text>
-<text x="20" y="2428" fill="#14243A">qwen/qwen3.8-27b</text>
-<text x="20" y="2498" fill="#14243A">minimaxai/minimax-m3.1-flash</text>
-<text x="20" y="2568" fill="#14243A">mistralai/mistral-large-4-1t-a52b</text>
+<rect x="600" y="1570" width="30.0" height="26" fill="#1946A3"/>
+<text x="600" y="1614" fill="#14243A">1/4</text>
+<text x="20" y="1658" fill="#14243A">anthropic/claude-sonnet-5.5</text>
+<rect x="300" y="1640" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="1640" width="0.0" height="26" fill="#1946A3"/>
+<text x="300" y="1684" fill="#14243A">0/4</text>
+<rect x="450" y="1640" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="1640" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="1684" fill="#14243A">0/4</text>
+<rect x="600" y="1640" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="1640" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="1684" fill="#14243A">0/4</text>
+<text x="20" y="1728" fill="#14243A">deepseek/deepseek-v4.1-flash-1017</text>
+<rect x="300" y="1710" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="1710" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="1754" fill="#14243A">4/4</text>
+<rect x="450" y="1710" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="1710" width="90.0" height="26" fill="#1946A3"/>
+<text x="450" y="1754" fill="#14243A">3/4</text>
+<rect x="600" y="1710" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="1710" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="1754" fill="#14243A">4/4</text>
+<text x="20" y="1798" fill="#14243A">google/gemini-4-hydrogen</text>
+<rect x="300" y="1780" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="1780" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="1824" fill="#14243A">4/4</text>
+<rect x="450" y="1780" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="1780" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="1824" fill="#14243A">4/4</text>
+<rect x="600" y="1780" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="1780" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="1824" fill="#14243A">4/4</text>
+<text x="20" y="1868" fill="#14243A">meta/muse-ember</text>
+<rect x="300" y="1850" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="1850" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="1894" fill="#14243A">4/4</text>
+<rect x="450" y="1850" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="1850" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="1894" fill="#14243A">4/4</text>
+<rect x="600" y="1850" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="1850" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="1894" fill="#14243A">4/4</text>
+<text x="20" y="1938" fill="#14243A">qwen/qwen4-max</text>
+<rect x="300" y="1920" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="1920" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="1964" fill="#14243A">4/4</text>
+<rect x="450" y="1920" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="1920" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="1964" fill="#14243A">4/4</text>
+<rect x="600" y="1920" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="1920" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="1964" fill="#14243A">4/4</text>
+<text x="20" y="2008" fill="#14243A">tencent/hy4-flash</text>
+<rect x="300" y="1990" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="1990" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="2034" fill="#14243A">4/4</text>
+<rect x="450" y="1990" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="1990" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="2034" fill="#14243A">4/4</text>
+<rect x="600" y="1990" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="1990" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="2034" fill="#14243A">4/4</text>
+<text x="20" y="2078" fill="#14243A">gemini-3.1-flash-lite</text>
+<rect x="300" y="2060" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="2060" width="45.0" height="26" fill="#1946A3"/>
+<text x="300" y="2104" fill="#14243A">3/8</text>
+<rect x="450" y="2060" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="2060" width="30.0" height="26" fill="#1946A3"/>
+<text x="450" y="2104" fill="#14243A">2/8</text>
+<rect x="600" y="2060" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="2060" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="2104" fill="#14243A">0/8</text>
+<text x="20" y="2148" fill="#14243A">gemma-4-26b-a4b-it</text>
+<rect x="300" y="2130" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="2130" width="0.0" height="26" fill="#1946A3"/>
+<text x="300" y="2174" fill="#14243A">0/8</text>
+<rect x="450" y="2130" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="2130" width="30.0" height="26" fill="#1946A3"/>
+<text x="450" y="2174" fill="#14243A">2/8</text>
+<rect x="600" y="2130" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="2130" width="45.0" height="26" fill="#1946A3"/>
+<text x="600" y="2174" fill="#14243A">3/8</text>
+<text x="20" y="2218" fill="#14243A">gemma-4-31b-it</text>
+<rect x="300" y="2200" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="2200" width="60.0" height="26" fill="#1946A3"/>
+<text x="300" y="2244" fill="#14243A">4/8</text>
+<rect x="450" y="2200" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="2200" width="60.0" height="26" fill="#1946A3"/>
+<text x="450" y="2244" fill="#14243A">4/8</text>
+<rect x="600" y="2200" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="2200" width="30.0" height="26" fill="#1946A3"/>
+<text x="600" y="2244" fill="#14243A">2/8</text>
+<text x="20" y="2288" fill="#14243A">qwen/qwen3.8-27b</text>
+<rect x="300" y="2270" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="2270" width="75.0" height="26" fill="#1946A3"/>
+<text x="300" y="2314" fill="#14243A">5/8</text>
+<rect x="450" y="2270" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="2270" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="2314" fill="#14243A">0/8</text>
+<rect x="600" y="2270" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="2270" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="2314" fill="#14243A">0/8</text>
+<text x="20" y="2358" fill="#14243A">minimaxai/minimax-m3.1-flash</text>
+<rect x="300" y="2340" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="2340" width="45.0" height="26" fill="#1946A3"/>
+<text x="300" y="2384" fill="#14243A">3/8</text>
+<rect x="450" y="2340" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="2340" width="105.0" height="26" fill="#1946A3"/>
+<text x="450" y="2384" fill="#14243A">7/8</text>
+<rect x="600" y="2340" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="2340" width="60.0" height="26" fill="#1946A3"/>
+<text x="600" y="2384" fill="#14243A">4/8</text>
+<text x="20" y="2428" fill="#14243A">mistralai/mistral-large-4-1t-a52b</text>
+<rect x="300" y="2410" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="2410" width="60.0" height="26" fill="#1946A3"/>
+<text x="300" y="2454" fill="#14243A">4/8</text>
+<rect x="450" y="2410" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="2410" width="90.0" height="26" fill="#1946A3"/>
+<text x="450" y="2454" fill="#14243A">6/8</text>
+<rect x="600" y="2410" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="2410" width="75.0" height="26" fill="#1946A3"/>
+<text x="600" y="2454" fill="#14243A">5/8</text>
+<text x="20" y="2498" fill="#14243A">moonshotai/kimi-k3.1-pro</text>
+<rect x="300" y="2480" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="2480" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="2524" fill="#14243A">8/8</text>
+<rect x="450" y="2480" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="2480" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="2524" fill="#14243A">8/8</text>
+<rect x="600" y="2480" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="2480" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="2524" fill="#14243A">8/8</text>
+<text x="20" y="2568" fill="#14243A">nvidia/ising-calibration-1.5-31b</text>
+<rect x="300" y="2550" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="2550" width="0.0" height="26" fill="#1946A3"/>
+<text x="300" y="2594" fill="#14243A">0/8</text>
+<rect x="450" y="2550" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="2550" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="2594" fill="#14243A">0/8</text>
+<rect x="600" y="2550" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="2550" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="2594" fill="#14243A">0/8</text>
 <text x="20" y="2638" fill="#14243A">nvidia/nemotron-3-nano-omni-30b-a3b-reasoning</text>
+<rect x="300" y="2620" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="2620" width="30.0" height="26" fill="#1946A3"/>
+<text x="300" y="2664" fill="#14243A">2/8</text>
+<rect x="450" y="2620" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="2620" width="45.0" height="26" fill="#1946A3"/>
+<text x="450" y="2664" fill="#14243A">3/8</text>
+<rect x="600" y="2620" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="2620" width="45.0" height="26" fill="#1946A3"/>
+<text x="600" y="2664" fill="#14243A">3/8</text>
 <text x="20" y="2708" fill="#14243A">nvidia/nemotron-3.5-bolt-e4b</text>
+<rect x="300" y="2690" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="2690" width="0.0" height="26" fill="#1946A3"/>
+<text x="300" y="2734" fill="#14243A">0/8</text>
+<rect x="450" y="2690" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="2690" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="2734" fill="#14243A">0/8</text>
+<rect x="600" y="2690" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="2690" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="2734" fill="#14243A">0/8</text>
 <text x="20" y="2778" fill="#14243A">nvidia/nemotron-3.5-super-vl-120b-a12b</text>
+<rect x="300" y="2760" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="2760" width="45.0" height="26" fill="#1946A3"/>
+<text x="300" y="2804" fill="#14243A">3/8</text>
+<rect x="450" y="2760" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="2760" width="60.0" height="26" fill="#1946A3"/>
+<text x="450" y="2804" fill="#14243A">4/8</text>
+<rect x="600" y="2760" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="2760" width="30.0" height="26" fill="#1946A3"/>
+<text x="600" y="2804" fill="#14243A">2/8</text>
 <text x="20" y="2848" fill="#14243A">stepfun-ai/step-5-preview</text>
-<text x="20" y="2918" fill="#14243A">ollama/gemma3n:e4b</text>
-<text x="20" y="2988" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
-<text x="20" y="3058" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
-<text x="20" y="3128" fill="#14243A">ollama/qwen3.5:9b</text>
-<text x="20" y="3198" fill="#14243A">qwen/qwen3.8-27b</text>
+<rect x="300" y="2830" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="2830" width="30.0" height="26" fill="#1946A3"/>
+<text x="300" y="2874" fill="#14243A">2/8</text>
+<rect x="450" y="2830" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="2830" width="15.0" height="26" fill="#1946A3"/>
+<text x="450" y="2874" fill="#14243A">1/8</text>
+<rect x="600" y="2830" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="2830" width="15.0" height="26" fill="#1946A3"/>
+<text x="600" y="2874" fill="#14243A">1/8</text>
+<text x="20" y="2918" fill="#14243A">z-ai/glm-5.3-flash</text>
+<rect x="300" y="2900" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="2900" width="30.0" height="26" fill="#1946A3"/>
+<text x="300" y="2944" fill="#14243A">2/8</text>
+<rect x="450" y="2900" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="2900" width="90.0" height="26" fill="#1946A3"/>
+<text x="450" y="2944" fill="#14243A">6/8</text>
+<rect x="600" y="2900" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="2900" width="60.0" height="26" fill="#1946A3"/>
+<text x="600" y="2944" fill="#14243A">4/8</text>
+<text x="20" y="2988" fill="#14243A">ollama/gemma3n:e4b</text>
+<rect x="300" y="2970" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="2970" width="0.0" height="26" fill="#1946A3"/>
+<text x="300" y="3014" fill="#14243A">0/8</text>
+<rect x="450" y="2970" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="2970" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="3014" fill="#14243A">0/8</text>
+<rect x="600" y="2970" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="2970" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="3014" fill="#14243A">0/8</text>
+<text x="20" y="3058" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
+<rect x="300" y="3040" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="3040" width="0.0" height="26" fill="#1946A3"/>
+<text x="300" y="3084" fill="#14243A">0/8</text>
+<rect x="450" y="3040" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="3040" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="3084" fill="#14243A">0/8</text>
+<rect x="600" y="3040" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="3040" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="3084" fill="#14243A">0/8</text>
+<text x="20" y="3128" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
+<rect x="300" y="3110" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="3110" width="45.0" height="26" fill="#1946A3"/>
+<text x="300" y="3154" fill="#14243A">3/8</text>
+<rect x="450" y="3110" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="3110" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="3154" fill="#14243A">0/8</text>
+<rect x="600" y="3110" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="3110" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="3154" fill="#14243A">0/8</text>
+<text x="20" y="3198" fill="#14243A">ollama/qwen3.5:9b</text>
 <rect x="300" y="3180" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="3180" width="120.0" height="26" fill="#1946A3"/>
-<text x="300" y="3224" fill="#14243A">4/4</text>
+<rect x="300" y="3180" width="30.0" height="26" fill="#1946A3"/>
+<text x="300" y="3224" fill="#14243A">2/8</text>
 <rect x="450" y="3180" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="3180" width="0.0" height="26" fill="#1946A3"/>
-<text x="450" y="3224" fill="#14243A">0/4</text>
+<rect x="450" y="3180" width="60.0" height="26" fill="#1946A3"/>
+<text x="450" y="3224" fill="#14243A">4/8</text>
 <rect x="600" y="3180" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="3180" width="0.0" height="26" fill="#1946A3"/>
-<text x="600" y="3224" fill="#14243A">0/4</text>
-<text x="20" y="3268" fill="#14243A">minimaxai/minimax-m3.1-flash</text>
+<rect x="600" y="3180" width="60.0" height="26" fill="#1946A3"/>
+<text x="600" y="3224" fill="#14243A">4/8</text>
+<text x="20" y="3268" fill="#14243A">gpt-6-luna</text>
 <rect x="300" y="3250" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="3250" width="90.0" height="26" fill="#1946A3"/>
-<text x="300" y="3294" fill="#14243A">3/4</text>
+<rect x="300" y="3250" width="105.0" height="26" fill="#1946A3"/>
+<text x="300" y="3294" fill="#14243A">7/8</text>
 <rect x="450" y="3250" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="3250" width="30.0" height="26" fill="#1946A3"/>
-<text x="450" y="3294" fill="#14243A">1/4</text>
+<rect x="450" y="3250" width="105.0" height="26" fill="#1946A3"/>
+<text x="450" y="3294" fill="#14243A">7/8</text>
 <rect x="600" y="3250" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="3250" width="30.0" height="26" fill="#1946A3"/>
-<text x="600" y="3294" fill="#14243A">1/4</text>
-<text x="20" y="3338" fill="#14243A">mistralai/mistral-large-4-1t-a52b</text>
+<rect x="600" y="3250" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="3294" fill="#14243A">8/8</text>
+<text x="20" y="3338" fill="#14243A">gpt-6.2-astra</text>
 <rect x="300" y="3320" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="3320" width="90.0" height="26" fill="#1946A3"/>
-<text x="300" y="3364" fill="#14243A">3/4</text>
+<rect x="300" y="3320" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="3364" fill="#14243A">8/8</text>
 <rect x="450" y="3320" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="3320" width="60.0" height="26" fill="#1946A3"/>
-<text x="450" y="3364" fill="#14243A">2/4</text>
+<rect x="450" y="3320" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="3364" fill="#14243A">8/8</text>
 <rect x="600" y="3320" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="3320" width="30.0" height="26" fill="#1946A3"/>
-<text x="600" y="3364" fill="#14243A">1/4</text>
-<text x="20" y="3408" fill="#14243A">nvidia/nemotron-3-nano-omni-30b-a3b-reasoning</text>
+<rect x="600" y="3320" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="3364" fill="#14243A">8/8</text>
+<text x="20" y="3408" fill="#14243A">gpt-6.2-sol</text>
 <rect x="300" y="3390" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="3390" width="30.0" height="26" fill="#1946A3"/>
-<text x="300" y="3434" fill="#14243A">1/4</text>
+<rect x="300" y="3390" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="3434" fill="#14243A">8/8</text>
 <rect x="450" y="3390" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="3390" width="60.0" height="26" fill="#1946A3"/>
-<text x="450" y="3434" fill="#14243A">2/4</text>
+<rect x="450" y="3390" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="3434" fill="#14243A">8/8</text>
 <rect x="600" y="3390" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="3390" width="30.0" height="26" fill="#1946A3"/>
-<text x="600" y="3434" fill="#14243A">1/4</text>
-<text x="20" y="3478" fill="#14243A">nvidia/nemotron-3.5-bolt-e4b</text>
+<rect x="600" y="3390" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="3434" fill="#14243A">8/8</text>
+<text x="20" y="3478" fill="#14243A">amazon/nova-2-lite-v1</text>
 <rect x="300" y="3460" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="3460" width="0.0" height="26" fill="#1946A3"/>
-<text x="300" y="3504" fill="#14243A">0/4</text>
+<rect x="300" y="3460" width="15.0" height="26" fill="#1946A3"/>
+<text x="300" y="3504" fill="#14243A">1/8</text>
 <rect x="450" y="3460" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="450" y="3460" width="0.0" height="26" fill="#1946A3"/>
-<text x="450" y="3504" fill="#14243A">0/4</text>
+<text x="450" y="3504" fill="#14243A">0/8</text>
 <rect x="600" y="3460" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="600" y="3460" width="0.0" height="26" fill="#1946A3"/>
-<text x="600" y="3504" fill="#14243A">0/4</text>
-<text x="20" y="3548" fill="#14243A">nvidia/nemotron-3.5-super-vl-120b-a12b</text>
+<text x="600" y="3504" fill="#14243A">0/8</text>
+<text x="20" y="3548" fill="#14243A">anthropic/claude-haiku-5.5</text>
 <rect x="300" y="3530" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="3530" width="90.0" height="26" fill="#1946A3"/>
-<text x="300" y="3574" fill="#14243A">3/4</text>
+<rect x="300" y="3530" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="3574" fill="#14243A">8/8</text>
 <rect x="450" y="3530" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="450" y="3530" width="60.0" height="26" fill="#1946A3"/>
-<text x="450" y="3574" fill="#14243A">2/4</text>
+<text x="450" y="3574" fill="#14243A">4/8</text>
 <rect x="600" y="3530" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="3530" width="30.0" height="26" fill="#1946A3"/>
-<text x="600" y="3574" fill="#14243A">1/4</text>
-<text x="20" y="3618" fill="#14243A">stepfun-ai/step-5-preview</text>
+<rect x="600" y="3530" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="3574" fill="#14243A">0/8</text>
+<text x="20" y="3618" fill="#14243A">anthropic/claude-sonnet-5.5</text>
 <rect x="300" y="3600" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="3600" width="60.0" height="26" fill="#1946A3"/>
-<text x="300" y="3644" fill="#14243A">2/4</text>
+<rect x="300" y="3600" width="0.0" height="26" fill="#1946A3"/>
+<text x="300" y="3644" fill="#14243A">0/8</text>
 <rect x="450" y="3600" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
 <rect x="450" y="3600" width="0.0" height="26" fill="#1946A3"/>
-<text x="450" y="3644" fill="#14243A">0/4</text>
+<text x="450" y="3644" fill="#14243A">0/8</text>
 <rect x="600" y="3600" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="3600" width="30.0" height="26" fill="#1946A3"/>
-<text x="600" y="3644" fill="#14243A">1/4</text>
-<text x="20" y="3688" fill="#14243A">ollama/gemma3n:e4b</text>
+<rect x="600" y="3600" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="3644" fill="#14243A">0/8</text>
+<text x="20" y="3688" fill="#14243A">deepseek/deepseek-v4.1-flash-1017</text>
 <rect x="300" y="3670" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="3670" width="0.0" height="26" fill="#1946A3"/>
-<text x="300" y="3714" fill="#14243A">0/4</text>
+<rect x="300" y="3670" width="45.0" height="26" fill="#1946A3"/>
+<text x="300" y="3714" fill="#14243A">3/8</text>
 <rect x="450" y="3670" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="3670" width="0.0" height="26" fill="#1946A3"/>
-<text x="450" y="3714" fill="#14243A">0/4</text>
+<rect x="450" y="3670" width="90.0" height="26" fill="#1946A3"/>
+<text x="450" y="3714" fill="#14243A">6/8</text>
 <rect x="600" y="3670" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="3670" width="0.0" height="26" fill="#1946A3"/>
-<text x="600" y="3714" fill="#14243A">0/4</text>
-<text x="20" y="3758" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
+<rect x="600" y="3670" width="60.0" height="26" fill="#1946A3"/>
+<text x="600" y="3714" fill="#14243A">4/8</text>
+<text x="20" y="3758" fill="#14243A">google/gemini-4-hydrogen</text>
 <rect x="300" y="3740" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="3740" width="30.0" height="26" fill="#1946A3"/>
-<text x="300" y="3784" fill="#14243A">1/4</text>
+<rect x="300" y="3740" width="105.0" height="26" fill="#1946A3"/>
+<text x="300" y="3784" fill="#14243A">7/8</text>
 <rect x="450" y="3740" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="3740" width="0.0" height="26" fill="#1946A3"/>
-<text x="450" y="3784" fill="#14243A">0/4</text>
+<rect x="450" y="3740" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="3784" fill="#14243A">8/8</text>
 <rect x="600" y="3740" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="3740" width="0.0" height="26" fill="#1946A3"/>
-<text x="600" y="3784" fill="#14243A">0/4</text>
-<text x="20" y="3828" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
+<rect x="600" y="3740" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="3784" fill="#14243A">8/8</text>
+<text x="20" y="3828" fill="#14243A">meta/muse-ember</text>
 <rect x="300" y="3810" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="3810" width="60.0" height="26" fill="#1946A3"/>
-<text x="300" y="3854" fill="#14243A">2/4</text>
+<rect x="300" y="3810" width="105.0" height="26" fill="#1946A3"/>
+<text x="300" y="3854" fill="#14243A">7/8</text>
 <rect x="450" y="3810" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="3810" width="0.0" height="26" fill="#1946A3"/>
-<text x="450" y="3854" fill="#14243A">0/4</text>
+<rect x="450" y="3810" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="3854" fill="#14243A">8/8</text>
 <rect x="600" y="3810" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="3810" width="0.0" height="26" fill="#1946A3"/>
-<text x="600" y="3854" fill="#14243A">0/4</text>
-<text x="20" y="3898" fill="#14243A">ollama/qwen3.5:9b</text>
+<rect x="600" y="3810" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="3854" fill="#14243A">8/8</text>
+<text x="20" y="3898" fill="#14243A">qwen/qwen4-max</text>
 <rect x="300" y="3880" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="300" y="3880" width="0.0" height="26" fill="#1946A3"/>
-<text x="300" y="3924" fill="#14243A">0/4</text>
+<rect x="300" y="3880" width="105.0" height="26" fill="#1946A3"/>
+<text x="300" y="3924" fill="#14243A">7/8</text>
 <rect x="450" y="3880" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="450" y="3880" width="30.0" height="26" fill="#1946A3"/>
-<text x="450" y="3924" fill="#14243A">1/4</text>
+<rect x="450" y="3880" width="105.0" height="26" fill="#1946A3"/>
+<text x="450" y="3924" fill="#14243A">7/8</text>
 <rect x="600" y="3880" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
-<rect x="600" y="3880" width="30.0" height="26" fill="#1946A3"/>
-<text x="600" y="3924" fill="#14243A">1/4</text>
-<text x="20" y="3968" fill="#14243A">qwen/qwen3.8-27b</text>
-<text x="20" y="4038" fill="#14243A">minimaxai/minimax-m3.1-flash</text>
-<text x="20" y="4108" fill="#14243A">mistralai/mistral-large-4-1t-a52b</text>
-<text x="20" y="4178" fill="#14243A">nvidia/nemotron-3-nano-omni-30b-a3b-reasoning</text>
-<text x="20" y="4248" fill="#14243A">nvidia/nemotron-3.5-bolt-e4b</text>
-<text x="20" y="4318" fill="#14243A">nvidia/nemotron-3.5-super-vl-120b-a12b</text>
-<text x="20" y="4388" fill="#14243A">stepfun-ai/step-5-preview</text>
-<text x="20" y="4458" fill="#14243A">ollama/gemma3n:e4b</text>
-<text x="20" y="4528" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
-<text x="20" y="4598" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
-<text x="20" y="4668" fill="#14243A">ollama/qwen3.5:9b</text>
-<text x="20" y="4738" fill="#14243A">qwen/qwen3.8-27b</text>
-<text x="20" y="4808" fill="#14243A">minimaxai/minimax-m3.1-flash</text>
-<text x="20" y="4878" fill="#14243A">mistralai/mistral-large-4-1t-a52b</text>
-<text x="20" y="4948" fill="#14243A">nvidia/nemotron-3-nano-omni-30b-a3b-reasoning</text>
-<text x="20" y="5018" fill="#14243A">nvidia/nemotron-3.5-bolt-e4b</text>
-<text x="20" y="5088" fill="#14243A">nvidia/nemotron-3.5-super-vl-120b-a12b</text>
-<text x="20" y="5158" fill="#14243A">stepfun-ai/step-5-preview</text>
-<text x="20" y="5228" fill="#14243A">ollama/gemma3n:e4b</text>
-<text x="20" y="5298" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
-<text x="20" y="5368" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
-<text x="20" y="5438" fill="#14243A">ollama/qwen3.5:9b</text>
-<text x="20" y="5508" fill="#14243A">qwen/qwen3.8-27b</text>
-<text x="20" y="5578" fill="#14243A">minimaxai/minimax-m3.1-flash</text>
-<text x="20" y="5648" fill="#14243A">mistralai/mistral-large-4-1t-a52b</text>
-<text x="20" y="5718" fill="#14243A">nvidia/nemotron-3-nano-omni-30b-a3b-reasoning</text>
-<text x="20" y="5788" fill="#14243A">nvidia/nemotron-3.5-bolt-e4b</text>
-<text x="20" y="5858" fill="#14243A">nvidia/nemotron-3.5-super-vl-120b-a12b</text>
-<text x="20" y="5928" fill="#14243A">stepfun-ai/step-5-preview</text>
-<text x="20" y="5998" fill="#14243A">ollama/gemma3n:e4b</text>
-<text x="20" y="6068" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
-<text x="20" y="6138" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
-<text x="20" y="6208" fill="#14243A">ollama/qwen3.5:9b</text>
+<rect x="600" y="3880" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="3924" fill="#14243A">8/8</text>
+<text x="20" y="3968" fill="#14243A">tencent/hy4-flash</text>
+<rect x="300" y="3950" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="3950" width="75.0" height="26" fill="#1946A3"/>
+<text x="300" y="3994" fill="#14243A">5/8</text>
+<rect x="450" y="3950" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="3950" width="105.0" height="26" fill="#1946A3"/>
+<text x="450" y="3994" fill="#14243A">7/8</text>
+<rect x="600" y="3950" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="3950" width="90.0" height="26" fill="#1946A3"/>
+<text x="600" y="3994" fill="#14243A">6/8</text>
+<text x="20" y="4038" fill="#14243A">gemini-3.1-flash-lite</text>
+<text x="20" y="4108" fill="#14243A">gemma-4-26b-a4b-it</text>
+<text x="20" y="4178" fill="#14243A">gemma-4-31b-it</text>
+<text x="20" y="4248" fill="#14243A">qwen/qwen3.8-27b</text>
+<text x="20" y="4318" fill="#14243A">minimaxai/minimax-m3.1-flash</text>
+<text x="20" y="4388" fill="#14243A">mistralai/mistral-large-4-1t-a52b</text>
+<text x="20" y="4458" fill="#14243A">moonshotai/kimi-k3.1-pro</text>
+<text x="20" y="4528" fill="#14243A">nvidia/ising-calibration-1.5-31b</text>
+<text x="20" y="4598" fill="#14243A">nvidia/nemotron-3-nano-omni-30b-a3b-reasoning</text>
+<text x="20" y="4668" fill="#14243A">nvidia/nemotron-3.5-bolt-e4b</text>
+<text x="20" y="4738" fill="#14243A">nvidia/nemotron-3.5-super-vl-120b-a12b</text>
+<text x="20" y="4808" fill="#14243A">stepfun-ai/step-5-preview</text>
+<text x="20" y="4878" fill="#14243A">z-ai/glm-5.3-flash</text>
+<text x="20" y="4948" fill="#14243A">ollama/gemma3n:e4b</text>
+<text x="20" y="5018" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
+<text x="20" y="5088" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
+<text x="20" y="5158" fill="#14243A">ollama/qwen3.5:9b</text>
+<text x="20" y="5228" fill="#14243A">gpt-6-luna</text>
+<text x="20" y="5298" fill="#14243A">gpt-6.2-astra</text>
+<text x="20" y="5368" fill="#14243A">gpt-6.2-sol</text>
+<text x="20" y="5438" fill="#14243A">amazon/nova-2-lite-v1</text>
+<text x="20" y="5508" fill="#14243A">anthropic/claude-haiku-5.5</text>
+<text x="20" y="5578" fill="#14243A">anthropic/claude-sonnet-5.5</text>
+<text x="20" y="5648" fill="#14243A">deepseek/deepseek-v4.1-flash-1017</text>
+<text x="20" y="5718" fill="#14243A">google/gemini-4-hydrogen</text>
+<text x="20" y="5788" fill="#14243A">meta/muse-ember</text>
+<text x="20" y="5858" fill="#14243A">qwen/qwen4-max</text>
+<text x="20" y="5928" fill="#14243A">tencent/hy4-flash</text>
+<text x="20" y="5998" fill="#14243A">gemini-3.1-flash-lite</text>
+<text x="20" y="6068" fill="#14243A">gemma-4-26b-a4b-it</text>
+<text x="20" y="6138" fill="#14243A">gemma-4-31b-it</text>
+<text x="20" y="6208" fill="#14243A">qwen/qwen3.8-27b</text>
+<text x="20" y="6278" fill="#14243A">minimaxai/minimax-m3.1-flash</text>
+<text x="20" y="6348" fill="#14243A">mistralai/mistral-large-4-1t-a52b</text>
+<text x="20" y="6418" fill="#14243A">moonshotai/kimi-k3.1-pro</text>
+<text x="20" y="6488" fill="#14243A">nvidia/ising-calibration-1.5-31b</text>
+<text x="20" y="6558" fill="#14243A">nvidia/nemotron-3-nano-omni-30b-a3b-reasoning</text>
+<text x="20" y="6628" fill="#14243A">nvidia/nemotron-3.5-bolt-e4b</text>
+<text x="20" y="6698" fill="#14243A">nvidia/nemotron-3.5-super-vl-120b-a12b</text>
+<text x="20" y="6768" fill="#14243A">stepfun-ai/step-5-preview</text>
+<text x="20" y="6838" fill="#14243A">z-ai/glm-5.3-flash</text>
+<text x="20" y="6908" fill="#14243A">ollama/gemma3n:e4b</text>
+<text x="20" y="6978" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
+<text x="20" y="7048" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
+<text x="20" y="7118" fill="#14243A">ollama/qwen3.5:9b</text>
+<text x="20" y="7188" fill="#14243A">gpt-6-luna</text>
+<text x="20" y="7258" fill="#14243A">gpt-6.2-astra</text>
+<text x="20" y="7328" fill="#14243A">gpt-6.2-sol</text>
+<text x="20" y="7398" fill="#14243A">amazon/nova-2-lite-v1</text>
+<text x="20" y="7468" fill="#14243A">anthropic/claude-haiku-5.5</text>
+<text x="20" y="7538" fill="#14243A">anthropic/claude-sonnet-5.5</text>
+<text x="20" y="7608" fill="#14243A">deepseek/deepseek-v4.1-flash-1017</text>
+<text x="20" y="7678" fill="#14243A">google/gemini-4-hydrogen</text>
+<text x="20" y="7748" fill="#14243A">meta/muse-ember</text>
+<text x="20" y="7818" fill="#14243A">qwen/qwen4-max</text>
+<text x="20" y="7888" fill="#14243A">tencent/hy4-flash</text>
+<text x="20" y="7958" fill="#14243A">gemini-3.1-flash-lite</text>
+<rect x="300" y="7940" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="7940" width="90.0" height="26" fill="#1946A3"/>
+<text x="300" y="7984" fill="#14243A">3/4</text>
+<rect x="450" y="7940" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="7940" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="7984" fill="#14243A">0/4</text>
+<rect x="600" y="7940" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="7940" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="7984" fill="#14243A">0/4</text>
+<text x="20" y="8028" fill="#14243A">gemma-4-26b-a4b-it</text>
+<rect x="300" y="8010" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="8010" width="90.0" height="26" fill="#1946A3"/>
+<text x="300" y="8054" fill="#14243A">3/4</text>
+<rect x="450" y="8010" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="8010" width="30.0" height="26" fill="#1946A3"/>
+<text x="450" y="8054" fill="#14243A">1/4</text>
+<rect x="600" y="8010" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="8010" width="30.0" height="26" fill="#1946A3"/>
+<text x="600" y="8054" fill="#14243A">1/4</text>
+<text x="20" y="8098" fill="#14243A">gemma-4-31b-it</text>
+<rect x="300" y="8080" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="8080" width="90.0" height="26" fill="#1946A3"/>
+<text x="300" y="8124" fill="#14243A">3/4</text>
+<rect x="450" y="8080" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="8080" width="30.0" height="26" fill="#1946A3"/>
+<text x="450" y="8124" fill="#14243A">1/4</text>
+<rect x="600" y="8080" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="8080" width="30.0" height="26" fill="#1946A3"/>
+<text x="600" y="8124" fill="#14243A">1/4</text>
+<text x="20" y="8168" fill="#14243A">qwen/qwen3.8-27b</text>
+<rect x="300" y="8150" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="8150" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="8194" fill="#14243A">4/4</text>
+<rect x="450" y="8150" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="8150" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="8194" fill="#14243A">0/4</text>
+<rect x="600" y="8150" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="8150" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="8194" fill="#14243A">0/4</text>
+<text x="20" y="8238" fill="#14243A">minimaxai/minimax-m3.1-flash</text>
+<rect x="300" y="8220" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="8220" width="90.0" height="26" fill="#1946A3"/>
+<text x="300" y="8264" fill="#14243A">3/4</text>
+<rect x="450" y="8220" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="8220" width="30.0" height="26" fill="#1946A3"/>
+<text x="450" y="8264" fill="#14243A">1/4</text>
+<rect x="600" y="8220" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="8220" width="30.0" height="26" fill="#1946A3"/>
+<text x="600" y="8264" fill="#14243A">1/4</text>
+<text x="20" y="8308" fill="#14243A">mistralai/mistral-large-4-1t-a52b</text>
+<rect x="300" y="8290" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="8290" width="90.0" height="26" fill="#1946A3"/>
+<text x="300" y="8334" fill="#14243A">3/4</text>
+<rect x="450" y="8290" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="8290" width="60.0" height="26" fill="#1946A3"/>
+<text x="450" y="8334" fill="#14243A">2/4</text>
+<rect x="600" y="8290" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="8290" width="30.0" height="26" fill="#1946A3"/>
+<text x="600" y="8334" fill="#14243A">1/4</text>
+<text x="20" y="8378" fill="#14243A">moonshotai/kimi-k3.1-pro</text>
+<rect x="300" y="8360" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="8360" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="8404" fill="#14243A">4/4</text>
+<rect x="450" y="8360" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="8360" width="90.0" height="26" fill="#1946A3"/>
+<text x="450" y="8404" fill="#14243A">3/4</text>
+<rect x="600" y="8360" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="8360" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="8404" fill="#14243A">4/4</text>
+<text x="20" y="8448" fill="#14243A">nvidia/ising-calibration-1.5-31b</text>
+<rect x="300" y="8430" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="8430" width="30.0" height="26" fill="#1946A3"/>
+<text x="300" y="8474" fill="#14243A">1/4</text>
+<rect x="450" y="8430" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="8430" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="8474" fill="#14243A">0/4</text>
+<rect x="600" y="8430" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="8430" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="8474" fill="#14243A">0/4</text>
+<text x="20" y="8518" fill="#14243A">nvidia/nemotron-3-nano-omni-30b-a3b-reasoning</text>
+<rect x="300" y="8500" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="8500" width="30.0" height="26" fill="#1946A3"/>
+<text x="300" y="8544" fill="#14243A">1/4</text>
+<rect x="450" y="8500" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="8500" width="60.0" height="26" fill="#1946A3"/>
+<text x="450" y="8544" fill="#14243A">2/4</text>
+<rect x="600" y="8500" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="8500" width="30.0" height="26" fill="#1946A3"/>
+<text x="600" y="8544" fill="#14243A">1/4</text>
+<text x="20" y="8588" fill="#14243A">nvidia/nemotron-3.5-bolt-e4b</text>
+<rect x="300" y="8570" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="8570" width="0.0" height="26" fill="#1946A3"/>
+<text x="300" y="8614" fill="#14243A">0/4</text>
+<rect x="450" y="8570" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="8570" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="8614" fill="#14243A">0/4</text>
+<rect x="600" y="8570" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="8570" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="8614" fill="#14243A">0/4</text>
+<text x="20" y="8658" fill="#14243A">nvidia/nemotron-3.5-super-vl-120b-a12b</text>
+<rect x="300" y="8640" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="8640" width="90.0" height="26" fill="#1946A3"/>
+<text x="300" y="8684" fill="#14243A">3/4</text>
+<rect x="450" y="8640" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="8640" width="60.0" height="26" fill="#1946A3"/>
+<text x="450" y="8684" fill="#14243A">2/4</text>
+<rect x="600" y="8640" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="8640" width="30.0" height="26" fill="#1946A3"/>
+<text x="600" y="8684" fill="#14243A">1/4</text>
+<text x="20" y="8728" fill="#14243A">stepfun-ai/step-5-preview</text>
+<rect x="300" y="8710" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="8710" width="60.0" height="26" fill="#1946A3"/>
+<text x="300" y="8754" fill="#14243A">2/4</text>
+<rect x="450" y="8710" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="8710" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="8754" fill="#14243A">0/4</text>
+<rect x="600" y="8710" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="8710" width="30.0" height="26" fill="#1946A3"/>
+<text x="600" y="8754" fill="#14243A">1/4</text>
+<text x="20" y="8798" fill="#14243A">z-ai/glm-5.3-flash</text>
+<rect x="300" y="8780" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="8780" width="90.0" height="26" fill="#1946A3"/>
+<text x="300" y="8824" fill="#14243A">3/4</text>
+<rect x="450" y="8780" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="8780" width="60.0" height="26" fill="#1946A3"/>
+<text x="450" y="8824" fill="#14243A">2/4</text>
+<rect x="600" y="8780" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="8780" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="8824" fill="#14243A">0/4</text>
+<text x="20" y="8868" fill="#14243A">ollama/gemma3n:e4b</text>
+<rect x="300" y="8850" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="8850" width="0.0" height="26" fill="#1946A3"/>
+<text x="300" y="8894" fill="#14243A">0/4</text>
+<rect x="450" y="8850" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="8850" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="8894" fill="#14243A">0/4</text>
+<rect x="600" y="8850" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="8850" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="8894" fill="#14243A">0/4</text>
+<text x="20" y="8938" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
+<rect x="300" y="8920" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="8920" width="30.0" height="26" fill="#1946A3"/>
+<text x="300" y="8964" fill="#14243A">1/4</text>
+<rect x="450" y="8920" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="8920" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="8964" fill="#14243A">0/4</text>
+<rect x="600" y="8920" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="8920" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="8964" fill="#14243A">0/4</text>
+<text x="20" y="9008" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
+<rect x="300" y="8990" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="8990" width="60.0" height="26" fill="#1946A3"/>
+<text x="300" y="9034" fill="#14243A">2/4</text>
+<rect x="450" y="8990" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="8990" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="9034" fill="#14243A">0/4</text>
+<rect x="600" y="8990" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="8990" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="9034" fill="#14243A">0/4</text>
+<text x="20" y="9078" fill="#14243A">ollama/qwen3.5:9b</text>
+<rect x="300" y="9060" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="9060" width="0.0" height="26" fill="#1946A3"/>
+<text x="300" y="9104" fill="#14243A">0/4</text>
+<rect x="450" y="9060" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="9060" width="30.0" height="26" fill="#1946A3"/>
+<text x="450" y="9104" fill="#14243A">1/4</text>
+<rect x="600" y="9060" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="9060" width="30.0" height="26" fill="#1946A3"/>
+<text x="600" y="9104" fill="#14243A">1/4</text>
+<text x="20" y="9148" fill="#14243A">gpt-6-luna</text>
+<rect x="300" y="9130" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="9130" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="9174" fill="#14243A">4/4</text>
+<rect x="450" y="9130" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="9130" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="9174" fill="#14243A">4/4</text>
+<rect x="600" y="9130" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="9130" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="9174" fill="#14243A">4/4</text>
+<text x="20" y="9218" fill="#14243A">gpt-6.2-astra</text>
+<rect x="300" y="9200" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="9200" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="9244" fill="#14243A">4/4</text>
+<rect x="450" y="9200" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="9200" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="9244" fill="#14243A">4/4</text>
+<rect x="600" y="9200" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="9200" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="9244" fill="#14243A">4/4</text>
+<text x="20" y="9288" fill="#14243A">gpt-6.2-sol</text>
+<rect x="300" y="9270" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="9270" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="9314" fill="#14243A">4/4</text>
+<rect x="450" y="9270" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="9270" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="9314" fill="#14243A">4/4</text>
+<rect x="600" y="9270" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="9270" width="120.0" height="26" fill="#1946A3"/>
+<text x="600" y="9314" fill="#14243A">4/4</text>
+<text x="20" y="9358" fill="#14243A">amazon/nova-2-lite-v1</text>
+<rect x="300" y="9340" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="9340" width="30.0" height="26" fill="#1946A3"/>
+<text x="300" y="9384" fill="#14243A">1/4</text>
+<rect x="450" y="9340" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="9340" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="9384" fill="#14243A">0/4</text>
+<rect x="600" y="9340" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="9340" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="9384" fill="#14243A">0/4</text>
+<text x="20" y="9428" fill="#14243A">anthropic/claude-haiku-5.5</text>
+<rect x="300" y="9410" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="9410" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="9454" fill="#14243A">4/4</text>
+<rect x="450" y="9410" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="9410" width="60.0" height="26" fill="#1946A3"/>
+<text x="450" y="9454" fill="#14243A">2/4</text>
+<rect x="600" y="9410" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="9410" width="30.0" height="26" fill="#1946A3"/>
+<text x="600" y="9454" fill="#14243A">1/4</text>
+<text x="20" y="9498" fill="#14243A">anthropic/claude-sonnet-5.5</text>
+<rect x="300" y="9480" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="9480" width="0.0" height="26" fill="#1946A3"/>
+<text x="300" y="9524" fill="#14243A">0/4</text>
+<rect x="450" y="9480" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="9480" width="0.0" height="26" fill="#1946A3"/>
+<text x="450" y="9524" fill="#14243A">0/4</text>
+<rect x="600" y="9480" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="9480" width="0.0" height="26" fill="#1946A3"/>
+<text x="600" y="9524" fill="#14243A">0/4</text>
+<text x="20" y="9568" fill="#14243A">deepseek/deepseek-v4.1-flash-1017</text>
+<rect x="300" y="9550" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="9550" width="90.0" height="26" fill="#1946A3"/>
+<text x="300" y="9594" fill="#14243A">3/4</text>
+<rect x="450" y="9550" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="9550" width="60.0" height="26" fill="#1946A3"/>
+<text x="450" y="9594" fill="#14243A">2/4</text>
+<rect x="600" y="9550" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="9550" width="30.0" height="26" fill="#1946A3"/>
+<text x="600" y="9594" fill="#14243A">1/4</text>
+<text x="20" y="9638" fill="#14243A">google/gemini-4-hydrogen</text>
+<rect x="300" y="9620" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="9620" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="9664" fill="#14243A">4/4</text>
+<rect x="450" y="9620" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="9620" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="9664" fill="#14243A">4/4</text>
+<rect x="600" y="9620" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="9620" width="90.0" height="26" fill="#1946A3"/>
+<text x="600" y="9664" fill="#14243A">3/4</text>
+<text x="20" y="9708" fill="#14243A">meta/muse-ember</text>
+<rect x="300" y="9690" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="9690" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="9734" fill="#14243A">4/4</text>
+<rect x="450" y="9690" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="9690" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="9734" fill="#14243A">4/4</text>
+<rect x="600" y="9690" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="9690" width="60.0" height="26" fill="#1946A3"/>
+<text x="600" y="9734" fill="#14243A">2/4</text>
+<text x="20" y="9778" fill="#14243A">qwen/qwen4-max</text>
+<rect x="300" y="9760" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="9760" width="120.0" height="26" fill="#1946A3"/>
+<text x="300" y="9804" fill="#14243A">4/4</text>
+<rect x="450" y="9760" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="9760" width="120.0" height="26" fill="#1946A3"/>
+<text x="450" y="9804" fill="#14243A">4/4</text>
+<rect x="600" y="9760" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="9760" width="90.0" height="26" fill="#1946A3"/>
+<text x="600" y="9804" fill="#14243A">3/4</text>
+<text x="20" y="9848" fill="#14243A">tencent/hy4-flash</text>
+<rect x="300" y="9830" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="300" y="9830" width="90.0" height="26" fill="#1946A3"/>
+<text x="300" y="9874" fill="#14243A">3/4</text>
+<rect x="450" y="9830" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="450" y="9830" width="60.0" height="26" fill="#1946A3"/>
+<text x="450" y="9874" fill="#14243A">2/4</text>
+<rect x="600" y="9830" width="120" height="26" fill="#F4F7FB" stroke="#D6DFE8"/>
+<rect x="600" y="9830" width="60.0" height="26" fill="#1946A3"/>
+<text x="600" y="9874" fill="#14243A">2/4</text>
+<text x="20" y="9918" fill="#14243A">gemini-3.1-flash-lite</text>
+<text x="20" y="9988" fill="#14243A">gemma-4-26b-a4b-it</text>
+<text x="20" y="10058" fill="#14243A">gemma-4-31b-it</text>
+<text x="20" y="10128" fill="#14243A">qwen/qwen3.8-27b</text>
+<text x="20" y="10198" fill="#14243A">minimaxai/minimax-m3.1-flash</text>
+<text x="20" y="10268" fill="#14243A">mistralai/mistral-large-4-1t-a52b</text>
+<text x="20" y="10338" fill="#14243A">moonshotai/kimi-k3.1-pro</text>
+<text x="20" y="10408" fill="#14243A">nvidia/ising-calibration-1.5-31b</text>
+<text x="20" y="10478" fill="#14243A">nvidia/nemotron-3-nano-omni-30b-a3b-reasoning</text>
+<text x="20" y="10548" fill="#14243A">nvidia/nemotron-3.5-bolt-e4b</text>
+<text x="20" y="10618" fill="#14243A">nvidia/nemotron-3.5-super-vl-120b-a12b</text>
+<text x="20" y="10688" fill="#14243A">stepfun-ai/step-5-preview</text>
+<text x="20" y="10758" fill="#14243A">z-ai/glm-5.3-flash</text>
+<text x="20" y="10828" fill="#14243A">ollama/gemma3n:e4b</text>
+<text x="20" y="10898" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
+<text x="20" y="10968" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
+<text x="20" y="11038" fill="#14243A">ollama/qwen3.5:9b</text>
+<text x="20" y="11108" fill="#14243A">gpt-6-luna</text>
+<text x="20" y="11178" fill="#14243A">gpt-6.2-astra</text>
+<text x="20" y="11248" fill="#14243A">gpt-6.2-sol</text>
+<text x="20" y="11318" fill="#14243A">amazon/nova-2-lite-v1</text>
+<text x="20" y="11388" fill="#14243A">anthropic/claude-haiku-5.5</text>
+<text x="20" y="11458" fill="#14243A">anthropic/claude-sonnet-5.5</text>
+<text x="20" y="11528" fill="#14243A">deepseek/deepseek-v4.1-flash-1017</text>
+<text x="20" y="11598" fill="#14243A">google/gemini-4-hydrogen</text>
+<text x="20" y="11668" fill="#14243A">meta/muse-ember</text>
+<text x="20" y="11738" fill="#14243A">qwen/qwen4-max</text>
+<text x="20" y="11808" fill="#14243A">tencent/hy4-flash</text>
+<text x="20" y="11878" fill="#14243A">gemini-3.1-flash-lite</text>
+<text x="20" y="11948" fill="#14243A">gemma-4-26b-a4b-it</text>
+<text x="20" y="12018" fill="#14243A">gemma-4-31b-it</text>
+<text x="20" y="12088" fill="#14243A">qwen/qwen3.8-27b</text>
+<text x="20" y="12158" fill="#14243A">minimaxai/minimax-m3.1-flash</text>
+<text x="20" y="12228" fill="#14243A">mistralai/mistral-large-4-1t-a52b</text>
+<text x="20" y="12298" fill="#14243A">moonshotai/kimi-k3.1-pro</text>
+<text x="20" y="12368" fill="#14243A">nvidia/ising-calibration-1.5-31b</text>
+<text x="20" y="12438" fill="#14243A">nvidia/nemotron-3-nano-omni-30b-a3b-reasoning</text>
+<text x="20" y="12508" fill="#14243A">nvidia/nemotron-3.5-bolt-e4b</text>
+<text x="20" y="12578" fill="#14243A">nvidia/nemotron-3.5-super-vl-120b-a12b</text>
+<text x="20" y="12648" fill="#14243A">stepfun-ai/step-5-preview</text>
+<text x="20" y="12718" fill="#14243A">z-ai/glm-5.3-flash</text>
+<text x="20" y="12788" fill="#14243A">ollama/gemma3n:e4b</text>
+<text x="20" y="12858" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
+<text x="20" y="12928" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
+<text x="20" y="12998" fill="#14243A">ollama/qwen3.5:9b</text>
+<text x="20" y="13068" fill="#14243A">gpt-6-luna</text>
+<text x="20" y="13138" fill="#14243A">gpt-6.2-astra</text>
+<text x="20" y="13208" fill="#14243A">gpt-6.2-sol</text>
+<text x="20" y="13278" fill="#14243A">amazon/nova-2-lite-v1</text>
+<text x="20" y="13348" fill="#14243A">anthropic/claude-haiku-5.5</text>
+<text x="20" y="13418" fill="#14243A">anthropic/claude-sonnet-5.5</text>
+<text x="20" y="13488" fill="#14243A">deepseek/deepseek-v4.1-flash-1017</text>
+<text x="20" y="13558" fill="#14243A">google/gemini-4-hydrogen</text>
+<text x="20" y="13628" fill="#14243A">meta/muse-ember</text>
+<text x="20" y="13698" fill="#14243A">qwen/qwen4-max</text>
+<text x="20" y="13768" fill="#14243A">tencent/hy4-flash</text>
+<text x="20" y="13838" fill="#14243A">gemini-3.1-flash-lite</text>
+<text x="20" y="13908" fill="#14243A">gemma-4-26b-a4b-it</text>
+<text x="20" y="13978" fill="#14243A">gemma-4-31b-it</text>
+<text x="20" y="14048" fill="#14243A">qwen/qwen3.8-27b</text>
+<text x="20" y="14118" fill="#14243A">minimaxai/minimax-m3.1-flash</text>
+<text x="20" y="14188" fill="#14243A">mistralai/mistral-large-4-1t-a52b</text>
+<text x="20" y="14258" fill="#14243A">moonshotai/kimi-k3.1-pro</text>
+<text x="20" y="14328" fill="#14243A">nvidia/ising-calibration-1.5-31b</text>
+<text x="20" y="14398" fill="#14243A">nvidia/nemotron-3-nano-omni-30b-a3b-reasoning</text>
+<text x="20" y="14468" fill="#14243A">nvidia/nemotron-3.5-bolt-e4b</text>
+<text x="20" y="14538" fill="#14243A">nvidia/nemotron-3.5-super-vl-120b-a12b</text>
+<text x="20" y="14608" fill="#14243A">stepfun-ai/step-5-preview</text>
+<text x="20" y="14678" fill="#14243A">z-ai/glm-5.3-flash</text>
+<text x="20" y="14748" fill="#14243A">ollama/gemma3n:e4b</text>
+<text x="20" y="14818" fill="#14243A">ollama/qwen3-vl:4b-instruct-q4_K_M</text>
+<text x="20" y="14888" fill="#14243A">ollama/qwen3-vl:8b-instruct-q4_K_M</text>
+<text x="20" y="14958" fill="#14243A">ollama/qwen3.5:9b</text>
+<text x="20" y="15028" fill="#14243A">gpt-6-luna</text>
+<text x="20" y="15098" fill="#14243A">gpt-6.2-astra</text>
+<text x="20" y="15168" fill="#14243A">gpt-6.2-sol</text>
+<text x="20" y="15238" fill="#14243A">amazon/nova-2-lite-v1</text>
+<text x="20" y="15308" fill="#14243A">anthropic/claude-haiku-5.5</text>
+<text x="20" y="15378" fill="#14243A">anthropic/claude-sonnet-5.5</text>
+<text x="20" y="15448" fill="#14243A">deepseek/deepseek-v4.1-flash-1017</text>
+<text x="20" y="15518" fill="#14243A">google/gemini-4-hydrogen</text>
+<text x="20" y="15588" fill="#14243A">meta/muse-ember</text>
+<text x="20" y="15658" fill="#14243A">qwen/qwen4-max</text>
+<text x="20" y="15728" fill="#14243A">tencent/hy4-flash</text>
 </svg>

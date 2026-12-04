@@ -142,7 +142,10 @@ def score(run_id: str) -> dict:
     ident = json.loads((d / "run.json").read_text())
     items = {it["item_id"]: it for it in scale_items(ident["scale_run"])}
     first = {}
-    for line in (d / "attempts.jsonl").open():
+    att = d / "attempts.jsonl"
+    if not att.exists():  # e.g. a budget retry whose source run had no token-limit cuts: nothing was sent
+        return {"scored": 0}
+    for line in att.open():
         a = json.loads(line)
         if a["status"] == "returned" and a["item_id"] not in first:
             first[a["item_id"]] = a

@@ -401,72 +401,89 @@ function renderResults() {
     sum.append(el("div", { class: "empty" }, el("strong", { text: "No runs yet. " }), "Model replies have not been imported for the frozen held-out set. Explore still verifies every chart live."));
   } else {
     const hp = R.summary.headline_pairs || {};
-    if (Object.keys(hp).length) {
+    const ranked = Object.entries(hp).sort((a, b) => b[1].pairs_fully_correct - a[1].pairs_fully_correct || a[0].localeCompare(b[0]));
+    if (ranked.length) {
+      const sealed = Object.values(R.summary.proof || {}).reduce((t, p) => t + (p.returned || 0), 0);
+      const top = ranked[0][1].pairs_fully_correct;
+      const stats = el("div", { class: "stats" },
+        stat(String(ranked.filter(r => r[1].pairs_completed === 24).length), "vision models, every pair completed"),
+        stat("24", "one-arrow chart pairs each"),
+        stat(`${top} / 24`, "best score (" + ranked.filter(r => r[1].pairs_fully_correct === top).length + " models)"),
+        stat(sealed.toLocaleString("en-US"), "raw replies kept and sealed"));
       const t = el("table", { class: "items headline-table" },
         el("caption", { class: "sr-only", text: "Headline: the 24 one-arrow pairs" }),
-        el("thead", {}, el("tr", {}, ...["Model", "Pairs fully correct", "Pairs completed", "Level 0 (kb1)", "Levels 1–2 (kb2)", "Compliance (kb3)"]
+        el("thead", {}, el("tr", {}, ...["#", "Model", "Pairs fully correct", "Level 0", "Levels 1–2", "Compliance"]
           .map(h => el("th", { scope: "col", text: h })))),
-        el("tbody", {}, ...Object.entries(hp).sort((a, b) => b[1].pairs_fully_correct - a[1].pairs_fully_correct || a[0].localeCompare(b[0])).map(([m, h]) => el("tr", {},
+        el("tbody", {}, ...ranked.map(([m, h], k) => el("tr", {},
+          el("td", { class: "rank", text: String(k + 1) }),
           el("td", {}, ...modelCell(m)),
           el("td", {}, el("div", { class: "score" }, el("strong", { text: `${h.pairs_fully_correct} / 24` }),
             meter(h.pairs_fully_correct / 24))),
-          el("td", { text: `${h.pairs_completed} / 24` }),
-          ...["kb1", "kb2", "kb3"].map(b => el("td", { text: h.by_bundle[b].completed ? `${h.by_bundle[b].correct} of ${h.by_bundle[b].completed} done` : "not run yet" }))))));
-      sum.append(el("h2", { text: "Headline · 24 one-arrow pairs" }),
-        el("p", { class: "lede", text: "A pair counts only if the model gave the right answer AND the right ownership path on both the original chart and the chart with one arrow moved. Unrun pairs are shown as not run, never as wrong." }),
-        el("div", { class: "table-wrap", role: "region", "aria-label": "Headline table", tabindex: "0" }, t),
-        el("p", { class: "kv", text: `Report generated ${R.summary.generated_utc} from the raw reply logs (ofactory report). Every version is archived in evidence/report/history/.` }));
+          ...["kb1", "kb2", "kb3"].map(b => el("td", { class: "num", text: h.by_bundle[b].completed ? `${h.by_bundle[b].correct} / ${h.by_bundle[b].completed}` : "–" }))))));
+      sum.append(stats,
+        el("h2", { text: "Ranking · 24 one-arrow pairs" }),
+        el("p", { class: "lede short", text: "A pair counts only if the answer and the ownership path are right on both the original chart and its one-arrow twin." }),
+        el("div", { class: "table-wrap flat", role: "region", "aria-label": "Headline table", tabindex: "0" }, t),
+        el("p", { class: "kv", text: `Rebuilt from the raw reply logs · ${R.summary.generated_utc}` }));
     }
-    const cards = el("div", { class: "cards" });
-    for (const [rid, r] of runs) {
-      if (mod && r.model_label !== mod) continue;
-      const byLvl = r.full_image_by_level || {};
-      if (lvl && cond === "full_image" && !byLvl[lvl]) continue;
-      const pick = cond === "edge_list_text" ? r.edge_list_text_control
-        : (lvl && cond === "full_image" ? byLvl[lvl] : (fam && cond === "full_image" ? r.full_image_by_family[fam] : r.full_image));
-      const card = el("div", { class: "card" }, el("div", { class: "model", text: r.model_label }),
-        el("div", { class: "meta", text: `${r.kind} · ${r.interface} · run ${rid}${lvl ? ` · level ${lvl}` : ""}` }));
-      if (cond === "labels_only_image") {
-        const lo = r.labels_only_control;
-        card.append(metric("Answered", `${lo.answered}/${lo.scheduled}`), metric("Matched original's answer", String(lo.matched_base_gold)),
-          metric("Matched changed twin's answer", String(lo.matched_rewire_gold)),
-          el("p", { class: "kv", text: "Shortcut check: the same labels map to two different correct answers, so one reply cannot be right for both. Never in main totals." }));
-      } else if (cond === "redraw_image") {
-        const rc = r.redraw_control;
-        card.append(rc ? metric("Answer stable across redraw", pct(rc.answer_stable)) : el("p", { text: "No runs yet." }),
-          rc ? metric("Correct and stable", pct(rc.correct_and_stable)) : "");
-      } else if (pick) {
-        if (cond === "full_image" && !fam) {
-          const cp = lvl && r.changed_pairs_by_level ? r.changed_pairs_by_level[lvl] : r.changed_pairs;
-          card.append(el("div", { class: "metric headline" }, el("span", { text: "Pairs right on both images, with the right path" }),
-            el("span", { text: pct(cp && cp.both_jointly_correct) })));
-        }
-        card.append(metric("Answer correct", pct(pick.answer_correct)), metric("Path evidence correct", pct(pick.evidence_correct)),
-          metric("Answer and path both correct", pct(pick.joint_correct)), metric("Invalid or refused", `${pick.invalid_or_refusal}/${pick.scheduled}`));
-      } else card.append(el("p", { text: "No runs yet for this family." }));
-      const pf = (R.summary.proof || {})[`runs/${rid}`];
-      card.append(el("p", { class: "meta", text: `Model version ${String(r.model_version || "unexposed").slice(0, 16)}… · settings ${JSON.stringify(r.settings)}` }));
-      if (pf) card.append(el("p", { class: "meta", text: `Raw reply log SHA-256 ${pf.attempts_sha256.slice(0, 16)}… · ${pf.returned} replies` }));
-      cards.append(card);
+    if (!mod) {
+      sum.append(el("h2", { text: "Per-run details" }),
+        el("p", { class: "empty slim", text: "Pick a model in the Model filter above to see each of its runs: scores by condition, model version, settings and the SHA-256 of its raw reply log." }));
+    } else {
+      const cards = el("div", { class: "cards" });
+      for (const [rid, r] of runs) {
+        if (r.model_label !== mod) continue;
+        const byLvl = r.full_image_by_level || {};
+        if (lvl && cond === "full_image" && !byLvl[lvl]) continue;
+        const pick = cond === "edge_list_text" ? r.edge_list_text_control
+          : (lvl && cond === "full_image" ? byLvl[lvl] : (fam && cond === "full_image" ? r.full_image_by_family[fam] : r.full_image));
+        const card = el("div", { class: "card" }, el("div", { class: "model", text: rid.split("__")[0].toUpperCase() + " · " + r.bundle_id }),
+          el("div", { class: "meta", text: `${r.kind} · ${r.interface}${lvl ? ` · level ${lvl}` : ""}` }));
+        if (cond === "labels_only_image") {
+          const lo = r.labels_only_control;
+          card.append(metric("Answered", `${lo.answered}/${lo.scheduled}`), metric("Matched original's answer", String(lo.matched_base_gold)),
+            metric("Matched changed twin's answer", String(lo.matched_rewire_gold)));
+        } else if (cond === "redraw_image") {
+          const rc = r.redraw_control;
+          card.append(rc ? metric("Answer stable across redraw", pct(rc.answer_stable)) : el("p", { text: "No runs yet." }),
+            rc ? metric("Correct and stable", pct(rc.correct_and_stable)) : "");
+        } else if (pick) {
+          if (cond === "full_image" && !fam) {
+            const cp = lvl && r.changed_pairs_by_level ? r.changed_pairs_by_level[lvl] : r.changed_pairs;
+            card.append(el("div", { class: "metric headline" }, el("span", { text: "Pairs right on both images" }),
+              el("span", { text: pct(cp && cp.both_jointly_correct) })));
+          }
+          card.append(metric("Answer correct", pct(pick.answer_correct)), metric("Path correct", pct(pick.evidence_correct)),
+            metric("Both correct", pct(pick.joint_correct)));
+        } else card.append(el("p", { text: "No runs yet for this family." }));
+        const pf = (R.summary.proof || {})[`runs/${rid}`];
+        if (pf) card.append(el("p", { class: "meta", text: `Log SHA-256 ${pf.attempts_sha256.slice(0, 16)}… · ${pf.returned} replies` }));
+        cards.append(card);
+      }
+      sum.append(el("h2", { text: `Per-run details · ${mod}` }), cards);
     }
-    sum.append(el("h2", { text: "Frozen held-out set" }), cards);
   }
-  // scale runs
+  // scale runs: one compact table, a row per model and a column per level
   const sc = $("#scale-summary"); sc.replaceChildren();
   const sruns = R.summary ? Object.entries(R.summary.scale_runs) : [];
   if (sruns.length) {
-    const cards = el("div", { class: "cards" });
-    for (const [rid, r] of sruns) {
+    const LV = [["scale-v1", "Level 0"], ["scale-v2-L1", "Level 1 · dense"], ["scale-v2-L2", "Level 2 · scanned"], ["scale-v3-L3", "Level 3 · photo"]];
+    const byModel = {};
+    for (const [, r] of sruns) {
       if (mod && r.model_label !== mod) continue;
       const f = fam ? r.full_image_by_family[fam] : r.full_image;
-      cards.append(el("div", { class: "card" }, el("div", { class: "model", text: `${r.model_label} · ${r.items_scored} items` }),
-        el("div", { class: "meta", text: `local · large scale set · run ${rid}` }),
-        f ? metric("Both correct (original + changed)", pct(f.joint_correct)) : "",
-        f ? metric("Answer correct", pct(f.answer_correct)) : "",
-        metric("Changed pairs, both right", pct(r.changed_pairs.both_jointly_correct)),
-        metric("Redraw: answer stable", pct(r.redraw_control.answer_stable))));
+      (byModel[r.model_label] = byModel[r.model_label] || {})[r.scale_run] = f && f.joint_correct;
     }
-    sc.append(el("h2", { text: "Large local runs (scale set, development evidence)" }), cards);
+    const avg = v => { const xs = Object.values(v).filter(x => x && x.d).map(x => x.pct); return xs.reduce((a, b) => a + b, 0); };  /* missing levels count as 0, so partial runs sort below complete ones */
+    const rows = Object.entries(byModel).sort((a, b) => avg(b[1]) - avg(a[1]));
+    const t = el("table", { class: "items headline-table scale-table" },
+      el("caption", { class: "sr-only", text: "Scale sets: answer and path both right, per level" }),
+      el("thead", {}, el("tr", {}, el("th", { scope: "col", text: "Model" }), ...LV.map(([, h]) => el("th", { scope: "col", text: h })))),
+      el("tbody", {}, ...rows.map(([m, v]) => el("tr", {}, el("td", {}, ...modelCell(m)),
+        ...LV.map(([k]) => el("td", {}, v[k] && v[k].d ? el("div", { class: "score" }, el("strong", { text: `${v[k].pct}%` }), meter(v[k].pct / 100)) : el("span", { class: "muted", text: "–" })))))));
+    sc.append(el("h2", { text: "Harder pictures · scale sets" }),
+      el("p", { class: "lede short", text: "Answer and path both right, per item, as the same charts get denser, scanned and photographed." }),
+      el("div", { class: "table-wrap flat", role: "region", "aria-label": "Scale table", tabindex: "0" }, t));
   }
   // items table
   const tb = $("#items-table tbody"); tb.replaceChildren();
@@ -495,6 +512,7 @@ function modelCell(m) {
   return i < 0 ? [el("span", { class: "model-name", text: m })]
     : [el("span", { class: "model-name", text: m.slice(i + 1) }), el("span", { class: "model-maker", text: m.slice(0, i) })];
 }
+function stat(v, k) { return el("div", { class: "stat" }, el("strong", { text: v }), el("span", { text: k })); }
 function metric(k, v) { return el("div", { class: "metric" }, el("span", { text: k }), el("span", { text: v })); }
 function selectRow(it, tr, focus = true) {
   state.selectedRow = it;

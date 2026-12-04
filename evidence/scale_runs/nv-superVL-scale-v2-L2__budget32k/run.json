@@ -1,0 +1,48 @@
+{
+ "run_id": "nv-superVL-scale-v2-L2__budget32k",
+ "model_label": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "model_version": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "interface": "nvidia-api",
+ "kind": "remote-free",
+ "scale_run": "scale-v2-L2",
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 32768
+ },
+ "concurrency": 2,
+ "key_variable": "NVIDIA_API_KEY",
+ "transport": "stream",
+ "prompt_template_hash": "a39520856e52838e12febe115fa30340d453e55e1c303f98132b3c97a48d816f",
+ "parser_version": "1.4",
+ "cost_usd": 0.0,
+ "budget_retry_of": "nv-superVL-scale-v2-L2",
+ "retried_item_ids": [
+  "it-12859e465fbd",
+  "it-15f2c5c75ae5",
+  "it-1cd0e5d2b9d8",
+  "it-1e22a8374208",
+  "it-31f58123a00e",
+  "it-322727bc7f2d",
+  "it-3f543ae2ba25",
+  "it-485e893cec6b",
+  "it-4e941f333d3e",
+  "it-55cf0c895399",
+  "it-881f22b6a4eb",
+  "it-8dd64ad040a9",
+  "it-be0eba4e26ba",
+  "it-c116bc28f527",
+  "it-c60d7c97246d",
+  "it-d19be2962db4",
+  "it-e7ccad553b4f",
+  "it-ebef6a035863",
+  "it-ecae484726cd",
+  "it-ef5afbde33e6",
+  "it-f401356ff01c",
+  "it-fbda697a535e"
+ ],
+ "source_settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "created_utc": "2026-12-02T23:52:54Z"
+}

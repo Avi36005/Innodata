@@ -1,0 +1,55 @@
+== 2026-12-02T23:25:58Z nv-superVL-scale-v1 -> nv-superVL-scale-v1__budget32k
+  nv-superVL-scale-v1__budget32k: 10/10  46s/item effective  ETA 0.0h
+{'run_id': 'nv-superVL-scale-v1__budget32k', 'sent': 10, 'seconds': 463.1}
+{'scored': 10}
+== 2026-12-02T23:33:41Z nv-superVL-scale-v2-L1 -> nv-superVL-scale-v2-L1__budget32k
+  nv-superVL-scale-v2-L1__budget32k: 10/21  51s/item effective  ETA 0.2h
+  nv-superVL-scale-v2-L1__budget32k: 20/21  56s/item effective  ETA 0.0h
+{'run_id': 'nv-superVL-scale-v2-L1__budget32k', 'sent': 21, 'seconds': 1151.8}
+{'scored': 21}
+== 2026-12-02T23:52:54Z nv-superVL-scale-v2-L2 -> nv-superVL-scale-v2-L2__budget32k
+  nv-superVL-scale-v2-L2__budget32k: 10/22  61s/item effective  ETA 0.2h
+  nv-superVL-scale-v2-L2__budget32k: 20/22  70s/item effective  ETA 0.0h
+{'run_id': 'nv-superVL-scale-v2-L2__budget32k', 'sent': 22, 'seconds': 1624.9}
+{'scored': 22}
+== 2026-12-03T00:19:59Z nv-superVL-scale-v3-L3 -> nv-superVL-scale-v3-L3__budget32k
+  nv-superVL-scale-v3-L3__budget32k: 10/29  68s/item effective  ETA 0.4h
+  nv-superVL-scale-v3-L3__budget32k: 20/29  57s/item effective  ETA 0.1h
+{'run_id': 'nv-superVL-scale-v3-L3__budget32k', 'sent': 29, 'seconds': 1696.7}
+{'scored': 29}
+== 2026-12-03T00:48:16Z nv-minimax-scale-v1 -> nv-minimax-scale-v1__budget32k
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/projects/innodata/ownership-factory/ownership_factory/scale_eval.py", line 343, in <module>
+    print(score(a.run_id))
+          ^^^^^^^^^^^^^^^
+  File "~/projects/innodata/ownership-factory/ownership_factory/scale_eval.py", line 145, in score
+    for line in (d / "attempts.jsonl").open():
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '~/projects/innodata/ownership-factory/evidence/scale_runs/nv-minimax-scale-v1__budget32k/attempts.jsonl'
+{'run_id': 'nv-minimax-scale-v1__budget32k', 'sent': 0, 'seconds': 0.0}
+== 2026-12-03T00:48:16Z nv-minimax-scale-v2-L1 -> nv-minimax-scale-v2-L1__budget32k
+  nv-minimax-scale-v2-L1__budget32k: 10/35  171s/item effective  ETA 1.2h
+  nv-minimax-scale-v2-L1__budget32k: 20/35  179s/item effective  ETA 0.7h
+  nv-minimax-scale-v2-L1__budget32k: 30/35  179s/item effective  ETA 0.2h
+{'run_id': 'nv-minimax-scale-v2-L1__budget32k', 'sent': 35, 'seconds': 6287.0}
+{'scored': 35}
+== 2026-12-03T02:33:04Z nv-minimax-scale-v2-L2 -> nv-minimax-scale-v2-L2__budget32k
+  nv-minimax-scale-v2-L2__budget32k: 10/49  217s/item effective  ETA 2.3h
+  nv-minimax-scale-v2-L2__budget32k: 20/49  212s/item effective  ETA 1.7h
+  nv-minimax-scale-v2-L2__budget32k: 30/49  224s/item effective  ETA 1.2h
+  nv-minimax-scale-v2-L2__budget32k: 40/49  213s/item effective  ETA 0.5h
+{'run_id': 'nv-minimax-scale-v2-L2__budget32k', 'sent': 49, 'seconds': 10375.8}
+{'scored': 49}
+== 2026-12-03T05:26:00Z nv-minimax-scale-v3-L3 -> nv-minimax-scale-v3-L3__budget32k
+  nv-minimax-scale-v3-L3__budget32k: 10/44  228s/item effective  ETA 2.2h
+  nv-minimax-scale-v3-L3__budget32k: 20/44  212s/item effective  ETA 1.4h
+  nv-minimax-scale-v3-L3__budget32k: 30/44  223s/item effective  ETA 0.9h
+  nv-minimax-scale-v3-L3__budget32k: 40/44  217s/item effective  ETA 0.2h
+{'run_id': 'nv-minimax-scale-v3-L3__budget32k', 'sent': 44, 'seconds': 9862.6}
+{'scored': 44}
+== done 2026-12-03T08:10:23Z

@@ -26,7 +26,7 @@ OR = "OpenRouter (openrouter.ai), paid"
 OA = "OpenAI API direct, paid"
 MODELS = [
     ("ollama-gemma3n-e4b", "gemma3n", "gemma3n:e4b", "Google", "free", "Open weights via Ollama", "Our MacBook (local)", "gemma", ["gemma3n", "gpu_queue"], []),
-    ("ollama-qwen3-vl-4b-instruct-q4_K_M", "qwen3-vl-4b", "qwen3-vl:4b-instruct-q4_K_M", "Alibaba (Qwen)", "free", "Open weights via Ollama", "Our MacBook (local)", None, ["qwen3vl", "qvl4", "gpu_queue"], []),
+    ("ollama-qwen3-vl-4b-instruct-q4_K_M", "qwen3-vl-4b", "qwen3-vl:4b-instruct-q4_K_M", "Alibaba (Qwen)", "free", "Open weights via Ollama", "Our MacBook (local)", "qvl4", ["qwen3vl", "qvl4", "gpu_queue"], []),
     ("ollama-qwen3-vl-8b-instruct-q4_K_M", "qwen3-vl-8b", "qwen3-vl:8b-instruct-q4_K_M", "Alibaba (Qwen)", "free", "Open weights via Ollama", "Our MacBook (local)", "qvl8", ["qwen3vl", "qvl8", "gpu_queue"], []),
     ("ollama-qwen3.5-9b-think", "qwen3.5-9b", "qwen3.5:9b (thinking; Set X with thinking off)", "Alibaba (Qwen)", "free", "Open weights via Ollama", "Our MacBook (local)", None, ["qwen_", "qwen3.5", "kb1_qwen"], []),
     ("nvidia-nvidia-nemotron-3.5-bolt-e4b", "nemotron-3.5-bolt-e4b", "nvidia/nemotron-3.5-bolt-e4b", "NVIDIA", "free", NV + ", team account 2", "NVIDIA cloud", None, ["nemotron-3.5-bolt"], []),
@@ -42,8 +42,6 @@ MODELS = [
     ("google-gemma-4-31b-it", "gemma-4-31b", "gemma-4-31b-it", "Google", "free", "Google AI Studio free tier", "Google cloud", None, ["gemma-4-31b"], []),
     ("google-gemma-4-26b-a4b-it", "gemma-4-26b-a4b", "gemma-4-26b-a4b-it", "Google", "free", "Google AI Studio free tier", "Google cloud", None, ["gemma-4-26b"], []),
     ("google-gemini-3.1-flash-lite", "gemini-3.1-flash-lite", "gemini-3.1-flash-lite", "Google", "free", "Google AI Studio free tier", "Google cloud", None, ["gemini-3.1-flash-lite"], []),
-    ("google-gemini-3.8-flash", "gemini-3.8-flash", "gemini-3.8-flash", "Google", "free", "Google AI Studio free tier", "Google cloud", None, ["gemini-3.8-flash"], []),
-    ("google-gemini-3.5-flash", "gemini-3.5-flash", "gemini-3.5-flash", "Google", "free", "Google AI Studio free tier", "Google cloud", None, ["gemini-3.5-flash"], []),
     ("openai-gpt-6-luna", "gpt-6-luna", "gpt-6-luna", "OpenAI", "paid", OA, "OpenAI cloud", None, [], ["paid/openai.log", "paid/openai_repeat.log"]),
     ("openai-gpt-6.2-sol", "gpt-6.2-sol", "gpt-6.2-sol", "OpenAI", "paid", OA, "OpenAI cloud", "openai-sol", [], ["paid/openai.log", "paid/openai_repeat.log", "paid/openai_scale.log"]),
     ("openai-gpt-6.2-astra", "gpt-6.2-astra", "gpt-6.2-astra", "OpenAI", "paid", OA, "OpenAI cloud", None, [], ["paid/openai.log"]),
@@ -113,8 +111,7 @@ def main():
         if suffix == "ollama-qwen3.5-9b-think":
             variants += [EV / "runs" / "kx1__ollama-qwen3.5-9b-think"] if (EV / "runs" / "kx1__ollama-qwen3.5-9b-think").exists() else []
         scale_runs = sorted(p for p in (EV / "scale_runs").glob(f"{scale}-scale-*")) if scale else []
-        probes = sorted(p for p in (EV / "probes_failed").glob(f"*__{suffix}*")) + \
-            sorted(p for p in (EV / "paid").glob(f"*/*__{suffix}"))
+        probes = sorted(p for p in (EV / "paid").glob(f"*/*__{suffix}"))
         logs = [EV / x for x in extra_logs if (EV / x).exists()] + \
             [p for p in all_logs if any(t.lower() in p.name.lower() for t in tokens)]
         logs = sorted(set(logs))
@@ -172,8 +169,7 @@ def main():
         idx.append("")
     idx += ["Strict = the headline rule (one JSON object, nothing else). Lenient = the model's own last JSON block, a "
             "labelled secondary view. Counts exclude Set X (graph extraction, scored as edge F1 in `evidence/report/`).",
-            "", "Spend ledger (every paid call, with the provider's reported cost): [`evidence/spend_ledger.jsonl`](../spend_ledger.jsonl). "
-            "Probes that failed (model not enabled, text-only, no reply): [`evidence/probes_failed/`](../probes_failed/)."]
+            "", "Spend ledger (every paid call, with the provider's reported cost): [`evidence/spend_ledger.jsonl`](../spend_ledger.jsonl)."]
     (OUT / "README.md").write_text("\n".join(idx) + "\n")
     print(f"wrote {OUT.relative_to(ROOT)}: {len(summary)} model pages")
 
