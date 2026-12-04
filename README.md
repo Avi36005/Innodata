@@ -2,6 +2,10 @@
 
 **Team Kryptonite · Innodata AI Hackathon 2026 · Problem Statement 2: Visual Task Factory**
 
+**Live demo: [ownership-chain-229274183876.asia-south1.run.app](https://ownership-chain-229274183876.asia-south1.run.app)**:
+the same web app (Explore and Model results), hosted on Google Cloud Run. It never calls a model. Scanned and photo
+charts take up to a minute to draw there; level-0 charts and the worked examples are instant.
+
 A factory of fictional corporate ownership charts with exactly known answers. A model must name the
 intermediary, compute an indirect stake, or add the stakes from two paths, *and* return the supporting
 path(s). Every chart comes with:
