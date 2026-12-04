@@ -52,6 +52,25 @@ Strict scoring: the answer **and** the supporting path must be right, in the exa
 - **Cost does not decide the ranking.** Meta Muse Ember reached 133 / 138 for US$0.24; GPT-6.2 Astra cost US$3.73
   for 138 / 138. Kimi K3.1 Pro reached 136 / 138 through the NVIDIA API at no cost.
 
+## Why Innodata would care
+
+Innodata's own research asks whether a vision model ["can actually see the image, or is it guessing from
+context"](https://innodata.com/visual-reasoning-vlm-benchmark/), and tests it with generated visual puzzles and
+mirror-twin distractors. We take that question to the documents Innodata's clients actually process: corporate
+ownership charts in KYC, AML and due-diligence files. There, one misread arrow is not a wrong puzzle answer; it is the
+wrong owner or the wrong stake.
+
+| What Innodata does | The gap we target | What this project gives, with evidence |
+|---|---|---|
+| Asks whether models see or guess ([visual reasoning study](https://innodata.com/visual-reasoning-vlm-benchmark/)) | Puzzles show *that* a model guesses, not what it costs a reviewer | One-arrow twins with a business consequence: in worked example A, Nova's stake moves 18% → 6% and a 10% screening rule flips Yes → No. Across 28 models, the same questions are answered right 68% of the time from text but 51% from the chart: reading is the gap |
+| Model evaluation that diagnoses failures ([benchmarks](https://innodata.com/benchmarks/)) | Scoring needs an answer key, and a final answer hides *where* a model went wrong | The answer and the supporting path are graded separately; a mistake map names the error (reversed arrow, one path only, added instead of multiplied, early rounding); the label-free check catches 95% of wrong cases with **no answer key** and 0 false alarms, so unlabelled client charts can still be audited |
+| Turns KYC/AML documents into data ([financial services](https://innodata.com/financial-services/)) | The chart-to-data step is where errors enter the record | Graph extraction scored by precision, recall and exact graph (GPT-6.2 Astra and Kimi K3.1 Pro: 48 / 48 charts), plus an Indian group-structure pack (Pvt Ltd, LLP; Mumbai, Chennai, Mauritius) on scanned and photographed pages |
+| Hallucination test datasets ([catalog](https://innodata.com/off-the-shelf-datasets/catalog/hallucinations/)) | Invented links are hard to catch without a known-empty case | No-path probes: both companies are on the chart but nothing connects them, so any chain a model names is invented |
+| Training and evaluation data for AI labs ([investor overview](https://investor.innodata.com/overview/default.aspx); [synthetic data](https://innodata.com/multimodal-data-collection/)) | Trusted cases are slow and costly to label by hand | Unlimited seeded cases, each with a two-solver proof and pixel plus OCR verification; export to SFT traces, DPO pairs with named wrong answers and RLVR records (`ownership_factory/training_export.py`), with held-out items never exported |
+
+What we do not claim: no time or money savings (none were measured), and no comparison with the numbers in Innodata's
+study, which used different models on a different task.
+
 ## For judges: check any claim in a minute
 
 **One command checks everything:** `.venv/bin/python scripts/verify_all.py` re-hashes all 224 reply logs, checks their

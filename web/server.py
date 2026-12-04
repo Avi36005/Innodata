@@ -17,6 +17,7 @@ Routes
 from __future__ import annotations
 
 import gzip
+import hashlib
 import json
 import mimetypes
 import re
@@ -334,6 +335,16 @@ class Handler(BaseHTTPRequestHandler):
         self._headers(200, ctype, len(data))
         self.wfile.write(data)
 
+    def _index(self):
+        """index.html with content-hashed CSS/JS links, so a browser never pairs new HTML with a cached old stylesheet."""
+        html = (STATIC / "index.html").read_text()
+        for name in ("app.css", "app.js"):
+            tag = hashlib.sha256((STATIC / name).read_bytes()).hexdigest()[:10]
+            html = html.replace(f'"/static/{name}"', f'"/static/{name}?v={tag}"')
+        data = html.encode()
+        self._headers(200, "text/html; charset=utf-8", len(data))
+        self.wfile.write(data)
+
     def do_GET(self):
         u = urlparse(self.path)
         q = {k: v[0] for k, v in parse_qs(u.query).items()}
@@ -341,7 +352,7 @@ class Handler(BaseHTTPRequestHandler):
             if u.path == "/favicon.ico":
                 return self._file(STATIC / "favicon.svg", "image/svg+xml")
             if u.path in ("/", "/index.html"):
-                return self._file(STATIC / "index.html", "text/html; charset=utf-8")
+                return self._index()
             if u.path.startswith("/static/"):
                 rel = u.path[len("/static/"):]
                 p = (STATIC / rel).resolve()

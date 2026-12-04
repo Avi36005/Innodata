@@ -320,10 +320,6 @@ dialog::backdrop { background: rgba(0, 0, 0, .55); }
     white-space: nowrap; pointer-events: none; opacity: 0; box-shadow: 0 4px 14px rgba(0,0,0,.12); }
   .rail-collapsed .nav:hover::after, .rail-collapsed .nav:focus-visible::after { opacity: 1; }
 }
-@media (min-width: 1181px) and (prefers-reduced-motion: no-preference) {
-  body { transition: grid-template-columns .22s ease; }
-  .bar { transition: width .22s ease, padding .22s ease; }
-}
 
 /* ---------- results: stat strip, ranking, scale ---------- */
 .results-head { padding: 32px 0 8px; }
