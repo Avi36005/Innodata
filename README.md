@@ -182,7 +182,11 @@ The threshold is stated in each question; no legal interpretation is implied.
 python3.12 -m venv .venv-ocr && .venv-ocr/bin/pip install paddlepaddle==3.2.1 paddleocr==3.3.2   # once
 .venv/bin/python -m ownership_factory.ocr_gate dataset        # every frozen level-0 image
 .venv/bin/python -m ownership_factory.ocr_gate dataset-v2     # every frozen level-1/2 image
+for d in dataset-v3 dataset-v4 dataset-v5; do .venv/bin/python -m ownership_factory.ocr_gate $d; done   # compliance, hidden-stake, photo sets
 ```
+
+Result over all five frozen datasets: 9,119 / 9,127 printed labels read back; every flag is an OCR misreading of a
+legible label (reviewed by eye in `evidence/ocr_gate/REVIEW.md`).
 
 ## Reproduce everything (commands tested on macOS arm64, Python 3.12)
 
@@ -196,7 +200,11 @@ python3.12 -m venv .venv-ocr && .venv-ocr/bin/pip install paddlepaddle==3.2.1 pa
 .venv/bin/ofactory scale --per-family 1000                # 3,000 cases / ~9,000 pixel-verified level-0 images
 .venv/bin/python -m ownership_factory.scale 1000 1        # level 1 at scale
 .venv/bin/python -m ownership_factory.scale 400 2         # level 2 at scale
-.venv/bin/ofactory check-bundle --bundle-id kb1           # leakage + integrity audit of a frozen blind bundle
+.venv/bin/python -m ownership_factory.scale 200 3 scale-v3-L3   # level 3 (phone photo) at scale
+.venv/bin/ofactory check-bundle --bundle-id kb1           # leakage + integrity audit (any of kb1-kb5, kc1-kc3, kx1)
+.venv/bin/python scripts/verify_all.py                    # re-check all 3,948 recorded replies (hashes, seals, images, grades)
+.venv/bin/python scripts/label_free_check.py              # the no-answer-key check (95% caught, 0 false alarms)
+.venv/bin/python scripts/browser_qa.py                    # 53 browser checks against a running `ofactory serve`
 .venv/bin/ofactory run-ollama --bundle kb1 --model gemma3n:e4b --run-id my-run \
     --settings '{"options":{"temperature":0,"seed":0,"num_ctx":8192,"num_predict":4096}}'
 .venv/bin/ofactory report                                 # recompute every reported number from raw replies
@@ -225,7 +233,12 @@ docker build -t ownership-factory .
 docker run --rm -p 8765:8765 ownership-factory                       # web app
 docker run --rm ownership-factory ofactory new --family single_path --seed 42 --hide-answer
 docker run --rm ownership-factory python -m pytest -q
+docker run --rm ownership-factory python scripts/verify_all.py      # ALL MATCH
 ```
+
+Tested 4 Dec on the image built from this repository: tests pass (the 4 PaddleOCR tests skip, as the image leaves the
+OCR engine out), `verify_all.py` prints ALL MATCH, all 9 bundles pass `check-bundle`, and the 53 browser checks pass
+against the app running in the container.
 
 ## How truth is established
 
@@ -270,7 +283,7 @@ append-only ledgers, a strict web security policy, and a release secret scan. Se
 ownership_factory/   generator, solvers, layouts, renderers, pixel QA, blind export, runners, scorer, report
 web/                 local white web app (stdlib server + static HTML/CSS/JS, bundled OFL fonts)
 tests/               pytest suite
-scripts/             active tools: browser QA, model index, OCR worker, log redaction, job checks
+scripts/             active tools: verify_all, label-free check, browser QA, model index, OCR worker, log redaction
 scripts/archive/     the one-off job scripts that produced every run (history; do not re-run)
 assets/fonts/        bundled fonts, so every image rebuilds byte for byte
 data/                frozen datasets (manifests are hash-checked); scale sets regenerate from seeds
