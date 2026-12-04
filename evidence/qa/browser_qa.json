@@ -1,6 +1,6 @@
 {
- "ran_utc": "2026-12-04T13:24:34Z",
- "base": "http://127.0.0.1:8765",
+ "ran_utc": "2026-12-04T15:58:28Z",
+ "base": "http://127.0.0.1:8766",
  "chrome": "system Chrome via Playwright 1.55 (headless)",
  "passed": 53,
  "total": 53,
@@ -194,7 +194,7 @@
   {
    "check": "same seed reproduces the same image",
    "pass": true,
-   "detail": "e500d3ed2f2ae3c8",
+   "detail": "c40d2bb4ac89e361",
    "evidence": ""
   },
   {
